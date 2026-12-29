@@ -1,0 +1,13 @@
+{
+  "kind": "concept",
+  "id": "demo_concept_001",
+  "topic": "Demonstration",
+  "level": "A1",
+  "title": {
+    "en": "[PLACEHOLDER] Concept title"
+  },
+  "objective": {
+    "en": "[PLACEHOLDER] What the learner will be able to express"
+  },
+  "placeholder": true
+}

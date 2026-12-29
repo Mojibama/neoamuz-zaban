@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* NeoAmuz colours: deep navy, electric blue, cyan and purple. */
+@theme {
+  --font-display: "Outfit", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Outfit", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #f5f7ff;
+  --color-paper-deep: #e9eefd;
+  --color-card: #ffffff;
+  --color-ink: #0b1440;
+  --color-muted: #545b7c;
+  --color-line: #e4e9fa;
+  --color-accent: #2450d8;
+  --color-accent-hover: #1b3fb0;
+  --color-accent-fg: #ffffff;
+  --color-accent-soft: #e8eeff;
+  --color-blue: #2f6bff;
+  --color-cyan: #19c3d6;
+  --color-purple: #6b3fd4;
+  --color-ok: #0f7652;
+  --color-ok-soft: #dcf5ea;
+  --color-danger: #c2334d;
+  --color-danger-soft: #fde7eb;
+
+  --radius-sm: 0.875rem;
+  --radius-md: 1.125rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+
+  --shadow-card: 0 10px 30px rgb(11 20 64 / 0.09);
+}
+
+:root {
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    background: var(--color-paper);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  ::selection {
+    background: var(--color-accent-soft);
+    color: var(--color-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+body { background: linear-gradient(180deg, #e8efff 0%, #f5f7ff 40%, #f6f2ff 100%) fixed; }
+.page { animation: page-in 260ms var(--ease-out); touch-action: pan-y; min-height: 70vh; }
+@keyframes page-in { from { opacity: 0; transform: translateY(8px); } }
+
+/* Movement: all of it is switched off for people who ask for reduced motion. */
+.from-right { animation-name: from-right; }
+.from-left { animation-name: from-left; }
+@keyframes from-right { from { opacity: 0; transform: translateX(48px); } }
+@keyframes from-left { from { opacity: 0; transform: translateX(-48px); } }
+.slide-in { animation: from-right 320ms var(--ease-smooth); }
+.rise { animation: rise 320ms var(--ease-out) both; }
+@keyframes rise { from { opacity: 0; translate: 0 16px; } }
+.stagger > * { animation: rise 420ms var(--ease-out) both; }
+.stagger > :nth-child(2) { animation-delay: 70ms; }
+.stagger > :nth-child(3) { animation-delay: 140ms; }
+.stagger > :nth-child(4) { animation-delay: 210ms; }
+.stagger > :nth-child(n + 5) { animation-delay: 280ms; }
+.pop { animation: pop 380ms var(--ease-out); }
+@keyframes pop { 0% { scale: 0.7; } 60% { scale: 1.12; } 100% { scale: 1; } }
+.shake { animation: shake 360ms ease-in-out; }
+@keyframes shake { 25% { translate: -8px 0; } 50% { translate: 6px 0; } 75% { translate: -3px 0; } }
+.pulse { animation: pulse-ring 1.6s ease-out infinite; }
+@keyframes pulse-ring { from { scale: 1; opacity: 0.45; } to { scale: 1.45; opacity: 0; } }
+.float { animation: float 5s ease-in-out infinite alternate; }
+@keyframes float { to { translate: -10px 12px; } }
+.bar { position: relative; overflow: hidden; transition: width 700ms var(--ease-smooth); }
+.bar::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.45) 50%, transparent 70%); animation: shine 2.2s infinite; }
+@keyframes shine { from { translate: -100% 0; } to { translate: 100% 0; } }
+.confetti { position: absolute; width: 9px; height: 14px; border-radius: 3px; opacity: 0; animation: confetti 1.2s var(--ease-out) 150ms; }
+@keyframes confetti { 0% { opacity: 1; translate: 0 0; rotate: 0deg; } 70% { opacity: 1; } 100% { opacity: 0; translate: var(--x) calc(var(--y) + 40px); rotate: 400deg; } }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal { animation: reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; }
+  }
+}
+@keyframes reveal { from { opacity: 0.2; scale: 0.7; } }
+@media (prefers-reduced-motion: reduce) {
+  .pulse, .float, .bar::after, .confetti { animation: none; }
+}
+
+[dir="rtl"] { --flip: -1; }

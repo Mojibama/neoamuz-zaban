@@ -1,0 +1,42 @@
+{
+ "kind": "language",
+ "language": "ar",
+ "structures": [
+  {
+   "id": "rtl_ar_s",
+   "name": {
+    "fa": "جملهٔ اسمی"
+   },
+   "form": "هذا + اسم"
+  }
+ ],
+ "realizations": [
+  {
+   "id": "rtl_ar_r",
+   "concept": "rtl_concept",
+   "structures": [
+    "rtl_ar_s"
+   ],
+   "examples": [
+    {
+     "id": "rtl_ar_1",
+     "text": "هذا كتاب.",
+     "translations": {
+      "fa": "این یک کتاب است."
+     }
+    }
+   ]
+  }
+ ],
+ "vocabulary": [
+  {
+   "id": "rtl_ar_w",
+   "expression": "كِتَاب",
+   "meanings": {
+    "fa": "کتاب"
+   },
+   "level": "A1",
+   "concept": "rtl_concept"
+  }
+ ]
+}

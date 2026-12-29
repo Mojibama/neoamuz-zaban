@@ -1,0 +1,55 @@
+{
+  "kind": "language",
+  "language": "fr",
+  "structures": [
+    {
+      "id": "demo_fr_structure",
+      "name": {
+        "en": "[PLACEHOLDER] Name of the target-language structure"
+      },
+      "form": "[PLACEHOLDER] pattern"
+    }
+  ],
+  "realizations": [
+    {
+      "id": "demo_fr_realization",
+      "concept": "demo_concept_001",
+      "structures": [
+        "demo_fr_structure"
+      ],
+      "examples": [
+        {
+          "id": "demo_fr_example",
+          "text": "[PLACEHOLDER] Example sentence in the target language",
+          "translations": {
+            "en": "[PLACEHOLDER] Its meaning"
+          }
+        }
+      ],
+      "usage": [
+        {
+          "context": {
+            "en": "[PLACEHOLDER] When this is used"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "en": "[PLACEHOLDER] An exception"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "demo_word_001",
+      "expression": "[PLACEHOLDER] target word",
+      "meanings": {
+        "en": "[PLACEHOLDER] meaning"
+      },
+      "level": "A1",
+      "concept": "demo_concept_001"
+    }
+  ],
+  "placeholder": true
+}

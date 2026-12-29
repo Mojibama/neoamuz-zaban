@@ -1,0 +1,9 @@
+{
+  "parent": { "name": "NeoAmuz" },
+  "product": {
+    "name": "NeoAmuz Zaban",
+    "description": "Multilingual language learning with optional AI practice."
+  },
+  "android": { "appId": "com.mojibama.premierspas" },
+  "themeColor": "#0b1440"
+}

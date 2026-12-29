@@ -1,0 +1,56 @@
+{
+  "kind": "lesson",
+  "id": "fx_zh_lesson",
+  "path": "en-zh-Hans",
+  "level": "A1",
+  "status": "published",
+  "title": "[PLACEHOLDER] Lesson",
+  "objective": "[PLACEHOLDER] Objective",
+  "concepts": [
+    "fx_concept"
+  ],
+  "vocabulary": [
+    "fx_zh_w"
+  ],
+  "stages": [
+    {
+      "id": "s1",
+      "type": "target",
+      "blocks": [
+        {
+          "type": "realization",
+          "language": "target",
+          "concept": "fx_concept"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "guided",
+      "exercises": [
+        {
+          "id": "fx_zh_1",
+          "type": "build_sentence",
+          "concept": "fx_concept",
+          "prompt": "[PLACEHOLDER] Instruction",
+          "meaning": "[PLACEHOLDER] Meaning",
+          "answer": "甲乙 丙丁"
+        },
+        {
+          "id": "fx_zh_2",
+          "type": "translate",
+          "concept": "fx_concept",
+          "prompt": "[PLACEHOLDER] Instruction",
+          "meaning": "[PLACEHOLDER] Meaning",
+          "answers": [
+            "甲乙丙丁"
+          ]
+        }
+      ]
+    }
+  ],
+  "completion": {
+    "minScore": 50
+  },
+  "placeholder": true
+}

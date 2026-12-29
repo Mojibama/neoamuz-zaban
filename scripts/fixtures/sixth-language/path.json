@@ -1,0 +1,31 @@
+{
+  "kind": "path",
+  "id": "en-zh-Hans",
+  "source": "en",
+  "target": "zh-Hans",
+  "status": "active",
+  "sourceProficiency": "B2",
+  "targetProficiency": "A1",
+  "levels": [
+    {
+      "level": "A1",
+      "status": "active"
+    }
+  ],
+  "units": [
+    {
+      "id": "fx_u1",
+      "level": "A1",
+      "title": "[PLACEHOLDER] Unit",
+      "lessons": [
+        "fx_zh_lesson"
+      ]
+    }
+  ],
+  "samples": {
+    "word": "甲",
+    "meaning": "meaning",
+    "sentence": "甲乙丙丁。"
+  },
+  "placeholder": true
+}

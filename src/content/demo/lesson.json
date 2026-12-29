@@ -1,0 +1,233 @@
+{
+  "kind": "lesson",
+  "id": "demo_lesson_001",
+  "path": "en-fr-demo",
+  "level": "A1",
+  "status": "draft",
+  "title": "[PLACEHOLDER] Lesson title",
+  "objective": "[PLACEHOLDER] Communicative objective",
+  "concepts": [
+    "demo_concept_001"
+  ],
+  "vocabulary": [
+    "demo_word_001"
+  ],
+  "stages": [
+    {
+      "id": "s1",
+      "type": "context",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "[PLACEHOLDER] The situation, described in the source language."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "concept",
+      "blocks": [
+        {
+          "type": "realization",
+          "language": "source",
+          "concept": "demo_concept_001"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "target",
+      "blocks": [
+        {
+          "type": "realization",
+          "language": "target",
+          "concept": "demo_concept_001"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "compare",
+      "blocks": [
+        {
+          "type": "comparison",
+          "rows": [
+            {
+              "aspect": "[PLACEHOLDER] Aspect",
+              "source": "[PLACEHOLDER] Source behaviour",
+              "target": "[PLACEHOLDER] Target behaviour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "pitfalls",
+      "blocks": [
+        {
+          "type": "mistake",
+          "wrong": "[PLACEHOLDER] Wrong sentence",
+          "right": "[PLACEHOLDER] Right sentence",
+          "explanation": "[PLACEHOLDER] Why, in the source language"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "guided",
+      "exercises": [
+        {
+          "id": "demo_ex_01",
+          "type": "multiple_choice",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "question": "[PLACEHOLDER] Question",
+          "choices": [
+            "[PLACEHOLDER] Correct option",
+            "[PLACEHOLDER] Wrong option A",
+            "[PLACEHOLDER] Wrong option B"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "demo_ex_02",
+          "type": "fill_blank",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "sentence": "[PLACEHOLDER] Sentence with ___ gap",
+          "answers": [
+            "answer"
+          ]
+        },
+        {
+          "id": "demo_ex_03",
+          "type": "build_sentence",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "meaning": "[PLACEHOLDER] Meaning",
+          "answer": "alpha beta gamma",
+          "distractors": [
+            "delta"
+          ]
+        },
+        {
+          "id": "demo_ex_04",
+          "type": "matching",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "pairs": [
+            [
+              "target A",
+              "source A"
+            ],
+            [
+              "target B",
+              "source B"
+            ]
+          ]
+        },
+        {
+          "id": "demo_ex_05",
+          "type": "listening",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "audioText": "placeholder audio",
+          "choices": [
+            "[PLACEHOLDER] Correct option",
+            "[PLACEHOLDER] Wrong option A",
+            "[PLACEHOLDER] Wrong option B"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "demo_ex_06",
+          "type": "reading",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "passage": "[PLACEHOLDER] Reading passage",
+          "question": "[PLACEHOLDER] Question",
+          "choices": [
+            "[PLACEHOLDER] Correct option",
+            "[PLACEHOLDER] Wrong option A",
+            "[PLACEHOLDER] Wrong option B"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "independent",
+      "exercises": [
+        {
+          "id": "demo_ex_07",
+          "type": "translate",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "meaning": "[PLACEHOLDER] Meaning to express",
+          "answers": [
+            "answer"
+          ]
+        },
+        {
+          "id": "demo_ex_08",
+          "type": "transform",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "original": "[PLACEHOLDER] Original sentence",
+          "answers": [
+            "answer"
+          ]
+        },
+        {
+          "id": "demo_ex_09",
+          "type": "error_correction",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "incorrect": "[PLACEHOLDER] Sentence with a mistake",
+          "answers": [
+            "answer"
+          ]
+        },
+        {
+          "id": "demo_ex_10",
+          "type": "speaking",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "cue": "[PLACEHOLDER] What to say aloud"
+        },
+        {
+          "id": "demo_ex_11",
+          "type": "conversation",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "scenario": "[PLACEHOLDER] Role-play scenario"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "review",
+      "exercises": [
+        {
+          "id": "demo_ex_12",
+          "type": "multiple_choice",
+          "concept": "demo_concept_001",
+          "prompt": "[PLACEHOLDER] Instruction in the source language",
+          "question": "[PLACEHOLDER] Review question",
+          "choices": [
+            "[PLACEHOLDER] Correct option",
+            "[PLACEHOLDER] Wrong option A",
+            "[PLACEHOLDER] Wrong option B"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "completion": {
+    "minScore": 60
+  },
+  "placeholder": true
+}

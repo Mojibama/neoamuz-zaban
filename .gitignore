@@ -1,0 +1,27 @@
+# dependencies and build output
+node_modules/
+dist/
+dist-mobile/
+.output/
+.vercel/
+android/
+
+# written by the Android workflow during a build
+/index.html
+/capacitor.config.json
+/vite.mobile.config.ts
+/src/mobile-main.tsx
+
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.p12
+
+# local
+*.log
+.DS_Store
+.grok/status

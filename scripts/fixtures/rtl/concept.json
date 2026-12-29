@@ -1,0 +1,12 @@
+{
+ "kind": "concept",
+ "id": "rtl_concept",
+ "topic": "test",
+ "level": "A1",
+ "title": {
+  "fa": "معرفی یک چیز"
+ },
+ "objective": {
+  "fa": "گفتن این‌که چیزی چیست."
+ }
+}

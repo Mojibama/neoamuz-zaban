@@ -1,0 +1,43 @@
+{
+  "kind": "language",
+  "language": "en",
+  "structures": [
+    {
+      "id": "demo_en_structure",
+      "name": {
+        "en": "[PLACEHOLDER] Name of the source-language structure"
+      },
+      "form": "[PLACEHOLDER] pattern"
+    }
+  ],
+  "realizations": [
+    {
+      "id": "demo_en_realization",
+      "concept": "demo_concept_001",
+      "structures": [
+        "demo_en_structure"
+      ],
+      "examples": [
+        {
+          "id": "demo_en_example",
+          "text": "[PLACEHOLDER] Example sentence in the source language",
+          "translations": {}
+        }
+      ],
+      "usage": [
+        {
+          "context": {
+            "en": "[PLACEHOLDER] When this is used"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "en": "[PLACEHOLDER] An exception"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "placeholder": true
+}

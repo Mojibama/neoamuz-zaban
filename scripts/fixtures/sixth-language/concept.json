@@ -1,0 +1,13 @@
+{
+  "kind": "concept",
+  "id": "fx_concept",
+  "topic": "test",
+  "level": "A1",
+  "title": {
+    "en": "[PLACEHOLDER] Concept"
+  },
+  "objective": {
+    "en": "[PLACEHOLDER] Objective"
+  },
+  "placeholder": true
+}

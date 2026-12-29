@@ -1,0 +1,90 @@
+{
+ "kind": "lesson",
+ "id": "rtl_lesson",
+ "path": "fa-ar",
+ "level": "A1",
+ "status": "published",
+ "title": "درس آزمایشی ۱",
+ "objective": "آزمایش نمایش راست‌به‌چپ؛ واژهٔ French در میان جمله.",
+ "concepts": [
+  "rtl_concept"
+ ],
+ "vocabulary": [
+  "rtl_ar_w"
+ ],
+ "stages": [
+  {
+   "id": "s1",
+   "type": "target",
+   "blocks": [
+    {
+     "type": "realization",
+     "language": "target",
+     "concept": "rtl_concept"
+    },
+    {
+     "type": "comparison",
+     "rows": [
+      {
+       "aspect": "فعل ربطی",
+       "source": "است",
+       "target": "در عربی: بدون فعل"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "guided",
+   "exercises": [
+    {
+     "id": "rtl_e1",
+     "type": "multiple_choice",
+     "concept": "rtl_concept",
+     "prompt": "پاسخ درست را انتخاب کنید (۱ از ۲).",
+     "question": "ما هذا؟ (1)",
+     "choices": [
+      "هذا كتاب.",
+      "هذا قلم."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rtl_e2",
+     "type": "build_sentence",
+     "concept": "rtl_concept",
+     "prompt": "پاسخ درست را انتخاب کنید (۱ از ۲).",
+     "meaning": "این یک کتاب است.",
+     "answer": "هذا كتاب جديد"
+    },
+    {
+     "id": "rtl_e3",
+     "type": "translate",
+     "concept": "rtl_concept",
+     "prompt": "پاسخ درست را انتخاب کنید (۱ از ۲).",
+     "meaning": "این یک کتاب است.",
+     "answers": [
+      "هذا كتاب"
+     ]
+    },
+    {
+     "id": "rtl_e4",
+     "type": "matching",
+     "concept": "rtl_concept",
+     "prompt": "پاسخ درست را انتخاب کنید (۱ از ۲).",
+     "pairs": [
+      [
+       "كتاب",
+       "کتاب"
+      ],
+      [
+       "قلم",
+       "قلم"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

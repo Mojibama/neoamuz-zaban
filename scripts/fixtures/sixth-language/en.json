@@ -1,0 +1,29 @@
+{
+  "kind": "language",
+  "language": "en",
+  "structures": [
+    {
+      "id": "fx_en_s",
+      "name": {
+        "en": "[PLACEHOLDER] Structure"
+      }
+    }
+  ],
+  "realizations": [
+    {
+      "id": "fx_en_r",
+      "concept": "fx_concept",
+      "structures": [
+        "fx_en_s"
+      ],
+      "examples": [
+        {
+          "id": "fx_en_1",
+          "text": "[PLACEHOLDER] English example"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [],
+  "placeholder": true
+}

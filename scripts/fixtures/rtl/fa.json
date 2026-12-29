@@ -1,0 +1,27 @@
+{
+ "kind": "language",
+ "language": "fa",
+ "structures": [
+  {
+   "id": "rtl_fa_s",
+   "name": {
+    "fa": "این ... است"
+   }
+  }
+ ],
+ "realizations": [
+  {
+   "id": "rtl_fa_r",
+   "concept": "rtl_concept",
+   "structures": [
+    "rtl_fa_s"
+   ],
+   "examples": [
+    {
+     "id": "rtl_fa_1",
+     "text": "این یک کتاب است."
+    }
+   ]
+  }
+ ]
+}

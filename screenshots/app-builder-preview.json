@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Premiers Pas",
+      "hasCanvas": false,
+      "bodyTextLen": 1027,
+      "bodyTextHash": "ca50168c5eae207ff14eeb47ebb242cdc453d60340ecbfda903ff0c1b1907283",
+      "bodyTextPrefix": "Premiers Pas French, from the first verbs. Studio Verbs Drill Ph",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Premiers Pas",
+      "hasCanvas": false,
+      "bodyTextLen": 950,
+      "bodyTextHash": "fafc3f1494eca3056745a7cca2502a9107c679054434ccf04172eea15a6135a6",
+      "bodyTextPrefix": "Premiers Pas A studio for the first month French, starting with ",
+      "horizontalOverflow": false,
+      "consoleErrors": [
+        "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <Shell>\n      <div className=\"min-h-scre...\">\n        <aside>\n        <div className=\"min-w-0\">\n          <header>\n          <main className=\"mx-auto w-...\">\n            <OutletImpl>\n              <Suspense fallback={null}>\n                <MatchImpl routeId=\"/\">\n                  <CatchBoundary getResetKey={function getResetKey} errorComponent={function AppErrorComponent} ...>\n                    <MatchInnerImpl match={{id:\"//\",ssr:true, ...}}>\n                      <Lazy>\n                        <Home>\n                          <div>\n                            <p>\n                            <h1>\n                            <p>\n                            <div>\n                            <dl>\n                            <label className=\"mt-8 block\">\n                              <span>\n                              <input\n                                value=\"\"\n                                onChange={function onChange}\n                                placeholder=\"Search a verb or a phrase\"\n                                className=\"h-12 w-full rounded-md border border-line bg-card px-4 text-base text-ink p...\"\n-                               style={{caret-color:\"transparent\"}}\n                              >\n                            ...\n        ...\n"
+      ],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "language",
+  "language": "zh-Hans",
+  "structures": [
+    {
+      "id": "fx_zh_s",
+      "name": {
+        "en": "[PLACEHOLDER] Structure"
+      }
+    }
+  ],
+  "realizations": [
+    {
+      "id": "fx_zh_r",
+      "concept": "fx_concept",
+      "structures": [
+        "fx_zh_s"
+      ],
+      "examples": [
+        {
+          "id": "fx_zh_1",
+          "text": "甲乙丙丁。",
+          "translations": {
+            "en": "[PLACEHOLDER] Meaning"
+          }
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "fx_zh_w",
+      "expression": "甲乙",
+      "meanings": {
+        "en": "[PLACEHOLDER] meaning"
+      },
+      "level": "A1",
+      "concept": "fx_concept"
+    }
+  ],
+  "placeholder": true
+}

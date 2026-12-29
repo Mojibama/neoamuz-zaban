@@ -1,0 +1,16 @@
+{
+  "kind": "path",
+  "id": "en-fr",
+  "source": "en",
+  "target": "fr",
+  "status": "active",
+  "contentSource": "legacy",
+  "sourceProficiency": "B2",
+  "targetProficiency": "A1",
+  "levels": [
+    { "level": "A1", "status": "active" },
+    { "level": "A2", "status": "planned" }
+  ],
+  "units": [],
+  "samples": { "word": "bonjour", "meaning": "hello", "sentence": "Bonjour, comment ça va ?" }
+}

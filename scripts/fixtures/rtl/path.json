@@ -1,0 +1,30 @@
+{
+ "kind": "path",
+ "id": "fa-ar",
+ "source": "fa",
+ "target": "ar",
+ "status": "active",
+ "sourceProficiency": "native",
+ "targetProficiency": "A1",
+ "levels": [
+  {
+   "level": "A1",
+   "status": "active"
+  }
+ ],
+ "units": [
+  {
+   "id": "rtl_u1",
+   "level": "A1",
+   "title": "آزمایش",
+   "lessons": [
+    "rtl_lesson"
+   ]
+  }
+ ],
+ "samples": {
+  "word": "كتاب",
+  "meaning": "کتاب",
+  "sentence": "هذا كتاب."
+ }
+}
