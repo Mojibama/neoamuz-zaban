@@ -414,7 +414,7 @@ function ConversationSlides({ course, unit, section, context, done, onBack }: Pr
   return <SlideDeck title={t("Conversation")} slides={slides} storageKey={section.id + "/conversation"} onBack={onBack} />;
 }
 
-export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext; startAdvanced?: boolean }) {
+export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext; startAdvanced?: boolean; startBasic?: boolean }) {
   if (props.section.id === "a1-u01-l01-s" && (activity === "learn" || activity === "practice")) {
     return <A1LessonStages {...props} activity={activity} done={done} />;
   }
