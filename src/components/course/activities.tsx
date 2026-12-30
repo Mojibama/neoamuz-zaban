@@ -348,7 +348,7 @@ function VocabularySlides({ course, unit, section, context, done, onBack }: Prop
   const pairs = Array.from({ length: Math.ceil(words.length / 2) }, (_, i) => words.slice(i * 2, i * 2 + 2));
   const slides = [
     ...pairs.map((pair, i) => <Card key={i}>
-      <p className="text-xs font-semibold uppercase tracking-wide text-accent">Vocabulary · {i * 2 + 1}–{Math.min(i * 2 + 2, words.length)} / {words.length}</p>
+      <p className="text-xs font-semibold uppercase tracking-wide text-accent">New words · {i * 2 + 1}–{Math.min(i * 2 + 2, words.length)} / {words.length}</p>
       <div className="mt-3 grid gap-4">
         {pair.map((word) => {
           const normalize = (value: string) => value.toLocaleLowerCase().replace(/[.!?,]/g, "").trim();
@@ -382,7 +382,7 @@ function VocabularySlides({ course, unit, section, context, done, onBack }: Prop
       <DoneButton unit={unit} section={section} activity="vocabulary" done={done} onBack={onBack} />
     </div>,
   ];
-  return <SlideDeck title={t("Vocabulary")} slides={slides} storageKey={section.id + "/vocabulary"} onBack={onBack} />;
+  return <SlideDeck title={t("New words")} slides={slides} storageKey={section.id + "/vocabulary"} onBack={onBack} />;
 }
 
 function ConversationSlides({ course, unit, section, context, done, onBack }: Props & { done: boolean; context: () => AiContext }) {
