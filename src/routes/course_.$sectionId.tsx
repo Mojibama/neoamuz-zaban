@@ -3,6 +3,7 @@ import { BookOpen, ClipboardCheck, Languages, MessagesSquare, PenLine, BookMarke
 import { useEffect, useState } from "react";
 import { ActivityView } from "@/components/course/activities";
 import { PracticeWithAI } from "@/components/practice-with-ai";
+import { ActivityArtwork } from "@/components/course/activity-artwork";
 import { sectionContext } from "@/core/course/context";
 import type { Activity } from "@/core/course/progress";
 import { levels, usePath } from "@/lib/learning";
@@ -89,8 +90,8 @@ function SectionPage({ sectionId }: { sectionId: string }) {
           return (
             <li key={activity}>
               {learningReady ? (
-                <div className="relative isolate grid h-full min-h-60 grid-rows-[auto_1fr_auto] gap-3 overflow-hidden rounded-lg border border-ok/30 bg-card p-4 shadow-card">
-                  <span aria-hidden="true" className="pointer-events-none absolute -end-3 -top-3 -z-10 text-accent/10 motion-safe:animate-pulse"><Icon className="size-36" /></span>
+                <div className="relative isolate grid h-60 grid-rows-[auto_1fr_auto] gap-3 overflow-hidden rounded-lg border border-ok/30 bg-card p-4 shadow-card">
+                  <ActivityArtwork activity={activity} className="pointer-events-none absolute inset-y-0 end-0 -z-10 h-full w-[72%] opacity-30" />
                   <button type="button" onClick={() => { setStartBasic(true); setStartAdvanced(false); setActiveActivity("learn"); }} className="relative flex w-full items-center gap-3 text-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                     <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
                     <span className="min-w-0 flex-1 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
@@ -103,8 +104,8 @@ function SectionPage({ sectionId }: { sectionId: string }) {
                   </div>
                 </div>
               ) : (
-                <button type="button" onClick={() => { setStartAdvanced(false); setStartBasic(false); setActiveActivity(activity); }} className="relative isolate flex h-full min-h-60 w-full flex-col items-start justify-between gap-4 overflow-hidden rounded-lg border border-line bg-card p-4 text-start shadow-card transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-                  <span aria-hidden="true" className="pointer-events-none absolute -end-3 -bottom-4 -z-10 text-accent/10 motion-safe:animate-pulse"><Icon className="size-36" /></span>
+                <button type="button" onClick={() => { setStartAdvanced(false); setStartBasic(false); setActiveActivity(activity); }} className="relative isolate flex h-60 w-full flex-col items-start justify-between gap-4 overflow-hidden rounded-lg border border-line bg-card p-4 text-start shadow-card transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                  <ActivityArtwork activity={activity} className="pointer-events-none absolute inset-y-0 end-0 -z-10 h-full w-[72%] opacity-30" />
                   <span className="flex size-11 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
                   <span className="min-w-0 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
                   <StateBadge state={activityState(record, section.id, activity)} />
