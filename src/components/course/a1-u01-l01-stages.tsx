@@ -15,7 +15,7 @@ import { useLearner } from "@/lib/progress";
 type StageContent = { basic: string[]; advanced: string[]; ai: AiActivity };
 type StageProps = {
   course: Course; unit: Unit; section: Section; activity: Extract<Activity, "learn" | "listen" | "speak" | "practice" | "review">;
-  done: boolean; context: () => AiContext;
+  done: boolean; context: () => AiContext; onBack?: () => void;
 };
 
 const CONTENT: Record<StageProps["activity"], StageContent> = {
@@ -167,7 +167,7 @@ function stageKey(sectionId: string, activity: Activity, stage: "basic" | "advan
   return `${sectionId}/${activity}/${stage}`;
 }
 
-export function A1LessonStages({ course, unit, section, activity, done, context }: StageProps) {
+export function A1LessonStages({ course, unit, section, activity, done, context, onBack }: StageProps) {
   const content = CONTENT[activity];
   const basicRecord = useLearner((p) => p.course.activities[stageKey(section.id, activity, "basic")]);
   const advancedRecord = useLearner((p) => p.course.activities[stageKey(section.id, activity, "advanced")]);
@@ -252,7 +252,7 @@ export function A1LessonStages({ course, unit, section, activity, done, context 
         </div>
       ) : (
         <div className="mt-5 flex gap-2">
-          <Button variant="secondary" className="flex-1" disabled={index === 0} onClick={() => setIndex((n) => Math.max(0, n - 1))}><ArrowLeft className="size-4" />{t("Back")}</Button>
+          <Button variant="secondary" className="flex-1" disabled={index === 0 && !onBack} onClick={() => index > 0 ? setIndex((n) => Math.max(0, n - 1)) : onBack?.()}><ArrowLeft className="size-4" />{t("Back")}</Button>
           <Button className="flex-1" onClick={() => setIndex((n) => Math.min(slides.length - 1, n + 1))}>{t("Continue")}<ArrowRight className="size-4" /></Button>
         </div>
       )}
