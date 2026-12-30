@@ -333,7 +333,7 @@ function ReviewSlides({ course, unit, section, context, onBack }: Props & { done
     <div key="finish" className="grid gap-3">
       <p className="text-sm text-muted">{t("{done} of {total} correct", { done: correct, total: questions.length })}</p>
       {allCorrect ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Review completed")}</p> : <p className="rounded-md bg-paper p-3 text-sm">{t("Correct every answer to complete this review. You can try each question again.")}</p>}
-      <AiPractice context={context} activity="assessment" />
+      {onBack ? <Button variant="secondary" className="w-full" onClick={onBack}>{t("Back to lesson activities")}</Button> : null}
     </div>,
   ];
   return <SlideDeck title={t("Review")} slides={slides} storageKey={section.id + "/review"} onBack={onBack} />;
@@ -378,7 +378,7 @@ function VocabularySlides({ course, unit, section, context, done, onBack }: Prop
     </Card>),
     <div key="finish" className="grid gap-3">
       <DoneButton unit={unit} section={section} activity="vocabulary" done={done} />
-      <AiPractice context={context} activity="vocabulary" />
+      {onBack ? <Button variant="secondary" className="w-full" onClick={onBack}>{t("Back to lesson activities")}</Button> : null}
     </div>,
   ];
   return <SlideDeck title={t("Vocabulary")} slides={slides} storageKey={section.id + "/vocabulary"} onBack={onBack} />;
