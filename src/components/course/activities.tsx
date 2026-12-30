@@ -317,6 +317,32 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
 }
 
 
+function ReviewSlides({ course, unit, section, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const answers = useLearner((p) => p.course.answers);
+  // Review only uses questions with an answer key the app can check deterministically.
+  const questions = section.exercises.filter((item) => item.type === "choice" || item.type === "typed");
+  const answered = questions.filter((item) => Boolean(answers[item.id])).length;
+  const allAnswered = questions.length > 0 && answered === questions.length;
+  useEffect(() => {
+    if (!allAnswered) return;
+    progressRepository.complete(unit, section, "review");
+  }, [allAnswered, unit, section]);
+  const slides = [
+    <Card key="intro">
+      <h2 className="text-lg font-semibold">{t("Quick review")}</h2>
+      <p className="mt-2 text-sm text-muted">{t("Choose an answer or complete the missing word. Your answer is checked immediately, and you can try again.")}</p>
+      <p className="mt-3 text-sm font-semibold text-accent">{t("{done} of {total} answered", { done: answered, total: questions.length })}</p>
+    </Card>,
+    ...questions.map((item, index) => <Question key={item.id} course={course} unit={unit} section={section} item={item} n={index + 1} />),
+    <div key="finish" className="grid gap-3">
+      <p className="text-sm text-muted">{t("{done} of {total} answered", { done: answered, total: questions.length })}</p>
+      {allAnswered ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Review completed")}</p> : <p className="rounded-md bg-paper p-3 text-sm">{t("Answer every question to complete this review. You can revisit any question and practise again.")}</p>}
+      <AiPractice context={context} activity="assessment" />
+    </div>,
+  ];
+  return <SlideDeck title={t("Review")} slides={slides} storageKey={section.id + "/review"} onBack={onBack} />;
+}
+
 function VocabularySlides({ course, unit, section, context, done, onBack }: Props & { done: boolean; context: () => AiContext }) {
   const cards = useLearner((p) => p.leitnerCards);
   const addCard = useProgress((s) => s.addLeitnerCard);
@@ -381,12 +407,13 @@ function ConversationSlides({ course, unit, section, context, done, onBack }: Pr
 }
 
 export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext }) {
-  if (props.section.id === "a1-u01-l01-s" && (activity === "learn" || activity === "practice" || activity === "review")) {
+  if (props.section.id === "a1-u01-l01-s" && (activity === "learn" || activity === "practice")) {
     return <A1LessonStages {...props} activity={activity} done={done} />;
   }
   if (activity === "learn" || activity === "compare") return <LearnSlides {...props} done={done} />;
   if (activity === "vocabulary") return <VocabularySlides {...props} done={done} />;
   if (activity === "conversation") return <ConversationSlides {...props} done={done} />;
   if (activity === "practice") return <WriteSlides {...props} done={done} />;
+  if (activity === "review") return <ReviewSlides {...props} done={done} />;
   return <LearnSlides {...props} done={done} />;
 }
