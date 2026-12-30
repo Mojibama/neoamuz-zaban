@@ -2,36 +2,45 @@
 import type { CourseRecord } from "../progress/model.ts";
 import type { Course, Exercise, Section, Unit } from "./types.ts";
 
-export const ACTIVITIES = ["learn", "compare", "listen", "speak", "practice", "review", "reallife"] as const;
-export type Activity = (typeof ACTIVITIES)[number];
-export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", review: "Review", reallife: "Real-life Use" };
+export const ACTIVITIES = ["learn", "vocabulary", "conversation", "practice", "review"] as const;
+export type Activity = (typeof ACTIVITIES)[number] | "listen" | "speak" | "compare" | "reallife";
+export const ACTIVITY_NAMES: Record<Activity, string> = {
+  learn: "Learning", vocabulary: "Vocabulary", conversation: "Conversation",
+  practice: "Writing", review: "Review", listen: "Listen", speak: "Speaking",
+  compare: "Compare", reallife: "Real-life Use",
+};
 export type State = "completed" | "in_progress" | "available";
 
 /** Only activities the section has material for. */
 export function activitiesOf(section: Section): Activity[] {
   const has: Record<Activity, boolean> = {
     learn: true,
-    // Comparison is a slide inside Learn, never a separate activity.
-    compare: false,
-    listen: section.phrases.length > 0,
-    speak: section.phrases.length > 0 || section.dialogue.length > 0,
+    vocabulary: section.phrases.length > 0,
+    conversation: section.phrases.length > 0 || section.dialogue.length > 0,
     practice: section.exercises.length > 0,
     // The pilot lesson has its own short, repeatable review activity.
     review: section.id === "a1-u01-l01-s",
-    // Real-life use is woven into Learn and Write, not a separate destination.
-    reallife: false,
   };
   return ACTIVITIES.filter((a) => has[a]);
 }
 
 export const activityKey = (sectionId: string, activity: Activity) => `${sectionId}/${activity}`;
-export const activityState = (record: CourseRecord, sectionId: string, activity: Activity): State =>
-  record.activities[activityKey(sectionId, activity)]?.status ?? "available";
+export const activityState = (record: CourseRecord, sectionId: string, activity: Activity): State => {
+  const current = record.activities[activityKey(sectionId, activity)]?.status;
+  if (current) return current;
+  // Preserve completion from the retired separate Listening/Speaking cards.
+  if (activity === "conversation") {
+    const legacy = ["listen", "speak"].map((old) => record.activities[activityKey(sectionId, old as Activity)]?.status);
+    if (legacy.includes("completed")) return "completed";
+    if (legacy.includes("in_progress")) return "in_progress";
+  }
+  return "available";
+};
 
 export function sectionSummary(record: CourseRecord, section: Section) {
   const all = activitiesOf(section);
   const done = all.filter((a) => activityState(record, section.id, a) === "completed").length;
-  const touched = all.some((a) => record.activities[activityKey(section.id, a)]);
+  const touched = all.some((a) => activityState(record, section.id, a) !== "available");
   const state: State = done === all.length ? "completed" : touched ? "in_progress" : "available";
   return { state, done, total: all.length };
 }
