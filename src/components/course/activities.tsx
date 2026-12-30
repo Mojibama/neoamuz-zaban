@@ -300,7 +300,6 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
     progressRepository.endSession(unit, section);
   }, [all, unit, section]);
   const slides = [
-    ...(section.task ? [<Card key="task"><h2 className="text-lg">{t("Writing task")}</h2><p className="mt-2"><RichText text={section.task} lang={course.target} /></p><p className="mt-2 text-sm text-muted">{t("Write your own response, then compare it with the suggested answer.")}</p></Card>] : []),
     ...(expandedWriting.length ? [<SupplementalBlocks key="expanded-writing" title="Expanded writing activities" blocks={expandedWriting} lang={course.target} />] : []),
     ...(expandedAssessment.length ? [<SupplementalBlocks key="expanded-assessment" title="Practice and assessment" blocks={expandedAssessment} lang={course.target} />] : []),
     ...section.exercises.map((item, i) => <Question key={item.id} course={course} unit={unit} section={section} item={item} n={i + 1} />),
@@ -332,7 +331,7 @@ function ReviewSlides({ course, unit, section, context, onBack }: Props & { done
     </Card>,
     ...questions.map((item, index) => <Question key={item.id} course={course} unit={unit} section={section} item={item} n={index + 1} />),
     <div key="finish" className="grid gap-3">
-      <p className="text-sm text-muted">{t("{done} of {total} answered", { done: answered, total: questions.length })}</p>
+      <p className="text-sm text-muted">{t("{done} of {total} correct", { done: correct, total: questions.length })}</p>
       {allCorrect ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Review completed")}</p> : <p className="rounded-md bg-paper p-3 text-sm">{t("Correct every answer to complete this review. You can try each question again.")}</p>}
       <AiPractice context={context} activity="assessment" />
     </div>,
