@@ -180,7 +180,7 @@ export function A1LessonStages({ course, unit, section, activity, done, context,
   const advancedRecord = useLearner((p) => p.course.activities[stageKey(section.id, activity, "advanced")]);
   const basicDone = done || basicRecord?.status === "completed";
   const advancedDone = advancedRecord?.status === "completed";
-  const [view, setView] = useState<"basic" | "choices" | "advanced">(startAdvanced ? "advanced" : basicDone ? "choices" : "basic");
+  const [view, setView] = useState<"basic" | "choices" | "advanced">(startAdvanced ? "advanced" : activity === "learn" && basicDone ? "choices" : "basic");
   const [index, setIndex] = useState(0);
 
   useEffect(() => { setIndex(0); }, [view]);
