@@ -53,24 +53,6 @@ function SectionPage({ sectionId }: { sectionId: string }) {
         level: course.level,
         lessonTitle: section.title,
       };
-  if (activeActivity) {
-    return (
-      <div>
-        <button type="button" onClick={() => setActiveActivity(null)} className="text-sm font-semibold text-accent">← {section.title}</button>
-        <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
-        <h1 className="mb-4 mt-2 text-2xl">{t(ACTIVITY_NAMES[activeActivity])}</h1>
-        <ActivityView
-          course={course}
-          unit={unit}
-          section={section}
-          activity={activeActivity}
-          done={activityState(record, section.id, activeActivity) === "completed"}
-          onBack={() => setActiveActivity(null)}
-          context={context}
-        />
-      </div>
-    );
-  }
   return (
     <div>
       <Link to="/path" search={{ unit: unit.id }} className="text-sm font-semibold text-accent">← {unit.title}</Link>
@@ -79,13 +61,34 @@ function SectionPage({ sectionId }: { sectionId: string }) {
       <ul className="mt-4 grid gap-3 sm:grid-cols-2">
         {activitiesOf(section).map((activity) => {
           const Icon = ICONS[activity];
+          const selected = activeActivity === activity;
           return (
-            <li key={activity}>
-              <button type="button" onClick={() => setActiveActivity(activity)} className="flex min-h-16 w-full items-center gap-3 rounded-lg border border-line bg-card p-3 text-start shadow-card transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <li key={activity} className={selected ? "rounded-lg border border-accent/40 bg-card p-3 shadow-card" : ""}>
+              <button
+                type="button"
+                aria-expanded={selected}
+                onClick={() => setActiveActivity(selected ? null : activity)}
+                className={selected
+                  ? "flex min-h-12 w-full items-center gap-3 text-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  : "flex min-h-16 w-full items-center gap-3 rounded-lg border border-line bg-card p-3 text-start shadow-card transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"}
+              >
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
                 <span className="min-w-0 flex-1 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
                 <StateBadge state={activityState(record, section.id, activity)} />
               </button>
+              {selected ? (
+                <div className="mt-3 border-t border-line pt-3">
+                  <ActivityView
+                    course={course}
+                    unit={unit}
+                    section={section}
+                    activity={activity}
+                    done={activityState(record, section.id, activity) === "completed"}
+                    onBack={() => setActiveActivity(null)}
+                    context={context}
+                  />
+                </div>
+              ) : null}
             </li>
           );
         })}
