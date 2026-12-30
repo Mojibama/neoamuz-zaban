@@ -25,7 +25,7 @@ type Props = { course: Course; unit: Unit; section: Section; onBack?: () => void
 
 export function DoneButton({ unit, section, activity, done, onBack }: { unit: Unit; section: Section; activity: Activity; done: boolean; onBack?: () => void }) {
   return (
-    <Button size="lg" className="mt-4 w-full" variant={done ? "success" : "primary"} onClick={() => {
+    <Button size="lg" className="mt-4 w-full" variant={done ? "success" : "secondary"} onClick={() => {
       progressRepository.complete(unit, section, activity);
       onBack?.();
     }}>{t("Done")}</Button>
