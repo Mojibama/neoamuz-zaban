@@ -100,12 +100,12 @@ function SectionPage({ sectionId }: { sectionId: string }) {
                     <p className="mt-1 text-sm text-muted">{t("You have completed the essential part. Continue with Advanced or practise with AI.")}</p>
                   </div>
                   <div className="grid grid-cols-2 gap-2">
-                    <button type="button" onClick={() => { setStartAdvanced(true); setActiveActivity("learn"); }} className="min-h-11 rounded-md bg-accent px-3 py-2 text-sm font-semibold text-white hover:opacity-90">{t("Explore Advanced")}</button>
+                    <button type="button" onClick={() => { setStartAdvanced(true); setStartBasic(false); setActiveActivity("learn"); }} className="min-h-11 rounded-md bg-accent px-3 py-2 text-sm font-semibold text-white hover:opacity-90">{t("Explore Advanced")}</button>
                     <PracticeWithAI compact activity="grammar" only={["grammar"]} context={() => ({ ...context(), question: "I have completed the Basic French A1 lesson on greetings. Give me one short, activity-specific challenge at a time. Compare French with English, explain simply, and wait for my answer before feedback." })} />
                   </div>
                 </div>
               ) : (
-                <button type="button" onClick={() => { setStartAdvanced(false); setActiveActivity(activity); }} className="flex min-h-16 w-full items-center gap-3 rounded-lg border border-line bg-card p-3 text-start shadow-card transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                <button type="button" onClick={() => { setStartAdvanced(false); setStartBasic(false); setActiveActivity(activity); }} className="flex min-h-16 w-full items-center gap-3 rounded-lg border border-line bg-card p-3 text-start shadow-card transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                   <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
                   <span className="min-w-0 flex-1 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
                   <StateBadge state={activityState(record, section.id, activity)} />
