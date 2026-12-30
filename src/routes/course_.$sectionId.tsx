@@ -1,6 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { BookOpen, ClipboardCheck, Languages, MessagesSquare, PenLine, BookMarked, MessageCircle } from "lucide-react";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { ActivityView } from "@/components/course/activities";
+import { sectionContext } from "@/core/course/context";
+import type { Activity } from "@/core/course/progress";
+import { levels, usePath } from "@/lib/learning";
+import { useProgress } from "@/lib/progress";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
 import { StateBadge } from "@/components/ui/state-badge";
@@ -21,14 +26,42 @@ function SectionRoute() {
 
 function SectionPage({ sectionId }: { sectionId: string }) {
   const { course, record, unit, section } = useSection(sectionId);
+  const [activeActivity, setActiveActivity] = useState<Activity | null>(null);
+  const { path } = usePath();
+  const profile = useProgress((s) => s.profile);
   useEffect(() => {
     window.scrollTo(0, 0);
     if (unit && section) progressRepository.openSection(unit, section);
   }, [unit, section]);
+  useEffect(() => {
+    if (activeActivity && unit && section) {
+      progressRepository.start(unit, section, activeActivity);
+      window.scrollTo(0, 0);
+    }
+  }, [activeActivity, unit, section]);
   if (!course || !unit || !section)
     return <EmptyState title={t("This section was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
   const all = allSections(course);
   const next = all[all.indexOf(section) + 1];
+  const context = () => sectionContext(course, unit, section, record, levels(path, profile), activeActivity ?? "learn");
+  if (activeActivity) {
+    return (
+      <div>
+        <button type="button" onClick={() => setActiveActivity(null)} className="text-sm font-semibold text-accent">← {section.title}</button>
+        <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
+        <h1 className="mb-4 mt-2 text-2xl">{t(ACTIVITY_NAMES[activeActivity])}</h1>
+        <ActivityView
+          course={course}
+          unit={unit}
+          section={section}
+          activity={activeActivity}
+          done={activityState(record, section.id, activeActivity) === "completed"}
+          onBack={() => setActiveActivity(null)}
+          context={context}
+        />
+      </div>
+    );
+  }
   return (
     <div>
       <Link to="/path" search={{ unit: unit.id }} className="text-sm font-semibold text-accent">← {unit.title}</Link>
@@ -39,11 +72,11 @@ function SectionPage({ sectionId }: { sectionId: string }) {
           const Icon = ICONS[activity];
           return (
             <li key={activity}>
-              <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity }} className="flex min-h-16 items-center gap-3 rounded-lg border border-line bg-card p-3 shadow-card hover:bg-paper">
+              <button type="button" onClick={() => setActiveActivity(activity)} className="flex min-h-16 w-full items-center gap-3 rounded-lg border border-line bg-card p-3 text-start shadow-card transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
                 <span className="min-w-0 flex-1 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
                 <StateBadge state={activityState(record, section.id, activity)} />
-              </Link>
+              </button>
             </li>
           );
         })}
