@@ -193,15 +193,11 @@ export function A1LessonStages({ course, unit, section, activity, done, context,
 
   if (view === "choices") {
     return (
-      <section aria-label={title} className="grid gap-4 rounded-xl border border-ok/30 bg-card p-4 shadow-card">
+      <section aria-label={title} className="grid gap-3">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-ok">{t("Basic completed")}</p>
-          <h2 className="mt-1 text-xl font-semibold">{t("Well done!")}</h2>
+          <h2 className="text-xl font-semibold">{t("Well done!")}</h2>
           <p className="mt-1 text-sm text-muted">{t("You have completed the essential part. Continue with Advanced or practise with AI.")}</p>
         </div>
-        <button type="button" className="text-start text-sm font-semibold text-accent underline-offset-4 hover:underline" onClick={() => setView("basic")} aria-label={t("Open Basic again")}>
-          {t("Review Basic")}
-        </button>
         <div className="grid grid-cols-2 gap-2">
           <Button className="w-full" variant="secondary" onClick={() => setView("advanced")}>
             <span className="truncate">{advancedDone ? t("Review Advanced") : t("Explore Advanced")}</span>
@@ -210,7 +206,6 @@ export function A1LessonStages({ course, unit, section, activity, done, context,
             <PracticeWithAI compact activity={content.ai} only={[content.ai]} context={() => ({ ...context(), question: `I have completed the Basic ${ACTIVITY_LABEL[activity]} stage for French A1 greetings. Give me one short, activity-specific challenge at a time. Compare French with English, explain in simple English, and wait for my answer before giving feedback.` })} />
           </div>
         </div>
-        {onBack ? <Button variant="ghost" className="w-full" onClick={onBack}>{t("Back to lesson activities")}</Button> : null}
       </section>
     );
   }
