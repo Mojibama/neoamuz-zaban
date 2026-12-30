@@ -15,6 +15,11 @@ export type AiContext = {
   lessonId?: string;
   lessonTitle: string;
   objective?: string;
+  task?: string;
+  criteria?: string[];
+  currentExercise?: string;
+  /** Full authored supplemental lesson material, passed as untrusted study data. */
+  studyMaterial?: string;
   concepts?: string[];
   structures?: string[];
   vocabulary?: string[];

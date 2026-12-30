@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Android launcher icons from the approved logo. Run: python3 scripts/make-icons.py [logo.png]
+"""Android launcher icons from the approved logo. Run: python3 scripts/make-icons.py [logo.webp]
 
 The logo is only scaled and centred on a plain background, never redrawn. Needs Pillow.
 """
@@ -33,7 +33,7 @@ def cut(image, round_icon):
 
 
 def main():
-    source = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "src/brand/logo.png"
+    source = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "src/brand/logo.webp"
     logo = Image.open(source).convert("RGBA")
     out = ROOT / "mobile-icons"
     icon(logo, 1024, 0.8).convert("RGB").save(out / "icon-1024.png")

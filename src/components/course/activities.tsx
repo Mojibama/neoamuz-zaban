@@ -1,4 +1,10 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import { PracticeWithAI } from "@/components/practice-with-ai";
+import { can } from "@/platform/entitlements";
+import { SlideDeck } from "@/components/course/slide-deck";
+import { SupplementalBlocks } from "@/components/course/supplemental-content";
+import { MarkdownContent } from "@/components/course/markdown-content";
+import type { AiActivity, AiContext } from "@/lib/ai/prompt";
 import { Play, Square } from "lucide-react";
 import { RichText } from "@/components/course/rich-text";
 import { ListenButton } from "@/components/listen";
@@ -14,7 +20,7 @@ import { t } from "@/lib/i18n";
 import { useLearner, useProgress } from "@/lib/progress";
 import { canSpeak, speakSequence, stopSpeaking } from "@/lib/speech";
 
-type Props = { course: Course; unit: Unit; section: Section };
+type Props = { course: Course; unit: Unit; section: Section; onBack?: () => void };
 
 export function DoneButton({ unit, section, activity, done }: { unit: Unit; section: Section; activity: Activity; done: boolean }) {
   return done ? (
@@ -157,8 +163,136 @@ function Question({ course, unit, section, item, n }: Props & { item: Exercise; 
   );
 }
 
-function Practice(props: Props) {
-  const { unit, section } = props;
+function Comparison({ course, section }: { course: Course; section: Section }) {
+  const phrases = section.phrases.filter((p) => p.source);
+  return (
+    <Card>
+      <h2 className="text-lg">{t("Compare languages")}</h2>
+      <p className="mt-1 text-sm text-muted">{t("Notice how the same meaning is expressed in each language.")}</p>
+      {section.note ? <p className="mt-3 text-sm leading-6"><RichText text={section.note} lang={course.target} /></p> : null}
+      <div className="mt-3 overflow-hidden rounded-lg border border-line">
+        <table className="w-full text-sm">
+          <thead>
+            <tr>
+              <th scope="col" className="bg-accent-soft p-3 text-start text-accent">{t("English")}</th>
+              <th scope="col" className="bg-target-soft p-3 text-start text-target-strong">{t("French")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {phrases.map((p) => (
+              <tr key={p.id} className="border-t border-line">
+                <td lang={course.source} dir="auto" className="p-3 align-top">{p.source}</td>
+                <td lang={course.target} dir="auto" className="p-3 align-top font-semibold">{p.target}</td>
+              </tr>
+            ))}
+            {!phrases.length ? (
+              <tr><td colSpan={2} className="p-3 text-muted">{t("Use the examples and explanation above to compare meaning and word order.")}</td></tr>
+            ) : null}
+          </tbody>
+        </table>
+      </div>
+    </Card>
+  );
+}
+
+function AiPractice({ context, activity }: { context: () => AiContext; activity: AiActivity }) {
+  if (!can("ai.handoff")) return null;
+  return (
+    <Card>
+      <h2 className="text-lg">{t("Extra practice with AI")}</h2>
+      <p className="mt-1 text-sm text-muted">{t("Practise this section with an assistant that receives the lesson context.")}</p>
+      <PracticeWithAI activity={activity} context={context} only={[activity, "review", "correction", "conversation", "compare", "vocabulary"]} />
+    </Card>
+  );
+}
+
+function LearnSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const supplemental = section.supplemental ?? [];
+  const label = (title: string) => title.split("—").at(-1)?.trim() || title;
+  const expandedObjectives = supplemental.flatMap((lesson) => lesson.objectives.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const expandedSlides = supplemental.flatMap((lesson) => lesson.slides.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const expandedGrammar = supplemental.flatMap((lesson) => lesson.grammar.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const expandedVocabulary = supplemental.flatMap((lesson) => lesson.vocabulary.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const slides = [
+    ...(section.goals.length ? [<Card key="goals"><h2 className="text-lg">{t("You will be able to")}</h2><ul className="mt-2 list-disc ps-5 text-sm">{section.goals.map((g) => <li key={g}><RichText text={g} lang={course.target} /></li>)}</ul></Card>] : []),
+    ...(expandedObjectives.length ? [<SupplementalBlocks key="expanded-objectives" title="Expanded learning objectives" blocks={expandedObjectives} lang={course.target} />] : []),
+    ...(expandedSlides.map((slide, i) => <Card key={`expanded-slide-${i}`}><p className="text-xs font-semibold uppercase tracking-wide text-accent">Expanded lesson · {i + 1}/{expandedSlides.length}</p><h2 className="mt-1 text-lg">{slide.title}</h2><div className="mt-3"><MarkdownContent text={slide.body} lang={course.target} /></div></Card>) ?? []),
+    ...(expandedGrammar.length ? [<SupplementalBlocks key="expanded-grammar" title="Grammar reference" blocks={expandedGrammar} lang={course.target} />] : []),
+    ...(expandedVocabulary.length ? [<SupplementalBlocks key="expanded-vocabulary" title="Vocabulary" blocks={expandedVocabulary} lang={course.target} />] : []),
+    ...(expandedExpressions.length ? [<SupplementalBlocks key="expanded-expressions" title="Functional expressions" blocks={expandedExpressions} lang={course.target} />] : []),
+    <Card key="phrases"><h2 className="text-lg">{t("Core language")}</h2><Phrases course={course} unit={unit} section={section} save /></Card>,
+    ...(section.note ? [<Note key="note" course={course} section={section} />] : []),
+    <Comparison key="comparison" course={course} section={section} />,
+    ...(section.criteria.length ? [<Card key="criteria"><h2 className="text-lg">{t("Check yourself")}</h2><ul className="mt-2 list-disc ps-5 text-sm">{section.criteria.map((c) => <li key={c}><RichText text={c} lang={course.target} /></li>)}</ul></Card>] : []),
+    ...(section.task ? [<Card key="task"><h2 className="text-lg">{t("Try it")}</h2><p className="mt-2"><RichText text={section.task} lang={course.target} /></p><p className="mt-2 text-sm text-muted">{t("Try saying or writing your own response before moving on.")}</p></Card>] : []),
+    <div key="finish" className="grid gap-3">
+      <DoneButton unit={unit} section={section} activity="learn" done={done} />
+      <AiPractice context={context} activity="grammar" />
+    </div>,
+  ];
+  return <SlideDeck title={section.title} slides={slides} storageKey={`${section.id}/learn`} onBack={onBack} />;
+}
+
+function ListenSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const supplemental = section.supplemental ?? [];
+  const label = (title: string) => title.split("—").at(-1)?.trim() || title;
+  const expandedVocabulary = supplemental.flatMap((lesson) => lesson.vocabulary.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const slides = [
+    ...section.phrases.map((p) => (
+      <Card key={p.id}>
+        <p className="text-xs font-semibold uppercase tracking-wide text-muted">{t("Listen")}</p>
+        <p lang={course.target} dir="auto" className="mt-3 text-2xl font-semibold">{p.target}</p>
+        {p.source ? <p lang={course.source} dir="auto" className="mt-2 text-muted">{p.source}</p> : null}
+        <ListenButton text={p.target} code={course.target} />
+      </Card>
+    )),
+    ...(expandedVocabulary.length ? [<SupplementalBlocks key="listen-vocabulary" title="Expanded vocabulary" blocks={expandedVocabulary} lang={course.target} />] : []),
+    ...(expandedExpressions.length ? [<SupplementalBlocks key="listen-expressions" title="Useful expressions" blocks={expandedExpressions} lang={course.target} />] : []),
+    <div key="finish" className="grid gap-3">
+      <DoneButton unit={unit} section={section} activity="listen" done={done} />
+      <AiPractice context={context} activity="review" />
+    </div>,
+  ];
+  return <SlideDeck title={t("Listen")} slides={slides} storageKey={`${section.id}/listen`} onBack={onBack} />;
+}
+
+function SpeakSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const [said, setSaid] = useState<Record<string, boolean>>({});
+  const supplemental = section.supplemental ?? [];
+  const label = (title: string) => title.split("—").at(-1)?.trim() || title;
+  const expandedDialogues = supplemental.flatMap((lesson) => lesson.dialogues.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const expandedSpeaking = supplemental.flatMap((lesson) => lesson.speaking.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const slides = [
+    ...section.phrases.map((p) => (
+      <Card key={p.id}>
+        <p className="text-xs font-semibold uppercase tracking-wide text-muted">{t("Say it aloud")}</p>
+        <p lang={course.target} dir="auto" className="mt-3 text-2xl font-semibold">{p.target}</p>
+        {p.source ? <p lang={course.source} dir="auto" className="mt-2 text-muted">{p.source}</p> : null}
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <ListenButton text={p.target} code={course.target} />
+          <Button size="sm" variant={said[p.id] ? "success" : "secondary"} aria-pressed={Boolean(said[p.id])} onClick={() => setSaid({ ...said, [p.id]: !said[p.id] })}>{t("I said it")}</Button>
+        </div>
+      </Card>
+    )),
+    ...(section.dialogue.length ? [<div key="conversation"><h2 className="mb-3 text-lg">{t("Conversation")}</h2><Dialogue course={course} section={section} /></div>] : []),
+    ...(expandedDialogues.length ? [<SupplementalBlocks key="expanded-dialogues" title="Realistic dialogues" blocks={expandedDialogues} lang={course.target} />] : []),
+    ...(expandedSpeaking.length ? [<SupplementalBlocks key="expanded-speaking" title="Speaking activities" blocks={expandedSpeaking} lang={course.target} />] : []),
+    <div key="finish" className="grid gap-3">
+      <p className="rounded-md bg-paper-deep p-3 text-sm">{t("The app does not record or score your pronunciation. Practise the conversation aloud, then try it with AI.")}</p>
+      <DoneButton unit={unit} section={section} activity="speak" done={done} />
+      <AiPractice context={context} activity={section.dialogue.length ? "roleplay" : "speaking"} />
+    </div>,
+  ];
+  return <SlideDeck title={t("Speaking")} slides={slides} storageKey={`${section.id}/speak`} onBack={onBack} />;
+}
+
+function WriteSlides({ course, unit, section, context, done, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const supplemental = section.supplemental ?? [];
+  const label = (title: string) => title.split("—").at(-1)?.trim() || title;
+  const expandedWriting = supplemental.flatMap((lesson) => lesson.writing.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  const expandedAssessment = supplemental.flatMap((lesson) => lesson.assessment.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const answers = useLearner((p) => p.course.answers);
   const count = section.exercises.filter((e) => answers[e.id]).length;
   const all = count === section.exercises.length;
@@ -166,115 +300,25 @@ function Practice(props: Props) {
     if (!all) return;
     progressRepository.complete(unit, section, "practice");
     progressRepository.endSession(unit, section);
-  }, [all]);
-  return (
-    <div>
+  }, [all, unit, section]);
+  const slides = [
+    ...(section.task ? [<Card key="task"><h2 className="text-lg">{t("Writing task")}</h2><p className="mt-2"><RichText text={section.task} lang={course.target} /></p><p className="mt-2 text-sm text-muted">{t("Write your own response, then compare it with the suggested answer.")}</p></Card>] : []),
+    ...(expandedWriting.length ? [<SupplementalBlocks key="expanded-writing" title="Expanded writing activities" blocks={expandedWriting} lang={course.target} />] : []),
+    ...(expandedAssessment.length ? [<SupplementalBlocks key="expanded-assessment" title="Practice and assessment" blocks={expandedAssessment} lang={course.target} />] : []),
+    ...section.exercises.map((item, i) => <Question key={item.id} course={course} unit={unit} section={section} item={item} n={i + 1} />),
+    <div key="finish" className="grid gap-3">
       <p className="text-sm text-muted">{t("{done} of {total} answered", { done: count, total: section.exercises.length })}</p>
-      {section.exercises.map((item, i) => <Question key={item.id} {...props} item={item} n={i + 1} />)}
-      {all ? <p role="status" className="mt-4 rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Activity completed")}</p> : null}
-    </div>
-  );
+      {all ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Activity completed")}</p> : null}
+      <AiPractice context={context} activity="writing" />
+    </div>,
+  ];
+  return <SlideDeck title={t("Write")} slides={slides} storageKey={`${section.id}/write`} onBack={onBack} />;
 }
 
-function Listen(props: Props & { done: boolean }) {
-  const [hidden, setHidden] = useState(false);
-  return (
-    <div>
-      {!canSpeak() ? <p className="rounded-md bg-danger-soft p-3 text-sm text-danger">{t("This device cannot play speech. The text is shown instead.")}</p> : null}
-      <Button variant="secondary" size="sm" aria-pressed={hidden} onClick={() => setHidden(!hidden)}>{hidden ? t("Show the text") : t("Hide the text")}</Button>
-      <ul className="mt-3 grid gap-2">
-        {props.section.phrases.map((p, i) => (
-          <li key={p.id} className="flex items-center gap-3 rounded-md border border-line bg-card p-3">
-            <span lang={props.course.target} dir="auto" className="min-w-0 flex-1 font-semibold">{hidden ? `${t("Phrase")} ${i + 1}` : p.target}</span>
-            <ListenButton text={p.target} code={props.course.target} label={t("Play")} />
-          </li>
-        ))}
-      </ul>
-      <Dialogue {...props} hidden={hidden} />
-      <DoneButton {...props} activity="listen" />
-    </div>
-  );
-}
-
-function Speak(props: Props & { done: boolean }) {
-  const [said, setSaid] = useState<Record<string, boolean>>({});
-  return (
-    <div>
-      <p className="rounded-md bg-paper-deep p-3 text-sm">{t("Listen, then say each phrase aloud. The app does not record or score your pronunciation.")}</p>
-      <ul className="mt-3 grid gap-2">
-        {props.section.phrases.map((p) => (
-          <li key={p.id} className="flex flex-wrap items-center gap-3 rounded-md border border-line bg-card p-3">
-            <span lang={props.course.target} dir="auto" className="min-w-0 flex-1 font-semibold">{p.target}</span>
-            <ListenButton text={p.target} code={props.course.target} />
-            <Button size="sm" variant={said[p.id] ? "success" : "secondary"} aria-pressed={Boolean(said[p.id])} onClick={() => setSaid({ ...said, [p.id]: !said[p.id] })}>{t("I said it")}</Button>
-          </li>
-        ))}
-      </ul>
-      <DoneButton {...props} activity="speak" />
-    </div>
-  );
-}
-
-export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean }) {
-  const { course, section, unit } = props;
-  if (activity === "learn")
-    return (
-      <div>
-        {section.goals.length ? (
-          <Card>
-            <h2 className="text-lg">{t("You will be able to")}</h2>
-            <ul className="mt-2 list-disc ps-5 text-sm">{section.goals.map((g) => <li key={g}><RichText text={g} lang={course.target} /></li>)}</ul>
-          </Card>
-        ) : null}
-        <h2 className="mt-4 text-lg">{t("Core language")}</h2>
-        <Phrases {...props} save />
-        <Note course={course} section={section} />
-        {section.criteria.length ? (
-          <Card className="mt-4">
-            <h2 className="text-lg">{t("Check yourself")}</h2>
-            <ul className="mt-2 list-disc ps-5 text-sm">{section.criteria.map((c) => <li key={c}><RichText text={c} lang={course.target} /></li>)}</ul>
-          </Card>
-        ) : null}
-        <DoneButton unit={unit} section={section} activity="learn" done={done} />
-      </div>
-    );
-  if (activity === "compare")
-    return (
-      <div>
-        <Note course={course} section={section} />
-        <div className="mt-4 overflow-hidden rounded-lg border border-line bg-card">
-          <table className="w-full text-sm">
-            <thead>
-              <tr>
-                <th scope="col" className="bg-accent-soft p-3 text-start text-accent">{t("English")}</th>
-                <th scope="col" className="bg-target-soft p-3 text-start text-target-strong">{t("French")}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {section.phrases.filter((p) => p.source).map((p) => (
-                <tr key={p.id} className="border-t border-line">
-                  <td lang={course.source} dir="auto" className="p-3 align-top">{p.source}</td>
-                  <td lang={course.target} dir="auto" className="p-3 align-top font-semibold">{p.target}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <DoneButton unit={unit} section={section} activity="compare" done={done} />
-      </div>
-    );
-  if (activity === "listen") return <Listen {...props} done={done} />;
-  if (activity === "speak") return <Speak {...props} done={done} />;
-  if (activity === "practice") return <Practice {...props} />;
-  return (
-    <div>
-      <Card>
-        <h2 className="text-lg">{t("Your task")}</h2>
-        <p className="mt-2"><RichText text={section.task} lang={course.target} /></p>
-        <p className="mt-2 text-sm text-muted">{t("Say it aloud or write it on paper. Nothing is saved or sent.")}</p>
-      </Card>
-      <Dialogue course={course} section={section} />
-      <DoneButton unit={unit} section={section} activity="reallife" done={done} />
-    </div>
-  );
+export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext }) {
+  if (activity === "learn" || activity === "compare") return <LearnSlides {...props} done={done} />;
+  if (activity === "listen") return <ListenSlides {...props} done={done} />;
+  if (activity === "speak") return <SpeakSlides {...props} done={done} />;
+  if (activity === "practice") return <WriteSlides {...props} done={done} />;
+  return <LearnSlides {...props} done={done} />;
 }

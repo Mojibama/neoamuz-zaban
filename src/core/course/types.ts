@@ -6,6 +6,13 @@ export type Exercise = { id: string; prompt: string; answer: string } & (
   | { type: "typed" }
   | { type: "open" }
 );
+export type SupplementalBlock = { title: string; body: string };
+export type SupplementalLesson = {
+  id: string; sectionId: string; title: string; sourceFile: string; provenance: string;
+  objectives: SupplementalBlock[]; slides: SupplementalBlock[]; grammar: SupplementalBlock[];
+  vocabulary: SupplementalBlock[]; expressions: SupplementalBlock[]; dialogues: SupplementalBlock[];
+  writing: SupplementalBlock[]; speaking: SupplementalBlock[]; assessment: SupplementalBlock[]; aiContext: SupplementalBlock[];
+};
 export type Section = {
   id: string;
   /** Authored lesson ids. One today; a section may hold more. */
@@ -19,6 +26,7 @@ export type Section = {
   exercises: Exercise[];
   task: string;
   criteria: string[];
+  supplemental?: SupplementalLesson[];
 };
 export type Unit = { id: string; number: number; title: string; outcome: string; review: string; sections: Section[] };
 export type Course = {

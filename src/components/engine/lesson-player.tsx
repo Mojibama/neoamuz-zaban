@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Check, Plus, X } from "lucide-react";
+import { ArrowLeft, Check, Plus, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { BlockView } from "@/components/engine/blocks";
 import { ExerciseCard } from "@/components/engine/exercise";
@@ -80,8 +80,8 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
         <Link to="/learn/$pathId" params={{ pathId: path.id }} aria-label={t("Close")} className="text-muted">
           <X className="size-6" />
         </Link>
-        <div role="progressbar" aria-valuenow={index} aria-valuemax={screens.length} className="h-3 flex-1 overflow-hidden rounded-full bg-accent/15">
-          <div className="bar h-full rounded-full bg-ok" style={{ width: `${(index / screens.length) * 100}%` }} />
+        <div role="progressbar" aria-valuenow={Math.min(index + 1, screens.length)} aria-valuemin={0} aria-valuemax={screens.length} className="h-3 flex-1 overflow-hidden rounded-full bg-accent/15">
+          <div className="bar h-full rounded-full bg-ok" style={{ width: `${(Math.min(index + 1, screens.length) / screens.length) * 100}%` }} />
         </div>
       </div>
       {path.status === "demo" || lesson.placeholder || lesson.status === "draft" ? (
@@ -116,8 +116,19 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
             </div>
           )}
           {!screen.exercise || answered ? (
-            <Button size="lg" className="mt-5 w-full" onClick={forward}>{t("Continue")}</Button>
-          ) : null}
+            <div className="mt-5 flex gap-2">
+              <Button variant="secondary" className="flex-1" disabled={index === 0} onClick={() => setIndex((n) => Math.max(0, n - 1))}>
+                <ArrowLeft className="size-4 rtl:rotate-180" />
+                {t("Back")}
+              </Button>
+              <Button size="lg" className="flex-1" onClick={forward}>{t("Continue")}</Button>
+            </div>
+          ) : (
+            <Button variant="secondary" className="mt-5 w-full" disabled={index === 0} onClick={() => setIndex((n) => Math.max(0, n - 1))}>
+              <ArrowLeft className="size-4 rtl:rotate-180" />
+              {t("Back")}
+            </Button>
+          )}
         </div>
       ) : (
         <div className="stagger mt-6">
@@ -155,6 +166,9 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
           ) : null}
           <PracticeWithAI activity="review" context={context} onOpen={talk} />
           <div className="mt-4 grid gap-3">
+            <Button variant="secondary" size="lg" onClick={() => { finished.current = false; setIndex(screens.length - 1); }}>
+              <ArrowLeft className="size-4 rtl:rotate-180" />{t("Back")}
+            </Button>
             {!passed ? <Button size="lg" onClick={restart}>{t("Try again")}</Button> : null}
             <Button asChild variant="secondary" size="lg">
               <Link to="/learn/$pathId" params={{ pathId: path.id }}>{t("Back to roadmap")}</Link>

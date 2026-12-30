@@ -1,0 +1,1694 @@
+{
+  "schemaVersion": 1,
+  "sourceLanguage": "en",
+  "targetLanguage": "fr",
+  "level": "A1",
+  "lessons": [
+    {
+      "id": "a1-u01-l01",
+      "sectionId": "a1-u01-l01-s",
+      "title": "Unit 1 · Lesson 1.1 — Bonjour ! First Greetings",
+      "sourceFile": "a1-u01-l01-bonjour.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Learning objectives",
+          "body": "By the end of this lesson, learners can:\n1. Greet people in common daytime and evening situations.\n2. Choose familiar or polite greeting expressions.\n3. Ask and answer a basic question about well-being.\n4. Return a question using *et toi ?* or *et vous ?*\n5. End a short interaction naturally.\n6. Recognize key pronunciation features in common greetings.\n\nExpected outcome: complete a short 4–8 turn greeting exchange in a familiar or polite everyday situation."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — A greeting opens the interaction",
+          "body": "In French, a greeting commonly comes before a request or question. In a shop, workplace, apartment building, or service interaction, beginning with *Bonjour* is a normal way to acknowledge the other person.\n\n- *Bonjour. Je voudrais un café, s'il vous plaît.* — Hello. I would like a coffee, please.\n- *Bonsoir, madame.* — Good evening, madam.\n\n**Comparison with English:** In some English interactions, a brief request may begin without an explicit greeting. In French, greeting someone before making a request is generally a useful politeness habit. This is a practical tendency, not an absolute rule."
+        },
+        {
+          "title": "Slide 2 — Common greetings",
+          "body": "| French | English meaning | Use |\n|---|---|---|\n| Bonjour ! | Hello! / Good morning! | General daytime greeting |\n| Bonsoir ! | Hello! / Good evening! | Evening greeting |\n| Salut ! | Hi! | Informal |\n| Coucou ! | Hey! | Very familiar |\n| Allô ? | Hello? | Answering the phone |\n\nExamples: *Bonjour, Paul !* · *Bonsoir, madame.* · *Salut, Léa !* · *Allô ? C'est Emma.*\n\n*Coucou* is familiar and often affectionate. It is not the safest choice in a formal first meeting."
+        },
+        {
+          "title": "Slide 3 — Asking how someone is",
+          "body": "| French | English | Register |\n|---|---|---|\n| Comment allez-vous ? | How are you? | Polite singular or plural |\n| Comment vas-tu ? | How are you? | Familiar singular |\n| Ça va ? | How are you? / How's it going? | Informal |\n| Comment ça va ? | How's it going? | Informal |\n\nThe expression *Comment allez-vous ?* uses *aller* (“to go”). In this expression, it asks about someone's well-being; it is not translated word for word.\n\n**Aller — present tense**\n\n| Subject | Form |\n|---|---|\n| je | vais |\n| tu | vas |\n| il / elle / on | va |\n| nous | allons |\n| vous | allez |\n| ils / elles | vont |"
+        },
+        {
+          "title": "Slide 4 — Answering naturally",
+          "body": "| French | English |\n|---|---|\n| Ça va bien, merci. | I'm fine, thank you. |\n| Très bien, merci. | Very well, thank you. |\n| Ça va. | I'm okay. / It's going okay. |\n| Pas mal. | Not bad. |\n| Comme ci, comme ça. | So-so. |\n| Pas très bien. | Not very well. |\n\nExamples:\n- A: *Ça va ?* B: *Oui, ça va bien, merci.*\n- A: *Comment allez-vous ?* B: *Très bien, merci.*\n\nA short answer is perfectly natural; learners do not need to give a long explanation."
+        },
+        {
+          "title": "Slide 5 — Returning the question",
+          "body": "- *Et toi ?* — And you? (familiar singular)\n- *Et vous ?* — And you? (polite singular or plural)\n\nExample:\n- A: *Salut, ça va ?*\n- B: *Oui, ça va. Et toi ?*\n- A: *Très bien, merci !*"
+        },
+        {
+          "title": "Slide 6 — Saying goodbye",
+          "body": "| French | English | Use |\n|---|---|---|\n| Au revoir ! | Goodbye! | General |\n| Salut ! | Bye! | Informal |\n| À bientôt ! | See you soon! | General |\n| À demain ! | See you tomorrow! | When you expect to meet tomorrow |\n| À plus ! | See you later! | Informal |\n| Bonne journée ! | Have a good day! | Daytime farewell |\n| Bonne soirée ! | Have a good evening! | Evening farewell |\n| Bonne nuit ! | Good night! | Before sleep or at the end of the night |\n\n**Distinctions:** *Bonsoir* is an evening greeting; *Bonne soirée* is commonly a farewell. *Bonjour* is a greeting; *Bonne journée* is commonly a farewell. *Bonne nuit* is not the ordinary equivalent of “good evening”."
+        },
+        {
+          "title": "Slide 7 — Familiar and polite language",
+          "body": "French has two common forms of “you”:\n- *tu*: one person addressed familiarly.\n- *vous*: more than one person, or one person addressed politely/formally.\n\n| Familiar | Polite |\n|---|---|\n| Salut ! | Bonjour, madame / monsieur. |\n| Ça va ? | Comment allez-vous ? |\n| Et toi ? | Et vous ? |\n| Comment vas-tu ? | Comment allez-vous ? |\n\n*Vous* does not always mean formality; it is also the plural form. When unsure in a first interaction with an adult, *vous* is usually the safer choice until the other person suggests using *tu*."
+        },
+        {
+          "title": "Slide 8 — Pronunciation",
+          "body": "| Expression | IPA | Focus |\n|---|---|---|\n| bonjour | /bɔ̃.ʒuʁ/ | Nasal /ɔ̃/, /ʒ/, French R |\n| bonsoir | /bɔ̃.swaʁ/ | Nasal vowel and /wa/ |\n| salut | /sa.ly/ | Final written *t* is silent; /y/ is rounded |\n| au revoir | /o ʁə.vwaʁ/ | Connected syllables |\n| merci | /mɛʁ.si/ | /ɛ/ vowel |\n\nPractice:\n1. Repeat *bonjour* slowly, then at normal speed.\n2. Contrast *bonjour* and *bonsoir*.\n3. Repeat *salut* without pronouncing the final *t*.\n4. Practise /y/ in *salut*: keep the tongue position close to /i/ while rounding the lips.\n5. Say *Bonjour, madame. Comment allez-vous ?* with calm, polite intonation.\n\nThe French R /ʁ/ is usually produced toward the back of the mouth. Do not force an English R. English approximations are not reliable for all French sounds."
+        },
+        {
+          "title": "Slide 9 — French and English comparison",
+          "body": "**Greeting times:** English distinguishes *Good morning*, *Good afternoon*, and *Good evening*. French uses *Bonjour* broadly during the day and *Bonsoir* in the evening.\n\n**Well-being:** English *How are you?* corresponds to *Comment allez-vous ?* or *Comment vas-tu ?*. French uses *aller*, not *être*. Word-for-word translation is misleading.\n\n**“You”:** English uses *you* in familiar, polite, singular, and plural contexts. French distinguishes *tu* and *vous*.\n\n**False-friend warning:** Do not use *Bonne nuit* as the default evening greeting. Use *Bonsoir* when greeting someone in the evening."
+        },
+        {
+          "title": "Slide 10 — Common mistakes",
+          "body": "| Common error | Correct form | Why |\n|---|---|---|\n| *Comment va vous ?* | *Comment allez-vous ?* | The verb agrees with *vous*. |\n| *Comment êtes-vous ?* for “How are you?” | *Comment allez-vous ?* | The conventional greeting uses *aller*. |\n| *Bonne nuit* when entering a café | *Bonsoir* | *Bonne nuit* is associated with bedtime or ending the night. |\n| *Au revoir* as the first greeting | *Bonjour* | *Au revoir* is a farewell. |\n| *Et toi ?* in a polite exchange | *Et vous ?* | Keep the form of address consistent. |"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Aller in greeting questions",
+          "body": "Function: ask how someone is doing.\n- *Comment vas-tu ?*\n- *Comment allez-vous ?*\n- *Ça va ?*\n\nThe subject and verb must agree: *tu vas*, *vous allez*."
+        },
+        {
+          "title": "Basic question patterns",
+          "body": "At this stage, learners can use the fixed patterns *Comment allez-vous ?*, *Comment vas-tu ?*, and *Ça va ?*. Mastery of every French question-formation pattern is not required."
+        },
+        {
+          "title": "Negation in a simple response",
+          "body": "- *Ça ne va pas très bien.*\n- *Ça ne va pas.*\n\nIn standard written French, *ne* and *pas* surround the conjugated verb. In informal speech, *ne* is often omitted: *Ça va pas très bien.* For beginner writing, use the complete form."
+        }
+      ],
+      "vocabulary": [
+        {
+          "title": "Essential active vocabulary",
+          "body": "| French | Article / form | Part of speech | English | IPA | Example |\n|---|---|---|---|---|---|\n| bonjour | — | interjection | hello; good morning | /bɔ̃.ʒuʁ/ | *Bonjour, madame.* |\n| bonsoir | — | interjection | good evening | /bɔ̃.swaʁ/ | *Bonsoir, Paul.* |\n| salut | — | interjection | hi; bye | /sa.ly/ | *Salut, Emma !* |\n| au revoir | — | fixed expression | goodbye | /o ʁə.vwaʁ/ | *Au revoir et merci.* |\n| merci | — | interjection | thank you | /mɛʁ.si/ | *Merci beaucoup.* |\n| bien | — | adverb | well | /bjɛ̃/ | *Ça va bien.* |\n| très | — | adverb | very | /tʁɛ/ | *Très bien.* |\n| bientôt | — | adverb | soon | /bjɛ̃.to/ | *À bientôt !* |\n| demain | — | adverb / noun | tomorrow | /də.mɛ̃/ | *À demain !* |\n| journée | la journée (f.) | noun | day; daytime | /ʒuʁ.ne/ | *Bonne journée !* |\n| soirée | la soirée (f.) | noun | evening | /swa.ʁe/ | *Bonne soirée !* |\n| nuit | la nuit (f.) | noun | night | /nɥi/ | *Bonne nuit !* |\n| monsieur | le monsieur (m.) | noun / title | sir; Mr. | /mə.sjø/ | *Bonjour, monsieur.* |\n| madame | la madame (f.) | noun / title | madam; Mrs. | /ma.dam/ | *Bonjour, madame.* |"
+        },
+        {
+          "title": "Useful recognition vocabulary",
+          "body": "- *coucou* — hey; very familiar.\n- *pas mal* — not bad.\n- *comme ci, comme ça* — so-so.\n- *à plus* — see you later; informal.\n- *à vous aussi* — you too.\n- *super* — great; informal positive reaction."
+        },
+        {
+          "title": "Common collocations",
+          "body": "*Bonjour, monsieur/madame* · *Ça va bien* · *Très bien, merci* · *Merci beaucoup* · *À très bientôt* · *Bonne journée à vous* · *Bonne soirée !*"
+        }
+      ],
+      "expressions": [
+        {
+          "title": "E. Functional expressions",
+          "body": "| Function | Expression | Context |\n|---|---|---|\n| Greet politely | *Bonjour, madame.* | Shop, workplace, first meeting |\n| Greet a friend | *Salut !* | Familiar relationship |\n| Ask politely | *Comment allez-vous ?* | Polite |\n| Ask informally | *Ça va ?* | Friend or familiar person |\n| Return the question | *Et vous ?* | Polite |\n| Thank someone | *Merci beaucoup.* | General |\n| End an interaction | *Au revoir !* | General |\n| Wish a good day | *Bonne journée !* | Daytime farewell |\n| Refer to tomorrow | *À demain !* | Expected next meeting |"
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "Dialogue 1 — Meeting a neighbor",
+          "body": "**Situation:** Two neighbors meet in the entrance of their apartment building.\n\n**Claire:** Bonjour, monsieur !  \n**Marc:** Bonjour, madame !  \n**Claire:** Comment allez-vous ?  \n**Marc:** Très bien, merci. Et vous ?  \n**Claire:** Ça va bien, merci. Bonne journée !  \n**Marc:** Merci, à vous aussi. Au revoir !\n\n**Translation**\n- Claire: Hello, sir!\n- Marc: Hello, madam!\n- Claire: How are you?\n- Marc: Very well, thank you. And you?\n- Claire: I'm fine, thank you. Have a good day!\n- Marc: Thank you, you too. Goodbye!\n\n**Observations:** *Comment allez-vous ?* uses polite/plural *vous*. *À vous aussi* means “you too”.\n\n**Alternative responses:** *Ça va, merci.* · *Très bien, merci.* · *Pas très bien aujourd'hui.*\n\n**Comprehension**\n1. Where do Claire and Marc meet?\n2. Do they use *tu* or *vous*?\n3. Which expression does Claire use to say goodbye?\n\n**Answers:** 1. In the entrance of their apartment building. 2. *Vous*. 3. *Bonne journée !*\n\n**Production:** Act out the dialogue with a different greeting and well-being response."
+        },
+        {
+          "title": "Dialogue 2 — Two friends meet",
+          "body": "**Situation:** Emma meets Lucas in the street.\n\n**Emma:** Salut, Lucas !  \n**Lucas:** Salut, Emma ! Ça va ?  \n**Emma:** Oui, très bien ! Et toi ?  \n**Lucas:** Ça va, merci.  \n**Emma:** Super ! À bientôt !  \n**Lucas:** À plus !\n\n**Translation**\n- Emma: Hi, Lucas!\n- Lucas: Hi, Emma! How's it going?\n- Emma: Yes, very well! And you?\n- Lucas: I'm okay, thanks.\n- Emma: Great! See you soon!\n- Lucas: See you later!\n\n**Observations:** The friends use familiar language. *À plus* is informal.\n\n**Comprehension**\n1. Are Emma and Lucas friends or strangers?\n2. What does Lucas say after Emma asks how he is?\n3. Which is more informal: *au revoir* or *à plus*?\n\n**Answers:** 1. Friends. 2. *Ça va, merci.* 3. *À plus.*\n\n**Production:** Create a six-line conversation with a classmate."
+        },
+        {
+          "title": "Dialogue 3 — In a small shop",
+          "body": "**Situation:** A customer enters a shop and later leaves.\n\n**Customer:** Bonjour, madame.  \n**Shop assistant:** Bonjour !  \n**Customer:** Merci. Au revoir !  \n**Shop assistant:** Au revoir, bonne journée !\n\n**Translation**\n- Customer: Hello, madam.\n- Shop assistant: Hello!\n- Customer: Thank you. Goodbye!\n- Shop assistant: Goodbye, have a good day!\n\n**Observation:** A short greeting is appropriate even when the interaction is brief. *Bonne journée* is a natural farewell.\n\n**Production:** Practise entering and leaving a shop. Include a greeting, a thank-you, and a farewell."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Activity 1 — Complete the expressions",
+          "body": "1. Bon____ !\n2. Bonne jour____ !\n3. À de____ !\n4. Au re____ !\n5. Comment allez-____ ?\n6. Ça va bien, mer____.\n\n**Answers:** 1. Bonjour 2. journée 3. demain 4. revoir 5. vous 6. merci"
+        },
+        {
+          "title": "Activity 2 — Choose an appropriate expression",
+          "body": "1. Greet a shop assistant during the day.\n2. Say goodbye to a friend.\n3. You are going to sleep.\n4. Greet a neighbor in the evening.\n5. Leave a shop during the day.\n\n**Suggested answers:** 1. *Bonjour !* 2. *Salut !* or *À plus !* 3. *Bonne nuit !* 4. *Bonsoir !* 5. *Au revoir, bonne journée !*"
+        },
+        {
+          "title": "Activity 3 — Put the conversation in order",
+          "body": "Arrange:\n- *Très bien, merci. Et toi ?*\n- *Salut, Emma ! Ça va ?*\n- *Salut, Lucas !*\n- *Ça va bien !*\n\n**Answer:** 1. *Salut, Lucas !* 2. *Salut, Emma ! Ça va ?* 3. *Très bien, merci. Et toi ?* 4. *Ça va bien !*"
+        },
+        {
+          "title": "Activity 4 — Write a short conversation",
+          "body": "Write 6–8 lines between two people meeting for the first time. Include a greeting, a polite well-being question, an answer, a returned question, a thank-you, and a suitable farewell.\n\n**Assessment (10 points):**\n- Appropriate greeting and farewell: 2\n- Correct choice of *tu* or *vous*: 2\n- Understandable question and response: 2\n- Basic spelling: 2\n- Natural order and coherence: 2"
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Activity 1 — Pronunciation repetition",
+          "body": "Repeat each expression three times: *Bonjour !* · *Bonsoir !* · *Salut !* · *Comment allez-vous ?* · *Ça va bien, merci.* · *Au revoir !*\n\n**Objective:** Produce familiar greeting expressions clearly with appropriate intonation."
+        },
+        {
+          "title": "Activity 2 — Quick responses",
+          "body": "Answer aloud:\n1. *Bonjour ! Ça va ?*\n2. *Bonsoir, comment allez-vous ?*\n3. *Salut ! Et toi ?*\n\nPossible answers: *Oui, ça va bien, merci.* · *Très bien, merci. Et vous ?* · *Ça va, merci !*"
+        },
+        {
+          "title": "Activity 3 — Roleplay: meeting a neighbor",
+          "body": "You meet a neighbor for the first time in your building. Use *bonjour*, *vous*, a well-being question, a returned question, and a suitable farewell."
+        },
+        {
+          "title": "Activity 4 — Roleplay: meeting a friend",
+          "body": "You meet a friend outside a café. Use *salut*, *ça va ?*, *et toi ?*, and an informal farewell."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Exercise 1 — Multiple choice",
+          "body": "1. You greet someone at 10:00: A. *Bonne nuit* B. *Bonjour* C. *Au revoir*\n2. You greet a friend: A. *Salut* B. *Bonne nuit* C. *À demain*\n3. You politely ask how someone is: A. *Comment allez-vous ?* B. *Comment vas-tu ?* C. *Et toi ?*\n4. You leave in the evening: A. *Bonne soirée* B. *Bonjour* C. *Coucou*\n\n**Answers and explanations:** 1-B (*Bonjour* is the ordinary daytime greeting). 2-A (*Salut* is familiar). 3-A (*Vous* is polite singular or plural). 4-A (*Bonne soirée* is a common evening farewell)."
+        },
+        {
+          "title": "Exercise 2 — Matching",
+          "body": "1. *À demain*  \n2. *Bonsoir*  \n3. *Merci*  \n4. *Au revoir*\n\nMeanings: A. Good evening · B. See you tomorrow · C. Goodbye · D. Thank you.\n\n**Answer:** 1-B, 2-A, 3-D, 4-C."
+        },
+        {
+          "title": "Exercise 3 — Correct the error",
+          "body": "1. *Comment va vous ?*\n2. *Bonne nuit, madame !* (said when entering a restaurant at 19:00)\n3. *Et toi ?* (said to a person addressed formally)\n4. *Au revoir !* (used as the first greeting)\n\n**Suggested corrections:** 1. *Comment allez-vous ?* 2. *Bonsoir, madame !* 3. *Et vous ?* 4. *Bonjour !*"
+        },
+        {
+          "title": "Exercise 4 — Translation",
+          "body": "Translate into French:\n1. Hello, madam.\n2. How are you? (informal)\n3. Very well, thank you.\n4. And you? (polite)\n5. See you tomorrow.\n6. Have a good day!\n\n**Answers:** 1. *Bonjour, madame.* 2. *Ça va ?* or *Comment vas-tu ?* 3. *Très bien, merci.* 4. *Et vous ?* 5. *À demain.* 6. *Bonne journée !*"
+        },
+        {
+          "title": "Exercise 5 — Situation-based response",
+          "body": "- Friend: *Salut ! Ça va ?* → *Oui, ça va bien, merci. Et toi ?*\n- Neighbor: *Bonjour, comment allez-vous ?* → *Très bien, merci. Et vous ?*\n- Shop assistant: *Bonne journée !* → *Merci, à vous aussi !*"
+        },
+        {
+          "title": "Assessment rubric",
+          "body": "- **Beginning:** Recognizes *bonjour*, *bonsoir*, and *salut*.\n- **Developing:** Answers *ça va ?* with a short response.\n- **A1 lesson target:** Completes a short greeting exchange and selects suitable familiar or polite expressions.\n- **Needs review:** Confuses greetings with farewells or uses *tu/vous* inconsistently."
+        },
+        {
+          "title": "K. Completion checklist",
+          "body": "- [x] Section identity and objectives\n- [x] Slide-based explanations\n- [x] Grammar in context\n- [x] Vocabulary with articles/IPA/examples where applicable\n- [x] Functional expressions\n- [x] Three contextual dialogues\n- [x] Writing activities and criteria\n- [x] Speaking and roleplay activities\n- [x] Pronunciation with IPA\n- [x] Varied exercises and answer key\n- [x] AI context specification\n- [ ] Existing application schema compatibility verified\n- [ ] Audio assets/native-speaker recordings attached\n- [ ] Automated validation against repository schema\n\n**Production note:** This is a self-contained educational draft. It is not declared import-ready because the actual repository content schema and existing lesson identifiers have not been inspected in this production step."
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "J. AI tutor context specification",
+          "body": "```json\n{\n  \"section_id\": \"a1-u01-l01\",\n  \"unit_id\": \"a1-u01\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Greetings and basic social interaction\",\n  \"activity_types\": [\n    \"learning\", \"grammar\", \"vocabulary\", \"write\", \"speaking\",\n    \"roleplay\", \"correction\", \"review\", \"assessment\", \"exercises\"\n  ],\n  \"learning_objectives\": [\n    \"Greet someone in common daytime and evening situations\",\n    \"Ask and answer a basic question about well-being\",\n    \"Choose between tu and vous in simple situations\",\n    \"Return a question using et toi or et vous\",\n    \"End a short interaction naturally\"\n  ],\n  \"grammar_concepts\": [\n    \"aller in the present tense: tu vas, vous allez\",\n    \"familiar and polite forms of address\",\n    \"basic negative response: ne ... pas\"\n  ],\n  \"key_expressions\": [\n    \"Bonjour\", \"Bonsoir\", \"Salut\", \"Comment allez-vous ?\",\n    \"Comment vas-tu ?\", \"Ça va ?\", \"Ça va bien, merci\",\n    \"Et toi ?\", \"Et vous ?\", \"Au revoir\", \"À bientôt\",\n    \"À demain\", \"Bonne journée\", \"Bonne soirée\", \"Bonne nuit\"\n  ],\n  \"common_mistakes\": [\n    \"Using bonne nuit as a general evening greeting\",\n    \"Using comment êtes-vous to mean how are you\",\n    \"Incorrect agreement in comment allez-vous\",\n    \"Mixing tu and vous in the same exchange\",\n    \"Using au revoir as an opening greeting\"\n  ],\n  \"prerequisites\": [],\n  \"expected_performance\": \"Complete a short 4–8 turn greeting exchange in a familiar or polite everyday situation.\"\n}\n```"
+        },
+        {
+          "title": "Global tutor behavior",
+          "body": "- Explain in English and practise primarily in French.\n- Use only vocabulary and grammar appropriate to this section, except for brief prerequisite review.\n- Do not assume the learner knows grammatical terminology.\n- Give one task at a time in interactive practice.\n- Encourage an attempt before revealing a model answer.\n- Correct gently and explain important errors in simple English.\n- Distinguish meaning-changing errors from minor spelling or accent errors.\n- Do not introduce advanced question inversion or advanced register theory as required knowledge.\n- Keep *tu* and *vous* consistent within a roleplay."
+        },
+        {
+          "title": "Activity-specific instructions",
+          "body": "- **Learning:** Explain the social purpose of greetings, then guide the learner through greeting, asking about well-being, responding, and saying goodbye.\n- **Grammar:** Practise *tu vas* and *vous allez* in greeting questions.\n- **Vocabulary:** Test recognition and production of essential greetings and farewells, using time-of-day and formality cues.\n- **Write:** Ask for a 6–8 line exchange. Correct line by line, explain important errors, then request a revised version.\n- **Speaking:** Conduct short spoken exchanges, one question at a time, at A1 level.\n- **Roleplay:** Simulate meeting a neighbor, meeting a friend, or entering/leaving a shop. State the relationship and expected register.\n- **Correction:** Focus on greeting/farewell choice, *tu/vous*, *aller* forms, and basic spelling.\n- **Review:** Revisit *bonjour/bonsoir*, *bonne soirée/bonne nuit*, and *tu/vous*.\n- **Assessment:** Evaluate opening and closing an exchange, asking and answering about well-being, and choosing a suitable register.\n- **Exercises:** Generate matching, completion, ordering, short translation, error correction, and situation-based tasks."
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l02",
+      "sectionId": "a1-u01-l03-s",
+      "title": "Unit 1 · Lesson 1.2 — Je m'appelle… (Introducing Yourself)",
+      "sourceFile": "a1-u01-l02-je-mappelle.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "1. Learning objectives",
+          "body": "Learners will be able to:\n- Say their name and ask another person's name.\n- Introduce another person using a simple sentence.\n- Spell a name using French letter names when needed.\n- Use *s'appeler* in the present tense with *je*, *tu*, *il/elle*, and *vous*.\n- Distinguish *Comment tu t'appelles ?* from *Comment vous appelez-vous ?*\n- Complete a short first-meeting exchange.\n\n**Expected outcome:** Give a short self-introduction and ask for another person's name in a familiar or polite situation."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Saying your name",
+          "body": "The most common beginner expression is:\n\n- *Je m'appelle Alex.* — My name is Alex.\n- *Je m'appelle Sara.* — My name is Sara.\n\nLiterally, the French expression is closer to “I call myself…”, but its natural English meaning is “My name is…”.\n\nYou can also say:\n- *Moi, c'est Alex.* — I'm Alex. / As for me, I'm Alex. (conversational)\n- *Mon prénom, c'est Sara.* — My first name is Sara.\n\n**Comparison:** English usually says “My name is…” or “I'm…”. French commonly uses *Je m'appelle…*. Do not translate “My name is Alex” word for word as *Mon nom est Alex* in an ordinary introduction; it is usually more natural to say *Je m'appelle Alex*."
+        },
+        {
+          "title": "Slide 2 — Asking someone's name",
+          "body": "| French | English | Register |\n|---|---|---|\n| Comment tu t'appelles ? | What's your name? | Familiar |\n| Tu t'appelles comment ? | What's your name? | Familiar, conversational |\n| Comment vous appelez-vous ? | What is your name? | Polite / plural |\n| Vous vous appelez comment ? | What is your name? | Polite, conversational |\n\nThe expression contains the reflexive pronoun *me/te/vous*. At this stage, learn the complete patterns as useful phrases."
+        },
+        {
+          "title": "Slide 3 — The verb s'appeler",
+          "body": "*S'appeler* means “to be called” or “to call oneself”. It is a reflexive verb.\n\n| Subject | Form |\n|---|---|\n| je | m'appelle |\n| tu | t'appelles |\n| il / elle / on | s'appelle |\n| nous | nous appelons |\n| vous | vous appelez |\n| ils / elles | s'appellent |\n\nExamples:\n- *Je m'appelle Lina.*\n- *Tu t'appelles Hugo.*\n- *Elle s'appelle Emma.*\n- *Vous vous appelez comment ?*\n\n**Spelling note:** The verb has a double *l* in *appelle, appelles, appellent*, but one *l* in *appelons* and *appelez*."
+        },
+        {
+          "title": "Slide 4 — Introducing another person",
+          "body": "- *Il s'appelle Adam.* — His name is Adam.\n- *Elle s'appelle Nina.* — Her name is Nina.\n- *Voici mon ami Paul.* — This is my friend Paul.\n- *Je te présente Emma.* — Let me introduce you to Emma. (familiar)\n- *Je vous présente Monsieur Martin.* — Let me introduce Mr Martin. (polite/plural)\n\n*Voici* means “here is” or “this is” when presenting someone or something."
+        },
+        {
+          "title": "Slide 5 — First name and family name",
+          "body": "| French | English |\n|---|---|\n| le prénom | first name |\n| le nom | name / family name, depending on context |\n| le nom de famille | family name / surname |\n| épeler | to spell |\n| une lettre | a letter |\n\nUseful questions:\n- *Quel est ton prénom ?* — What's your first name?\n- *Quel est votre nom de famille ?* — What is your family name?\n- *Vous pouvez épeler votre nom, s'il vous plaît ?* — Can you spell your name, please?\n\nAt A1, learn *prénom* and *nom de famille* as practical form vocabulary."
+        },
+        {
+          "title": "Slide 6 — Asking someone to repeat or spell",
+          "body": "- *Pardon ?* — Sorry? / Pardon?\n- *Vous pouvez répéter, s'il vous plaît ?* — Can you repeat, please?\n- *Tu peux répéter ?* — Can you repeat? (familiar)\n- *Comment ça s'écrit ?* — How is it written/spelled?\n- *Ça s'écrit A-L-E-X.* — It's spelled A-L-E-X.\n\nThese expressions help when a name is unfamiliar or difficult to hear."
+        },
+        {
+          "title": "Slide 7 — Pronunciation and spelling",
+          "body": "French letter names differ from English letter names. For example:\n- A: /a/\n- B: /be/\n- C: /se/\n- D: /de/\n- E: /ə/\n- G: /ʒe/\n- J: /ʒi/\n- R: /ɛʁ/\n- U: /y/\n- W: /dubləve/\n\nDo not try to pronounce a French name using English letter names when spelling it aloud.\n\nPractice:\n1. Listen to a French alphabet recording.\n2. Spell your first name slowly.\n3. Ask a partner to write it.\n4. Compare the written version with the spoken spelling."
+        },
+        {
+          "title": "Slide 8 — Language comparison",
+          "body": "**“My name is…”**\n- English: *My name is Maya.*\n- French: *Je m'appelle Maya.*\n\nThe French construction uses a reflexive verb. The English construction uses a possessive phrase. They communicate the same information but have different grammar.\n\n**“What's your name?”**\n- Familiar: *Comment tu t'appelles ?*\n- Polite: *Comment vous appelez-vous ?*\n\nThe English “you” does not show the familiar/polite distinction. French does.\n\n**Name vs. surname:** *nom* can mean “name” and can refer to a family name in forms. To avoid ambiguity, use *prénom* for first name and *nom de famille* for surname."
+        },
+        {
+          "title": "Slide 9 — Common mistakes",
+          "body": "| Incorrect | Correct | Explanation |\n|---|---|---|\n| *Je appelle Alex.* | *Je m'appelle Alex.* | The verb is reflexive; use *me* before the vowel, contracted to *m'*. |\n| *Tu m'appelles comment ?* when asking the other person's name | *Tu t'appelles comment ?* | *Te* refers to the person being asked. |\n| *Elle m'appelle Emma* to mean “Her name is Emma” | *Elle s'appelle Emma.* | *m'appelle* means “calls me”. |\n| *Mon prénom est Alex* | Correct, but *Je m'appelle Alex* is often more natural in a simple introduction. | Both are grammatical; context affects naturalness. |\n| *Comment vous appelez ?* | *Comment vous appelez-vous ?* | The reflexive pronoun is required. |"
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "3. Vocabulary",
+          "body": "| French | Article / form | Part of speech | English | Example |\n|---|---|---|---|---|\n| le prénom | m. noun | noun | first name | *Mon prénom, c'est Léa.* |\n| le nom | m. noun | noun | name; surname in some contexts | *Votre nom, s'il vous plaît.* |\n| le nom de famille | m. noun phrase | noun | family name | *Mon nom de famille est Ali.* |\n| une lettre | f. noun | noun | letter | *La première lettre est A.* |\n| l'alphabet | m. noun | noun | alphabet | *J'apprends l'alphabet français.* |\n| épeler | — | verb | to spell | *Vous pouvez épeler ?* |\n| s'appeler | — | reflexive verb | to be called | *Je m'appelle Nora.* |\n| voici | — | presentative | here is; this is | *Voici mon ami.* |\n| un ami / une amie | m./f. noun | noun | a friend | *Voici mon amie Zoé.* |\n| une personne | f. noun | noun | a person | *C'est une personne sympa.* |\n| pardon | — | interjection | sorry; pardon | *Pardon, votre prénom ?* |\n| répéter | — | verb | to repeat | *Vous pouvez répéter ?* |"
+        }
+      ],
+      "expressions": [
+        {
+          "title": "4. Functional expressions",
+          "body": "- *Je m'appelle…* — My name is…\n- *Et vous, comment vous appelez-vous ?* — And you, what is your name?\n- *Moi, c'est…* — I'm…\n- *Voici…* — This is…\n- *Je vous présente…* — Let me introduce…\n- *Vous pouvez répéter, s'il vous plaît ?* — Can you repeat, please?\n- *Comment ça s'écrit ?* — How do you spell it?\n- *Enchanté / Enchantée.* — Nice to meet you.\n\n**Agreement note:** A speaker traditionally writes *Enchanté* (masculine) or *Enchantée* (feminine). The final *e* is not pronounced. The expression is commonly used when meeting someone."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "Dialogue 1 — At a language class",
+          "body": "**Teacher:** Bonjour ! Je m'appelle Madame Laurent. Et vous ?  \n**Mina:** Bonjour, madame. Je m'appelle Mina.  \n**Teacher:** Enchantée, Mina.  \n**Mina:** Enchantée.  \n**Teacher:** Vous pouvez épeler votre prénom ?  \n**Mina:** M-I-N-A.\n\n**Translation**\n- Teacher: Hello! My name is Mrs Laurent. And you?\n- Mina: Hello, madam. My name is Mina.\n- Teacher: Nice to meet you, Mina.\n- Mina: Nice to meet you.\n- Teacher: Can you spell your first name?\n- Mina: M-I-N-A.\n\n**Comprehension:** What is the teacher's name? What does she ask Mina to do?  \n**Answers:** Madame Laurent; spell her first name.  \n**Production:** Replace Mina's name with your own and spell it."
+        },
+        {
+          "title": "Dialogue 2 — Meeting a friend of a friend",
+          "body": "**Tom:** Salut ! Moi, c'est Tom.  \n**Inès:** Salut, Tom. Je m'appelle Inès.  \n**Tom:** Enchanté !  \n**Inès:** Enchantée !  \n**Tom:** Voici mon ami Lucas.  \n**Lucas:** Salut, Inès !\n\n**Translation**\n- Tom: Hi! I'm Tom.\n- Inès: Hi, Tom. My name is Inès.\n- Tom: Nice to meet you!\n- Inès: Nice to meet you!\n- Tom: This is my friend Lucas.\n- Lucas: Hi, Inès!\n\n**Observation:** *Moi, c'est…* is conversational. *Voici…* introduces a person."
+        },
+        {
+          "title": "Dialogue 3 — Confirming a name at reception",
+          "body": "**Receptionist:** Bonjour. Votre nom, s'il vous plaît ?  \n**Visitor:** Bonjour. Je m'appelle Daniel Moreau.  \n**Receptionist:** Pardon, vous pouvez répéter votre nom de famille ?  \n**Visitor:** Moreau. M-O-R-E-A-U.  \n**Receptionist:** Merci, monsieur Moreau.\n\n**Translation**\n- Receptionist: Hello. Your name, please?\n- Visitor: Hello. My name is Daniel Moreau.\n- Receptionist: Sorry, can you repeat your family name?\n- Visitor: Moreau. M-O-R-E-A-U.\n- Receptionist: Thank you, Mr Moreau.\n\n**Observation:** *Votre nom* may request the full name; *nom de famille* specifically means surname."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Activity 1 — Complete the sentences",
+          "body": "1. Je m'_____ Lina.\n2. Tu t'_____ comment ?\n3. Elle s'_____ Emma.\n4. Voici mon _____ Paul.\n5. Vous pouvez _____ votre nom ?\n\n**Answers:** 1. appelle 2. appelles 3. appelle 4. ami 5. épeler"
+        },
+        {
+          "title": "Activity 2 — Put the words in order",
+          "body": "1. appelle / Je / Sara / m'\n2. comment / t'appelles / Tu\n3. présente / vous / Je / Emma\n4. s'appelle / Il / Hugo\n\n**Answers**\n1. *Je m'appelle Sara.*\n2. *Tu t'appelles comment ?*\n3. *Je vous présente Emma.*\n4. *Il s'appelle Hugo.*"
+        },
+        {
+          "title": "Activity 3 — Complete a simple form",
+          "body": "- Prénom:\n- Nom de famille:\n- Comment ça s'écrit ?\n- Nationalité: (preview only; taught in Lesson 1.4)"
+        },
+        {
+          "title": "Activity 4 — Write an introduction",
+          "body": "Write 4–6 short sentences. Include your name, a greeting, and one expression for meeting someone. Do not invent personal information; fictional details are acceptable for practice.\n\n**Criteria (10 points):** correct *s'appeler* (3), appropriate greeting (2), understandable spelling (2), coherent sequence (2), punctuation/accents (1)."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "7. Speaking activities",
+          "body": "1. **Name exchange:** Ask a partner *Comment tu t'appelles ?* and answer with *Je m'appelle…*\n2. **Polite introduction:** Introduce yourself to a receptionist using *vous*.\n3. **Spell it:** Say your first name letter by letter in French.\n4. **Introduce a third person:** Use *Voici…* or *Je te présente…*\n\nExpected response: 2–5 short A1 sentences."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Multiple choice",
+          "body": "1. “My name is Paul”:\n   A. *Je m'appelle Paul.* B. *Je te appelle Paul.* C. *Je suis appelle Paul.*\n2. Asking a friend their name:\n   A. *Comment vous appelez-vous ?* B. *Comment tu t'appelles ?* C. *Comment s'appelle ?*\n3. “This is my friend”:\n   A. *Voici mon ami.* B. *Je suis mon ami.* C. *À bientôt mon ami.*\n\n**Answers:** 1-A; 2-B; 3-A."
+        },
+        {
+          "title": "Error correction",
+          "body": "1. *Je appelle Sara.* → *Je m'appelle Sara.*\n2. *Tu s'appelles comment ?* → *Tu t'appelles comment ?*\n3. *Elle m'appelle Zoé.* (intended: Her name is Zoé) → *Elle s'appelle Zoé.*"
+        },
+        {
+          "title": "Translation",
+          "body": "1. My name is Adam. → *Je m'appelle Adam.*\n2. What's your name? (polite) → *Comment vous appelez-vous ?*\n3. This is my friend Emma. → *Voici mon amie Emma.*\n4. Can you repeat, please? → *Vous pouvez répéter, s'il vous plaît ?*\n\n**Assessment target:** The learner can introduce themselves, ask another person's name, and spell a name with support."
+        },
+        {
+          "title": "10. Completion status",
+          "body": "- [x] Objectives and outcomes\n- [x] Slide-based teaching sequence\n- [x] Grammar and language comparison\n- [x] Vocabulary and functional expressions\n- [x] Three contextual dialogues and translations\n- [x] Writing and speaking activities\n- [x] Pronunciation and alphabet guidance\n- [x] Exercises and answer key\n- [x] Section-specific AI context\n- [ ] Existing application schema mapping\n- [ ] Audio assets / native-speaker validation"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "9. AI tutor context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u01-l02\",\n  \"unit_id\": \"a1-u01\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Names and introductions\",\n  \"learning_objectives\": [\n    \"Say one's name using je m'appelle\",\n    \"Ask someone's name using familiar and polite patterns\",\n    \"Introduce another person\",\n    \"Spell a name using French letter names\",\n    \"Ask someone to repeat or spell a name\"\n  ],\n  \"grammar\": [\n    \"present tense of the reflexive verb s'appeler\",\n    \"me > m' and te > t' before a vowel\",\n    \"tu and vous register distinction\",\n    \"basic presentative voici\"\n  ],\n  \"vocabulary\": [\n    \"prénom\", \"nom\", \"nom de famille\", \"lettre\", \"alphabet\",\n    \"épeler\", \"s'appeler\", \"voici\", \"ami\", \"amie\", \"répéter\",\n    \"pardon\", \"enchanté\", \"enchantée\"\n  ],\n  \"common_errors\": [\n    \"omitting the reflexive pronoun\",\n    \"using me instead of te when asking someone's name\",\n    \"confusing s'appelle and m'appelle\",\n    \"mixing tu and vous\",\n    \"spelling names with English letter names\"\n  ],\n  \"expected_performance\": \"Give a short self-introduction, ask another person's name, and spell a name with support.\"\n}\n```\n\n**Tutor behavior:** Explain in English, practise in French, ask one question at a time, and avoid assuming the learner knows reflexive grammar terminology. For correction, identify the pronoun and verb-form issue, provide a simple explanation, and invite a retry. Roleplays should include a first meeting, a class registration, or a reception desk. Do not require advanced inversion or complex personal-data questions."
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l03",
+      "sectionId": "a1-u01-l04-s",
+      "title": "Unit 1 · Lesson 1.3 — Tu ou vous ? (Choosing How to Address People)",
+      "sourceFile": "a1-u01-l03-tu-ou-vous.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "1. Learning objectives",
+          "body": "Learners can:\n- Recognize *tu* and *vous* as forms of “you”.\n- Choose a suitable form in simple social situations.\n- Conjugate *être* with *tu* and *vous* in basic introductions.\n- Ask and answer *Tu es… ?* / *Vous êtes… ?*\n- Use *c'est* to identify a person or thing.\n- Understand that *vous* can be polite singular or ordinary plural."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — One English word, two French forms",
+          "body": "English uses *you* in many situations. French commonly distinguishes:\n- *tu*: one person, familiar relationship.\n- *vous*: more than one person, or one person addressed politely.\n\nExamples:\n- *Tu es Paul ?* — Are you Paul? (familiar)\n- *Vous êtes Madame Martin ?* — Are you Mrs Martin? (polite)\n- *Vous êtes étudiants ?* — Are you students? (plural)\n\nThe choice depends on relationship, context, and convention. It is not simply a difference between “young” and “old”."
+        },
+        {
+          "title": "Slide 2 — When to use tu",
+          "body": "Use *tu* with:\n- Friends and close family.\n- Children.\n- People who have invited you to use *tu*.\n- Many peers in relaxed settings, depending on the social context.\n\nExamples:\n- *Salut, tu es Léa ?*\n- *Tu vas bien ?*\n- *Tu t'appelles comment ?*"
+        },
+        {
+          "title": "Slide 3 — When to use vous",
+          "body": "Use *vous*:\n- When speaking politely to an adult you do not know.\n- In many professional or service interactions.\n- When addressing two or more people.\n\nExamples:\n- *Bonjour, vous êtes Monsieur Bernard ?*\n- *Comment allez-vous ?*\n- *Vous vous appelez comment ?*\n\n**Cultural note:** Practices vary by workplace, age, region, and relationship. If unsure in a first interaction, *vous* is a safe starting point. Follow the other person's preference."
+        },
+        {
+          "title": "Slide 4 — Être: the verb “to be”",
+          "body": "The verb *être* is essential for identifying people and giving basic information.\n\n| Subject | Être |\n|---|---|\n| je | suis |\n| tu | es |\n| il / elle / on | est |\n| nous | sommes |\n| vous | êtes |\n| ils / elles | sont |\n\nFocus:\n- *Tu es étudiant ?*\n- *Vous êtes professeure ?*\n- *Je suis Alex.*\n\nThe forms *tu es* and *vous êtes* are especially useful in first meetings."
+        },
+        {
+          "title": "Slide 5 — C'est and identifying someone",
+          "body": "*C'est* means “it's”, “this is”, or “that is”, depending on context.\n\n- *C'est Paul.* — That's Paul.\n- *C'est ma professeure.* — This is my teacher.\n- *C'est un ami.* — He's a friend / This is a friend.\n\nUse *c'est* to identify or present someone. Do not confuse it with *il est* or *elle est*, which are used in different sentence patterns.\n\nAt this stage, learn:\n- *C'est + name*: *C'est Emma.*\n- *C'est + determiner + noun*: *C'est un étudiant.*"
+        },
+        {
+          "title": "Slide 6 — Simple questions with être",
+          "body": "A statement can become a spoken yes/no question through intonation:\n- *Tu es français.* → *Tu es français ?*\n- *Vous êtes Madame Dupont.* → *Vous êtes Madame Dupont ?*\n\nThe question mark and rising intonation signal a question in writing and speech. Formal inversion exists, but it is not required for this lesson.\n\nAnswers:\n- *Oui, je suis français.*\n- *Non, je ne suis pas français.*\n- *Oui, c'est moi.*"
+        },
+        {
+          "title": "Slide 7 — Basic negation",
+          "body": "Place *ne* before the conjugated verb and *pas* after it:\n- *Je ne suis pas professeur.*\n- *Tu n'es pas Paul.*\n- *Vous n'êtes pas en retard.*\n\nBefore a vowel, *ne* becomes *n'*:\n- *n'es*\n- *n'est*\n- *n'êtes*\n\nIn informal spoken French, *ne* is often dropped, but learners should use the complete form in standard writing."
+        },
+        {
+          "title": "Slide 8 — Language comparison",
+          "body": "**English “you”:** One form covers familiar, polite, singular, and plural meanings. French uses *tu* and *vous*, so learners must consider the relationship and number.\n\n**Verb agreement:** English says “you are” for both singular and plural. French has *tu es* and *vous êtes*.\n\n**C'est:** English may use “this is”, “that is”, or “it is”. French *c'est* covers several of these identification functions. Avoid translating every English “he is/she is” as *c'est*; learn the patterns in context."
+        },
+        {
+          "title": "Slide 9 — Common mistakes",
+          "body": "| Incorrect | Correct | Explanation |\n|---|---|---|\n| *Tu êtes…* | *Tu es…* | *Tu* takes *es*. |\n| *Vous es…* | *Vous êtes…* | *Vous* takes *êtes*. |\n| *Tu suis…* | *Tu es…* | *Suis* goes with *je*. |\n| *Je ne suis professeur pas.* | *Je ne suis pas professeur.* | *Pas* follows the conjugated verb. |\n| Using *tu* with everyone | Choose *tu* or *vous* by relationship and number. | French marks this distinction. |"
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "3. Vocabulary",
+          "body": "| French | Article / form | English | Example |\n|---|---|---|---|\n| tu | subject pronoun | you (familiar singular) | *Tu es ici.* |\n| vous | subject pronoun | you (polite singular / plural) | *Vous êtes ici.* |\n| être | verb | to be | *Je suis Alex.* |\n| un étudiant / une étudiante | noun | a student | *C'est une étudiante.* |\n| un professeur / une professeure | noun | a teacher | *Vous êtes professeure ?* |\n| un ami / une amie | noun | a friend | *C'est mon ami.* |\n| une personne | noun | a person | *C'est une personne.* |\n| ici | adverb | here | *Je suis ici.* |\n| oui | adverb | yes | *Oui, c'est moi.* |\n| non | adverb | no | *Non, merci.* |\n| aussi | adverb | also / too | *Moi aussi.* |\n| mais | conjunction | but | *Je suis ici, mais pas Paul.* |"
+        }
+      ],
+      "expressions": [
+        {
+          "title": "4. Functional expressions",
+          "body": "- *Tu es… ?* — Are you…? (familiar)\n- *Vous êtes… ?* — Are you…? (polite/plural)\n- *C'est qui ?* — Who is it? / Who's that? (conversational)\n- *C'est Paul.* — That's Paul.\n- *C'est moi.* — It's me.\n- *Moi aussi.* — Me too.\n- *Je ne suis pas…* — I am not…"
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "Dialogue 1 — At a community class",
+          "body": "**Nina:** Bonjour, vous êtes le professeur ?  \n**M. Petit:** Oui, je suis le professeur. Et vous, vous êtes Nina ?  \n**Nina:** Oui, c'est moi.  \n**M. Petit:** Enchanté, Nina.  \n**Nina:** Enchantée, monsieur.\n\n**Translation**\n- Nina: Hello, are you the teacher?\n- Mr Petit: Yes, I'm the teacher. And you, are you Nina?\n- Nina: Yes, that's me.\n- Mr Petit: Nice to meet you, Nina.\n- Nina: Nice to meet you, sir.\n\n**Questions:** Is Nina speaking politely? How does she confirm her identity?  \n**Answers:** Yes; *Oui, c'est moi.*"
+        },
+        {
+          "title": "Dialogue 2 — Two classmates",
+          "body": "**Léo:** Salut ! Tu es dans le cours de français ?  \n**Maya:** Oui, je suis dans le cours. Et toi ?  \n**Léo:** Moi aussi. Je m'appelle Léo.  \n**Maya:** Moi, c'est Maya.\n\n**Translation**\n- Léo: Hi! Are you in the French class?\n- Maya: Yes, I'm in the class. And you?\n- Léo: Me too. My name is Léo.\n- Maya: I'm Maya.\n\n**Observation:** The classmates use *tu* and informal greetings."
+        },
+        {
+          "title": "Dialogue 3 — Addressing a group",
+          "body": "**Camille:** Bonjour à tous ! Vous êtes prêts ?  \n**Groupe:** Oui, nous sommes prêts !  \n**Camille:** Très bien. Vous êtes dans la salle A ?  \n**Groupe:** Oui !\n\n**Translation**\n- Camille: Hello, everyone! Are you ready?\n- Group: Yes, we're ready!\n- Camille: Very good. Are you in room A?\n- Group: Yes!\n\n**Observation:** *Vous* is plural here; it does not signal formal distance."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Activity 1 — Choose tu or vous",
+          "body": "1. Speaking to one close friend: ___\n2. Speaking to two colleagues: ___\n3. Speaking politely to a receptionist: ___\n4. Speaking to your young child: ___\n\n**Suggested answers:** 1. tu 2. vous 3. vous 4. tu"
+        },
+        {
+          "title": "Activity 2 — Complete être",
+          "body": "1. Tu ___ étudiant.\n2. Vous ___ madame Martin ?\n3. Je ___ Alex.\n4. Elle ___ professeure.\n5. Nous ___ ici.\n\n**Answers:** 1. es 2. êtes 3. suis 4. est 5. sommes"
+        },
+        {
+          "title": "Activity 3 — Make the sentence negative",
+          "body": "1. Je suis professeur.\n2. Tu es Paul.\n3. Vous êtes en classe.\n\n**Answers:** 1. *Je ne suis pas professeur.* 2. *Tu n'es pas Paul.* 3. *Vous n'êtes pas en classe.*"
+        },
+        {
+          "title": "Activity 4 — Write two mini-dialogues",
+          "body": "Write one 4-line exchange with a friend and one 4-line exchange with a receptionist. Use *tu* in the first and *vous* in the second.\n\n**Criteria (10 points):** appropriate register (3), correct *être* forms (3), understandable questions/answers (2), punctuation and spelling (2)."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "7. Speaking activities",
+          "body": "1. **Register switch:** Ask the same question first with *tu*, then with *vous*.\n2. **Identity check:** Partner A asks *Tu es… ?* or *Vous êtes… ?*; Partner B answers.\n3. **Group practice:** Address three classmates using plural *vous*.\n4. **Roleplay:** Meet a new neighbor and decide how to address them.\n\nExpected output: 3–6 short sentences; focus on correct pronoun and *être* agreement."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Multiple choice",
+          "body": "1. Speaking to one friend: A. *vous* B. *tu* C. *nous*\n2. Correct form: “You are” (polite): A. *Vous es* B. *Vous êtes* C. *Vous suis*\n3. “I am not a teacher”: A. *Je ne suis pas professeur.* B. *Je suis ne professeur pas.* C. *Je pas suis professeur.*\n\n**Answers:** 1-B; 2-B; 3-A."
+        },
+        {
+          "title": "Matching",
+          "body": "- *tu es* → you are (familiar singular)\n- *vous êtes* → you are (polite singular or plural)\n- *je suis* → I am\n- *c'est moi* → it's me"
+        },
+        {
+          "title": "Error correction",
+          "body": "1. *Tu êtes ici.* → *Tu es ici.*\n2. *Vous suis professeur ?* → *Vous êtes professeur ?*\n3. *Je suis pas étudiant.* → Standard written form: *Je ne suis pas étudiant.*"
+        },
+        {
+          "title": "Translation",
+          "body": "1. Are you (familiar) Paul? → *Tu es Paul ?*\n2. Are you (polite) the teacher? → *Vous êtes le professeur ?*\n3. I am not a student. → *Je ne suis pas étudiant/étudiante.*\n4. It's me. → *C'est moi.*\n\n**Assessment target:** Choose *tu/vous* in familiar situations and use *être* accurately in short statements and questions."
+        },
+        {
+          "title": "10. Completion status",
+          "body": "- [x] Objectives and outcomes\n- [x] Slide-based explanations\n- [x] Grammar and language comparison\n- [x] Vocabulary and expressions\n- [x] Three dialogues with translations\n- [x] Writing and speaking tasks\n- [x] Exercises and answer key\n- [x] AI context\n- [ ] Existing schema compatibility\n- [ ] Audio/native-speaker review"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "9. AI tutor context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u01-l03\",\n  \"unit_id\": \"a1-u01\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Familiar and polite address; identifying people\",\n  \"learning_objectives\": [\n    \"Distinguish tu and vous\",\n    \"Use être with tu and vous\",\n    \"Ask and answer simple identity questions\",\n    \"Use c'est to identify someone\",\n    \"Form basic negative statements with ne ... pas\"\n  ],\n  \"grammar\": [\n    \"subject pronouns tu and vous\",\n    \"present tense of être\",\n    \"c'est for identification\",\n    \"intonation questions\",\n    \"ne ... pas around the conjugated verb\"\n  ],\n  \"vocabulary\": [\n    \"tu\", \"vous\", \"être\", \"étudiant\", \"étudiante\",\n    \"professeur\", \"professeure\", \"ami\", \"amie\", \"ici\",\n    \"oui\", \"non\", \"aussi\", \"mais\"\n  ],\n  \"common_errors\": [\n    \"tu êtes\",\n    \"vous es\",\n    \"tu suis\",\n    \"placing pas after a noun instead of after the verb\",\n    \"assuming vous always means formal singular\"\n  ],\n  \"expected_performance\": \"Choose a suitable form of address and complete a short exchange using être.\"\n}\n```\n\n**Tutor behavior:** Explain the relationship/number distinction in English, then practise in French. Use realistic scenarios and state whether the learner is speaking to one familiar person, one unfamiliar adult, or a group. Correct verb agreement and register, but acknowledge that social conventions vary. Avoid advanced inversion and advanced sociolinguistic exceptions."
+        }
+      ]
+    },
+    {
+      "id": "a1-u01-l04",
+      "sectionId": "a1-u02-l01-s",
+      "title": "Unit 1 · Lesson 1.4 — D'où viens-tu ? (Countries, Nationalities, and Languages)",
+      "sourceFile": "a1-u01-l04-dou-viens-tu.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "1. Learning objectives",
+          "body": "Learners can:\n- Ask and answer where someone comes from.\n- Say their nationality and the languages they speak.\n- Recognize common country and nationality forms.\n- Use *être* for nationality and *venir de* for origin.\n- Use common country prepositions *en*, *au*, *aux*, and *de* in familiar examples.\n- Recognize gender and number agreement in nationality adjectives."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Asking where someone comes from",
+          "body": "- *Tu viens d'où ?* — Where are you from? (familiar)\n- *Vous venez d'où ?* — Where are you from? (polite/plural)\n- *D'où viens-tu ?* — Where do you come from? (more structured)\n- *Je viens du Canada.* — I'm from Canada.\n- *Je viens de France.* — I'm from France.\n\nThe verb *venir* means “to come”. In these expressions, *venir de* indicates origin."
+        },
+        {
+          "title": "Slide 2 — The verb venir",
+          "body": "| Subject | Form |\n|---|---|\n| je | viens |\n| tu | viens |\n| il / elle / on | vient |\n| nous | venons |\n| vous | venez |\n| ils / elles | viennent |\n\nExamples:\n- *Je viens d'Italie.*\n- *Tu viens du Maroc ?*\n- *Elle vient du Canada.*\n- *Vous venez de France ?*"
+        },
+        {
+          "title": "Slide 3 — Saying your nationality",
+          "body": "Use *être* + nationality adjective:\n- *Je suis français.* (masculine speaker)\n- *Je suis française.* (feminine speaker)\n- *Il est canadien.*\n- *Elle est canadienne.*\n\nNationality adjectives generally agree with the person described in gender and number. Many feminine forms add *-e*, but spelling changes and irregular forms exist."
+        },
+        {
+          "title": "Slide 4 — Common nationality forms",
+          "body": "| Country | Masculine | Feminine |\n|---|---|---|\n| la France | français | française |\n| le Canada | canadien | canadienne |\n| l'Italie | italien | italienne |\n| l'Espagne | espagnol | espagnole |\n| l'Allemagne | allemand | allemande |\n| le Maroc | marocain | marocaine |\n| le Portugal | portugais | portugaise |\n| les États-Unis | américain | américaine |\n| le Royaume-Uni | britannique | britannique |\n| la Chine | chinois | chinoise |\n\nThese are examples, not a complete list of countries or nationalities."
+        },
+        {
+          "title": "Slide 5 — Country names and prepositions",
+          "body": "Common patterns for saying where someone lives or comes from:\n\n- *en* + many feminine countries: *en France, en Italie, en Chine*\n- *au* + many masculine countries: *au Canada, au Maroc, au Portugal*\n- *aux* + plural country names: *aux États-Unis*\n- *de / d'* for origin with some country names: *de France, d'Italie*\n- *du* = *de + le*: *du Canada, du Maroc*\n\nExamples:\n- *J'habite en France.* — I live in France.\n- *Je viens du Canada.* — I come from Canada.\n- *Elle vient d'Italie.* — She comes from Italy.\n- *Ils viennent des États-Unis.* — They come from the United States.\n\n**Beginner note:** Country prepositions have patterns and exceptions. Learn common country names together with their prepositions rather than guessing from English."
+        },
+        {
+          "title": "Slide 6 — Saying which languages you speak",
+          "body": "- *Je parle anglais.* — I speak English.\n- *Je parle français.* — I speak French.\n- *Tu parles espagnol ?* — Do you speak Spanish?\n- *Je parle un peu français.* — I speak a little French.\n- *Je ne parle pas allemand.* — I don't speak German.\n\nLanguage names are generally not capitalized in French:\n- *le français*, *l'anglais*, *l'espagnol*.\n\nCompare English, where language names are capitalized: French, English, Spanish."
+        },
+        {
+          "title": "Slide 7 — Nationality or language?",
+          "body": "The same or similar word can be used as an adjective or a noun, but the grammar differs.\n\n- *Je suis français.* — I am French. (nationality adjective)\n- *Je parle français.* — I speak French. (language name)\n\nNotice that *français* is lowercase in both examples. In French, nationality adjectives and language names are normally lowercase."
+        },
+        {
+          "title": "Slide 8 — Asking and answering personal questions",
+          "body": "- *Tu es de quel pays ?* — Which country are you from?\n- *Vous êtes de quelle nationalité ?* — What nationality are you?\n- *Tu parles quelles langues ?* — Which languages do you speak?\n- *Je parle anglais et un peu français.* — I speak English and a little French.\n\nAt A1, short answers are sufficient. Learners do not need to explain their full language history."
+        },
+        {
+          "title": "Slide 9 — Language comparison",
+          "body": "**Origin:** English “I am from Canada” corresponds to *Je viens du Canada* or *Je suis du Canada* in appropriate contexts. The common beginner pattern *venir de* uses a verb meaning “come”.\n\n**Nationality:** English “I am French” and French *Je suis français/française* use an adjective. French nationality adjectives agree with the person described.\n\n**Capitalization:** English capitalizes language and nationality words in many uses. French generally writes language names and nationality adjectives in lowercase: *français, anglais, canadien*.\n\n**Prepositions:** English “from Canada” does not help you predict *du Canada*. Learn *de + le = du* and common country patterns."
+        },
+        {
+          "title": "Slide 10 — Common mistakes",
+          "body": "| Incorrect | Correct | Explanation |\n|---|---|---|\n| *Je viens à Canada.* | *Je viens du Canada.* | Use *du* for origin with *le Canada*. |\n| *Je suis France.* | *Je suis français/française.* | Use the nationality adjective, not the country name. |\n| *Je parle Français.* | *Je parle français.* | Language names are lowercase in French. |\n| *Elle est canadien.* | *Elle est canadienne.* | Feminine agreement. |\n| *Je viens de le Canada.* | *Je viens du Canada.* | *De + le* contracts to *du*. |"
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Countries and nationalities",
+          "body": "| Country | Nationality (m.) | Nationality (f.) | English |\n|---|---|---|---|\n| la France | français | française | France / French |\n| le Canada | canadien | canadienne | Canada / Canadian |\n| l'Italie (f.) | italien | italienne | Italy / Italian |\n| l'Espagne (f.) | espagnol | espagnole | Spain / Spanish |\n| l'Allemagne (f.) | allemand | allemande | Germany / German |\n| le Maroc | marocain | marocaine | Morocco / Moroccan |\n| le Portugal | portugais | portugaise | Portugal / Portuguese |\n| les États-Unis (m. pl.) | américain | américaine | United States / American |\n| le Royaume-Uni | britannique | britannique | United Kingdom / British |\n| la Chine | chinois | chinoise | China / Chinese |"
+        },
+        {
+          "title": "Languages and useful words",
+          "body": "| French | Article / form | English | Example |\n|---|---|---|---|\n| le français | m. noun | French (language) | *Je parle français.* |\n| l'anglais | m. noun | English | *Je parle anglais.* |\n| l'espagnol | m. noun | Spanish | *Tu parles espagnol ?* |\n| l'italien | m. noun | Italian | *Elle parle italien.* |\n| l'allemand | m. noun | German | *Je ne parle pas allemand.* |\n| une langue | f. noun | a language | *Quelle langue ?* |\n| un pays | m. noun | a country | *C'est un pays.* |\n| la nationalité | f. noun | nationality | *Quelle est votre nationalité ?* |\n| venir | verb | to come | *Je viens du Canada.* |\n| parler | verb | to speak | *Nous parlons français.* |\n| un peu | expression | a little | *Je parle un peu français.* |\n| aussi | adverb | also / too | *Moi aussi.* |"
+        }
+      ],
+      "expressions": [
+        {
+          "title": "4. Functional expressions",
+          "body": "- *Tu viens d'où ?* — Where are you from?\n- *Je viens de…* — I come from…\n- *Je suis…* — I am…\n- *Quelle est votre nationalité ?* — What is your nationality?\n- *Tu parles… ?* — Do you speak…?\n- *Je parle un peu…* — I speak a little…\n- *Je ne parle pas…* — I don't speak…\n- *Et toi ? / Et vous ?* — And you?"
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "Dialogue 1 — First meeting at an international event",
+          "body": "**Nora:** Bonjour ! Tu viens d'où ?  \n**Samir:** Je viens du Maroc. Et toi ?  \n**Nora:** Je viens d'Italie.  \n**Samir:** Tu es italienne ?  \n**Nora:** Oui, je suis italienne. Et toi, tu es marocain ?  \n**Samir:** Oui !\n\n**Translation**\n- Nora: Hello! Where are you from?\n- Samir: I'm from Morocco. And you?\n- Nora: I'm from Italy.\n- Samir: Are you Italian?\n- Nora: Yes, I'm Italian. And you, are you Moroccan?\n- Samir: Yes!\n\n**Comprehension:** Where is Samir from? What is Nora's nationality?  \n**Answers:** Morocco; Italian.  \n**Production:** Change the countries and nationalities while keeping the pattern."
+        },
+        {
+          "title": "Dialogue 2 — At a language exchange",
+          "body": "**Éva:** Bonjour. Vous parlez anglais ?  \n**Noah:** Oui, je parle anglais. Je parle aussi un peu français.  \n**Éva:** Très bien ! Vous venez d'où ?  \n**Noah:** Je viens du Canada. Et vous ?  \n**Éva:** Je viens de France.\n\n**Translation**\n- Éva: Hello. Do you speak English?\n- Noah: Yes, I speak English. I also speak a little French.\n- Éva: Very good! Where are you from?\n- Noah: I'm from Canada. And you?\n- Éva: I'm from France.\n\n**Observation:** Éva uses *vous* in a polite first interaction."
+        },
+        {
+          "title": "Dialogue 3 — Meeting classmates",
+          "body": "**Inès:** Salut ! Tu parles quelles langues ?  \n**Omar:** Je parle arabe et anglais. Et toi ?  \n**Inès:** Je parle français et espagnol.  \n**Omar:** Tu parles un peu anglais ?  \n**Inès:** Oui, un peu !\n\n**Translation**\n- Inès: Hi! Which languages do you speak?\n- Omar: I speak Arabic and English. And you?\n- Inès: I speak French and Spanish.\n- Omar: Do you speak a little English?\n- Inès: Yes, a little!\n\n**Production:** Give your own answer, real or fictional, using two languages."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Activity 1 — Complete the country preposition",
+          "body": "1. Je viens ___ France.\n2. Je viens ___ Canada.\n3. Elle vient ___ Italie.\n4. Ils viennent ___ États-Unis.\n5. Tu viens ___ Maroc ?\n\n**Answers:** 1. de 2. du 3. d' 4. des 5. du"
+        },
+        {
+          "title": "Activity 2 — Choose the nationality form",
+          "body": "1. Paul est (français / française).\n2. Léa est (canadien / canadienne).\n3. Marc est (italien / italienne).\n4. Sara est (espagnol / espagnole).\n\n**Answers:** 1. français 2. canadienne 3. italien 4. espagnole"
+        },
+        {
+          "title": "Activity 3 — Complete with venir",
+          "body": "1. Je _____ de France.\n2. Tu _____ du Canada.\n3. Elle _____ d'Italie.\n4. Vous _____ du Maroc.\n5. Nous _____ du Portugal.\n\n**Answers:** 1. viens 2. viens 3. vient 4. venez 5. venons"
+        },
+        {
+          "title": "Activity 4 — Write a short profile",
+          "body": "Write 4–6 sentences about a real or fictional person. Include:\n- Name.\n- Country of origin.\n- Nationality.\n- One or two languages spoken.\n\n**Model:** *Je m'appelle Alex. Je viens du Canada. Je suis canadien. Je parle anglais et un peu français.*\n\n**Criteria (10 points):** correct *venir* form (2), correct nationality agreement (2), suitable country preposition (2), language vocabulary/capitalization (2), coherent sentences (2)."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "7. Speaking activities",
+          "body": "1. Ask a partner *Tu viens d'où ?* and answer.\n2. Ask politely *Vous parlez anglais ?*\n3. State a country, then produce the matching nationality adjective.\n4. Give a 20–30 second profile of a fictional person."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Multiple choice",
+          "body": "1. “I come from Canada”:\n   A. *Je viens du Canada.* B. *Je viens à Canada.* C. *Je suis Canada.*\n2. “She is Italian”:\n   A. *Elle est italien.* B. *Elle est italienne.* C. *Elle parle italienne.*\n3. “I speak French”:\n   A. *Je parle français.* B. *Je parle Français.* C. *Je suis français* (same meaning).\n4. “They come from the United States”:\n   A. *Ils viennent des États-Unis.* B. *Ils viennent du États-Unis.* C. *Ils viennent en États-Unis.*\n\n**Answers:** 1-A; 2-B; 3-A; 4-A."
+        },
+        {
+          "title": "Matching",
+          "body": "- *la France* → *français / française*\n- *le Canada* → *canadien / canadienne*\n- *l'Italie* → *italien / italienne*\n- *l'Espagne* → *espagnol / espagnole*"
+        },
+        {
+          "title": "Error correction",
+          "body": "1. *Je viens à Maroc.* → *Je viens du Maroc.*\n2. *Elle est canadien.* → *Elle est canadienne.*\n3. *Je parle Anglais.* → *Je parle anglais.*\n4. *Je viens de le Portugal.* → *Je viens du Portugal.*"
+        },
+        {
+          "title": "Translation",
+          "body": "1. Where are you from? (familiar) → *Tu viens d'où ?*\n2. I come from France. → *Je viens de France.*\n3. I am Canadian. (feminine) → *Je suis canadienne.*\n4. I speak a little Spanish. → *Je parle un peu espagnol.*\n\n**Assessment target:** The learner can ask and answer about origin, state nationality, and name at least one language spoken."
+        },
+        {
+          "title": "10. Completion status",
+          "body": "- [x] Objectives and outcomes\n- [x] Slide-based explanations\n- [x] Grammar and language comparison\n- [x] Country, nationality, and language vocabulary\n- [x] Three contextual dialogues and translations\n- [x] Writing and speaking activities\n- [x] Exercises and answer key\n- [x] AI context\n- [ ] Existing schema compatibility\n- [ ] Audio/native-speaker review"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "9. AI tutor context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u01-l04\",\n  \"unit_id\": \"a1-u01\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Countries, nationalities, origin, and languages\",\n  \"learning_objectives\": [\n    \"Ask and answer where someone comes from\",\n    \"State nationality with gender agreement\",\n    \"Name languages spoken\",\n    \"Use venir in the present tense\",\n    \"Use common country prepositions in learned examples\"\n  ],\n  \"grammar\": [\n    \"present tense of venir\",\n    \"être plus nationality adjective\",\n    \"masculine and feminine adjective forms\",\n    \"en, au, aux, de, d', du, des with country names\",\n    \"ne ... pas with parler\"\n  ],\n  \"vocabulary\": [\n    \"France\", \"Canada\", \"Italie\", \"Espagne\", \"Allemagne\",\n    \"Maroc\", \"Portugal\", \"États-Unis\", \"Royaume-Uni\", \"Chine\",\n    \"français\", \"anglais\", \"espagnol\", \"italien\", \"allemand\",\n    \"langue\", \"pays\", \"nationalité\", \"venir\", \"parler\", \"un peu\"\n  ],\n  \"common_errors\": [\n    \"wrong country preposition\",\n    \"failure to contract de + le into du\",\n    \"incorrect feminine nationality agreement\",\n    \"capitalizing language names in French\",\n    \"using a country name instead of a nationality adjective after être\"\n  ],\n  \"expected_performance\": \"Ask and answer about origin, state nationality, and name at least one language spoken.\"\n}\n```\n\n**Tutor behavior:** Explain country-preposition patterns carefully and avoid implying that every country follows one simple rule. Practise a small set at a time. Ask learners to produce complete sentences, then give corrective feedback on *venir*, adjective agreement, and capitalization. Keep all tasks at A1 and avoid long country lists or advanced geopolitical vocabulary."
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l01",
+      "sectionId": "a1-u02-l03-s",
+      "title": "Unit 2 · Lesson 2.1 — Les nombres (Numbers 0–100)",
+      "sourceFile": "a1-u02-l01-les-nombres.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Learning objectives",
+          "body": "Learners can recognize, say, read, and write common numbers from 0 to 100; give simple numerical information; understand phone-number groups; and recognize the main number-building patterns."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Why numbers matter",
+          "body": "Numbers are used for age, prices, phone numbers, addresses, dates, times, quantities, and transport. Learn to recognize them by sound as well as by sight."
+        },
+        {
+          "title": "Slide 2 — 0 to 20",
+          "body": "| Number | French | Number | French |\n|---:|---|---:|---|\n| 0 | zéro | 11 | onze |\n| 1 | un | 12 | douze |\n| 2 | deux | 13 | treize |\n| 3 | trois | 14 | quatorze |\n| 4 | quatre | 15 | quinze |\n| 5 | cinq | 16 | seize |\n| 6 | six | 17 | dix-sept |\n| 7 | sept | 18 | dix-huit |\n| 8 | huit | 19 | dix-neuf |\n| 9 | neuf | 20 | vingt |\n| 10 | dix | | |\n\nPronunciation targets: *un* /œ̃/ (also /ɛ̃/ in some accents), *deux* /dø/, *cinq* /sɛ̃k/, *huit* /ɥit/, *vingt* /vɛ̃/."
+        },
+        {
+          "title": "Slide 3 — Tens",
+          "body": "| Number | French |\n|---:|---|\n| 20 | vingt |\n| 30 | trente |\n| 40 | quarante |\n| 50 | cinquante |\n| 60 | soixante |\n| 70 | soixante-dix |\n| 80 | quatre-vingts |\n| 90 | quatre-vingt-dix |\n| 100 | cent |"
+        },
+        {
+          "title": "Slide 4 — Building numbers 21–69",
+          "body": "Most numbers combine the tens and units:\n- 21 *vingt et un*\n- 22 *vingt-deux*\n- 31 *trente et un*\n- 45 *quarante-cinq*\n- 68 *soixante-huit*\n\nUse *et* in the standard forms ending in 1 for 21, 31, 41, 51, and 61. Do not add *et* to 22 or 42."
+        },
+        {
+          "title": "Slide 5 — 70, 80, and 90",
+          "body": "French number patterns are not identical to English:\n- 70 = *soixante-dix* (60 + 10)\n- 71 = *soixante et onze*\n- 72 = *soixante-douze*\n- 80 = *quatre-vingts* (4 × 20)\n- 81 = *quatre-vingt-un*\n- 90 = *quatre-vingt-dix*\n- 95 = *quatre-vingt-quinze*\n\n**Spelling note:** *quatre-vingts* takes an *s* when it is exactly 80 and is not followed by another number: *quatre-vingts personnes*, but *quatre-vingt-deux*.\n\nRegional note: Belgium and Switzerland commonly use *septante* (70), *huitante* in some Swiss regions (80), and *nonante* (90). Standard France French commonly uses *soixante-dix*, *quatre-vingts*, and *quatre-vingt-dix*. Learners should recognize regional forms but need not produce them in this lesson."
+        },
+        {
+          "title": "Slide 6 — Numbers in real life",
+          "body": "- *J'ai vingt ans.* — I'm twenty years old.\n- *Ça coûte quinze euros.* — It costs fifteen euros.\n- *Mon numéro est le zéro six…* — My number is 06…\n- *J'habite au numéro douze.* — I live at number twelve.\n\nPhone numbers in France are commonly read in pairs: 06 12 34 56 78 → *zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit*. Reading conventions may vary by context."
+        },
+        {
+          "title": "Slide 7 — Language comparison",
+          "body": "English forms 70, 80, and 90 as separate tens. Standard France French uses additive or multiplicative patterns: 70 = 60+10, 80 = 4×20, 90 = 4×20+10. Do not translate the number components into English; learn the whole spoken form."
+        },
+        {
+          "title": "Slide 8 — Common mistakes",
+          "body": "- *soixante-dix* is 70, not 60.\n- *quatre-vingts* is 80, not 4,080.\n- *quatre-vingt-un* has no *s* on *vingt*.\n- *vingt et un* has *et*; *vingt-deux* does not.\n- In phone numbers, say each pair clearly; do not rush the sequence."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary",
+          "body": "*un nombre* (m.) — a number; *un chiffre* (m.) — a digit; *zéro* — zero; *un* — one; *dix* — ten; *vingt* — twenty; *trente* — thirty; *quarante* — forty; *cinquante* — fifty; *soixante* — sixty; *cent* — one hundred; *un numéro* (m.) — a number / number identifier; *un euro* (m.) — a euro."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Giving a phone number",
+          "body": "**A:** Quel est ton numéro ?  \n**B:** C'est le zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit.  \n**A:** Merci, je répète : zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit.  \n**B:** Oui, c'est ça.\n\nTranslation:\nA: What's your number?  \nB: It's 06 12 34 56 78.  \nA: Thanks, I'll repeat: 06 12 34 56 78.  \nB: Yes, that's right."
+        },
+        {
+          "title": "2. At a market",
+          "body": "**Client:** Bonjour, combien coûtent les pommes ?  \n**Vendeur:** Trois euros le kilo.  \n**Client:** D'accord. Je prends deux kilos.  \n**Vendeur:** Très bien, six euros.\n\nTranslation:\nCustomer: Hello, how much are the apples?  \nSeller: Three euros per kilo.  \nCustomer: Okay. I'll take two kilos.  \nSeller: Very good, six euros."
+        },
+        {
+          "title": "3. In class",
+          "body": "**Professeur:** Quel nombre est-ce ?  \n**Élève:** Quatre-vingt-deux.  \n**Professeur:** Très bien. Et après quatre-vingt-neuf ?  \n**Élève:** Quatre-vingt-dix.\n\nTranslation: Teacher asks which number it is and what comes after 89; learner answers 82 and 90."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Write 0–20 in French.\n2. Write in words: 24, 31, 47, 59, 71, 80, 83, 96, 100.\n3. Write a fictional French phone number in five pairs.\n4. Write three prices using *euros*.\n\n**Answers:** 24 *vingt-quatre*; 31 *trente et un*; 47 *quarante-sept*; 59 *cinquante-neuf*; 71 *soixante et onze*; 80 *quatre-vingts*; 83 *quatre-vingt-trois*; 96 *quatre-vingt-seize*; 100 *cent*."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "- Count from 0 to 20, then backwards from 20 to 0.\n- Say five randomly selected numbers between 20 and 100.\n- Exchange fictional phone numbers and repeat them back.\n- Roleplay buying an item and confirming its price."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. 70 = A *soixante* B *soixante-dix* C *septante* (standard France answer: B; C is regional).\n2. 81 = A *quatre-vingt-un* B *quatre-vingts-un* C *quatre-vingt-et-un*. Answer A.\n3. 31 = *trente et un*.\n4. 95 = *quatre-vingt-quinze*.\n\nError correction: *quatre-vingts-deux* → *quatre-vingt-deux*; *vingt-deux et* → *vingt-deux*."
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI tutor context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u02-l01\",\n  \"unit_id\": \"a1-u02\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Numbers 0–100\",\n  \"objectives\": [\"Recognize and produce numbers 0–100\", \"Build compound numbers\", \"Understand prices and phone-number groups\"],\n  \"grammar\": [\"number formation\", \"et in numbers ending in 1\", \"quatre-vingts spelling\"],\n  \"vocabulary\": [\"zéro\", \"un\", \"deux\", \"dix\", \"vingt\", \"trente\", \"quarante\", \"cinquante\", \"soixante\", \"cent\", \"nombre\", \"chiffre\", \"numéro\", \"euro\"],\n  \"common_errors\": [\"confusing 70/80/90 patterns\", \"adding s to vingt when followed by another number\", \"adding et where it is not used\"],\n  \"expected_performance\": \"Read, say, and write common numbers and confirm a simple numerical sequence.\"\n}\n```\nTutor: give short listening-style number dictations, vary number ranges, ask the learner to repeat phone-number pairs, and explain the 70/80/90 pattern without overwhelming the learner. Keep feedback supportive and A1-level.\n\n**Completion:** objectives, number tables, pronunciation, comparisons, dialogues, production tasks, exercises, answer key, AI context included. Schema and audio validation pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l02",
+      "sectionId": "a1-u02-l03-s",
+      "title": "Unit 2 · Lesson 2.2 — Quel âge as-tu ? (Age and Birthday)",
+      "sourceFile": "a1-u02-l02-age-birthday.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Learning objectives",
+          "body": "Ask and answer someone's age; use *avoir* with age; ask and state a birthday; recognize basic date expressions; distinguish French age expressions from English."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Asking age",
+          "body": "- *Tu as quel âge ?* — How old are you? (familiar)\n- *Quel âge as-tu ?* — How old are you? (more structured)\n- *Vous avez quel âge ?* — How old are you? (polite)\n- *J'ai vingt ans.* — I'm twenty years old.\n\nFrench uses *avoir* (“to have”) for age, not *être* (“to be”)."
+        },
+        {
+          "title": "Slide 2 — Avoir in the present",
+          "body": "| Subject | Form |\n|---|---|\n| j' | ai |\n| tu | as |\n| il / elle / on | a |\n| nous | avons |\n| vous | avez |\n| ils / elles | ont |\n\nExamples: *J'ai dix-huit ans.* · *Elle a vingt ans.* · *Vous avez quel âge ?*"
+        },
+        {
+          "title": "Slide 3 — Age structure",
+          "body": "Use: subject + *avoir* + number + *an(s)*.\n- *J'ai un an.*\n- *J'ai vingt ans.*\n- *Mon frère a trente ans.*\n\n*An* is singular after *un* and plural after other numbers: *un an*, *deux ans*. In speech, the final consonant may link before a vowel in the following word, as in *deux ans*."
+        },
+        {
+          "title": "Slide 4 — Birthday",
+          "body": "- *C'est quand, ton anniversaire ?* — When is your birthday? (familiar)\n- *Quand est votre anniversaire ?* — When is your birthday? (polite)\n- *Mon anniversaire, c'est le 12 mai.* — My birthday is May 12.\n- *Je suis né le 3 juin.* — I was born on June 3. (masculine speaker)\n- *Je suis née le 3 juin.* — I was born on June 3. (feminine speaker)\n\nFor this beginner lesson, prioritize *Mon anniversaire, c'est le…*."
+        },
+        {
+          "title": "Slide 5 — Months of the year",
+          "body": "| French | English |\n|---|---|\n| janvier | January |\n| février | February |\n| mars | March |\n| avril | April |\n| mai | May |\n| juin | June |\n| juillet | July |\n| août | August |\n| septembre | September |\n| octobre | October |\n| novembre | November |\n| décembre | December |\n\nMonth names are lowercase in French."
+        },
+        {
+          "title": "Slide 6 — Dates",
+          "body": "A common pattern is *le + number + month*:\n- *le 1er janvier* — January 1st\n- *le 2 février* — February 2nd\n- *le 15 août* — August 15th\n\nFor the first day of a month, use *premier* (1er), not *un*: *le premier mai*. Other dates use cardinal numbers: *le deux mai*, *le trois mai*."
+        },
+        {
+          "title": "Slide 7 — Language comparison",
+          "body": "English says “I am 20 years old”; French says *J'ai 20 ans* (“I have 20 years”). This is a grammatical difference, not a literal translation. French month names are lowercase, unlike English month names. French dates commonly put the day before the month: *le 12 mai*."
+        },
+        {
+          "title": "Slide 8 — Common mistakes",
+          "body": "- *Je suis vingt ans* → *J'ai vingt ans.*\n- *Elle a vingt an* → *Elle a vingt ans.*\n- *le un mai* → *le premier mai.*\n- *Mon anniversaire est en le mai* → *Mon anniversaire est en mai* or *Mon anniversaire, c'est le 12 mai.*\n- *Janvier* → *janvier* in ordinary French writing."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary",
+          "body": "*l'âge* (m.) — age; *un an* (m.) — a year; *l'anniversaire* (m.) — birthday/anniversary; *une date* (f.) — date; *un mois* (m.) — month; *né / née* — born; *aujourd'hui* — today; *demain* — tomorrow; *avoir* — to have."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Meeting a classmate",
+          "body": "**A:** Tu as quel âge ?  \n**B:** J'ai dix-neuf ans. Et toi ?  \n**A:** J'ai vingt ans.  \n**B:** Ah, d'accord !\n\nTranslation: A asks how old the other person is; B says 19; A says 20."
+        },
+        {
+          "title": "2. Filling in a club form",
+          "body": "**Employée:** Quel âge avez-vous ?  \n**M. Diallo:** J'ai trente-deux ans.  \n**Employée:** Et votre date de naissance ?  \n**M. Diallo:** Le 14 septembre.\n\nTranslation: Employee asks age and date of birth; Mr Diallo answers 32 and 14 September."
+        },
+        {
+          "title": "3. Talking about birthdays",
+          "body": "**Lina:** C'est quand, ton anniversaire ?  \n**Noé:** Le 8 avril. Et toi ?  \n**Lina:** Mon anniversaire, c'est le 21 novembre.\n\nTranslation: Lina asks when Noé's birthday is; he says April 8; Lina says November 21."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Complete: *J'___ vingt ans.* / *Vous ___ quel âge ?* / *Elle ___ dix ans.*\n2. Write five dates in French: 1 January, 14 February, 1 May, 21 June, 31 December.\n3. Write a three-sentence fictional profile with age and birthday.\n\nAnswers: *ai, avez, a*. Dates: *le premier janvier; le quatorze février; le premier mai; le vingt et un juin; le trente et un décembre.*"
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Ask three classmates their age using *tu* or *vous* appropriately. Ask one person when their birthday is. Give your own fictional or real answer."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. “I am 18” → *J'ai dix-huit ans.*\n2. “How old are you?” (polite) → *Vous avez quel âge ?*\n3. “May 1st” → *le premier mai.*\n4. Correct *Je suis 25 ans* → *J'ai vingt-cinq ans.*"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI tutor context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u02-l02\",\n  \"unit_id\": \"a1-u02\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Age, birthdays, months, and dates\",\n  \"objectives\": [\"Ask and state age\", \"Use avoir with age\", \"Ask and state a birthday\", \"Read and produce simple dates\"],\n  \"grammar\": [\"present tense of avoir\", \"avoir + number + an(s)\", \"date pattern le + number + month\", \"premier for the first day\"],\n  \"vocabulary\": [\"âge\", \"an\", \"anniversaire\", \"date\", \"mois\", \"janvier\", \"février\", \"mars\", \"avril\", \"mai\", \"juin\", \"juillet\", \"août\", \"septembre\", \"octobre\", \"novembre\", \"décembre\"],\n  \"common_errors\": [\"using être instead of avoir for age\", \"singular an after plural numbers\", \"using un instead of premier for the first day\", \"capitalizing month names\"],\n  \"expected_performance\": \"Ask and answer about age and birthday using simple complete sentences.\"\n}\n```\nTutor: ask one age/date question at a time; allow fictional answers; explain *avoir* versus English *be*; correct number agreement and date order; do not request sensitive personal information.\n\n**Completion:** core explanations, tables, dialogues, writing/speaking, exercises, answers, and AI context included. Schema/audio review pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l03",
+      "sectionId": "a1-u04-l03-s",
+      "title": "Unit 2 · Lesson 2.3 — Les jours et les horaires (Days and Simple Schedules)",
+      "sourceFile": "a1-u02-l03-days-schedules.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Learning objectives",
+          "body": "Name the days of the week; ask and state when an activity takes place; understand simple weekly schedules; use *le*, *lundi*, and *à* in basic time expressions; distinguish a day from a date."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Days of the week",
+          "body": "| French | English |\n|---|---|\n| lundi | Monday |\n| mardi | Tuesday |\n| mercredi | Wednesday |\n| jeudi | Thursday |\n| vendredi | Friday |\n| samedi | Saturday |\n| dimanche | Sunday |\n\nDays are lowercase in French. Unlike English, they are not normally capitalized."
+        },
+        {
+          "title": "Slide 2 — Asking about a day",
+          "body": "- *On est quel jour ?* — What day is it?\n- *Quel jour sommes-nous ?* — What day is it? (more formal)\n- *C'est quel jour, le cours ?* — What day is the class?\n- *Le cours est mardi.* — The class is on Tuesday."
+        },
+        {
+          "title": "Slide 3 — Habit or one specific day",
+          "body": "Compare:\n- *Le lundi, j'étudie le français.* — On Mondays, I study French. (habit)\n- *Lundi, j'étudie le français.* — On Monday, I'm studying French. (a particular Monday, depending on context)\n\nThe article *le* before a weekday often indicates a repeated habit."
+        },
+        {
+          "title": "Slide 4 — Talking about a schedule",
+          "body": "- *Le cours commence à neuf heures.* — The class starts at nine.\n- *Je travaille le lundi.* — I work on Mondays.\n- *Je suis libre vendredi.* — I'm free on Friday.\n- *Le magasin est fermé le dimanche.* — The shop is closed on Sundays."
+        },
+        {
+          "title": "Slide 6 — Frequency",
+          "body": "- *toujours* — always\n- *souvent* — often\n- *parfois* — sometimes\n- *rarement* — rarely\n- *jamais* — never (often used with *ne* in standard writing)\n\nExamples:\n- *Je travaille souvent le samedi.*\n- *Je ne travaille jamais le dimanche.*"
+        },
+        {
+          "title": "Slide 7 — Connectors for a simple schedule",
+          "body": "- *et* — and\n- *mais* — but\n- *puis* — then\n- *après* — after / afterwards\n\nExample: *Lundi, j'étudie le français et, après, je travaille.*"
+        },
+        {
+          "title": "Slide 8 — Language comparison",
+          "body": "French weekdays are lowercase. The pattern *le lundi* often means “on Mondays” as a recurring activity, while *lundi* can refer to a particular Monday. English uses “on” before weekdays; French usually does not: *lundi*, not a literal equivalent of “on Monday” with an extra preposition."
+        },
+        {
+          "title": "Slide 9 — Common mistakes",
+          "body": "- *Le Lundi* → *le lundi* (lowercase).\n- *Je travaille à lundi* → *Je travaille lundi* / *Je travaille le lundi*.\n- *Le cours commence en neuf heures* → *Le cours commence à neuf heures*.\n- *Je ne travaille jamais pas* → *Je ne travaille jamais*."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary",
+          "body": "*un jour* (m.) — day; *la semaine* (f.) — week; *un horaire* (m.) — schedule; *un cours* (m.) — class; *le matin* — morning; *l'après-midi* (m.) — afternoon; *le soir* (m.) — evening; *midi* (m.) — noon; *minuit* (m.) — midnight; *libre* — free/available; *fermé / fermée* — closed; *commencer* — to start; *travailler* — to work; *étudier* — to study."
+        }
+      ],
+      "expressions": [
+        {
+          "title": "Slide 5 — Basic time expressions",
+          "body": "- *à huit heures* — at eight o'clock\n- *à midi* — at noon\n- *à minuit* — at midnight\n- *le matin* — in the morning\n- *l'après-midi* — in the afternoon\n- *le soir* — in the evening\n\nThis lesson introduces time-of-day expressions; detailed clock reading can be expanded in a later section if the curriculum map requires it."
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "1. Arranging a study session",
+          "body": "**A:** Tu es libre mardi ?  \n**B:** Oui, le matin.  \n**A:** Le cours commence à dix heures.  \n**B:** Très bien. À mardi !\n\nTranslation:\nA: Are you free Tuesday?  \nB: Yes, in the morning.  \nA: The class starts at ten.  \nB: Very good. See you Tuesday!"
+        },
+        {
+          "title": "2. Asking about a shop",
+          "body": "**Client:** Bonjour, vous êtes ouvert le dimanche ?  \n**Employé:** Non, le magasin est fermé le dimanche.  \n**Client:** Et le samedi ?  \n**Employé:** Oui, de neuf heures à dix-huit heures.\n\nTranslation:\nCustomer asks whether the shop is open on Sunday; employee says it is closed Sundays and open Saturday from nine to six."
+        },
+        {
+          "title": "3. Talking about a weekly routine",
+          "body": "**Maya:** Tu étudies quand ?  \n**Noah:** J'étudie le lundi et le mercredi.  \n**Maya:** Et le vendredi ?  \n**Noah:** Parfois, mais pas toujours.\n\nTranslation:\nMaya asks when Noah studies. He studies Mondays and Wednesdays, and sometimes Fridays."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Complete the days in order.\n2. Write three sentences about a weekly schedule, using *le + day* for habits.\n3. Write a short message arranging a meeting on a particular day and time.\n\nModel: *Bonjour ! Tu es libre jeudi à quinze heures ? À bientôt !*"
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Describe a simple weekly schedule. Ask a partner which day they are free. Arrange one meeting using a weekday and an hour."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. “On Mondays” → *le lundi*.\n2. “The class starts at 9” → *Le cours commence à neuf heures.*\n3. “I never work on Sunday” → *Je ne travaille jamais le dimanche.*\n4. “What day is it?” → *On est quel jour ?*"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI tutor context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u02-l03\",\n  \"unit_id\": \"a1-u02\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Weekdays, schedules, and frequency\",\n  \"objectives\": [\"Name weekdays\", \"Ask and state when activities happen\", \"Describe a simple weekly schedule\", \"Use basic frequency expressions\"],\n  \"grammar\": [\"le + weekday for habitual activities\", \"à + hour\", \"basic negation with jamais\", \"simple connectors\"],\n  \"vocabulary\": [\"lundi\", \"mardi\", \"mercredi\", \"jeudi\", \"vendredi\", \"samedi\", \"dimanche\", \"semaine\", \"horaire\", \"cours\", \"matin\", \"après-midi\", \"soir\", \"toujours\", \"souvent\", \"parfois\", \"rarement\", \"jamais\"],\n  \"common_errors\": [\"capitalizing weekdays\", \"adding a preposition before a weekday\", \"using en instead of à before an hour\", \"duplicating pas with jamais\"],\n  \"expected_performance\": \"Describe a simple weekly schedule and arrange a meeting using a day and hour.\"\n}\n```\nTutor: ask the learner to interpret and create short schedules. Mix recognition and production. Keep dates and exact clock reading limited to known material; do not introduce complex timetable vocabulary.\n\n**Completion:** objectives, slide sequence, vocabulary, dialogues, writing/speaking, answer models, AI context included. Schema/audio review pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u02-l04",
+      "sectionId": "a1-u02-l04-s",
+      "title": "Unit 2 · Lesson 2.4 — Les informations personnelles (Basic Personal Information)",
+      "sourceFile": "a1-u02-l04-personal-details.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Learning objectives",
+          "body": "Understand and complete a basic personal-information form; ask and answer simple questions about name, age, city, country, languages, and contact details; use polite requests; recognize common labels on forms."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Personal information in everyday life",
+          "body": "You may need to give basic information when joining a class, registering at a library, booking an activity, or meeting someone. Only provide information that is appropriate and necessary for the situation."
+        },
+        {
+          "title": "Slide 2 — Common form labels",
+          "body": "| French | English |\n|---|---|\n| prénom | first name |\n| nom de famille | family name |\n| date de naissance | date of birth |\n| adresse | address |\n| code postal | postal code |\n| ville | city |\n| pays | country |\n| numéro de téléphone | phone number |\n| adresse e-mail | email address |\n| langue(s) parlée(s) | language(s) spoken |"
+        },
+        {
+          "title": "Slide 3 — Asking for information",
+          "body": "- *Comment vous appelez-vous ?* — What is your name?\n- *Quelle est votre date de naissance ?* — What is your date of birth?\n- *Vous habitez où ?* — Where do you live?\n- *Quelle est votre adresse e-mail ?* — What is your email address?\n- *Quel est votre numéro de téléphone ?* — What is your phone number?\n\nNotice the agreement:\n- *quel* with masculine singular *numéro*.\n- *quelle* with feminine singular *adresse* and *date*.\n\nAt this stage, learn these common question patterns as complete expressions."
+        },
+        {
+          "title": "Slide 4 — Saying where you live",
+          "body": "- *J'habite à Paris.* — I live in Paris.\n- *J'habite en France.* — I live in France.\n- *J'habite au Canada.* — I live in Canada.\n- *J'habite dans le centre-ville.* — I live in the city centre.\n\nUse *habiter* for where someone lives. Do not confuse it with *venir de*, which indicates origin."
+        },
+        {
+          "title": "Slide 5 — Polite requests and clarification",
+          "body": "- *Vous pouvez répéter, s'il vous plaît ?* — Can you repeat, please?\n- *Vous pouvez parler plus lentement ?* — Can you speak more slowly?\n- *Comment ça s'écrit ?* — How is it spelled?\n- *Je ne comprends pas.* — I don't understand.\n- *Merci beaucoup.* — Thank you very much.\n\nThese phrases help learners complete a form accurately without pretending to understand."
+        },
+        {
+          "title": "Slide 6 — Email and phone details",
+          "body": "- *Mon adresse e-mail, c'est…*\n- *Mon numéro de téléphone, c'est…*\n- *Mon adresse, c'est…*\n\nIn real communication, email addresses and phone numbers are often spoken slowly and repeated to confirm accuracy. For privacy, use fictional details in practice activities."
+        },
+        {
+          "title": "Slide 7 — Language comparison",
+          "body": "French form labels often use concise nouns: *prénom*, *nom*, *adresse*, *date de naissance*. English forms may use “first name”, “last name”, and “date of birth”. *J'habite à Paris* uses *à* before a city, while *J'habite en France* uses *en* with this country name. Learn the place preposition with the place."
+        },
+        {
+          "title": "Slide 8 — Common mistakes",
+          "body": "- *Je suis à Paris* means “I am in Paris”; *J'habite à Paris* means “I live in Paris”.\n- *Quel est votre adresse ?* → *Quelle est votre adresse ?* because *adresse* is feminine.\n- *Quel est votre date ?* → *Quelle est votre date… ?*\n- Do not use real private contact details in public exercises."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary",
+          "body": "*une adresse* (f.) — address; *un code postal* (m.) — postal code; *une ville* (f.) — city; *un pays* (m.) — country; *un numéro* (m.) — number; *un téléphone* (m.) — telephone; *une adresse e-mail* (f.) — email address; *habiter* — to live; *comprendre* — to understand; *lentement* — slowly; *personnel / personnelle* — personal; *une information* (f.) — information."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Registering for a course",
+          "body": "**Employée:** Bonjour. Quel est votre prénom ?  \n**Nadia:** Nadia.  \n**Employée:** Et votre nom de famille ?  \n**Nadia:** Benali.  \n**Employée:** Quelle est votre date de naissance ?  \n**Nadia:** Le 12 mars.  \n**Employée:** Merci.\n\nTranslation: The employee asks for Nadia's first name, family name, and date of birth; Nadia answers."
+        },
+        {
+          "title": "2. Confirming an address",
+          "body": "**Agent:** Vous habitez où ?  \n**Paul:** J'habite à Lyon, en France.  \n**Agent:** Vous pouvez répéter le nom de la ville ?  \n**Paul:** Lyon. L-Y-O-N.  \n**Agent:** Merci beaucoup.\n\nTranslation: The agent asks where Paul lives, then asks him to repeat and spell the city."
+        },
+        {
+          "title": "3. Asking for slower speech",
+          "body": "**Employée:** Votre numéro de téléphone, s'il vous plaît.  \n**Mina:** Pardon, vous pouvez parler plus lentement ?  \n**Employée:** Bien sûr. Votre numéro de téléphone ?  \n**Mina:** Merci. Je vais le dire lentement.\n\nTranslation: Mina politely asks the employee to speak more slowly."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Match form labels with meanings.\n2. Complete a fictional registration form:\n   - Prénom:\n   - Nom de famille:\n   - Date de naissance:\n   - Ville:\n   - Pays:\n   - Langues parlées:\n3. Write a short polite message asking for the time and place of a language class.\n\nModel: *Bonjour, je voudrais des informations sur le cours de français. Où est le cours, s'il vous plaît ? Merci.*"
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Roleplay registering for a class. Ask for the person's first name, family name, city, and one language spoken. Use fictional details. Practise asking someone to repeat or speak more slowly."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. *adresse* takes *quel* or *quelle*? → *quelle*.\n2. “I live in Paris” → *J'habite à Paris.*\n3. “I don't understand” → *Je ne comprends pas.*\n4. “Can you repeat, please?” → *Vous pouvez répéter, s'il vous plaît ?*"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI tutor context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u02-l04\",\n  \"unit_id\": \"a1-u02\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Personal information and forms\",\n  \"objectives\": [\"Understand common form labels\", \"Ask and answer basic personal-information questions\", \"Say where one lives\", \"Ask for repetition or slower speech\"],\n  \"grammar\": [\"habiter in present\", \"à with cities and en/au with familiar countries\", \"quel/quelle agreement in fixed questions\", \"basic ne ... pas with comprendre\"],\n  \"vocabulary\": [\"prénom\", \"nom de famille\", \"date de naissance\", \"adresse\", \"code postal\", \"ville\", \"pays\", \"numéro de téléphone\", \"adresse e-mail\", \"habiter\", \"comprendre\", \"lentement\"],\n  \"common_errors\": [\"confusing habiter and être\", \"confusing habiter and venir de\", \"quel/quelle agreement\", \"using real personal contact information in practice\"],\n  \"expected_performance\": \"Complete a simple fictional form and ask for clarification politely.\"\n}\n```\nTutor: use fictional identities and contact details only. Ask one field at a time, explain form labels, and check agreement in *quel/quelle*. Do not solicit real phone numbers, home addresses, or private information. Correct politely and encourage the learner to ask for repetition when uncertain.\n\n**Completion:** objectives, form vocabulary, slide explanations, dialogues, writing/speaking, answer models, AI context included. Schema/audio review pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l01",
+      "sectionId": "a1-u03-l01-s",
+      "title": "Unit 3 · Lesson 3.1 — La famille (Family and Relationships)",
+      "sourceFile": "a1-u03-l01-la-famille.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Objectives",
+          "body": "Name close family members; say who someone is; ask simple questions about family; use *avoir* to talk about siblings; recognize masculine/feminine noun forms and basic plural forms."
+        }
+      ],
+      "slides": [
+        {
+          "title": "1. Talking about family",
+          "body": "Family vocabulary is useful when introducing people, describing a photo, or answering simple personal questions. You can keep information general; learners may use fictional families."
+        },
+        {
+          "title": "2. Close family vocabulary",
+          "body": "| French | Article | English |\n|---|---|---|\n| père | le père | father |\n| mère | la mère | mother |\n| parents | les parents | parents |\n| frère | le frère | brother |\n| sœur | la sœur | sister |\n| fils | le fils | son |\n| fille | la fille | daughter / girl |\n| enfant | un enfant | child |\n| mari | le mari | husband |\n| femme | la femme | wife / woman |\n| grand-père | le grand-père | grandfather |\n| grand-mère | la grand-mère | grandmother |"
+        },
+        {
+          "title": "3. Saying who someone is",
+          "body": "- *C'est ma mère.* — This is my mother.\n- *Voici mon frère.* — This is my brother.\n- *Ce sont mes parents.* — These are my parents.\n- *Il s'appelle Karim.* — His name is Karim.\n- *Elle s'appelle Anna.* — Her name is Anna.\n\nUse *c'est* for one identified person or thing and *ce sont* for plural identification in standard French."
+        },
+        {
+          "title": "4. Asking about family",
+          "body": "- *Tu as des frères et sœurs ?* — Do you have brothers and sisters?\n- *Vous avez des enfants ?* — Do you have children?\n- *Tu as une sœur ?* — Do you have a sister?\n- *C'est qui ?* — Who is it? (conversational)\n\nPossible answers:\n- *Oui, j'ai un frère.*\n- *Non, je n'ai pas de sœur.*\n- *J'ai deux frères et une sœur.*"
+        },
+        {
+          "title": "5. Avoir for family relationships",
+          "body": "Use *avoir* to say that you have a family member:\n- *J'ai un frère.*\n- *Elle a deux enfants.*\n- *Nous avons une sœur.*\n\nAfter negation, *un/une/des* usually becomes *de/d'*:\n- *J'ai une sœur.*\n- *Je n'ai pas de sœur.*"
+        },
+        {
+          "title": "6. Plural nouns",
+          "body": "Many nouns add *-s* in writing:\n- *un frère → des frères*\n- *une sœur → des sœurs*\nThe plural *s* is generally not pronounced. Some family words have irregular forms or unchanged pronunciation."
+        },
+        {
+          "title": "7. Language comparison",
+          "body": "English says “I have a brother” and French says *J'ai un frère*. Here the structures are similar. However, the negative changes the article: *I don't have a sister* → *Je n'ai pas de sœur*, not usually *pas une sœur*. English possessive “my” has one form, while French possessives change according to the noun: *mon père*, *ma mère*, *mes parents* (developed further in Lesson 3.2)."
+        },
+        {
+          "title": "8. Common mistakes",
+          "body": "- *Je suis un frère* when meaning “I have a brother” → *J'ai un frère.*\n- *Je n'ai pas une sœur* → *Je n'ai pas de sœur* (neutral general statement).\n- *C'est mes parents* → standard: *Ce sont mes parents.*\n- *ma père* → *mon père*; possessives agree with the noun's gender."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary extension",
+          "body": "*un grand frère* — older brother; *une petite sœur* — younger sister; *un cousin / une cousine* — cousin; *un oncle* — uncle; *une tante* — aunt; *les grands-parents* — grandparents; *un bébé* — baby; *la famille* — family; *ensemble* — together."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Looking at a family photo",
+          "body": "**Léa:** C'est qui, sur la photo ?  \n**Adam:** C'est ma famille. Voici ma mère et mon père.  \n**Léa:** Et le garçon ?  \n**Adam:** C'est mon frère. Il s'appelle Sami.  \n**Léa:** Et la petite fille ?  \n**Adam:** C'est ma sœur.\n\nTranslation: Léa asks who is in the photo. Adam introduces his parents, brother Sami, and sister."
+        },
+        {
+          "title": "2. Two classmates",
+          "body": "**Nora:** Tu as des frères et sœurs ?  \n**Émile:** Oui, j'ai deux sœurs. Et toi ?  \n**Nora:** J'ai un frère.  \n**Émile:** Il s'appelle comment ?  \n**Nora:** Il s'appelle Hugo.\n\nTranslation: Nora and Émile talk about siblings and a brother's name."
+        },
+        {
+          "title": "3. At a family gathering",
+          "body": "**Paul:** Vous avez des enfants ?  \n**Mme Ali:** Oui, nous avons deux enfants : un fils et une fille.  \n**Paul:** Ils ont quel âge ?  \n**Mme Ali:** Ils ont huit et douze ans.\n\nTranslation: Paul asks whether Mme Ali has children and their ages."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Complete: *J'ai un ___ (brother).*; *Elle a deux ___ (children).*; *Je n'ai pas ___ sœur.*\n2. Describe a fictional family photo in 4–5 sentences.\n3. Write three questions you can ask a new friend about family, using polite or familiar forms consistently.\n\nAnswers: *frère; enfants; de*."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Describe a family photo (real or invented). Identify at least three people and say who they are. Ask a partner whether they have siblings."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. “I have a sister” → *J'ai une sœur.*\n2. “I don't have a brother” → *Je n'ai pas de frère.*\n3. “These are my parents” → *Ce sont mes parents.*\n4. “He is my brother” → *C'est mon frère.*"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u03-l01\",\n  \"unit_id\": \"a1-u03\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Family and relationships\",\n  \"objectives\": [\"Name close family members\", \"Identify people\", \"Ask and answer about siblings and children\", \"Use avoir with family vocabulary\"],\n  \"grammar\": [\"avoir\", \"c'est / ce sont\", \"plural nouns\", \"de after negated avoir\"],\n  \"vocabulary\": [\"père\", \"mère\", \"parents\", \"frère\", \"sœur\", \"fils\", \"fille\", \"enfant\", \"mari\", \"femme\", \"grand-père\", \"grand-mère\", \"cousin\", \"cousine\", \"oncle\", \"tante\"],\n  \"common_errors\": [\"using être instead of avoir\", \"using un/une after negated avoir\", \"using c'est with plural noun phrase in formal standard writing\", \"possessive gender agreement\"],\n  \"expected_performance\": \"Describe a simple family photo and answer basic questions about siblings.\"\n}\n```\nTutor: allow fictional family details; do not assume a traditional family structure. Use inclusive examples and avoid personal pressure. Correct *avoir*, *de* after negation, and singular/plural identification gently.\n\n**Completion:** objectives, slides, vocabulary, dialogues, writing/speaking, exercises, answer key, AI context included; schema/audio validation pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l02",
+      "sectionId": "a1-u03-l03-s",
+      "title": "Unit 3 · Lesson 3.2 — Mon, Ma, Mes (Possessive Adjectives)",
+      "sourceFile": "a1-u03-l02-mon-ma-mes.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Objectives",
+          "body": "Use *mon, ma, mes* and *ton, ta, tes* in common phrases; recognize *son, sa, ses*; match possessives to the noun; describe simple relationships and belongings."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Showing possession",
+          "body": "French possessive adjectives come before a noun:\n- *mon frère* — my brother\n- *ma sœur* — my sister\n- *mes parents* — my parents\n\nUnlike English “my”, the French form changes according to the gender and number of the noun that follows."
+        },
+        {
+          "title": "Slide 2 — My, your, his/her",
+          "body": "| Owner | Masculine singular | Feminine singular | Plural |\n|---|---|---|---|\n| my | mon | ma | mes |\n| your (tu) | ton | ta | tes |\n| his/her | son | sa | ses |\n\nExamples:\n- *mon père*, *ma mère*, *mes amis*\n- *ton frère*, *ta sœur*, *tes livres*\n- *son fils*, *sa fille*, *ses enfants*"
+        },
+        {
+          "title": "Slide 3 — The noun determines the form",
+          "body": "The possessive agrees with the thing/person possessed, not with the owner's gender:\n- A man says *ma mère*.\n- A woman says *mon père*.\n- Both can say *mes parents*.\n\nThe form *son* does not necessarily mean the owner is male; it agrees with a masculine singular noun."
+        },
+        {
+          "title": "Slide 4 — Feminine nouns beginning with a vowel",
+          "body": "Use *mon, ton, son* before a feminine singular noun beginning with a vowel or mute h, to make pronunciation smoother:\n- *mon amie* — my female friend\n- *ton école* — your school\n- *son adresse* — his/her address\n\nThe noun remains feminine. This is a pronunciation-based spelling rule."
+        },
+        {
+          "title": "Slide 5 — Asking about possession",
+          "body": "- *C'est ton frère ?* — Is that your brother?\n- *C'est ta sœur ?* — Is that your sister?\n- *Ce sont tes amis ?* — Are these your friends?\n\nAnswers:\n- *Oui, c'est mon frère.*\n- *Non, ce n'est pas ma sœur.*"
+        },
+        {
+          "title": "Slide 6 — Comparison with English",
+          "body": "English “my” does not change: my father, my mother, my parents. French changes the form: *mon père, ma mère, mes parents*. The choice depends on the noun's grammatical gender and number, not on the speaker's gender."
+        },
+        {
+          "title": "Slide 7 — Common mistakes",
+          "body": "- *ma père* → *mon père*.\n- *mon mère* → *ma mère*.\n- *mes frère* → *mes frères*.\n- *ma amie* → *mon amie* (feminine noun beginning with a vowel).\n- Choosing *son* because the owner is male → choose based on the possessed noun."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary",
+          "body": "*mon / ma / mes* — my; *ton / ta / tes* — your (familiar); *son / sa / ses* — his/her; *un objet* — object; *un livre* — book; *une clé* — key; *un sac* — bag; *une photo* — photo; *un téléphone* — phone; *un ami / une amie* — friend."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Talking about a photo",
+          "body": "**Maya:** C'est ta sœur ?  \n**Lina:** Oui, c'est ma sœur.  \n**Maya:** Et le garçon ?  \n**Lina:** C'est mon frère.  \n**Maya:** Ce sont tes parents ?  \n**Lina:** Oui, ce sont mes parents.\n\nTranslation: Maya asks whether the people in the photo are Lina's sister, brother, and parents."
+        },
+        {
+          "title": "2. Looking for a bag",
+          "body": "**Noah:** C'est ton sac ?  \n**Emma:** Non, ce n'est pas mon sac.  \n**Noah:** C'est le sac de Paul ?  \n**Emma:** Oui, c'est son sac.\n\nTranslation: Noah asks whose bag it is; Emma says it is not hers, then identifies it as Paul's."
+        },
+        {
+          "title": "3. Introducing a friend",
+          "body": "**Sam:** Voici mon amie, Nora.  \n**Léo:** Bonjour, Nora !  \n**Nora:** Bonjour !  \n**Sam:** Et voici mes amis, Léo et Hugo.\n\nTranslation: Sam introduces his female friend Nora and his friends Léo and Hugo."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Choose: (mon/ma) mère; (mon/ma) père; (mes/ma) amis; (ton/ta) école; (son/sa) adresse.\n2. Write five sentences about a fictional family using *mon, ma,* and *mes*.\n3. Correct: *ma frère; mon sœur; ma amie; mes parent*.\n\nAnswers: *ma mère; mon père; mes amis; ton école; son adresse*. Corrections: *mon frère; ma sœur; mon amie; mes parents*."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Show or imagine a family photo. Identify people with *mon/ma/mes*. Ask a partner *C'est ton… ?* and respond."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "- Explain why a woman says *mon père*.\n- Translate “my female friend”: *mon amie*.\n- Translate “your parents”: *tes parents*.\n- Correct *ma adresse*: *mon adresse*."
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u03-l02\",\n  \"unit_id\": \"a1-u03\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Possessive adjectives mon/ma/mes and ton/ta/tes\",\n  \"objectives\": [\"Select possessive forms by noun gender and number\", \"Use possessives in family and everyday contexts\", \"Recognize vowel-start feminine exception\"],\n  \"grammar\": [\"mon/ma/mes\", \"ton/ta/tes\", \"son/sa/ses\", \"possessive agreement\", \"mon before feminine vowel-start nouns\"],\n  \"vocabulary\": [\"père\", \"mère\", \"frère\", \"sœur\", \"parents\", \"ami\", \"amie\", \"objet\", \"livre\", \"clé\", \"sac\", \"photo\", \"téléphone\"],\n  \"common_errors\": [\"matching possessive to owner's gender\", \"wrong noun gender\", \"ma amie instead of mon amie\", \"singular possessive with plural noun\"],\n  \"expected_performance\": \"Describe people and belongings using correct basic possessive adjectives.\"\n}\n```\nTutor: ask learners to identify the noun's gender/number before choosing a possessive. Explain that the owner's gender does not determine the form. Use short contrastive drills and personal or fictional examples.\n\n**Completion:** objectives, tables, slides, examples, dialogues, writing/speaking, answers, AI context included; schema/audio validation pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l03",
+      "sectionId": "a1-u03-l02-s",
+      "title": "Unit 3 · Lesson 3.3 — Décrire une personne (Describing a Person)",
+      "sourceFile": "a1-u03-l03-decrire-une-personne.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Objectives",
+          "body": "Describe a person's basic appearance and personality with common adjectives; use *être* and *avoir* in simple descriptions; make basic adjective agreement; ask what someone looks like."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Two useful verbs",
+          "body": "Use *être* for many qualities and descriptions:\n- *Il est grand.* — He is tall.\n- *Elle est gentille.* — She is kind.\n\nUse *avoir* for features such as hair and eyes:\n- *Elle a les cheveux bruns.* — She has brown hair.\n- *Il a les yeux bleus.* — He has blue eyes."
+        },
+        {
+          "title": "Slide 4 — Adjective agreement",
+          "body": "Many adjectives add *-e* for feminine:\n- *grand → grande*\n- *petit → petite*\n- *brun → brune*\n\nSome forms change:\n- *beau → belle*\n- *roux → rousse*\n- *sportif → sportive*\n- *sérieux → sérieuse*\n\nSome adjectives have the same written form for masculine and feminine:\n- *jeune*\n- *calme*\n- *drôle*\n- *timide*"
+        },
+        {
+          "title": "Slide 5 — Plural agreement",
+          "body": "Often add *-s* for plural:\n- *un garçon gentil*\n- *une fille gentille*\n- *des garçons gentils*\n- *des filles gentilles*\n\nThe final plural *s* is usually silent. Learn common patterns rather than assuming every adjective follows the same spelling rule."
+        },
+        {
+          "title": "Slide 6 — Asking for a description",
+          "body": "- *Il est comment ?* — What is he like?\n- *Elle est comment ?* — What is she like?\n- *Il a les cheveux comment ?* — What is his hair like? (conversational)\n- *Elle a les yeux de quelle couleur ?* — What colour are her eyes?\n\nPossible answers:\n- *Elle est grande et gentille.*\n- *Il a les cheveux courts et bruns.*\n- *Elle a les yeux verts.*"
+        },
+        {
+          "title": "Slide 7 — Language comparison",
+          "body": "English adjectives do not change for masculine/feminine: tall man, tall woman. French commonly changes adjective endings: *un homme grand*, *une femme grande*. English uses “has” for hair and eyes; French also uses *avoir*: *avoir les cheveux…*, *avoir les yeux…*. French commonly uses the definite article in these body-feature expressions."
+        },
+        {
+          "title": "Slide 8 — Common mistakes",
+          "body": "- *Elle est grand* → *Elle est grande.*\n- *Il a cheveux bruns* → *Il a les cheveux bruns.*\n- *Elle est les yeux bleus* → *Elle a les yeux bleus.*\n- *un fille gentil* → *une fille gentille.*\n- Do not use *être* for hair/eye possession in these basic descriptions."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Slide 2 — Appearance vocabulary",
+          "body": "| French | English |\n|---|---|\n| grand / grande | tall |\n| petit / petite | short; small |\n| jeune | young |\n| âgé / âgée | elderly; older |\n| beau / belle | handsome; beautiful |\n| joli / jolie | pretty |\n| les cheveux | hair |\n| les yeux | eyes |\n| long / longue | long |\n| court / courte | short |\n| blond / blonde | blond |\n| brun / brune | brown-haired / brunette |\n| roux / rousse | red-haired |\n| noir / noire | black |\n\nUse respectful, neutral descriptions. Avoid assuming that a person's character or identity can be inferred from appearance."
+        },
+        {
+          "title": "Slide 3 — Personality vocabulary",
+          "body": "- *sympa* — nice; friendly (informal)\n- *gentil / gentille* — kind\n- *drôle* — funny\n- *calme* — calm\n- *timide* — shy\n- *sérieux / sérieuse* — serious\n- *intelligent / intelligente* — intelligent\n- *sportif / sportive* — sporty\n\nExamples: *Elle est très sympa.* · *Il est calme et gentil.*"
+        },
+        {
+          "title": "Vocabulary",
+          "body": "*la taille* — height/size; *les cheveux* — hair; *les yeux* — eyes; *la couleur* — colour; *grand/grande* — tall; *petit/petite* — short/small; *gentil/gentille* — kind; *sympa* — nice; *calme* — calm; *drôle* — funny; *timide* — shy; *sportif/sportive* — sporty."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Describing a friend",
+          "body": "**A:** Elle est comment, ta sœur ?  \n**B:** Elle est grande et très sympa.  \n**A:** Elle a les cheveux longs ?  \n**B:** Oui, elle a les cheveux longs et bruns.\n\nTranslation: A asks what B's sister is like and whether she has long hair. B describes her."
+        },
+        {
+          "title": "2. Identifying someone",
+          "body": "**Nina:** C'est ton frère, là-bas ?  \n**Adam:** Oui. Il est grand, avec les cheveux courts.  \n**Nina:** Il est sportif ?  \n**Adam:** Oui, il est très sportif.\n\nTranslation: Nina identifies Adam's brother; Adam describes his appearance and personality."
+        },
+        {
+          "title": "3. Describing a classmate",
+          "body": "**Maya:** Comment est notre professeure ?  \n**Noah:** Elle est calme et gentille.  \n**Maya:** Elle a les cheveux blonds ?  \n**Noah:** Non, elle a les cheveux bruns.\n\nTranslation: They describe their teacher."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Add feminine forms: *grand, petit, brun, sportif, sérieux, beau*.\n2. Correct: *Elle est grand; Il a cheveux noirs; une fille gentil.*\n3. Write 4–5 sentences describing a fictional person. Include two appearance details and two personality adjectives.\n\nAnswers: *grande, petite, brune, sportive, sérieuse, belle*; corrections: *Elle est grande; Il a les cheveux noirs; une fille gentille.*"
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Describe a fictional person without saying their name. A partner guesses who it is. Use *être* for qualities and *avoir* for hair/eyes. Do not make assumptions about real people."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. “She is tall” → *Elle est grande.*\n2. “He has blue eyes” → *Il a les yeux bleus.*\n3. Feminine of *sportif* → *sportive*.\n4. “They are kind” (masculine group) → *Ils sont gentils.*"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u03-l03\",\n  \"unit_id\": \"a1-u03\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Basic physical and personality descriptions\",\n  \"objectives\": [\"Describe a person with simple adjectives\", \"Use être for qualities\", \"Use avoir for hair and eyes\", \"Agree common adjectives\"],\n  \"grammar\": [\"adjective gender agreement\", \"basic plural agreement\", \"être vs avoir in descriptions\"],\n  \"vocabulary\": [\"grand\", \"petit\", \"jeune\", \"beau\", \"joli\", \"cheveux\", \"yeux\", \"long\", \"court\", \"blond\", \"brun\", \"roux\", \"sympa\", \"gentil\", \"drôle\", \"calme\", \"timide\", \"sérieux\", \"sportif\"],\n  \"common_errors\": [\"missing feminine adjective ending\", \"using être for hair/eyes\", \"omitting les before cheveux/yeux\", \"wrong adjective agreement\"],\n  \"expected_performance\": \"Give a short, respectful description of a fictional person.\"\n}\n```\nTutor: keep descriptions respectful and neutral. Practise agreement through noun-adjective pairs before full sentences. Explain *être* versus *avoir* in context. Avoid appearance-based assumptions or sensitive inferences.\n\n**Completion:** objectives, slides, vocabulary, dialogues, production, exercises, answers, AI context included; schema/audio validation pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u03-l04",
+      "sectionId": "a1-u03-l04-s",
+      "title": "Unit 3 · Lesson 3.4 — Parler de ses proches (Talking About People Close to You)",
+      "sourceFile": "a1-u03-l04-relations-et-possessifs.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Objectives",
+          "body": "Combine family and relationship vocabulary with descriptions; talk simply about people close to you; use *il/elle* and *ils/elles* to avoid repetition; connect short sentences with *et, mais,* and *aussi*."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — From isolated facts to a short description",
+          "body": "Instead of listing separate words, connect information:\n- *Voici ma sœur. Elle s'appelle Lina. Elle est étudiante.*\n- *J'ai deux frères. Ils sont gentils.*\n\nA short connected description is an important step toward independent A1 communication."
+        },
+        {
+          "title": "Slide 2 — Subject pronouns for people",
+          "body": "- *il* — he / it (masculine singular)\n- *elle* — she / it (feminine singular)\n- *ils* — they (masculine or mixed group)\n- *elles* — they (all-feminine group)\n\nExamples:\n- *Paul est mon frère. Il a vingt ans.*\n- *Lina est ma sœur. Elle est drôle.*\n- *Mes parents sont ici. Ils sont contents.*\n- *Mes sœurs sont étudiantes. Elles sont gentilles.*"
+        },
+        {
+          "title": "Slide 3 — Connectors",
+          "body": "- *et* — and\n- *mais* — but\n- *aussi* — also / too\n- *avec* — with\n\nExamples:\n- *Ma sœur est calme et gentille.*\n- *Mon frère est jeune, mais très sérieux.*\n- *Ma mère parle anglais aussi.*\n- *Je vis avec mes parents.*"
+        },
+        {
+          "title": "Slide 4 — Talking about shared activities",
+          "body": "- *Nous habitons ensemble.* — We live together.\n- *Nous parlons français à la maison.* — We speak French at home.\n- *Le dimanche, nous mangeons ensemble.* — On Sundays, we eat together.\n\nThese examples recycle days and simple present-tense verbs without requiring advanced narrative grammar."
+        },
+        {
+          "title": "Slide 5 — Asking follow-up questions",
+          "body": "- *Il s'appelle comment ?* — What's his name?\n- *Elle a quel âge ?* — How old is she?\n- *Ils habitent où ?* — Where do they live?\n- *Vous êtes combien dans la famille ?* — How many are there in your family? (conversational)\n\nA learner can ask one short follow-up question to keep a conversation going."
+        },
+        {
+          "title": "Slide 6 — Language comparison",
+          "body": "English often repeats a person's name or uses “he/she”. French also uses subject pronouns, but the pronoun must match the grammatical gender and number of the noun. *Ils* can refer to a mixed group of men and women; *elles* refers to an all-female group. French uses *aussi* in a flexible position, often after the verb or at the end of a short phrase."
+        },
+        {
+          "title": "Slide 7 — Common mistakes",
+          "body": "- *Ma sœur, il est…* → *Ma sœur, elle est…*\n- *Mes parents, elle sont…* → *Mes parents, ils sont…*\n- *Mes sœurs, ils sont…* → *Mes sœurs, elles sont…*\n- Repeating *ma sœur* in every sentence when *elle* is clear and natural."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary",
+          "body": "*proche* — close; *ensemble* — together; *à la maison* — at home; *habiter* — to live; *parler* — to speak; *manger* — to eat; *content/contente* — happy; *souvent* — often; *parfois* — sometimes; *avec* — with; *mais* — but; *aussi* — also."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Talking about a sister",
+          "body": "**A:** Tu as une sœur ?  \n**B:** Oui, j'ai une sœur. Elle s'appelle Leïla.  \n**A:** Elle a quel âge ?  \n**B:** Elle a vingt-deux ans. Elle est étudiante et très sympa.\n\nTranslation: A asks whether B has a sister, then asks her name and age. B describes her."
+        },
+        {
+          "title": "2. A family routine",
+          "body": "**A:** Vous habitez avec vos parents ?  \n**B:** Oui, nous habitons ensemble.  \n**A:** Vous mangez ensemble le soir ?  \n**B:** Oui, souvent. Mais le vendredi, je mange avec mes amis.\n\nTranslation: They talk about living and eating together, and a different Friday routine."
+        },
+        {
+          "title": "3. Describing a family",
+          "body": "**Mina:** Voici mes frères.  \n**Paul:** Ils sont grands !  \n**Mina:** Oui, et ils sont sportifs. Ma sœur est petite, mais très drôle.  \n**Paul:** Elle s'appelle comment ?  \n**Mina:** Elle s'appelle Sara.\n\nTranslation: Mina describes her brothers and sister."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "Write a short paragraph (5–7 sentences) about a real or fictional person close to you. Include relationship, name, age, two descriptions, and one shared activity. Use at least two pronouns and two connectors.\n\nModel: *J'ai un frère. Il s'appelle Amir. Il a vingt ans. Il est grand et sympa. Nous parlons souvent ensemble. Le samedi, nous jouons au football.*\n\nCriteria (10): relevant information 2; correct pronouns 2; adjective agreement 2; connectors 2; spelling/coherence 2."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Give a 30–45 second description of a fictional family member. Partner asks two follow-up questions. Answer using short A1 sentences."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. *Ma mère est ici. ___ est contente.* → *Elle*.\n2. *Mes frères sont gentils. ___ sont étudiants.* → *Ils*.\n3. “My sister is young but funny.” → *Ma sœur est jeune mais drôle.*\n4. “We live together.” → *Nous habitons ensemble.*"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u03-l04\",\n  \"unit_id\": \"a1-u03\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Talking about close relationships in connected sentences\",\n  \"objectives\": [\"Describe a family member\", \"Use matching subject pronouns\", \"Connect simple ideas\", \"Ask follow-up questions\"],\n  \"grammar\": [\"il/elle/ils/elles\", \"subject-verb agreement review\", \"et/mais/aussi\", \"present-tense sentence chaining\"],\n  \"vocabulary\": [\"proche\", \"ensemble\", \"maison\", \"habiter\", \"parler\", \"manger\", \"content\", \"souvent\", \"parfois\", \"avec\", \"mais\", \"aussi\"],\n  \"common_errors\": [\"pronoun gender mismatch\", \"using ils for an all-female group\", \"overusing repeated nouns\", \"incorrect adjective agreement\"],\n  \"expected_performance\": \"Give a connected 5–7 sentence description of a person close to them.\"\n}\n```\nTutor: encourage connected sentences, ask two simple follow-up questions, and let learners use fictional information. Correct pronoun reference and adjective agreement. Do not assume family structure or ask for sensitive personal details.\n\n**Completion:** objectives, slides, vocabulary, dialogues, writing/speaking, exercises, answers, AI context included; schema/audio validation pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l01",
+      "sectionId": "a1-u04-l01-s",
+      "title": "Unit 4 · Lesson 4.1 — Les verbes en -ER (Regular -ER Verbs)",
+      "sourceFile": "a1-u04-l01-les-verbes-er.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Objectives",
+          "body": "Recognize and conjugate common regular -er verbs in the present tense; make simple statements and questions about everyday activities; understand the basic subject + verb + complement order."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Action verbs",
+          "body": "Verbs describe actions and activities. Common A1 -er verbs:\n- *parler* — to speak\n- *habiter* — to live\n- *étudier* — to study\n- *travailler* — to work\n- *aimer* — to like/love\n- *regarder* — to watch\n- *écouter* — to listen\n- *jouer* — to play\n- *manger* — to eat (spelling adjustment)\n- *commencer* — to begin (spelling adjustment)"
+        },
+        {
+          "title": "Slide 2 — The regular -er pattern",
+          "body": "Remove *-er* and add the endings:\n\n| Subject | Ending | parler |\n|---|---|---|\n| je | -e | parle |\n| tu | -es | parles |\n| il / elle / on | -e | parle |\n| nous | -ons | parlons |\n| vous | -ez | parlez |\n| ils / elles | -ent | parlent |\n\nThe written endings differ, but many singular forms and *ils/elles* have the same pronunciation: *parle, parles, parlent* are generally /paʁl/."
+        },
+        {
+          "title": "Slide 3 — Sentence structure",
+          "body": "Basic affirmative pattern: subject + conjugated verb + complement.\n- *Je parle français.*\n- *Tu habites à Lyon.*\n- *Nous étudions le français.*\n- *Elles travaillent ici.*\n\nThe subject pronoun is normally required with a conjugated verb in French."
+        },
+        {
+          "title": "Slide 4 — Negation",
+          "body": "Place *ne* before the verb and *pas* after it:\n- *Je parle français.* → *Je ne parle pas français.*\n- *Il travaille ici.* → *Il ne travaille pas ici.*\nBefore a vowel: *j'aime*; negative: *je n'aime pas*.\n\nIn informal speech, *ne* is often omitted. Use the complete form in standard writing."
+        },
+        {
+          "title": "Slide 5 — Questions",
+          "body": "A statement can become a spoken yes/no question through intonation:\n- *Tu travailles ici ?*\n- *Vous étudiez le français ?*\nUse *est-ce que* as another clear beginner pattern:\n- *Est-ce que tu parles anglais ?*\n- *Est-ce que vous habitez ici ?*"
+        },
+        {
+          "title": "Slide 6 — Spelling adjustments",
+          "body": "Some common -er verbs change spelling to preserve pronunciation:\n- *manger*: nous mangeons (not *mangons*) to keep the soft /ʒ/.\n- *commencer*: nous commençons (ç keeps /s/ before *o*).\nThese forms are useful to recognize; practise them as common patterns."
+        },
+        {
+          "title": "Slide 7 — Language comparison",
+          "body": "English uses the same verb form for many subjects: I work, you work, they work. French changes the written verb ending: *je travaille, nous travaillons, vous travaillez*. The subject pronoun is normally explicit in French. Do not omit *je/tu/il* just because the verb ending seems to identify the subject."
+        },
+        {
+          "title": "Slide 8 — Common mistakes",
+          "body": "- *Je parler français* → *Je parle français.*\n- *Nous parlons* not *nous parle*.\n- *Vous étudiez* not *vous étudie*.\n- *Je ne parle français pas* → *Je ne parle pas français.*\n- *Nous mangons* → *Nous mangeons.*"
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary",
+          "body": "*parler* — speak; *habiter* — live; *étudier* — study; *travailler* — work; *aimer* — like/love; *regarder* — watch; *écouter* — listen; *jouer* — play; *manger* — eat; *commencer* — begin; *ici* — here; *souvent* — often."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. At a language course",
+          "body": "**A:** Tu étudies le français ?  \n**B:** Oui, j'étudie le français.  \n**A:** Tu parles aussi anglais ?  \n**B:** Oui, je parle anglais et un peu français.\n\nTranslation: A asks whether B studies French and speaks English; B answers."
+        },
+        {
+          "title": "2. At work",
+          "body": "**A:** Vous travaillez ici ?  \n**B:** Oui, je travaille ici. Et vous ?  \n**A:** Non, je travaille à côté.\n\nTranslation: A asks whether B works here. B says yes and asks in return."
+        },
+        {
+          "title": "3. Weekend activities",
+          "body": "**Lina:** Tu regardes des films ?  \n**Noah:** Oui, j'aime les films. Et toi ?  \n**Lina:** J'écoute de la musique et je joue au tennis.\n\nTranslation: Lina and Noah discuss films, music, and tennis. *Jouer à* is introduced as a useful fixed pattern; detailed sports constructions can be expanded later."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Conjugate *parler* with all six subject pronouns.\n2. Complete: *Nous (étudier) ___ le français.*; *Vous (habiter) ___ ici ?*; *Elle (aimer) ___ la musique.*\n3. Make negative: *Je travaille ici.*; *Nous parlons anglais.*\n4. Write five sentences about activities you do.\n\nAnswers: *étudions; habitez; aime*. Negatives: *Je ne travaille pas ici; Nous ne parlons pas anglais.*"
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Ask a partner three questions using regular -er verbs. Answer in complete sentences. Then describe three everyday activities."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. *Nous parl___ français.* → *parlons*\n2. *Vous étudi___ ici ?* → *étudiez*\n3. Negative of *J'aime le sport* → *Je n'aime pas le sport.*\n4. Correct *Nous mangons* → *Nous mangeons.*"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u04-l01\",\n  \"unit_id\": \"a1-u04\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Present tense of regular -er verbs\",\n  \"objectives\": [\"Conjugate common regular -er verbs\", \"Make affirmative and negative sentences\", \"Ask simple yes/no questions\"],\n  \"grammar\": [\"-e, -es, -e, -ons, -ez, -ent endings\", \"ne ... pas\", \"intonation questions\", \"est-ce que\"],\n  \"vocabulary\": [\"parler\", \"habiter\", \"étudier\", \"travailler\", \"aimer\", \"regarder\", \"écouter\", \"jouer\", \"manger\", \"commencer\"],\n  \"common_errors\": [\"using infinitive instead of conjugated verb\", \"wrong nous/vous ending\", \"misplacing pas\", \"omitting subject pronoun\", \"mangons instead of mangeons\"],\n  \"expected_performance\": \"Produce simple present-tense statements and questions about everyday activities.\"\n}\n```\nTutor: teach one conjugation pattern at a time; contrast singular and plural endings; ask learners to produce meaningful sentences, not just repeat tables. Correct spelling and word order while keeping tasks A1.\n\n**Completion:** objectives, slides, grammar, vocabulary, dialogues, production, exercises, answers, AI context included; schema/audio review pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l02",
+      "sectionId": "a1-u04-l04-s",
+      "title": "Unit 4 · Lesson 4.2 — Ma journée (Daily Routine)",
+      "sourceFile": "a1-u04-l02-la-routine.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Objectives",
+          "body": "Describe a simple daily routine; use common routine verbs and time-of-day expressions; sequence activities with *d'abord, puis,* and *après*; ask when someone does an activity."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 2 — Time of day",
+          "body": "- *le matin* — in the morning\n- *à midi* — at noon\n- *l'après-midi* — in the afternoon\n- *le soir* — in the evening\n- *la nuit* — at night\n\nExamples: *Le matin, je travaille.* · *Le soir, j'étudie le français.*"
+        },
+        {
+          "title": "Slide 3 — Sequencing a routine",
+          "body": "- *d'abord* — first\n- *puis* — then\n- *après* — afterwards\n- *ensuite* — next\n- *enfin* — finally\n\nModel: *D'abord, je me lève. Puis, je prends le petit-déjeuner. Ensuite, je travaille. Enfin, je rentre à la maison.*"
+        },
+        {
+          "title": "Slide 4 — Asking about routine",
+          "body": "- *Tu te lèves à quelle heure ?* — What time do you get up?\n- *Vous commencez à quelle heure ?* — What time do you start?\n- *Tu fais quoi le matin ?* — What do you do in the morning? (conversational)\n- *Je me lève à sept heures.* — I get up at seven."
+        },
+        {
+          "title": "Slide 5 — Basic reflexive verb pattern",
+          "body": "With *se lever*:\n- *je me lève*\n- *tu te lèves*\n- *il/elle se lève*\n- *nous nous levons*\n- *vous vous levez*\n- *ils/elles se lèvent*\n\nThe reflexive pronoun changes with the subject. Learn this common verb as a model; do not assume every reflexive verb has identical spelling changes."
+        },
+        {
+          "title": "Slide 6 — Frequency in routines",
+          "body": "- *toujours* — always\n- *souvent* — often\n- *parfois* — sometimes\n- *rarement* — rarely\n- *jamais* — never\n\nExamples: *Je prends souvent le bus.* · *Je ne travaille jamais la nuit.*"
+        },
+        {
+          "title": "Slide 7 — Comparison with English",
+          "body": "English often uses “get up” and “go to bed” as multiword verbs. French uses reflexive forms for some routine actions: *se lever*, *se coucher*. French places the reflexive pronoun before the conjugated verb: *je me lève*. In English, “I get up” has no matching pronoun."
+        },
+        {
+          "title": "Slide 8 — Common mistakes",
+          "body": "- *Je lève à sept heures* → *Je me lève à sept heures* (for “I get up”).\n- *Je me lever* → *Je me lève* in a present-tense statement.\n- *Je ne me lève jamais pas* → *Je ne me lève jamais.*\n- Do not confuse *dîner* (have dinner) with *déjeuner* (have lunch)."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Slide 1 — Daily routine vocabulary",
+          "body": "- *se réveiller* — wake up\n- *se lever* — get up\n- *prendre le petit-déjeuner* — have breakfast\n- *aller au travail* — go to work\n- *étudier* — study\n- *déjeuner* — have lunch\n- *rentrer à la maison* — return home\n- *dîner* — have dinner\n- *se coucher* — go to bed\n\nReflexive verbs such as *se lever* are introduced as useful chunks. Full reflexive conjugation can be developed progressively."
+        },
+        {
+          "title": "Vocabulary",
+          "body": "*une journée* — day; *la routine* — routine; *se réveiller* — wake up; *se lever* — get up; *se coucher* — go to bed; *le petit-déjeuner* — breakfast; *le déjeuner* — lunch; *le dîner* — dinner; *rentrer* — return home; *commencer* — start; *finir* — finish."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Before class",
+          "body": "**A:** Tu te lèves à quelle heure ?  \n**B:** Je me lève à sept heures.  \n**A:** Et tu prends le petit-déjeuner ?  \n**B:** Oui, à sept heures et demie.\n\nTranslation: A asks what time B gets up and whether B has breakfast."
+        },
+        {
+          "title": "2. Talking about work",
+          "body": "**A:** Vous commencez à quelle heure ?  \n**B:** Je commence à neuf heures.  \n**A:** Et vous finissez à quelle heure ?  \n**B:** À cinq heures.\n\nTranslation: They discuss a work schedule."
+        },
+        {
+          "title": "3. Evening routine",
+          "body": "**Maya:** Tu fais quoi le soir ?  \n**Noah:** Je dîne, puis j'étudie un peu.  \n**Maya:** Et après ?  \n**Noah:** Je regarde une série et je me couche vers onze heures.\n\nTranslation: Noah describes his evening routine."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "Write 5–7 sentences describing a typical weekday. Include at least three routine verbs, two time expressions, and two sequencing words.\n\nModel: *Le matin, je me lève à sept heures. D'abord, je prends le petit-déjeuner. Puis, je vais au travail. Le soir, je rentre à la maison et je dîne.*"
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Interview a partner about their routine. Ask about wake-up time, work/study, meals, and bedtime. Use fictional details if preferred."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. “I get up at 7” → *Je me lève à sept heures.*\n2. “Then I study” → *Puis, j'étudie.*\n3. “I never work at night” → *Je ne travaille jamais la nuit.*\n4. Translate “breakfast” → *le petit-déjeuner*."
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u04-l02\",\n  \"unit_id\": \"a1-u04\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Daily routines\",\n  \"objectives\": [\"Describe a basic routine\", \"Use common reflexive routine verbs\", \"Sequence activities\", \"Ask about schedules\"],\n  \"grammar\": [\"present tense of se lever\", \"reflexive pronouns\", \"time expressions\", \"frequency adverbs\", \"basic negation\"],\n  \"vocabulary\": [\"se réveiller\", \"se lever\", \"petit-déjeuner\", \"déjeuner\", \"dîner\", \"rentrer\", \"se coucher\", \"d'abord\", \"puis\", \"ensuite\", \"enfin\"],\n  \"common_errors\": [\"omitting reflexive pronoun\", \"using infinitive in a statement\", \"confusing meal vocabulary\", \"duplicating pas with jamais\"],\n  \"expected_performance\": \"Describe a typical day in 5–7 simple sentences.\"\n}\n```\nTutor: elicit the learner's routine one step at a time. Accept varied schedules and avoid assuming a standard workday. Correct reflexive pronouns and sequencing. Keep time expressions within taught numbers.\n\n**Completion:** objectives, slides, vocabulary, dialogues, writing/speaking, assessment, AI context included; schema/audio review pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l03",
+      "sectionId": "a1-u04-l04-s",
+      "title": "Unit 4 · Lesson 4.3 — J'aime et je préfère (Likes and Preferences)",
+      "sourceFile": "a1-u04-l03-aimer-preferer.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Objectives",
+          "body": "Express likes, dislikes, and simple preferences; use *aimer, adorer, préférer,* and *détester*; ask what someone likes; use basic articles in familiar expressions; respond with agreement or contrast."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Saying what you like",
+          "body": "- *J'aime le café.* — I like coffee.\n- *J'aime la musique.* — I like music.\n- *J'aime les films.* — I like films.\n- *J'aime voyager.* — I like travelling.\n\nWhen talking generally about a category, French commonly uses a definite article: *le, la, les*."
+        },
+        {
+          "title": "Slide 2 — Strength of preference",
+          "body": "- *aimer* — to like / love\n- *bien aimer* — to quite like\n- *adorer* — to love / adore\n- *préférer* — to prefer\n- *détester* — to hate / really dislike\n\nExamples: *J'adore la musique.* · *Je préfère le thé.* · *Je déteste le bruit.*"
+        },
+        {
+          "title": "Slide 3 — Conjugation",
+          "body": "Regular -er pattern:\n- *j'aime*\n- *tu aimes*\n- *il/elle aime*\n- *nous aimons*\n- *vous aimez*\n- *ils/elles aiment*\n\n*Préférer* has an accent change in some forms:\n- *je préfère, tu préfères, il préfère*\n- *nous préférons, vous préférez, ils préfèrent*\n\nThe accent reflects pronunciation/spelling patterns; learn the common forms as a set."
+        },
+        {
+          "title": "Slide 4 — Asking about preferences",
+          "body": "- *Tu aimes le sport ?*\n- *Qu'est-ce que tu aimes ?* — What do you like?\n- *Tu préfères le thé ou le café ?*\n- *Vous aimez la musique ?*\n\nAnswers:\n- *Oui, j'aime beaucoup le sport.*\n- *Non, je n'aime pas le café.*\n- *Je préfère le thé.*"
+        },
+        {
+          "title": "Slide 5 — Saying what you do not like",
+          "body": "- *Je n'aime pas le poisson.*\n- *Je n'aime pas beaucoup le bruit.*\n- *Je déteste attendre.*\n\nNegation surrounds the conjugated verb: *ne/n'* before and *pas* after."
+        },
+        {
+          "title": "Slide 6 — Agreement and contrast",
+          "body": "- *Moi aussi !* — Me too!\n- *Moi non plus !* — Me neither!\n- *Moi, je préfère…* — As for me, I prefer…\n- *Mais moi, j'aime…* — But I like…\n\nFor A1, learn *moi aussi* as a simple agreement response. *Moi non plus* is used to agree with a negative statement."
+        },
+        {
+          "title": "Slide 7 — Language comparison",
+          "body": "English often says “I like coffee” without an article. French normally says *J'aime le café* when referring to coffee generally. French uses the definite article with many general likes and dislikes. Do not automatically omit *le/la/les* because English has no article there."
+        },
+        {
+          "title": "Slide 8 — Common mistakes",
+          "body": "- *J'aime café* → *J'aime le café.*\n- *Je n'aime le café pas* → *Je n'aime pas le café.*\n- *Je préfère le café que le thé* → for a simple choice, use *Je préfère le café au thé* or *Je préfère le café*.\n- *Moi aussi* should not be used to agree with a negative statement; use *moi non plus*."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary",
+          "body": "*un loisir* — hobby; *la musique* — music; *le sport* — sport; *le cinéma* — cinema; *un film* — film; *un livre* — book; *le café* — coffee; *le thé* — tea; *le poisson* — fish; *le bruit* — noise; *aimer* — like; *adorer* — adore; *préférer* — prefer; *détester* — hate."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. At lunch",
+          "body": "**A:** Tu aimes le café ?  \n**B:** Oui, j'aime beaucoup le café. Et toi ?  \n**A:** Moi, je préfère le thé.  \n**B:** Moi aussi, j'aime le thé !\n\nTranslation: They compare preferences for coffee and tea."
+        },
+        {
+          "title": "2. Talking about free time",
+          "body": "**Lina:** Qu'est-ce que tu aimes faire ?  \n**Noah:** J'aime écouter de la musique et regarder des films.  \n**Lina:** Tu aimes le sport ?  \n**Noah:** Oui, mais je préfère la natation.\n\nTranslation: They discuss activities and sport preferences."
+        },
+        {
+          "title": "3. Dislikes",
+          "body": "**A:** Tu aimes le bruit ?  \n**B:** Non, je n'aime pas le bruit.  \n**A:** Moi non plus. Je préfère le calme.  \n**B:** Oui, moi aussi !\n\nTranslation: They agree that they do not like noise and prefer calm."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "1. Complete: *J'aime ___ musique.*; *Je préfère ___ thé.*; *Je n'aime pas ___ bruit.*\n2. Write five sentences: two likes, one strong preference, and two dislikes.\n3. Write a 4-line exchange asking a friend about preferences.\n\nAnswers: *la; le; le*."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Ask a partner about three topics: food, music, and hobbies. Respond with *moi aussi*, *moi non plus*, or *je préfère…* as appropriate."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. “I like music” → *J'aime la musique.*\n2. “I prefer tea” → *Je préfère le thé.*\n3. “I don't like noise” → *Je n'aime pas le bruit.*\n4. “Me neither” after a negative sentence → *Moi non plus.*"
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u04-l03\",\n  \"unit_id\": \"a1-u04\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Likes, dislikes, and preferences\",\n  \"objectives\": [\"Express likes and dislikes\", \"Ask about preferences\", \"Use definite articles with general likes\", \"Respond to agreement and contrast\"],\n  \"grammar\": [\"present tense of aimer/adorer/détester/préférer\", \"definite articles in general preferences\", \"ne ... pas\"],\n  \"vocabulary\": [\"loisir\", \"musique\", \"sport\", \"cinéma\", \"film\", \"livre\", \"café\", \"thé\", \"poisson\", \"bruit\", \"aimer\", \"adorer\", \"préférer\", \"détester\"],\n  \"common_errors\": [\"omitting definite article\", \"misplacing pas\", \"confusing moi aussi and moi non plus\", \"incorrect préférer form\"],\n  \"expected_performance\": \"Ask and answer about preferences using short natural statements.\"\n}\n```\nTutor: personalize questions without demanding sensitive information. Encourage full sentences and explain why French uses definite articles in general preferences. Correct verb forms and negation. Offer alternatives rather than treating one preference as universal.\n\n**Completion:** objectives, slides, grammar, vocabulary, dialogues, writing/speaking, assessment, AI context included; schema/audio review pending."
+        }
+      ]
+    },
+    {
+      "id": "a1-u04-l04",
+      "sectionId": "a1-u04-l04-s",
+      "title": "Unit 4 · Lesson 4.4 — Une journée typique (A Typical Day)",
+      "sourceFile": "a1-u04-l04-une-journee-typique.md",
+      "provenance": "AI-assisted; generated with ChatGPT; editorial and linguistic review pending",
+      "objectives": [
+        {
+          "title": "Objectives",
+          "body": "Combine routine verbs, regular -er verbs, time expressions, frequency, and preferences to describe a typical day; ask follow-up questions; produce a short connected A1 text."
+        }
+      ],
+      "slides": [
+        {
+          "title": "Slide 1 — Combining known language",
+          "body": "A short description can combine:\n- Time: *le matin, à huit heures*\n- Action: *je travaille*\n- Frequency: *souvent*\n- Sequence: *puis, après*\n- Preference: *j'aime…*\n\nExample: *Le matin, je me lève à sept heures. Je prends le petit-déjeuner, puis je travaille. Le soir, j'aime écouter de la musique.*"
+        },
+        {
+          "title": "Slide 2 — A model routine",
+          "body": "*Je m'appelle Alex. Le matin, je me lève à sept heures. Je prends le petit-déjeuner et je vais au travail. Je travaille de neuf heures à cinq heures. Le soir, je rentre à la maison. J'aime écouter de la musique, puis je me couche vers onze heures.*\n\nThis is a model, not a required schedule. Daily routines vary."
+        },
+        {
+          "title": "Slide 3 — Asking follow-up questions",
+          "body": "- *Tu commences à quelle heure ?*\n- *Tu rentres à quelle heure ?*\n- *Tu aimes ton travail ?*\n- *Qu'est-ce que tu fais le soir ?*\n- *Tu travailles le week-end ?*\n\nA follow-up question helps a conversation continue beyond a single answer."
+        },
+        {
+          "title": "Slide 4 — Frequency and habits",
+          "body": "- *Je prends toujours le petit-déjeuner.*\n- *Je prends souvent le bus.*\n- *Je travaille parfois le samedi.*\n- *Je ne travaille jamais le dimanche.*\n\nPosition frequency adverbs commonly after the conjugated verb: *Je travaille souvent*. With a negative sentence, *jamais* follows the verb: *Je ne travaille jamais*."
+        },
+        {
+          "title": "Slide 5 — Linking ideas",
+          "body": "Use:\n- *et* to add information.\n- *mais* to contrast.\n- *puis / ensuite* to sequence.\n- *parce que* to give a simple reason (recognition and optional production).\n\nExamples:\n- *J'étudie et je travaille.*\n- *Je travaille le samedi, mais pas le dimanche.*\n- *Je rentre, puis je dîne.*\n- *J'aime le français parce que c'est intéressant.*"
+        },
+        {
+          "title": "Slide 6 — Language comparison",
+          "body": "English often marks habitual actions with the simple present and may use “usually” before the main verb. French also uses the present tense for routine and commonly places *souvent* after the conjugated verb: *Je travaille souvent*. French subject pronouns remain explicit. Use a simple connector to create a coherent paragraph rather than translating English word order mechanically."
+        },
+        {
+          "title": "Slide 7 — Common mistakes",
+          "body": "- *Je souvent travaille* → *Je travaille souvent.*\n- *Le matin je me lever* → *Le matin, je me lève.*\n- *Je travaille à neuf heures jusqu'à cinq heures* → a simple natural pattern is *Je travaille de neuf heures à cinq heures.*\n- Avoid producing a long chain with no connectors or punctuation."
+        }
+      ],
+      "grammar": [],
+      "vocabulary": [
+        {
+          "title": "Vocabulary review",
+          "body": "*une journée* — day; *une routine* — routine; *se lever* — get up; *prendre* — take/have; *travailler* — work; *étudier* — study; *rentrer* — return; *se coucher* — go to bed; *souvent* — often; *parfois* — sometimes; *toujours* — always; *jamais* — never; *ensuite* — next; *parce que* — because."
+        }
+      ],
+      "expressions": [],
+      "dialogues": [
+        {
+          "title": "1. Comparing routines",
+          "body": "**A:** Tu te lèves à quelle heure ?  \n**B:** À sept heures. Et toi ?  \n**A:** À huit heures. Je commence le travail à neuf heures.  \n**B:** Moi aussi, je commence à neuf heures.\n\nTranslation: They compare wake-up and work-start times."
+        },
+        {
+          "title": "2. After work",
+          "body": "**A:** Qu'est-ce que tu fais le soir ?  \n**B:** Je rentre à la maison, puis je prépare le dîner.  \n**A:** Tu regardes la télévision ?  \n**B:** Parfois. J'aime aussi lire.\n\nTranslation: They discuss evening activities."
+        },
+        {
+          "title": "3. A short interview",
+          "body": "**Journaliste:** Vous travaillez le week-end ?  \n**Personne:** Parfois, le samedi, mais jamais le dimanche.  \n**Journaliste:** Et vous aimez votre travail ?  \n**Personne:** Oui, beaucoup.\n\nTranslation: An interviewer asks about weekend work and job satisfaction."
+        }
+      ],
+      "writing": [
+        {
+          "title": "Writing",
+          "body": "Write a connected paragraph of 7–9 sentences about a typical day. Include:\n- At least four actions.\n- Two time expressions.\n- Two frequency expressions.\n- Two connectors.\n- One like or preference.\n\n**Model:** *Le matin, je me lève à sept heures. Je prends le petit-déjeuner, puis je vais au travail. Je travaille souvent jusqu'à cinq heures. Le soir, je rentre à la maison et je prépare le dîner. J'aime écouter de la musique parce que c'est agréable. Je me couche vers onze heures.*\n\n**Rubric (10):** relevant sequence 2; verb forms 2; time/frequency expressions 2; connectors 2; clarity and spelling 2."
+        }
+      ],
+      "speaking": [
+        {
+          "title": "Speaking",
+          "body": "Give a 45–60 second description of a typical day. Partner asks two follow-up questions. Use real or fictional details."
+        }
+      ],
+      "assessment": [
+        {
+          "title": "Assessment",
+          "body": "1. Put in order: *souvent / je / travaille* → *Je travaille souvent.*\n2. Translate “I never work on Sunday” → *Je ne travaille jamais le dimanche.*\n3. Give one sequence connector → *puis / ensuite / après / enfin*.\n4. Write one sentence combining a routine and preference."
+        }
+      ],
+      "aiContext": [
+        {
+          "title": "AI context",
+          "body": "```json\n{\n  \"section_id\": \"a1-u04-l04\",\n  \"unit_id\": \"a1-u04\",\n  \"cefr_level\": \"A1\",\n  \"source_language\": \"en\",\n  \"target_language\": \"fr\",\n  \"topic\": \"Integrated description of a typical day\",\n  \"objectives\": [\"Describe a typical day\", \"Combine routine verbs and time expressions\", \"Use frequency adverbs and connectors\", \"Answer follow-up questions\"],\n  \"grammar\": [\"present tense of regular -er verbs\", \"se lever\", \"frequency adverb placement\", \"ne ... jamais\", \"basic connectors\"],\n  \"vocabulary\": [\"routine\", \"journée\", \"se lever\", \"prendre\", \"travailler\", \"étudier\", \"rentrer\", \"se coucher\", \"souvent\", \"parfois\", \"toujours\", \"jamais\", \"ensuite\", \"parce que\"],\n  \"common_errors\": [\"placing souvent before the verb\", \"using infinitive instead of conjugated verb\", \"omitting reflexive pronouns\", \"unconnected sentence lists\"],\n  \"expected_performance\": \"Produce a coherent 7–9 sentence description of a typical day and answer follow-up questions.\"\n}\n```\nTutor: guide the learner from a timeline to connected sentences. Ask one follow-up question at a time. Do not impose a stereotyped schedule. Correct verb form, adverb position, and basic cohesion, then invite a revised paragraph.\n\n**Completion:** objectives, slides, model text, dialogues, writing/speaking, assessment, AI context included; schema/audio review pending."
+        }
+      ]
+    }
+  ]
+}

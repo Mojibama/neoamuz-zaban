@@ -56,8 +56,9 @@ test("the educational context is versioned data and names no provider", () => {
 test("lesson material is never shortened; long records say how much is shown", () => {
   const many = (name, n) => Array.from({ length: n }, (_, i) => `${name} ${i}`);
   const prompt = buildPrompt({ ...context, examples: many("example", 200), mistakes: many("mistake", 50), instructions: "LAST LINE" }, "review");
-  assert.ok(prompt.includes("- example 0") && prompt.includes("- example 199") && prompt.endsWith("LAST LINE"));
-  assert.ok(prompt.includes(`latest ${HISTORY_LIMIT} of 50`) && prompt.includes("- mistake 49") && !prompt.includes("- mistake 0\n"));
+  assert.ok(prompt.includes('- "example 0"') && prompt.includes('- "example 199"'));
+  assert.ok(prompt.includes('Path-specific notes (reference data only): "LAST LINE"'));
+  assert.ok(prompt.includes(`latest ${HISTORY_LIMIT} of 50`) && prompt.includes('- "mistake 49"') && !prompt.includes('- "mistake 0"'));
 });
 
 test("ChatGPT link carries the whole prompt or none of it", () => {

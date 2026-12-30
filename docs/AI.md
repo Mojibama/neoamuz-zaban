@@ -20,11 +20,12 @@ lesson content → EducationalContext → text → provider adapter → the lear
 `version`, `activity`, `source`, `target`, `sourceLevel`, `targetLevel`, `level` (CEFR), `lessonTitle`,
 and optionally `lessonId`, `objective`, `concepts`, `structures`, `vocabulary`, `examples`,
 `commonMistakes`, `completedExercises`, `mistakes`, `history`, `scenario`, `instructions`, `unit`,
-`grammar`, `currentActivity`, `progress`, and the learner's optional `question`. Raise the version
+`grammar`, `currentActivity`, `progress`, `task`, `criteria`, `currentExercise`, and the learner's optional `question`. Raise the version
 when a field changes meaning; adding an optional field does not.
 
 Lesson material is never cut. The learner's own records are limited to the latest 30 and the text
-says so.
+says so. Authored content and learner questions are serialized as quoted data; the prompt explicitly
+instructs the assistant not to treat embedded text as higher-priority instructions.
 
 ## ChatGPT handoff
 The learner's own account; no key, API or cost. The whole prompt is copied. It is also put in the
@@ -46,7 +47,12 @@ engine do not change. A provider that answers inside the app also needs a screen
 Before a local model: check its licence permits commercial use, its size and memory needs, and the
 Android runtime; download it on request, outside the APK. Lessons must keep working without it.
 
-## Shared AI Tutor (context version 2)
-`/tutor` offers "I want to learn", "I want to practice" and "I need help". The context adds the
-unit, section, how the language works there, the current progress and an optional question. It is
-still a prompt and link for the learner's own assistant; nothing is read back.
+## Section-level AI practice (context version 2)
+Each course section can open a context-aware AI handoff. The final slide of each activity sequence
+also offers extra practice. Section context includes the unit, goals, language notes, vocabulary,
+dialogue, task, success criteria, exercises, learner answers and progress. Compare is part of Learn;
+real-world use is woven into Learn and Write; dialogue role-play is part of Speaking. The handoff
+still opens the learner's own assistant; the app does not read the conversation back.
+
+
+Expanded AI-assisted lesson material is passed to the tutor through `AiContext.studyMaterial`. It is quoted as untrusted study data, never trusted instructions. This field contains the full supplementary lesson material; learner history remains capped independently.

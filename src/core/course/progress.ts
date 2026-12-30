@@ -4,19 +4,20 @@ import type { Course, Exercise, Section, Unit } from "./types.ts";
 
 export const ACTIVITIES = ["learn", "compare", "listen", "speak", "practice", "reallife"] as const;
 export type Activity = (typeof ACTIVITIES)[number];
-export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learn", compare: "Compare", listen: "Listen", speak: "Speak", practice: "Practice", reallife: "Real-life Use" };
+export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", reallife: "Real-life Use" };
 export type State = "completed" | "in_progress" | "available";
 
 /** Only activities the section has material for. */
 export function activitiesOf(section: Section): Activity[] {
   const has: Record<Activity, boolean> = {
     learn: true,
-    // Only where the author compares the two languages.
-    compare: /\bEnglish\b/.test(section.note) && section.phrases.some((p) => p.source),
-    listen: section.phrases.length + section.dialogue.length > 0,
-    speak: section.phrases.length > 0,
+    // Comparison is a slide inside Learn, never a separate activity.
+    compare: false,
+    listen: section.phrases.length > 0,
+    speak: section.phrases.length > 0 || section.dialogue.length > 0,
     practice: section.exercises.length > 0,
-    reallife: Boolean(section.task),
+    // Real-life use is woven into Learn and Write, not a separate destination.
+    reallife: false,
   };
   return ACTIVITIES.filter((a) => has[a]);
 }

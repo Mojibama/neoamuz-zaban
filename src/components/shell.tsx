@@ -3,7 +3,7 @@ import { Credits } from "@/brand/credits";
 import { usePath } from "@/lib/learning";
 import { t } from "@/lib/i18n";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Dumbbell, House, Map, Sparkles } from "lucide-react";
+import { Dumbbell, House, Map } from "lucide-react";
 import { useRef, type ReactNode } from "react";
 import { useSwipe } from "@/lib/swipe";
 import { useHydrated, useProgress } from "@/lib/progress";
@@ -70,10 +70,6 @@ export function Shell({ children }: { children: ReactNode }) {
             );
           })}
         </nav>
-        <Link to="/tutor" className="mt-4 flex h-11 items-center gap-3 rounded-md bg-ai-strong px-3 text-sm font-semibold text-white">
-          <Sparkles className="size-4" aria-hidden="true" />
-          {t("AI Tutor")}
-        </Link>
         <Credits className="mt-auto px-2 pt-8" />
       </aside>
 
@@ -93,17 +89,6 @@ export function Shell({ children }: { children: ReactNode }) {
           </div>
         </main>
       </div>
-
-      {path === "/tutor" ? null : (
-        <Link
-          to="/tutor"
-          aria-label={t("AI Tutor")}
-          className="fixed end-4 bottom-[calc(5.5rem+env(safe-area-inset-bottom))] z-20 flex h-12 items-center gap-2 rounded-full bg-ai-strong px-4 text-sm font-semibold text-white shadow-lg md:hidden"
-        >
-          <Sparkles className="size-5" aria-hidden="true" />
-          {t("AI Tutor")}
-        </Link>
-      )}
 
       <nav
         className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-card pb-[env(safe-area-inset-bottom)] md:hidden"

@@ -1,38 +1,34 @@
 # Licences of code and content
 
-This is a register, not legal advice. Licences below are as recorded in the project; they have not
-been re-checked against the sources.
+This register documents the known origins and licence information for code and learning content in NeoAmuz Zaban. It is not legal advice. Licence status and source attribution must be verified before commercial distribution. AI-assisted content should be reviewed for accuracy, originality, and any third-party material before release.
 
-**The non-commercial word list (`vocab.json`) is no longer part of the app.** It is still in the
-repository (nothing was deleted), so do not redistribute the repository commercially with it.
-
-| Material | Files | Origin | Licence | Commercial use |
+| Material | Files | Origin | Licence | Commercial use / conditions |
 | --- | --- | --- | --- | --- |
-| Old word list, 5132 entries (not shipped) | `src/legacy/en-fr/vocab.json` | Mon Vocab (Lexique 4, Wiktionary, Tatoeba, FLELex), converted | CC BY-NC-SA 4.0 | **No** |
-| Verb tables, phrase book | `src/legacy/en-fr/verbs.json`, `expressions.json`; old copies `src/data/verbs.json`, `expressions.json` in the repository | Adapted from *Learn French for Beginners*, Avtar Singh | CC BY-SA 4.0 | Yes, with credit; adaptations stay CC BY-SA |
-| Lessons, roadmap | `src/legacy/en-fr/course.json`, `path.json` | Recorded as written for this project; lesson plan modelled on `FrenchStudy/French-Study-App` and may draw on it. The owner states permission. Not verified | No written licence on file | **Confirm first** |
-| Conversations, grammar tables | `src/data/dialogues.ts`, `grammar.ts`; `legacy/en-fr/pronunciation.ts` | Recorded as written for this project | Owner's, to confirm | Confirm |
-| Dictionary page text | fetched while used | Wiktionary | CC BY-SA | Yes, with credit |
-| Videos, outside dictionaries | links only | YouTube and others | Their terms | Links only; copy nothing |
-| Fonts | loaded from Google Fonts | Outfit, Vazirmatn | SIL OFL | Yes |
-| Icons | `lucide-react` | Lucide | ISC | Yes |
-| Demo and test text | `src/content/demo/`, `scripts/fixtures/` | Placeholders | Project's own | Not course material |
+| French verb tables | `src/data/licensed/verbs-cc-by-sa-4.0.json` | Adapted from *Learn French for Beginners*, Avtar Singh | CC BY-SA 4.0 | Yes, with attribution; adaptations must remain under CC BY-SA 4.0. |
+| French phrase collection | `src/data/licensed/expressions-cc-by-sa-4.0.json` | Adapted from *Learn French for Beginners*, Avtar Singh | CC BY-SA 4.0 | Yes, with attribution; adaptations must remain under CC BY-SA 4.0. |
+| New A1 course | `content/source/Frenchie_A1_Original_Content_for_Claude.md`, `src/courses/en-fr-a1.json` | Original material supplied for NeoAmuz Zaban | Owner-declared original | Intended as NeoAmuz-owned content; keep the source record and obtain the owner's written confirmation before external commercial distribution. |
+| Grammar reference | `src/data/grammar.ts` | Newly drafted for NeoAmuz with AI assistance | NeoAmuz project material; editorial review pending | Prepared for commercial use; obtain proficient-speaker review before release. |
+| Practice dialogues | `src/data/dialogues.ts` | Newly drafted for NeoAmuz with AI assistance | NeoAmuz project material; editorial review pending | Prepared for commercial use; obtain proficient-speaker review before release. |
+| Pronunciation guide | `src/data/pronunciation.ts` | Newly drafted for NeoAmuz with AI assistance | NeoAmuz project material; editorial review pending | Prepared for commercial use; obtain proficient-speaker review before release. |
+| Dictionary pages | fetched while used | Wiktionary | CC BY-SA | Attribute the source and licence when displaying reused text; avoid storing unreviewed copies. |
+| Videos and outside dictionaries | links only | YouTube and other providers | Their terms | Links only; no copied content. |
+| Fonts | loaded from Google Fonts | Outfit, Vazirmatn | SIL OFL | Yes, under OFL terms. |
+| Icons | `lucide-react` | Lucide | ISC | Yes. |
+| Demo and test text | `src/content/demo/`, `scripts/fixtures/` | Project placeholders | Project's own | Not course material. |
 
-Application code is separate from these datasets; putting a dataset in the app does not change the
-dataset's licence. No audio files are shipped: speech comes from the device.
+## Removed from the commercial source tree
 
-## The word list in the app
-`src/data/words.ts` builds it from the app's own lessons: the new A1 course (original material,
-proprietary, as declared in `content/source/`) and the word lists of the original A2 lessons
-(licence still to be confirmed, see the table). It is much smaller than the old list and has no
-pronunciation, example or extra notes. Saved Leitner cards hold their own text and are unchanged.
+The following unverified or non-commercial material has been removed and must not be reintroduced without documented rights:
 
-## The new A1 course
-`content/source/Frenchie_A1_Original_Content_for_Claude.md`, supplied by the owner and declared
-original. Have a proficient French speaker review it before public release, as it asks.
+- `src/legacy/en-fr/vocab.json` (CC BY-NC-SA 4.0; non-commercial).
+- `src/legacy/en-fr/course.json` and `path.json` (no written licence on file; replaced by the original A1 course).
+- `src/legacy/en-fr/pronunciation.ts`, `src/data/dialogues.ts` and `src/data/grammar.ts` previous versions (owner authorship/permission had not been confirmed; replaced with newly authored NeoAmuz material).
+- A2 vocabulary previously extracted from the unverified legacy course (removed from the searchable word list).
 
-## New content
-Every new file needs a recorded author and licence here before release. Do not copy textbooks,
-commercial exercises or recordings. Publicly visible does not mean reusable.
+The CC BY-SA datasets remain separate from NeoAmuz-authored course material. Their share-alike conditions continue to apply to adaptations of those datasets; they are not relicensed as proprietary NeoAmuz content. The older unused duplicate JSON copies formerly under `src/data/verbs.json` and `src/data/expressions.json` were removed. AI-drafted replacements were written specifically for this project and were not copied from third-party lessons; AI-assisted text may not qualify for exclusive copyright protection in every jurisdiction and still needs review by a proficient French speaker.
 
-Credit shown in the app: `src/brand/credits.tsx` (desktop sidebar and the learning-path screen).
+Every new file needs a recorded author and licence here before release. Publicly visible does not mean reusable.
+
+## AI-assisted French A1 expansion
+
+The 16 lesson drafts in `content/ai-generated-a1/` were generated with ChatGPT at the project owner's direction. They are retained as AI-assisted draft material, not represented as independently sourced or linguistically verified content. Before commercial release, review the French for accuracy and naturalness, check examples and exercises, and inspect any passages that may resemble third-party source material. AI generation alone does not establish a blanket licence, exclusivity, or freedom from third-party rights.

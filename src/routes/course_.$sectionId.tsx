@@ -6,8 +6,11 @@ import { EmptyState, LoadingState } from "@/components/ui/states";
 import { StateBadge } from "@/components/ui/state-badge";
 import { ACTIVITY_NAMES, activitiesOf, activityState, allSections } from "@/core/course/progress";
 import { progressRepository } from "@/data/repositories/progress";
+import { PracticeWithAI } from "@/components/practice-with-ai";
+import { sectionContext } from "@/core/course/context";
+import { levels, usePath } from "@/lib/learning";
 import { t } from "@/lib/i18n";
-import { useHydrated } from "@/lib/progress";
+import { useHydrated, useProgress } from "@/lib/progress";
 
 export const Route = createFileRoute("/course_/$sectionId")({ component: SectionRoute });
 
@@ -21,10 +24,15 @@ function SectionRoute() {
 
 function SectionPage({ sectionId }: { sectionId: string }) {
   const { course, record, unit, section } = useSection(sectionId);
+  const { path } = usePath();
+  const profile = useProgress((s) => s.profile);
+  const aiContext = () => course && unit && section && path
+    ? sectionContext(course, unit, section, record, levels(path, profile))
+    : null;
   useEffect(() => {
     window.scrollTo(0, 0);
     if (unit && section) progressRepository.openSection(unit, section);
-  }, []);
+  }, [unit, section]);
   if (!course || !unit || !section)
     return <EmptyState title={t("This section was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
   const all = allSections(course);
@@ -34,6 +42,7 @@ function SectionPage({ sectionId }: { sectionId: string }) {
       <Link to="/path" search={{ unit: unit.id }} className="text-sm font-semibold text-accent">← {unit.title}</Link>
       <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
       <h1 className="text-2xl">{section.title}</h1>
+      {aiContext() ? <PracticeWithAI activity="review" context={() => aiContext()!} /> : null}
       <ul className="mt-4 grid gap-3 sm:grid-cols-2">
         {activitiesOf(section).map((activity) => {
           const Icon = ICONS[activity];

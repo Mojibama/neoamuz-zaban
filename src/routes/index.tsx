@@ -3,11 +3,8 @@ import type { LearningPath } from "@/core/content";
 import { nextLesson, usePath } from "@/lib/learning";
 import { t } from "@/lib/i18n";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Mic, Search } from "lucide-react";
-import { useMemo, useState } from "react";
+
 import { Button } from "@/components/ui/button";
-import { pronunciationKey } from "@/data/verbs";
-import { searchWords } from "@/data/words";
 import { useHydrated, useLearner } from "@/lib/progress";
 import { CourseHome } from "@/components/course/home";
 import { useCourse } from "@/components/course/use-course";
@@ -25,7 +22,7 @@ function Home() {
         <span>{source.englishName} → {learning.englishName}</span>
         <span className="text-accent">{t("Change")}</span>
       </Link>
-      {!hydrated ? <LoadingState /> : course ? <><CourseHome course={course} /><WordSearch /></> : legacy ? <LegacyHome key={id} /> : path ? <EngineHome path={path} /> : <Unavailable />}
+      {!hydrated ? <LoadingState /> : course ? <CourseHome course={course} /> : legacy ? <LegacyHome key={id} /> : path ? <EngineHome path={path} /> : <Unavailable />}
     </div>
   );
 }
@@ -43,49 +40,15 @@ function EngineHome({ path }: { path: LearningPath }) {
           <Link to="/learn/$pathId/$lessonId" params={{ pathId: path.id, lessonId: next.id }}>{t("Next lesson")}: {next.title}</Link>
         </Button>
       ) : null}
-      <Button asChild variant="secondary" size="lg">
-        <Link to="/speak"><Mic className="size-4" />{t("Speak a sentence")}</Link>
-      </Button>
     </div>
   );
 }
 
 /** Fallback for a path that has not published a bundled or engine course. */
 function LegacyHome() {
-  return <WordSearch />;
-}
-
-function WordSearch() {
-  const [query, setQuery] = useState("");
-  const hits = useMemo(() => searchWords(query), [query]);
   return (
-    <section className="mt-4">
-      <label className="flex h-12 items-center gap-3 rounded-md border border-line bg-card px-4">
-        <Search className="size-5 text-accent" aria-hidden="true" />
-        <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t("Search words")} aria-label={t("Search words")} className="h-full w-full bg-transparent text-base outline-none placeholder:text-muted" />
-      </label>
-      <ul className="mt-3 grid gap-2">
-        {hits.map((w) => (
-          <li key={w.id}>
-            <Link to="/word/$ref" params={{ ref: `v-${w.id}` }} className="flex items-baseline justify-between gap-3 rounded-md border border-line bg-card px-4 py-3">
-              <span className="font-semibold">{w.target}</span>
-              <span className="text-end text-sm text-muted">{w.base}</span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-      {query.trim() && hits.length === 0 ? <p className="mt-3 text-sm text-muted">{t("No words match.")}</p> : null}
-      <details className="mt-3 rounded-md border border-line bg-card p-3">
-        <summary className="cursor-pointer text-sm font-semibold text-accent">{t("How to read the pronunciation")}</summary>
-        <ul className="mt-3 grid gap-2 text-sm text-muted">
-          {pronunciationKey.map((row) => (
-            <li key={row.mark} className="flex items-baseline gap-3">
-              <span className="w-12 shrink-0 rounded-full bg-accent-soft py-0.5 text-center font-semibold text-accent">{row.mark}</span>
-              <span>{row.soundsLike}</span>
-            </li>
-          ))}
-        </ul>
-      </details>
-    </section>
+    <Button asChild size="lg" className="w-full">
+      <Link to="/path">{t("Open the roadmap")}</Link>
+    </Button>
   );
 }

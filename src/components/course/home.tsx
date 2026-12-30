@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Mic, RotateCcw } from "lucide-react";
+import { ArrowRight, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
@@ -37,7 +37,7 @@ function RecommendationCard({ course, record, mistakes }: { course: Course; reco
               <Link to="/review">{t("Review mistakes")} <ArrowRight className="size-4" /></Link>
             ) : pick.activity ? (
               <Link to="/course/$sectionId/$activity" params={{ sectionId: found.section.id, activity: pick.activity }}>
-                {pick.kind === "resume" ? t("Continue") : t("Practise")} <ArrowRight className="size-4" />
+                {pick.kind === "resume" ? t("Continue") : pick.activity === "practice" ? t("Write") : t("Practise")} <ArrowRight className="size-4" />
               </Link>
             ) : (
               <Link to="/course/$sectionId" params={{ sectionId: found.section.id }}>{t("Start")} <ArrowRight className="size-4" /></Link>
@@ -57,15 +57,29 @@ export function CourseHome({ course }: { course: Course }) {
   const done = units.reduce((n, u) => n + u.sum.done, 0);
   const total = units.reduce((n, u) => n + u.sum.total, 0);
   const sections = units.reduce((n, u) => n + u.sum.sections, 0);
+  const sectionTotal = units.reduce((n, u) => n + u.unit.sections.length, 0);
   return (
-    <div className="grid gap-3">
+    <div className="grid gap-4">
+      <section className="relative isolate overflow-hidden rounded-3xl bg-linear-to-br from-[#66a6f8] via-[#568fe9] to-[#456fd1] p-5 text-white shadow-lg">
+        <span aria-hidden="true" className="absolute -end-8 -top-10 -z-10 size-40 rounded-full bg-white/15" />
+        <span aria-hidden="true" className="absolute -bottom-12 start-1/3 -z-10 size-36 rounded-full bg-white/10" />
+        <p className="text-sm font-semibold text-white/80">{t("Your learning journey")}</p>
+        <div className="mt-1 flex items-end justify-between gap-3">
+          <h1 className="text-3xl font-bold">{course.level}</h1>
+          <p className="rounded-full bg-white/20 px-3 py-1 text-sm font-semibold">{t("Day streak")}: {streak}</p>
+        </div>
+        <p className="mt-2 text-sm text-white/90">{t("{done} of {total} sections completed", { done: sections, total: sectionTotal })}</p>
+        <div className="mt-3 h-2 overflow-hidden rounded-full bg-white/25">
+          <div className="h-full rounded-full bg-white" style={{ width: `${sectionTotal ? (sections / sectionTotal) * 100 : 0}%` }} />
+        </div>
+      </section>
       <RecommendationCard course={course} record={record} mistakes={wrong.length} />
       <Card>
         <div className="flex items-baseline justify-between gap-3">
-          <h2 className="text-lg">{t("{level} progress", { level: course.level })}</h2>
-          <p className="text-sm text-muted">{t("Day streak")}: <strong className="text-ink">{streak}</strong></p>
+          <h2 className="text-lg">{t("Your roadmap")}</h2>
+          <p className="text-sm text-muted">{t("{level} progress", { level: course.level })}</p>
         </div>
-        <p className="mt-1 text-sm text-muted">{t("{done} of {total} sections completed", { done: sections, total: units.reduce((n, u) => n + u.unit.sections.length, 0) })}</p>
+        <p className="mt-1 text-sm text-muted">{t("{done} of {total} sections completed", { done: sections, total: sectionTotal })}</p>
         <Progress className="mt-2" value={done} max={total} label={t("{level} progress", { level: course.level })} />
         <ul className="mt-4 grid gap-3">
           {course.clusters.map((cluster) => {
@@ -85,12 +99,9 @@ export function CourseHome({ course }: { course: Course }) {
         </ul>
         <Button asChild variant="secondary" className="mt-4 w-full"><Link to="/path">{t("Open the roadmap")}</Link></Button>
       </Card>
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 gap-3">
         <Button asChild variant="secondary" className="h-auto min-h-14 px-2 text-center">
           <Link to="/review"><RotateCcw className="size-4 shrink-0" />{t("Review mistakes")}{wrong.length ? ` (${wrong.length})` : ""}</Link>
-        </Button>
-        <Button asChild variant="secondary" className="h-auto min-h-14 px-2 text-center">
-          <Link to="/speak"><Mic className="size-4 shrink-0" />{t("Speak a sentence")}</Link>
         </Button>
       </div>
     </div>

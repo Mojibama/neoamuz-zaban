@@ -54,7 +54,9 @@ test("every exercise has a usable answer; activities exist only with material", 
       if (e.type === "choice") assert.ok(e.choices[e.correct], e.id);
       if (e.type === "typed") assert.ok(matchesKey(e.answer.toUpperCase(), e.answer), e.id);
     }
-    assert.equal(activitiesOf(s).includes("compare"), /\bEnglish\b/.test(s.note), s.id);
+    assert.equal(activitiesOf(s).includes("compare"), false, `${s.id}: compare is part of Learn`);
+    assert.equal(activitiesOf(s).includes("reallife"), false, `${s.id}: real-life use is not a separate activity`);
+    assert.equal(activitiesOf(s).includes("speak"), s.phrases.length > 0 || s.dialogue.length > 0, s.id);
   }
   assert.ok(matchesKey(" je m’appelle sofia ", "Je m'appelle Sofia."));
   assert.ok(!matchesKey("francais", "français"), "accents count");
@@ -107,7 +109,7 @@ test("the tutor receives the section, the mistakes and the progress", () => {
   const record = emptyCourse();
   record.answers[section.exercises[0].id] = { correct: false, at: "1" };
   const prompt = buildPrompt(sectionContext(course, unit, section, record, { sourceLevel: "B1", targetLevel: "A1" }, "practice", "bonne nuit?"), "correction");
-  for (const part of ["Unit: 1. " + unit.title, section.title, "Bonjour.", "How the language works here", "Mistakes I have made", "0 of", "What I need help with: bonne nuit?", "I am on the activity: Practice"])
+  for (const part of [`Unit: "1. ${unit.title}"`, section.title, "Bonjour.", "How the language works here", "Mistakes I have made", "0 of", 'Learner question (quoted data): "bonne nuit?"', "I am on the activity: Write"])
     assert.ok(prompt.includes(part), part);
 });
 
