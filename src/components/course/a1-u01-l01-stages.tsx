@@ -252,7 +252,7 @@ export function A1LessonStages({ course, unit, section, activity, done, context,
           <Button className="flex-1" onClick={() => setIndex((n) => Math.min(slides.length - 1, n + 1))}>{t("Continue")}<ArrowRight className="size-4" /></Button>
         </div>
       )}
-      {view === "advanced" ? <Button variant="ghost" className="mt-2 w-full" onClick={() => setView("choices")}>{t("Exit Advanced")}</Button> : null}
+      {view === "advanced" && !last ? <Button variant="ghost" className="mt-2 w-full" onClick={() => setView("choices")}>{t("Exit Advanced")}</Button> : null}
     </section>
   );
 }
