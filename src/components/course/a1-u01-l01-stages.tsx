@@ -15,7 +15,7 @@ import { useLearner } from "@/lib/progress";
 type StageContent = { basic: string[]; advanced: string[]; ai: AiActivity };
 type StageProps = {
   course: Course; unit: Unit; section: Section; activity: Extract<Activity, "learn" | "listen" | "speak" | "practice" | "review">;
-  done: boolean; context: () => AiContext; onBack?: () => void;
+  done: boolean; context: () => AiContext; onBack?: () => void; startAdvanced?: boolean;
 };
 
 const CONTENT: Record<StageProps["activity"], StageContent> = {
@@ -174,13 +174,13 @@ function stageKey(sectionId: string, activity: Activity, stage: "basic" | "advan
   return `${sectionId}/${activity}/${stage}`;
 }
 
-export function A1LessonStages({ course, unit, section, activity, done, context, onBack }: StageProps) {
+export function A1LessonStages({ course, unit, section, activity, done, context, onBack, startAdvanced }: StageProps) {
   const content = CONTENT[activity];
   const basicRecord = useLearner((p) => p.course.activities[stageKey(section.id, activity, "basic")]);
   const advancedRecord = useLearner((p) => p.course.activities[stageKey(section.id, activity, "advanced")]);
   const basicDone = done || basicRecord?.status === "completed";
   const advancedDone = advancedRecord?.status === "completed";
-  const [view, setView] = useState<"basic" | "choices" | "advanced">(basicDone ? "choices" : "basic");
+  const [view, setView] = useState<"basic" | "choices" | "advanced">(startAdvanced ? "advanced" : basicDone ? "choices" : "basic");
   const [index, setIndex] = useState(0);
 
   useEffect(() => { setIndex(0); }, [view]);
@@ -235,14 +235,14 @@ export function A1LessonStages({ course, unit, section, activity, done, context,
             <Button size="lg" className="w-full" onClick={() => {
               progressRepository.complete(unit, section, activity);
               progressRepository.completeStage(unit, section, activity, "basic");
-              setView("choices");
-            }}>{t("Complete Basic")}</Button>
+              if (onBack) onBack(); else setView("choices");
+            }}>{t("Done")}</Button>
           ) : (
             <>
               <Button size="lg" className="w-full" onClick={() => {
                 progressRepository.completeStage(unit, section, activity, "advanced");
-                setView("choices");
-              }}>{t("Complete Advanced")}</Button>
+                if (onBack) onBack(); else setView("choices");
+              }}>{t("Done")}</Button>
             </>
           )}
         </div>
