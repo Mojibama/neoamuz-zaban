@@ -23,11 +23,12 @@ import { canSpeak, speakSequence, stopSpeaking } from "@/lib/speech";
 
 type Props = { course: Course; unit: Unit; section: Section; onBack?: () => void };
 
-export function DoneButton({ unit, section, activity, done }: { unit: Unit; section: Section; activity: Activity; done: boolean }) {
-  return done ? (
-    <p role="status" className="mt-4 rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Activity completed")}</p>
-  ) : (
-    <Button size="lg" className="mt-4 w-full" onClick={() => progressRepository.complete(unit, section, activity)}>{t("Mark as done")}</Button>
+export function DoneButton({ unit, section, activity, done, onBack }: { unit: Unit; section: Section; activity: Activity; done: boolean; onBack?: () => void }) {
+  return (
+    <Button size="lg" className="mt-4 w-full" variant={done ? "success" : "primary"} onClick={() => {
+      progressRepository.complete(unit, section, activity);
+      onBack?.();
+    }}>{t("Done")}</Button>
   );
 }
 
@@ -225,7 +226,7 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
     ...(section.criteria.length ? [<Card key="criteria"><h2 className="text-lg">{t("Check yourself")}</h2><ul className="mt-2 list-disc ps-5 text-sm">{section.criteria.map((c) => <li key={c}><RichText text={c} lang={course.target} /></li>)}</ul></Card>] : []),
     ...(section.task ? [<Card key="task"><h2 className="text-lg">{t("Try it")}</h2><p className="mt-2"><RichText text={section.task} lang={course.target} /></p><p className="mt-2 text-sm text-muted">{t("Try saying or writing your own response before moving on.")}</p></Card>] : []),
     <div key="finish" className="grid gap-3">
-      <DoneButton unit={unit} section={section} activity="learn" done={done} />
+      <DoneButton unit={unit} section={section} activity="learn" done={done} onBack={onBack} />
       <AiPractice context={context} activity="grammar" />
     </div>,
   ];
@@ -249,7 +250,7 @@ function ListenSlides({ course, unit, section, done, context, onBack }: Props & 
     ...(expandedVocabulary.length ? [<SupplementalBlocks key="listen-vocabulary" title="Expanded vocabulary" blocks={expandedVocabulary} lang={course.target} />] : []),
     ...(expandedExpressions.length ? [<SupplementalBlocks key="listen-expressions" title="Useful expressions" blocks={expandedExpressions} lang={course.target} />] : []),
     <div key="finish" className="grid gap-3">
-      <DoneButton unit={unit} section={section} activity="listen" done={done} />
+      <DoneButton unit={unit} section={section} activity="listen" done={done} onBack={onBack} />
       <AiPractice context={context} activity="review" />
     </div>,
   ];
@@ -279,7 +280,7 @@ function SpeakSlides({ course, unit, section, done, context, onBack }: Props & {
     ...(expandedSpeaking.length ? [<SupplementalBlocks key="expanded-speaking" title="Speaking activities" blocks={expandedSpeaking} lang={course.target} />] : []),
     <div key="finish" className="grid gap-3">
       <p className="rounded-md bg-paper-deep p-3 text-sm">{t("The app does not record or score your pronunciation. Practise the conversation aloud, then try it with AI.")}</p>
-      <DoneButton unit={unit} section={section} activity="speak" done={done} />
+      <DoneButton unit={unit} section={section} activity="speak" done={done} onBack={onBack} />
       <AiPractice context={context} activity={section.dialogue.length ? "roleplay" : "speaking"} />
     </div>,
   ];
@@ -307,6 +308,7 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
       <p className="text-sm text-muted">{t("{done} of {total} correct", { done: count, total: section.exercises.length })}</p>
       {all ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Activity completed")}</p> : null}
       <AiPractice context={context} activity="writing" />
+      <DoneButton unit={unit} section={section} activity="practice" done={all} onBack={onBack} />
     </div>,
   ];
   return <SlideDeck title={t("Write")} slides={slides} storageKey={`${section.id}/write`} onBack={onBack} />;
@@ -333,7 +335,7 @@ function ReviewSlides({ course, unit, section, context, onBack }: Props & { done
     <div key="finish" className="grid gap-3">
       <p className="text-sm text-muted">{t("{done} of {total} correct", { done: correct, total: questions.length })}</p>
       {allCorrect ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Review completed")}</p> : <p className="rounded-md bg-paper p-3 text-sm">{t("Correct every answer to complete this review. You can try each question again.")}</p>}
-      {onBack ? <Button variant="secondary" className="w-full" onClick={onBack}>{t("Back to lesson activities")}</Button> : null}
+      <DoneButton unit={unit} section={section} activity="review" done={allCorrect} onBack={onBack} />
     </div>,
   ];
   return <SlideDeck title={t("Review")} slides={slides} storageKey={section.id + "/review"} onBack={onBack} />;
@@ -377,7 +379,7 @@ function VocabularySlides({ course, unit, section, context, done, onBack }: Prop
       </div>
     </Card>),
     <div key="finish" className="grid gap-3">
-      <DoneButton unit={unit} section={section} activity="vocabulary" done={done} />
+      <DoneButton unit={unit} section={section} activity="vocabulary" done={done} onBack={onBack} />
       {onBack ? <Button variant="secondary" className="w-full" onClick={onBack}>{t("Back to lesson activities")}</Button> : null}
     </div>,
   ];
@@ -408,12 +410,12 @@ function ConversationSlides({ course, unit, section, context, done, onBack }: Pr
       </Card>,
       <AiPractice context={mode === "guided" ? guidedContext : freeContext} activity={mode === "guided" ? "speaking" : "conversation"} />,
     ] : []),
-    <div key="finish"><DoneButton unit={unit} section={section} activity="conversation" done={done} /></div>,
+    <div key="finish"><DoneButton unit={unit} section={section} activity="conversation" done={done} onBack={onBack} /></div>,
   ];
   return <SlideDeck title={t("Conversation")} slides={slides} storageKey={section.id + "/conversation"} onBack={onBack} />;
 }
 
-export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext }) {
+export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext; startAdvanced?: boolean }) {
   if (props.section.id === "a1-u01-l01-s" && (activity === "learn" || activity === "practice")) {
     return <A1LessonStages {...props} activity={activity} done={done} />;
   }
