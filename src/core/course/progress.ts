@@ -13,7 +13,7 @@ export type State = "completed" | "in_progress" | "available";
 
 /** Only activities the section has material for. */
 export function activitiesOf(section: Section): Activity[] {
-  const has: Record<Activity, boolean> = {
+  const has: Record<(typeof ACTIVITIES)[number], boolean> = {
     learn: true,
     vocabulary: section.phrases.length > 0,
     conversation: section.phrases.length > 0 || section.dialogue.length > 0,
