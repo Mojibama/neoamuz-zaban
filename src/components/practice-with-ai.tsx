@@ -75,10 +75,7 @@ export function PracticeWithAI({
       {sent ? (
         <div role="status" className="mt-2 text-sm text-muted">
           <p>{outcome(sent.result)}</p>
-          <details className="mt-2" open={!sent.result.copied && !sent.result.inLink}>
-            <summary className="cursor-pointer font-semibold text-accent">{t("Show the prompt")}</summary>
-            <textarea readOnly dir="auto" rows={8} value={sent.prompt} onFocus={(e) => e.target.select()} aria-label={t("Show the prompt")} className="mt-2 w-full rounded-xl border border-line bg-paper p-3 text-sm text-ink" />
-          </details>
+          {!sent.result.copied && !sent.result.inLink ? <p className="text-xs">{t("You can copy the prepared prompt from the assistant handoff message.")}</p> : null}
         </div>
       ) : null}
     </div>
