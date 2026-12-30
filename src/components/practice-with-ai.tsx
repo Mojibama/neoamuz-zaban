@@ -44,7 +44,6 @@ export function PracticeWithAI({
           </select>
         </label>
       ) : null}
-      {compact ? <p className="mb-2 text-xs text-muted">{t("Paste it in ChatGPT and send it.")}</p> : null}
       <Button
         variant="secondary"
         size="lg"
