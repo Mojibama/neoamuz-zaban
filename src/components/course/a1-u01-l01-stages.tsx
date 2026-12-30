@@ -244,7 +244,7 @@ export function A1LessonStages({ course, unit, section, activity, done, context 
               }}>{t("Complete Advanced")}</Button>
               <Card>
                 <h3 className="font-semibold">{t("Want extra practice?")}</h3>
-                <p className="mt-1 text-sm text-muted">{t("Optional online practice with your own ChatGPT account. The lesson itself works offline.")}</p>
+                <p className="mt-1 text-sm text-muted">{t("Optional online practice with your own ChatGPT account.")}</p>
                 <PracticeWithAI compact activity={content.ai} context={() => ({ ...context(), question: `I have completed the optional Advanced ${ACTIVITY_LABEL[activity]} stage for French A1 greetings. Give me one short, activity-specific challenge at a time. Compare French with English, explain in simple English, and wait for my answer before giving feedback.` })} only={[content.ai]} />
               </Card>
             </>
@@ -262,5 +262,5 @@ export function A1LessonStages({ course, unit, section, activity, done, context 
 }
 
 const ACTIVITY_LABEL: Record<StageProps["activity"], string> = {
-  learn: "Learning", listen: "Listening", speak: "Speaking", practice: "Write", review: "Review",
+  learn: "Learning", listen: "Listening", speak: "Speaking", practice: "Writing", review: "Review",
 };
