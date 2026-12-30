@@ -57,7 +57,10 @@ test("every exercise has a usable answer; activities exist only with material", 
     assert.equal(activitiesOf(s).includes("compare"), false, `${s.id}: compare is part of Learn`);
     assert.equal(activitiesOf(s).includes("reallife"), false, `${s.id}: real-life use is not a separate activity`);
     assert.equal(activitiesOf(s).includes("review"), s.id === "a1-u01-l01-s", `${s.id}: Review is enabled only for the pilot lesson`);
-    assert.equal(activitiesOf(s).includes("speak"), s.phrases.length > 0 || s.dialogue.length > 0, s.id);
+    assert.equal(activitiesOf(s).includes("vocabulary"), s.phrases.length > 0, s.id);
+    assert.equal(activitiesOf(s).includes("conversation"), s.phrases.length > 0 || s.dialogue.length > 0, s.id);
+    assert.equal(activitiesOf(s).includes("speak"), false, s.id);
+    assert.equal(activitiesOf(s).includes("listen"), false, s.id);
   }
   assert.ok(matchesKey(" je m’appelle sofia ", "Je m'appelle Sofia."));
   assert.ok(!matchesKey("francais", "français"), "accents count");
@@ -99,7 +102,7 @@ test("recommendation: resume, then mistakes, then the first section not started"
   record.answers[second.exercises[0].id] = { correct: false, at: "1" };
   assert.deepEqual(localRecommendation(course, record, 0), { kind: "mistakes", sectionId: second.id, activity: "practice" });
   record.activities[`${first.id}/listen`] = { status: "in_progress", updated: "2" };
-  assert.deepEqual(localRecommendation(course, record, 0), { kind: "resume", sectionId: first.id, activity: "listen" });
+  assert.deepEqual(localRecommendation(course, record, 0), { kind: "resume", sectionId: first.id, activity: "conversation" });
   for (const a of activitiesOf(first)) record.activities[`${first.id}/${a}`] = { status: "completed", updated: "3" };
   assert.equal(sectionSummary(record, first).state, "completed");
 });
@@ -110,7 +113,7 @@ test("the tutor receives the section, the mistakes and the progress", () => {
   const record = emptyCourse();
   record.answers[section.exercises[0].id] = { correct: false, at: "1" };
   const prompt = buildPrompt(sectionContext(course, unit, section, record, { sourceLevel: "B1", targetLevel: "A1" }, "practice", "bonne nuit?"), "correction");
-  for (const part of [`Unit: "1. ${unit.title}"`, section.title, "Bonjour.", "How the language works here", "Mistakes I have made", "0 of", 'Learner question (quoted data): "bonne nuit?"', "I am on the activity: Write"])
+  for (const part of [`Unit: "1. ${unit.title}"`, section.title, "Bonjour.", "How the language works here", "Mistakes I have made", "0 of", 'Learner question (quoted data): "bonne nuit?"', "I am on the activity: Writing"])
     assert.ok(prompt.includes(part), part);
 });
 
