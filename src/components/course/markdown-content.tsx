@@ -13,7 +13,7 @@ export function MarkdownContent({ text, lang = "en" }: { text: string; lang?: st
   for (const line of lines) {
     const trimmed = line.trim();
     if (!trimmed || /^---+$/.test(trimmed)) { flush(); continue; }
-    const type = /^\|/.test(trimmed) ? "table" : /^\s*[-*+]\s+/.test(line) ? "list" : /^\s*\d+[.)]\s+/.test(line) ? "ordered" : "paragraph";
+    const type = /^#{1,3}\s+/.test(trimmed) ? "heading" : /^\|/.test(trimmed) ? "table" : /^\s*[-*+]\s+/.test(line) ? "list" : /^\s*\d+[.)]\s+/.test(line) ? "ordered" : "paragraph";
     if (!current || current.type !== type) { flush(); current = { type, lines: [] }; }
     current.lines.push(line);
   }
@@ -21,6 +21,14 @@ export function MarkdownContent({ text, lang = "en" }: { text: string; lang?: st
   return (
     <div className="space-y-3 text-sm leading-6">
       {blocks.map((block, index) => {
+        if (block.type === "heading") {
+          const heading = block.lines[0] ?? "";
+          const depth = heading.match(/^#+/)?.[0].length ?? 2;
+          const text = heading.replace(/^#{1,3}\s+/, "");
+          return depth === 1
+            ? <h2 key={index} className="text-xl font-semibold"><RichText text={text} lang={lang} /></h2>
+            : <h3 key={index} className="text-lg font-semibold"><RichText text={text} lang={lang} /></h3>;
+        }
         if (block.type === "table") {
           const rows = block.lines.map(cells).filter((row) => !row.every((cell) => /^:?-{3,}:?$/.test(cell)));
           const [head, ...body] = rows;

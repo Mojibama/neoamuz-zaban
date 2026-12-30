@@ -22,37 +22,44 @@ export function PracticeWithAI({
   activity: initial = "conversation",
   onOpen,
   only,
+  compact = false,
 }: {
   context: () => AiContext;
   activity?: AiActivity;
   onOpen?: (activity: AiActivity) => void;
   /** Limits the list to the activities that fit where the learner came from. */
   only?: readonly AiActivity[];
+  /** Render only the action button when the surrounding activity card owns the layout. */
+  compact?: boolean;
 }) {
   const [activity, setActivity] = useState<AiActivity>(initial);
   const [sent, setSent] = useState<{ prompt: string; result: HandoffResult } | null>(null);
   if (!can("ai.handoff")) return null;
+  const choices = Object.entries(AI_ACTIVITIES).filter(([key]) => !only || only.includes(key as AiActivity));
+  const showSelector = choices.length > 1;
   return (
-    <div className="mt-4 rounded-2xl bg-card p-4 shadow-card">
-      <label className="block text-sm font-semibold text-muted">
-        {t("Activity")}
-        <select
-          value={activity}
-          onChange={(e) => {
-            setActivity(e.target.value as AiActivity);
-            setSent(null);
-          }}
-          className="mt-1 h-11 w-full rounded-md border border-line bg-paper px-3 text-base text-ink"
-        >
-          {Object.entries(AI_ACTIVITIES).filter(([key]) => !only || only.includes(key as AiActivity)).map(([key, label]) => (
-            <option key={key} value={key}>{t(label)}</option>
-          ))}
-        </select>
-      </label>
+    <div className={compact ? "min-w-0" : "mt-4 rounded-2xl bg-card p-4 shadow-card"}>
+      {showSelector ? (
+        <label className="block text-sm font-semibold text-muted">
+          {t("Activity")}
+          <select
+            value={activity}
+            onChange={(e) => {
+              setActivity(e.target.value as AiActivity);
+              setSent(null);
+            }}
+            className="mt-1 h-11 w-full rounded-md border border-line bg-paper px-3 text-base text-ink"
+          >
+            {choices.map(([key, label]) => (
+              <option key={key} value={key}>{t(label)}</option>
+            ))}
+          </select>
+        </label>
+      ) : null}
       <Button
         variant="secondary"
         size="lg"
-        className="mt-3 w-full"
+        className={compact ? "w-full" : "mt-3 w-full"}
         onClick={() => {
           const prompt = buildPrompt(context(), activity);
           void assistant.send({ text: prompt }).then(
@@ -63,7 +70,7 @@ export function PracticeWithAI({
         }}
       >
         <MessageCircle className="size-4" />
-        {t("Practice with {provider}", { provider: assistant.name })}
+        {compact ? t("Practice with AI") : t("Practice with {provider}", { provider: assistant.name })}
       </Button>
       {sent ? (
         <div role="status" className="mt-2 text-sm text-muted">

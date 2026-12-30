@@ -165,11 +165,6 @@ function UnitView({ unit, record }: { unit: Unit; record: CourseRecord }) {
           </li>
         ))}
       </ul>
-      {unit.review ? (
-        <p className="mt-4 rounded-xl bg-target-soft p-4 text-sm">
-          <strong>{t("Unit review")}:</strong> {unit.review.replace(/`/g, "")}
-        </p>
-      ) : null}
     </div>
   );
 }

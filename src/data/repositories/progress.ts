@@ -26,6 +26,9 @@ export const progressRepository = {
     useProgress.getState().setActivity(activityKey(section.id, activity), "completed");
     track({ name: "activity_completed", ...ids(unit, section, activity) });
   },
+  completeStage(_unit: Unit, section: Section, activity: Activity, stage: "basic" | "advanced") {
+    useProgress.getState().setActivity(`${section.id}/${activity}/${stage}`, "completed");
+  },
   answer(unit: Unit, section: Section, exerciseId: string, correct: boolean) {
     useProgress.getState().answerExercise(exerciseId, correct);
     track({ name: "answer_submitted", ...ids(unit, section, "practice"), correct });

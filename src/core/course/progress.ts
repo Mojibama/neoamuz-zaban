@@ -2,9 +2,9 @@
 import type { CourseRecord } from "../progress/model.ts";
 import type { Course, Exercise, Section, Unit } from "./types.ts";
 
-export const ACTIVITIES = ["learn", "compare", "listen", "speak", "practice", "reallife"] as const;
+export const ACTIVITIES = ["learn", "compare", "listen", "speak", "practice", "review", "reallife"] as const;
 export type Activity = (typeof ACTIVITIES)[number];
-export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", reallife: "Real-life Use" };
+export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", review: "Review", reallife: "Real-life Use" };
 export type State = "completed" | "in_progress" | "available";
 
 /** Only activities the section has material for. */
@@ -16,6 +16,8 @@ export function activitiesOf(section: Section): Activity[] {
     listen: section.phrases.length > 0,
     speak: section.phrases.length > 0 || section.dialogue.length > 0,
     practice: section.exercises.length > 0,
+    // The pilot lesson has its own short, repeatable review activity.
+    review: section.id === "a1-u01-l01-s",
     // Real-life use is woven into Learn and Write, not a separate destination.
     reallife: false,
   };

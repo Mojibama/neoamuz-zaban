@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { PracticeWithAI } from "@/components/practice-with-ai";
+import { A1LessonStages } from "@/components/course/a1-u01-l01-stages";
 import { can } from "@/platform/entitlements";
 import { SlideDeck } from "@/components/course/slide-deck";
 import { SupplementalBlocks } from "@/components/course/supplemental-content";
@@ -316,6 +317,9 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
 }
 
 export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext }) {
+  if (props.section.id === "a1-u01-l01-s" && (activity === "learn" || activity === "listen" || activity === "speak" || activity === "practice" || activity === "review")) {
+    return <A1LessonStages {...props} activity={activity} done={done} />;
+  }
   if (activity === "learn" || activity === "compare") return <LearnSlides {...props} done={done} />;
   if (activity === "listen") return <ListenSlides {...props} done={done} />;
   if (activity === "speak") return <SpeakSlides {...props} done={done} />;

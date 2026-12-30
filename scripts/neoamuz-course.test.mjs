@@ -56,6 +56,7 @@ test("every exercise has a usable answer; activities exist only with material", 
     }
     assert.equal(activitiesOf(s).includes("compare"), false, `${s.id}: compare is part of Learn`);
     assert.equal(activitiesOf(s).includes("reallife"), false, `${s.id}: real-life use is not a separate activity`);
+    assert.equal(activitiesOf(s).includes("review"), s.id === "a1-u01-l01-s", `${s.id}: Review is enabled only for the pilot lesson`);
     assert.equal(activitiesOf(s).includes("speak"), s.phrases.length > 0 || s.dialogue.length > 0, s.id);
   }
   assert.ok(matchesKey(" je m’appelle sofia ", "Je m'appelle Sofia."));
