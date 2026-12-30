@@ -1,13 +1,13 @@
 import { Link } from "@tanstack/react-router";
 import { BookA, BookOpen, Check, MessagesSquare, Newspaper, PenLine, Trophy } from "lucide-react";
 import { useEffect, useRef } from "react";
-import { config } from "@/legacy";
+import { config } from "@/config/language-pair";
 import { nodes, units } from "@/data/course/path";
 import { t } from "@/lib/i18n";
 import { cn } from "@/lib/cn";
 import { useHydrated, useLearner } from "@/lib/progress";
 
-/** The roadmap of the original A1 course, kept with its progress. */
+/** Compatibility roadmap view backed by the current original A1 course. */
 const ICONS = { words: BookA, practice: PenLine, talk: MessagesSquare, read: Newspaper, check: Trophy };
 const SHIFT = [0, 44, 72, 44, 0, -44, -72, -44];
 const COLORS = ["#2450d8", "#5b32bd", "#08637a", "#1763c4", "#8f3aa8"];
@@ -24,7 +24,7 @@ export function ClassicPathPage() {
 
   return (
     <div>
-      <h1 className="text-3xl">{t("Previous A1 course")}</h1>
+      <h1 className="text-3xl">{t("A1 course roadmap")}</h1>
       <p className="mt-1 text-sm text-muted">
         {t("{done} of {total} steps done", { done: hydrated ? finished : 0, total: nodes.length })}
       </p>

@@ -6,7 +6,7 @@ import { Reading, Talk, Words } from "@/components/path-story";
 import { Rich } from "@/components/rich";
 import { Topic } from "@/components/topic";
 import { Button } from "@/components/ui/button";
-import { config } from "@/legacy";
+import { config } from "@/config/language-pair";
 import { PASS } from "@/data/course";
 import { isCard, nodeExercises, nodes, shuffle, tokens, units, type Exercise, type PathNode } from "@/data/course/path";
 import { t } from "@/lib/i18n";

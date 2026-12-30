@@ -31,4 +31,4 @@ The debug APK is signed with a new key on each build, so it cannot update an ins
 
 `docs/`: ARCHITECTURE, CONTENT-AUTHORING, MIGRATION, AI, BRAND, FUTURE, LICENSING, VERSIONING.
 
-**Licensing:** the original word list is non-commercial (CC BY-NC-SA 4.0). It is retained for reference and is not imported by the application. See `docs/LICENSING.md`.
+**Licensing:** non-commercial and unverified legacy course files have been removed. The active A1 course and replacement reference material are original NeoAmuz content. Separately licensed CC BY-SA verb and phrase datasets remain with attribution and share-alike terms. See `docs/LICENSING.md`.

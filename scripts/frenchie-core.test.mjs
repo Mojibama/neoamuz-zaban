@@ -36,6 +36,7 @@ test("shipped content is valid; only en-fr can be studied", () => {
 test("a path switched to the engine needs published lessons", () => {
   const files = copy();
   files["learning-paths/en-fr/path.json"].contentSource = "engine";
+  files["learning-paths/en-fr/path.json"].bundledCourse = false;
   assert.equal(isPathAvailable(buildCatalog(files), "en-fr"), false);
 });
 

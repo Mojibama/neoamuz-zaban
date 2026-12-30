@@ -4,13 +4,24 @@
   "source": "en",
   "target": "fr",
   "status": "active",
-  "contentSource": "legacy",
+  "contentSource": "engine",
   "sourceProficiency": "B2",
   "targetProficiency": "A1",
   "levels": [
-    { "level": "A1", "status": "active" },
-    { "level": "A2", "status": "planned" }
+    {
+      "level": "A1",
+      "status": "active"
+    },
+    {
+      "level": "A2",
+      "status": "planned"
+    }
   ],
   "units": [],
-  "samples": { "word": "bonjour", "meaning": "hello", "sentence": "Bonjour, comment ça va ?" }
+  "samples": {
+    "word": "bonjour",
+    "meaning": "hello",
+    "sentence": "Bonjour, comment ça va ?"
+  },
+  "bundledCourse": true
 }

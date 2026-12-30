@@ -19,10 +19,12 @@ const source = read("../content/source/Frenchie_A1_Original_Content_for_Claude.m
 const course = JSON.parse(read("../src/courses/en-fr-a1.json"));
 const sections = allSections(course);
 
-test("the new course stays hidden until its path selects the engine", () => {
-  assert.equal(usesCourseEngine("legacy"), false);
+test("the original NeoAmuz A1 course is the active bundled course", () => {
   assert.equal(usesCourseEngine("engine"), true);
-  assert.equal(usesCourseEngine(undefined), false);
+  assert.equal(usesCourseEngine("legacy"), false);
+  const path = JSON.parse(read("../src/content/learning-paths/en-fr/path.json"));
+  assert.equal(path.contentSource, "engine");
+  assert.equal(path.bundledCourse, true);
 });
 
 test("12 units, 48 lessons, stable ids", () => {
@@ -124,5 +126,7 @@ test("events are dropped without consent", () => {
 test("the non-commercial word list is not imported anywhere", () => {
   const files = readdirSync(at("../src"), { recursive: true }).filter((f) => /\.tsx?$/.test(f));
   for (const f of files) assert.doesNotMatch(readFileSync(join(at("../src"), f), "utf8"), /from ["'][^"']*vocab\.json|import\(["'][^"']*vocab\.json/, f);
-  assert.ok(existsSync(at("../src/legacy/en-fr/vocab.json")), "kept in the repository, not shipped");
+  for (const file of ["vocab.json", "course.json", "path.json", "pronunciation.ts"])
+    assert.equal(existsSync(at(`../src/legacy/en-fr/${file}`)), false, `${file} must be removed from the commercial source tree`);
+  assert.equal(existsSync(at("../VOCAB-LICENSE.md")), false);
 });

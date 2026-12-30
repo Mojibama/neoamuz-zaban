@@ -155,8 +155,10 @@ export const pathSchema = z.strictObject({
   source: code,
   target: code,
   status: z.enum(["active", "coming-soon", "demo"]),
-  /** "legacy" keeps the original course on screen; "engine" shows the lessons of this format. */
+  /** "legacy" selects the retired compatibility path; "engine" selects authored or bundled course content. */
   contentSource: z.enum(["legacy", "engine"]).default("engine"),
+  /** Content is supplied by the typed bundled-course repository rather than lesson JSON files. */
+  bundledCourse: z.boolean().default(false),
   sourceProficiency: proficiency,
   targetProficiency: level,
   levels: z.array(z.strictObject({ level, status: z.enum(["active", "planned"]) })).min(1),

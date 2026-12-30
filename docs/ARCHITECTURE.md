@@ -14,18 +14,18 @@
 | Lesson screens | `src/components/engine/` |
 | Routes | `/setup`, `/learn/$pathId`, `/learn/$pathId/$lessonId`, `/studio` |
 | Content | `src/content/` |
-| Original course (temporary) | `src/legacy/en-fr/`, `src/data/`, and the older routes |
+| Bundled A1 course | `src/courses/en-fr-a1.json` and `src/core/course/` |
 
 ## Progress
 
-Storage key `premiers-pas-progress`, schema version 2:
+Storage key `premiers-pas-progress`, schema version 3:
 
 ```
 { activePathId, profile: { proficiency: {fr: "A1", en: "B2"}, speechRate },
   migrationIssue,
   paths: { "en-fr": { source, target, streak, lastDay, lastLesson,
                       lessons, exercises, conversations, leitnerCards,
-                      …records of the original course } } }
+                      …retired legacy records (kept for compatibility) } } }
 ```
 
 Proficiency belongs to a language; everything else belongs to a path. "Reset" clears one path.
@@ -34,10 +34,8 @@ nothing is shown from it before hydration finishes.
 
 ## Limits
 
-- The original course (roadmap, 87 lessons, phrases, verbs, word search and dictionary pages,
-  exams) works only for `en-fr` while its `contentSource` is `legacy`.
-- The new format has no verb tables or phrase book, word search over its vocabulary, or screen for
-  reviewing mistakes (mistakes are recorded and sent to ChatGPT).
+- The active English-to-French A1 course is the bundled 12-unit, 48-section NeoAmuz course. Separately licensed CC BY-SA verb and phrase references remain available with attribution.
+- The active course is A1 only. The verb tables and phrase collection are separate CC BY-SA reference datasets with required attribution and share-alike conditions.
 - Only the English interface exists. Lesson text is shown right-to-left for Persian and Arabic and has
   been tried with short test sentences only, not real course material; menus stay left-to-right.
 - Localised text needs the exact language code; there is no `pt-BR` → `pt` fallback.

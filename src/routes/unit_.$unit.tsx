@@ -3,7 +3,7 @@ import { Play } from "lucide-react";
 import { useEffect } from "react";
 import { Topic } from "@/components/topic";
 import { Button } from "@/components/ui/button";
-import { config } from "@/legacy";
+import { config } from "@/config/language-pair";
 import { units } from "@/data/course/path";
 import { t } from "@/lib/i18n";
 

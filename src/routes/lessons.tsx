@@ -83,8 +83,7 @@ function LessonsPage() {
         {exam("final", "final exam")}
       </ol>
       <p className="mt-8 text-xs leading-5 text-muted">
-        Verb tables and phrases adapted from Learn French for Beginners by Avtar Singh, CC BY-SA 4.0. Word list: Mon Vocab
-        (Lexique, Wiktionary, Tatoeba, FLELex), CC BY-NC-SA 4.0.
+        NeoAmuz A1 course material is original. The separately licensed verb and phrase references are credited in the app's Credits page.
       </p>
     </div>
   );

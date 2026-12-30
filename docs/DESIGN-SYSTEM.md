@@ -11,4 +11,4 @@ Tokens are in `src/styles.css`. Do not put body text in the fill colours; their 
 Shared components (`src/components/ui/`): Button, Card, Progress, StateBadge (Completed, In
 progress, Available, Locked), SelectField, EmptyState and LoadingState. Errors use the router's
 error page and inline `bg-danger-soft` messages. There is no dialog, because no screen needs one.
-The original course's pages use the new colours but keep their own layouts.
+The retained reference pages use the shared design tokens and current A1 source material.

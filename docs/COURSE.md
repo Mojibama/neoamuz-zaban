@@ -16,12 +16,10 @@ Course → Unit → Section → Activity.
 ## Progress (schema 3)
 Each path record gained `course`: activity states, exercise answers, last section and the latest
 200 state changes. Version 2 data is copied to `premiers-pas-progress.backup-v2` before the first
-rewrite. Nothing old is changed or removed. No progress is transferred from the original course
-(see `A1-CONTENT-COMPARISON.md`).
+rewrite. The unverified legacy course content has been removed. Existing legacy progress fields remain stored for backward compatibility, but no progress is transferred to new sections because equivalence has not been established.
 
 ## Recommendation
-`localRecommendation` in `src/core/course/progress.ts`: unfinished activity, then missed questions
-(new course, then old quizzes), then the first section not started. Replace it with another
+`localRecommendation` in `src/core/course/progress.ts`: unfinished activity, then missed questions in the active course, then the first section not started. Replace it with another
 `RecommendationProvider` later.
 
 ## Data access

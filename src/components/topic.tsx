@@ -1,6 +1,6 @@
 import { Volume2 } from "lucide-react";
 import { Cell, Rich } from "@/components/rich";
-import { config } from "@/legacy";
+import { config } from "@/config/language-pair";
 import type { PathTopic } from "@/data/course/path";
 import { t } from "@/lib/i18n";
 import { speak } from "@/lib/speech";

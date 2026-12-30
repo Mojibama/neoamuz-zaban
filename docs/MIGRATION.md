@@ -1,44 +1,22 @@
-# From the original course to the new format
+# Legacy content retirement and A1 activation
 
-Nothing in the original course has been removed or rewritten.
+The unverified legacy English-to-French course and roadmap have been removed from the commercial source tree. The active path `src/content/learning-paths/en-fr/path.json` now selects the original NeoAmuz A1 course in `src/courses/en-fr-a1.json` through the bundled course repository.
 
-## Now
-`learning-paths/en-fr/path.json` has `"contentSource": "legacy"`: learners see the original course.
-New lessons can be added as drafts or published next to it and checked under Content preview.
+## Retired content
 
-## Publishing new material safely
-1. Add it with `"status": "draft"`; learners do not see drafts. Do not list an id that is already
-   released (`scripts/released-ids.json`).
-2. `node scripts/validate-content.mjs` until it reports 0 errors.
-3. Review each lesson under Content preview, and record its licence in `LICENSING.md`.
-4. Mark approved lessons `"published"`.
+- `src/legacy/en-fr/vocab.json` (CC BY-NC-SA 4.0) was deleted.
+- `src/legacy/en-fr/course.json` and `path.json` (no written licence on file) were deleted.
+- The previous `src/legacy/en-fr/pronunciation.ts`, `src/data/dialogues.ts`, and `src/data/grammar.ts` were replaced with newly authored NeoAmuz materials.
+- The searchable word list now uses only the original A1 course. Unverified A2 vocabulary was removed.
 
-## Switching (only after explicit approval)
-1. List the published lessons in the path's `units`.
-2. Set `"contentSource": "engine"`. Home and Roadmap show the new lessons.
-3. Old progress stays under `paths["en-fr"]`; setting `"legacy"` again restores it on screen.
-   New lessons start unfinished. Streak and Leitner cards carry over.
+## Apply the source overlay
 
-**Not ready yet:** switching also takes the original lessons, phrase book, verb tables, dictionary,
-exams and review out of the menus. Keeping them beside the new lessons needs a small change first.
+After copying the supplied overlay files over the repository, run `bash scripts/apply-commercial-cleanup.sh` from any directory. The script deletes the retired legacy data files and the old duplicate datasets; the permitted CC BY-SA datasets are already supplied under `src/data/licensed/`.
 
-## Going back to the earlier data format
-The untouched old data is in `premiers-pas-progress.backup-v1`. Work done after the update is only
-in the new record, so going back to an older build loses it.
+## Progress preservation
 
-## Removing the old course (a later, separate step)
-Delete `src/legacy/`, `src/data/`, the legacy routes (`path_.$nodeId`, `unit_`, `lessons*`, `exam_`,
-`review`, `phrases`, `word_`, `verbs*`, `talk*`, `grammar`), `components/path-story.tsx`, `topic.tsx`,
-`rich.tsx`, `quiz-runner.tsx`, and the legacy branches in `path.tsx`, `index.tsx`, `leitner.tsx`,
-`practice.tsx`, `lib/swipe.ts`. Keep the old record fields in the progress model.
+The storage key and progress schema remain unchanged. Legacy progress fields remain in the stored record for backward compatibility and are not deleted or silently remapped. The new course uses its separate `course` progress record. No old lesson or roadmap progress is claimed as equivalent to a new section.
 
-## Saved data
-On first start of this version, version 1 data is copied to `premiers-pas-progress.backup-v1` and
-moved into `paths["en-fr"]`. Unreadable data is moved to `premiers-pas-progress.unreadable`. Both
-cases are never silently discarded; anything that cannot be moved is reported on screen.
+## New course
 
-Uninstalling the Android app deletes this storage, backups included.
-
-## New A1 course
-See `COURSE.md`. The original A1 roadmap is at `/classic` (Practice → Previous A1 course) and the
-original lessons stay under Practice → Lessons.
+See `COURSE.md` and `content/source/Frenchie_A1_Original_Content_for_Claude.md`. The active course contains 12 units and 48 sections. The old course pages that remain in the source tree use adapters over the new A1 content; they no longer load the removed legacy course JSON. The remaining CC BY-SA reference datasets were moved to `src/data/licensed/`, and language-pair configuration was moved to `src/config/language-pair.ts`.

@@ -14,8 +14,8 @@
  *   This must be a middleware transforming `next()`: h3 discards the `response`
  *   runtime hook's return value, and `render:html` does not exist in Nitro v3.
  */
-import installPageTemplate from "../../scripts/install-page.html?raw";
-import { grokOgIdentity } from "virtual:grok-og-identity";
+import installPageTemplate from "#grok-pwa/install-page";
+import { grokOgIdentity } from "#grok-pwa/og-identity";
 import {
   acceptsHtml,
   createHeadInjector,

@@ -19,6 +19,7 @@ import {
 } from "./grok-pwa-shared.mjs";
 
 export const GROK_OG_IDENTITY_ID = "virtual:grok-og-identity";
+export const GROK_INSTALL_PAGE_ID = "virtual:grok-install-page";
 
 const INSTALL_PAGE_PATH = join(dirname(fileURLToPath(import.meta.url)), "install-page.html");
 
@@ -155,15 +156,34 @@ export function grokPwaPlugin() {
   let root = process.cwd();
   return {
     name: "app-builder:grok-pwa",
+    nitro: {
+      setup(nitro) {
+        nitro.options.virtual["#grok-pwa/install-page"] =
+          `export default ${JSON.stringify(readFileSync(INSTALL_PAGE_PATH, "utf8"))};`;
+        nitro.options.virtual["#grok-pwa/og-identity"] =
+          `export const grokOgIdentity = ${JSON.stringify(snapshotOgIdentity(root))};`;
+      },
+    },
     configResolved(config) {
       root = config.root;
     },
     resolveId(id) {
       if (id === GROK_OG_IDENTITY_ID) return `\0${GROK_OG_IDENTITY_ID}`;
+      if (id === GROK_INSTALL_PAGE_ID) return `\0${GROK_INSTALL_PAGE_ID}`;
+      if (id === "#grok-pwa/install-page") return "\0#grok-pwa/install-page";
+      if (id === "#grok-pwa/og-identity") return "\0#grok-pwa/og-identity";
     },
     load(id) {
-      if (id !== `\0${GROK_OG_IDENTITY_ID}`) return;
-      return `export const grokOgIdentity = ${JSON.stringify(snapshotOgIdentity(root))};`;
+      if (id === `\0${GROK_OG_IDENTITY_ID}`) {
+        return `export const grokOgIdentity = ${JSON.stringify(snapshotOgIdentity(root))};`;
+      }
+      if (id === `\0${GROK_INSTALL_PAGE_ID}` || id === "\0#grok-pwa/install-page") {
+        return `export default ${JSON.stringify(readFileSync(INSTALL_PAGE_PATH, "utf8"))};`;
+      }
+      if (id === "\0#grok-pwa/og-identity") {
+        return `export const grokOgIdentity = ${JSON.stringify(snapshotOgIdentity(root))};`;
+      }
+      return;
     },
     transformIndexHtml(html) {
       return injectGrokPwaHead(html, {

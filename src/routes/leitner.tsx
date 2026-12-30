@@ -17,7 +17,7 @@ export const Route = createFileRoute("/leitner")({
 
 function LeitnerPage() {
   const hydrated = useHydrated();
-  const { id: pathId, path, source, target, legacy } = usePath();
+  const { id: pathId, path, source, target } = usePath();
   const allPaths = useProgress((s) => s.paths);
   const [combined, setCombined] = useState(false);
   const otherCards = Object.values(allPaths).filter((p) => p.pathId !== pathId && p.leitnerCards.length);
@@ -39,8 +39,8 @@ function LeitnerPage() {
   const fresh = useMemo(() => {
     // Some spellings have two entries (two meanings); offer each spelling once.
     const seen = new Set(saved);
-    return (legacy ? words : []).filter((w) => w.level === level && !seen.has(w.target) && seen.add(w.target));
-  }, [level, saved, legacy]);
+    return words.filter((w) => w.level === level && !seen.has(w.target) && seen.add(w.target));
+  }, [level, saved]);
   const nextFive = fresh.slice(0, 5);
 
   const due = useMemo(
@@ -107,13 +107,13 @@ function LeitnerPage() {
           {t("Include cards from my other paths: {names}", { names: otherCards.map((p) => `${language(p.source).englishName} → ${language(p.target).englishName}`).join(", ") })}
         </label>
       ) : null}
-      <div className={cn("mt-3 flex justify-between gap-1", !legacy && "hidden")}>
+      <div className="mt-3 flex justify-between gap-1">
         {["A1", "A2", "B1", "B2", "C1", "C2"].map((item) => (
           <button
             key={item}
             type="button"
             aria-pressed={mode === "level" && level === item}
-            disabled={item > "A2"}
+            disabled={item !== "A1"}
             onClick={() => {
               setLevel(item);
               setMode("level");
@@ -121,10 +121,10 @@ function LeitnerPage() {
             className={cn(
               "size-12 rounded-full border-2 text-sm font-bold",
               mode === "level" && level === item ? "border-accent bg-accent text-white shadow-md" : "border-accent/40 bg-card text-accent",
-              item > "A2" && "border-line bg-line text-muted",
+              item !== "A1" && "border-line bg-line text-muted",
             )}
           >
-            {item > "A2" ? "🔒" : item}
+            {item !== "A1" ? "🔒" : item}
           </button>
         ))}
       </div>

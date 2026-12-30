@@ -40,6 +40,11 @@ test("every registered language can be a source and a target", () => {
     }
 });
 
+test("the bundled A1 course is available without legacy lesson JSON", () => {
+  assert.equal(isPathAvailable(buildCatalog(content), "en-fr"), true);
+  assert.equal(content["learning-paths/en-fr/path.json"].bundledCourse, true);
+});
+
 test("the educational context is versioned data and names no provider", () => {
   const data = buildContext({ ...context, lessonId: "l1", commonMistakes: ["a → b"], history: ["2026-12-01: review"] }, "review");
   assert.equal(data.version, CONTEXT_VERSION);
@@ -94,11 +99,9 @@ test("released ids are all present and cannot be reused", () => {
   assert.equal(released.legacyLessons.length, 87);
   assert.equal(released.legacyRoadmapStops.length, 84);
   assert.deepEqual(releasedIdProblems(buildCatalog(content)), []);
-  const course = json("../src/legacy/en-fr/course.json");
-  course.lessons.shift();
-  assert.match(releasedIdProblems(buildCatalog(content), course)[0], /is missing/);
-  const clash = { lessons: new Map([["a1-1", { id: "a1-1", path: "en-fr", stages: [] }]]) };
-  assert.match(releasedIdProblems(clash)[0], /reuses the released id/);
+  const course = json("../src/courses/en-fr-a1.json");
+  course.units[0].sections[0].lessons[0] = "a1-1";
+  assert.match(releasedIdProblems(buildCatalog(content), course)[0], /reuses retired progress id/);
 });
 
 test("a level that differs from its unit keeps the lesson from learners", () => {

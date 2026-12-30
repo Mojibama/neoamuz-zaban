@@ -27,7 +27,7 @@
 
 All explanations, sample sentences, dialogues, prompts, and exercises in this file are newly written for Frenchie. The content is designated `origin: original`, `createdBy: Frenchie`, `license: proprietary`, `commercialUseAllowed: true`, `adaptedFrom: null`. Ordinary French vocabulary and grammatical facts are used as language-learning material; no third-party textbook lesson, exercise, dialogue, or proprietary vocabulary database is reproduced.
 
-Do not import material from the legacy Mon Vocab dataset unless its commercial-use rights are separately cleared. In particular, material carrying CC BY-NC-SA 4.0 is not suitable for a commercial release without additional permission. Any future external asset must have a verified license and attribution record. This policy reduces copyright risk but is not a legal opinion or a guarantee against claims.
+The legacy Mon Vocab dataset is excluded from this repository. Material carrying CC BY-NC-SA 4.0 is not suitable for commercial release without additional permission. Any future external asset must have a verified license and attribution record. This policy reduces copyright risk but is not a legal opinion or a guarantee against claims.
 
 ## Course design
 

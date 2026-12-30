@@ -3,7 +3,7 @@ import { levels, usePath } from "@/lib/learning";
 import { Check, Languages, Plus, Square, Volume2 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { config } from "@/legacy";
+import { config } from "@/config/language-pair";
 import { t } from "@/lib/i18n";
 import type { PathUnit } from "@/data/course/path";
 import { cn } from "@/lib/cn";
@@ -70,7 +70,7 @@ function usePlayer(lines: string[]) {
   return { playing, button };
 }
 
-/** ChatGPT practice for a dialogue or a text of the original course. */
+/** ChatGPT practice for a dialogue or reading in the A1 course. */
 function Practice({ title, lines, prompt, activity }: { title: string; lines: string[]; prompt?: string; activity: "conversation" | "review" }) {
   const profile = useProgress((s) => s.profile);
   const record = useProgress((s) => s.recordConversation);

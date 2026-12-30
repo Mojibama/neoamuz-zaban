@@ -7,7 +7,7 @@ lesson content → EducationalContext → text → provider adapter → the lear
 
 | Concern | Where |
 | --- | --- |
-| Educational content | `src/content/`, `src/legacy/` |
+| Educational content | `content/source/`, `src/courses/`, `src/content/`, and `src/data/licensed/` |
 | Context contract (version 2) | `src/lib/ai/context.ts` |
 | Activities and their instructions | `src/lib/ai/activities.ts` |
 | Plain-text rendering | `src/lib/ai/prompt.ts` |

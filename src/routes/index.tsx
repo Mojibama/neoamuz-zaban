@@ -50,14 +50,9 @@ function EngineHome({ path }: { path: LearningPath }) {
   );
 }
 
-/** Only for a path with the original course but no unit-and-section course. */
+/** Fallback for a path that has not published a bundled or engine course. */
 function LegacyHome() {
-  return (
-    <div className="grid gap-3">
-      <Button asChild size="lg"><Link to="/classic">{t("Previous A1 course")}</Link></Button>
-      <WordSearch />
-    </div>
-  );
+  return <WordSearch />;
 }
 
 function WordSearch() {

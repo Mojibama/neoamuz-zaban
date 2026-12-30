@@ -1,4 +1,4 @@
-import { config } from "@/legacy";
+import { config } from "@/config/language-pair";
 import { t } from "@/lib/i18n";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";

@@ -7,7 +7,7 @@ import { useLearner } from "@/lib/progress";
 /** The course of the active path, if the path explicitly publishes the new engine. */
 export function useCourse() {
   const { id, path } = usePath();
-  // The bundled A1 course must not silently replace the legacy course before migration approval.
+  // The bundled original A1 course is now the approved active source for this path.
   const course = usesCourseEngine(path?.contentSource) ? contentRepository.courseFor(id) : null;
   const record = useLearner((p) => p.course);
   return { course, record };

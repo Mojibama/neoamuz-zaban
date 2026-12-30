@@ -1,4 +1,4 @@
-import { expressionData as raw } from "@/legacy";
+import raw from "@/data/licensed/expressions-cc-by-sa-4.0.json";
 
 export type Example = {
   target: string;

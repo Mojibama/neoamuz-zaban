@@ -34,7 +34,7 @@ export type LessonRecord = { completed: boolean; score: number; updated: string 
 export type ExerciseRecord = { lesson: string; concept: string; right: number; wrong: number; lastCorrect: boolean };
 export type ConversationRecord = { lesson: string; activity: string; at: string };
 
-/** Progress in a unit-and-section course. Kept apart from the original course's records. */
+/** Progress in the active unit-and-section A1 course. */
 export type CourseRecord = {
   started: boolean;
   /** Key: "<section id>/<activity>". */
@@ -63,7 +63,7 @@ export type PathProgress = {
   exercises: Record<string, ExerciseRecord>;
   conversations: ConversationRecord[];
   leitnerCards: LeitnerCard[];
-  /* Records of the original course. */
+  /* Retired legacy-course records are retained for backward compatibility; no new content reads them. */
   mastery: Record<string, number>;
   misses: string[];
   knownPhrases: Record<string, boolean>;

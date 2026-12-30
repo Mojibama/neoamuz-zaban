@@ -1,113 +1,39 @@
-export type GrammarRow = {
-  target: string;
-  base: string;
-  pron?: string;
-  note?: string;
-};
+export type GrammarRow = { target: string; base: string; pron?: string; note?: string };
+export type GrammarTable = { id: string; title: string; intro: string; rows: GrammarRow[] };
 
-export type GrammarTable = {
-  id: string;
-  title: string;
-  intro: string;
-  rows: GrammarRow[];
-};
-
+/** Concise original A1 grammar reference written for NeoAmuz Zaban. */
 export const grammarTables: GrammarTable[] = [
-  {
-    id: "pronouns",
-    title: "Subject pronouns",
-    intro: "These sit in front of the verb. on is extremely common in speech for “we”.",
-    rows: [
-      { target: "je", base: "I", pron: "zhuh", note: "becomes j' before a vowel: j'aime" },
-      { target: "tu", base: "you (one person, informal)", pron: "tew" },
-      { target: "il", base: "he / it", pron: "eel" },
-      { target: "elle", base: "she / it", pron: "el" },
-      { target: "on", base: "one / we", pron: "ohN", note: "uses the il/elle verb form" },
-      { target: "nous", base: "we", pron: "noo" },
-      { target: "vous", base: "you (formal or plural)", pron: "voo" },
-      { target: "ils", base: "they (masculine or mixed)", pron: "eel" },
-      { target: "elles", base: "they (all feminine)", pron: "el" },
-    ],
-  },
-  {
-    id: "articles",
-    title: "Articles",
-    intro: "Every French noun has a gender. The article tells you which.",
-    rows: [
-      { target: "le café", base: "the coffee (masculine)", pron: "luh kah-fay" },
-      { target: "la table", base: "the table (feminine)", pron: "lah tah-bluh" },
-      { target: "l'école", base: "the school (before a vowel)", pron: "lay-kol" },
-      { target: "les amis", base: "the friends (plural)", pron: "lay zah-mee" },
-      { target: "un café", base: "a coffee", pron: "uhN kah-fay" },
-      { target: "une table", base: "a table", pron: "ewn tah-bluh" },
-      { target: "des amis", base: "some friends", pron: "day zah-mee" },
-      { target: "du pain", base: "some bread (masculine mass)", pron: "dew paN" },
-      { target: "de la soupe", base: "some soup", pron: "duh lah soop" },
-      { target: "de l'eau", base: "some water", pron: "duh loh" },
-    ],
-  },
-  {
-    id: "negation",
-    title: "Negation",
-    intro: "Wrap the conjugated verb with ne … pas. ne becomes n' before a vowel.",
-    rows: [
-      { target: "Je ne sais pas.", base: "I don't know.", pron: "zhuh nuh seh pah" },
-      { target: "Tu ne parles pas anglais ?", base: "You don't speak English?", pron: "tew nuh parl pah zahN-gleh" },
-      { target: "Je n'ai pas de frère.", base: "I don't have a brother.", pron: "zhuh nay pah duh frair", note: "un/du becomes de after a negation" },
-      { target: "Nous n'allons pas au marché.", base: "We aren't going to the market.", pron: "noo nah-lohN pah oh mar-shay" },
-    ],
-  },
-  {
-    id: "questions",
-    title: "Questions",
-    intro: "Est-ce que turns a statement into a yes/no question. These words ask for a detail.",
-    rows: [
-      { target: "Est-ce que… ?", base: "yes/no question", pron: "es-kuh", note: "Est-ce que tu viens ?" },
-      { target: "où", base: "where", pron: "oo" },
-      { target: "quand", base: "when", pron: "kahN" },
-      { target: "pourquoi", base: "why", pron: "poor-kwah" },
-      { target: "comment", base: "how", pron: "koh-mahN" },
-      { target: "combien", base: "how much / how many", pron: "kohN-byaN" },
-      { target: "qui", base: "who", pron: "kee" },
-      { target: "que / qu'est-ce que", base: "what", pron: "kuh / kes-kuh" },
-      { target: "quel, quelle", base: "which", pron: "kel" },
-    ],
-  },
-  {
-    id: "endings",
-    title: "Present endings for -er verbs",
-    intro: "parler, aimer, donner, trouver, passer, penser, demander, and manger share this pattern. je, tu, il, and ils sound the same.",
-    rows: [
-      { target: "je parle", base: "I speak", pron: "zhuh parl" },
-      { target: "tu parles", base: "you speak", pron: "tew parl" },
-      { target: "il / elle parle", base: "he / she speaks", pron: "eel / el parl" },
-      { target: "nous parlons", base: "we speak", pron: "noo par-lohN" },
-      { target: "vous parlez", base: "you speak", pron: "voo par-lay" },
-      { target: "ils / elles parlent", base: "they speak", pron: "eel / el parl" },
-    ],
-  },
-  {
-    id: "near",
-    title: "Going to & just did",
-    intro: "Two patterns you can use before you learn the full past and future.",
-    rows: [
-      { target: "Je vais manger.", base: "I'm going to eat.", pron: "zhuh veh mahN-zhay", note: "aller + infinitive" },
-      { target: "Nous allons partir.", base: "We are going to leave.", pron: "noo zah-lohN par-teer" },
-      { target: "Je viens de manger.", base: "I just ate.", pron: "zhuh vyaN duh mahN-zhay", note: "venir de + infinitive" },
-      { target: "Elle vient d'arriver.", base: "She has just arrived.", pron: "el vyaN dah-ree-vay" },
-    ],
-  },
-  {
-    id: "little",
-    title: "Little words",
-    intro: "Glue for real sentences. Worth memorising as a set.",
-    rows: [
-      { target: "oui / non", base: "yes / no", pron: "wee / nohN" },
-      { target: "et / mais / ou", base: "and / but / or", pron: "ay / meh / oo" },
-      { target: "très / un peu / beaucoup", base: "very / a little / a lot", pron: "treh / uhN puh / boh-koo" },
-      { target: "ici / là", base: "here / there", pron: "ee-see / lah" },
-      { target: "maintenant", base: "now", pron: "maN-tuh-nahN" },
-      { target: "aujourd'hui / demain / hier", base: "today / tomorrow / yesterday", pron: "oh-zhoor-dwee / duh-maN / yair" },
-    ],
-  },
+  { id: "subject-pronouns", title: "Subject pronouns", intro: "A French subject pronoun normally appears before the verb. On is very common in everyday speech for we.", rows: [
+    { target: "je", base: "I", note: "Becomes j' before a vowel: j'aime." }, { target: "tu", base: "you (one person, informal)" },
+    { target: "il / elle", base: "he / she / it" }, { target: "on", base: "one / we", note: "Uses the same verb form as il and elle." },
+    { target: "nous", base: "we" }, { target: "vous", base: "you (formal or plural)" }, { target: "ils / elles", base: "they" },
+  ] },
+  { id: "articles", title: "Articles and gender", intro: "Nouns have grammatical gender. Learn the article together with each noun.", rows: [
+    { target: "un livre", base: "a book (masculine)" }, { target: "une table", base: "a table (feminine)" },
+    { target: "le musée", base: "the museum (masculine)" }, { target: "la maison", base: "the house (feminine)" },
+    { target: "l'hôtel", base: "the hotel (before a vowel)" }, { target: "les amis", base: "the friends (plural)" },
+  ] },
+  { id: "etre-avoir", title: "Être and avoir", intro: "These two high-frequency verbs are irregular. Memorise each person with its form.", rows: [
+    { target: "je suis", base: "I am" }, { target: "tu es", base: "you are" }, { target: "il / elle est", base: "he / she is" },
+    { target: "nous sommes", base: "we are" }, { target: "vous êtes", base: "you are" }, { target: "ils / elles sont", base: "they are" },
+    { target: "j'ai", base: "I have" }, { target: "nous avons", base: "we have" },
+  ] },
+  { id: "er-verbs", title: "Regular -er verbs", intro: "Remove -er from the infinitive and add the present-tense ending. The final letters are often silent.", rows: [
+    { target: "je parle", base: "I speak" }, { target: "tu parles", base: "you speak" }, { target: "il parle", base: "he speaks" },
+    { target: "nous parlons", base: "we speak" }, { target: "vous parlez", base: "you speak" }, { target: "ils parlent", base: "they speak" },
+  ] },
+  { id: "negation", title: "Negation with ne…pas", intro: "In standard written French, ne and pas go around the conjugated verb. In informal speech, ne is often dropped.", rows: [
+    { target: "Je ne parle pas.", base: "I do not speak." }, { target: "Il n'aime pas le café.", base: "He does not like coffee." },
+    { target: "Nous ne sommes pas prêts.", base: "We are not ready." }, { target: "Je n'ai pas de voiture.", base: "I do not have a car.", note: "An indefinite article often changes to de after a negative expression." },
+  ] },
+  { id: "questions", title: "Asking questions", intro: "Use intonation, est-ce que, or inversion. Question words usually come at the beginning.", rows: [
+    { target: "Tu viens ?", base: "Are you coming? (informal spoken question)" }, { target: "Est-ce que tu viens ?", base: "Are you coming?" },
+    { target: "Où habites-tu ?", base: "Where do you live?" }, { target: "Quand est-ce qu'on part ?", base: "When are we leaving?" },
+    { target: "Combien ça coûte ?", base: "How much does it cost?" }, { target: "Pourquoi ?", base: "Why?" },
+  ] },
+  { id: "prepositions", title: "Place and location", intro: "These short prepositions describe where something is. Learn them in a complete phrase.", rows: [
+    { target: "sur la table", base: "on the table" }, { target: "sous la chaise", base: "under the chair" },
+    { target: "dans le sac", base: "in the bag" }, { target: "devant la porte", base: "in front of the door" },
+    { target: "à côté de l'école", base: "next to the school" }, { target: "près du parc", base: "near the park" },
+  ] },
 ];

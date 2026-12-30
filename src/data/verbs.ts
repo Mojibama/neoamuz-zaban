@@ -1,5 +1,4 @@
-import { verbData as raw } from "@/legacy";
-import { courseVerbs } from "./course";
+import raw from "@/data/licensed/verbs-cc-by-sa-4.0.json";
 
 export type Conjugation = {
   target: string;
@@ -50,18 +49,6 @@ export const verbs: Verb[] = raw.verbs.map((verb) => ({
   tips: verb.tips.map(decode),
 }));
 
-const persons = [["1s", "je"], ["2s", "tu"], ["3s", "il/elle"], ["1p", "nous"], ["2p", "vous"], ["3p", "ils/elles"]];
-for (const item of courseVerbs) {
-  if (verbs.some((verb) => verb.id === item.id)) continue;
-  verbs.push({
-    ...item,
-    number: verbs.length + 1,
-    lesson: 0,
-    regularEr: false,
-    tips: [],
-    present: item.present.map((form, i) => ({ ...form, person: persons[i]?.[0] ?? "", pronoun: persons[i]?.[1] ?? "" })),
-  });
-}
 
 export const verbById = new Map(verbs.map((verb) => [verb.id, verb]));
 
@@ -85,4 +72,4 @@ export function verbsInLesson(id: number) {
     .filter((verb): verb is Verb => Boolean(verb));
 }
 
-export { pronunciationKey } from "@/legacy";
+export { pronunciationKey } from "./pronunciation";

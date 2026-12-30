@@ -1,4 +1,4 @@
-import { config } from "@/legacy";
+import { config } from "@/config/language-pair";
 import { cn } from "@/lib/cn";
 
 /** {word} marks French inside English text, [word] underlines the word a question is about. */

@@ -50,7 +50,7 @@ function RoadMap({ course, record }: { course: Course; record: CourseRecord }) {
         <h1 className="px-2 text-2xl text-white drop-shadow">{t("{level} roadmap", { level: course.level })}</h1>
         <ul className="mt-3 flex flex-wrap gap-1.5 px-2 text-xs font-semibold" aria-label={t("Levels")}>
           <li className="rounded-full bg-white px-3 py-1.5 text-accent" aria-current="true">A1</li>
-          <li><Link to="/lessons" className="block rounded-full border border-white/70 px-3 py-1.5">A2</Link></li>
+          <li><span className="block rounded-full bg-white/15 px-3 py-1.5" aria-label="A2: coming soon">A2 · Soon</span></li>
           {LATER.map((level) => (
             <li key={level} className="rounded-full bg-white/15 px-2.5 py-1.5" aria-label={`${level}: ${t("Locked")}`}>🔒 {level}</li>
           ))}

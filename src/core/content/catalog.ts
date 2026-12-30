@@ -107,7 +107,7 @@ export function buildCatalog(files: Record<string, unknown>): Catalog {
     if (path.source === path.target) error(file, "source and target languages must differ");
     if (path.status === "active" && findPath(catalog, path.source, path.target) !== path)
       error(file, `a second active path for ${path.source} to ${path.target}`);
-    // The original course exists for English to French only.
+    // The retired legacy compatibility source is only defined for English to French.
     if (path.contentSource === "legacy" && (path.source !== "en" || path.target !== "fr")) error(file, `there is no original course for ${path.source} to ${path.target}`);
     const listed = new Set<string>();
     const unitIds = new Set<string>();
@@ -240,7 +240,7 @@ export function pathLessons(catalog: Catalog, pathId: string, drafts = false): L
 export function isPathAvailable(catalog: Catalog, pathId: string) {
   const path = catalog.paths.get(pathId);
   if (!path || path.status !== "active" || catalog.brokenPaths.has(pathId)) return false;
-  return path.contentSource === "legacy" || pathLessons(catalog, pathId).length > 0;
+  return path.contentSource === "legacy" || path.bundledCourse || pathLessons(catalog, pathId).length > 0;
 }
 
 /** By the languages written in the path file. Demonstrations are never returned. */
