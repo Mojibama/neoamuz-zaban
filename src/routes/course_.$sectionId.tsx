@@ -5,14 +5,14 @@ import { ActivityView } from "@/components/course/activities";
 import { sectionContext } from "@/core/course/context";
 import type { Activity } from "@/core/course/progress";
 import { levels, usePath } from "@/lib/learning";
-import { useProgress } from "@/lib/progress";
+import { useHydrated, useProgress } from "@/lib/progress";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
 import { StateBadge } from "@/components/ui/state-badge";
 import { ACTIVITY_NAMES, activitiesOf, activityState, allSections } from "@/core/course/progress";
 import { progressRepository } from "@/data/repositories/progress";
 import { t } from "@/lib/i18n";
-import { useHydrated } from "@/lib/progress";
+
 
 export const Route = createFileRoute("/course_/$sectionId")({ component: SectionRoute });
 
@@ -43,7 +43,16 @@ function SectionPage({ sectionId }: { sectionId: string }) {
     return <EmptyState title={t("This section was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
   const all = allSections(course);
   const next = all[all.indexOf(section) + 1];
-  const context = () => sectionContext(course, unit, section, record, levels(path, profile), activeActivity ?? "learn");
+  const context = () => path
+    ? sectionContext(course, unit, section, record, levels(path, profile), activeActivity ?? "learn")
+    : {
+        source: course.source,
+        target: course.target,
+        sourceLevel: profile.proficiency[course.source] ?? course.level,
+        targetLevel: profile.proficiency[course.target] ?? course.level,
+        level: course.level,
+        lessonTitle: section.title,
+      };
   if (activeActivity) {
     return (
       <div>
