@@ -154,9 +154,6 @@ function Question({ course, unit, section, item, n }: Props & { item: Exercise; 
               <Button size="sm" variant="secondary" onClick={() => answer(false)}>{t("I need more practice")}</Button>
             </div>
           ) : null}
-          {item.type === "typed" && right === false ? (
-            <Button size="sm" variant="secondary" className="mt-2" onClick={() => answer(true)}>{t("My answer was also right")}</Button>
-          ) : null}
         </div>
       ) : null}
       {touched ? <Button size="sm" variant="ghost" className="mt-2" onClick={reset}>{t("Try again")}</Button> : null}
@@ -295,8 +292,8 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
   const expandedWriting = supplemental.flatMap((lesson) => lesson.writing.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedAssessment = supplemental.flatMap((lesson) => lesson.assessment.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const answers = useLearner((p) => p.course.answers);
-  const count = section.exercises.filter((e) => answers[e.id]).length;
-  const all = count === section.exercises.length;
+  const count = section.exercises.filter((e) => answers[e.id]?.correct).length;
+  const all = section.exercises.length > 0 && count === section.exercises.length;
   useEffect(() => {
     if (!all) return;
     progressRepository.complete(unit, section, "practice");
@@ -308,7 +305,7 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
     ...(expandedAssessment.length ? [<SupplementalBlocks key="expanded-assessment" title="Practice and assessment" blocks={expandedAssessment} lang={course.target} />] : []),
     ...section.exercises.map((item, i) => <Question key={item.id} course={course} unit={unit} section={section} item={item} n={i + 1} />),
     <div key="finish" className="grid gap-3">
-      <p className="text-sm text-muted">{t("{done} of {total} answered", { done: count, total: section.exercises.length })}</p>
+      <p className="text-sm text-muted">{t("{done} of {total} correct", { done: count, total: section.exercises.length })}</p>
       {all ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Activity completed")}</p> : null}
       <AiPractice context={context} activity="writing" />
     </div>,
@@ -321,22 +318,22 @@ function ReviewSlides({ course, unit, section, context, onBack }: Props & { done
   const answers = useLearner((p) => p.course.answers);
   // Review only uses questions with an answer key the app can check deterministically.
   const questions = section.exercises.filter((item) => item.type === "choice" || item.type === "typed");
-  const answered = questions.filter((item) => Boolean(answers[item.id])).length;
-  const allAnswered = questions.length > 0 && answered === questions.length;
+  const correct = questions.filter((item) => answers[item.id]?.correct).length;
+  const allCorrect = questions.length > 0 && correct === questions.length;
   useEffect(() => {
-    if (!allAnswered) return;
+    if (!allCorrect) return;
     progressRepository.complete(unit, section, "review");
-  }, [allAnswered, unit, section]);
+  }, [allCorrect, unit, section]);
   const slides = [
     <Card key="intro">
       <h2 className="text-lg font-semibold">{t("Quick review")}</h2>
       <p className="mt-2 text-sm text-muted">{t("Choose an answer or complete the missing word. Your answer is checked immediately, and you can try again.")}</p>
-      <p className="mt-3 text-sm font-semibold text-accent">{t("{done} of {total} answered", { done: answered, total: questions.length })}</p>
+      <p className="mt-3 text-sm font-semibold text-accent">{t("{done} of {total} correct", { done: correct, total: questions.length })}</p>
     </Card>,
     ...questions.map((item, index) => <Question key={item.id} course={course} unit={unit} section={section} item={item} n={index + 1} />),
     <div key="finish" className="grid gap-3">
       <p className="text-sm text-muted">{t("{done} of {total} answered", { done: answered, total: questions.length })}</p>
-      {allAnswered ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Review completed")}</p> : <p className="rounded-md bg-paper p-3 text-sm">{t("Answer every question to complete this review. You can revisit any question and practise again.")}</p>}
+      {allCorrect ? <p role="status" className="rounded-md bg-ok-soft p-3 text-center font-semibold text-ok">{t("Review completed")}</p> : <p className="rounded-md bg-paper p-3 text-sm">{t("Correct every answer to complete this review. You can try each question again.")}</p>}
       <AiPractice context={context} activity="assessment" />
     </div>,
   ];
