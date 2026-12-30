@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { ActivityView } from "@/components/course/activities";
 import { PracticeWithAI } from "@/components/practice-with-ai";
 import { ActivityArtwork } from "@/components/course/activity-artwork";
+import { VillageMap, villagePosition } from "@/components/course/village-map";
 import { sectionContext } from "@/core/course/context";
 import type { Activity } from "@/core/course/progress";
 import { levels, usePath } from "@/lib/learning";
@@ -82,15 +83,15 @@ function SectionPage({ sectionId }: { sectionId: string }) {
       <Link to="/path" search={{ unit: unit.id }} className="text-sm font-semibold text-accent">← {unit.title}</Link>
       <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
       <h1 className="text-2xl">{section.title}</h1>
-      <ul className="mt-4 grid auto-rows-fr gap-3 sm:grid-cols-2">
+      <VillageMap>
         {activitiesOf(section).map((activity) => {
           const Icon = ICONS[activity];
           const completed = activityState(record, section.id, activity) === "completed";
           const learningReady = section.id === "a1-u01-l01-s" && activity === "learn" && completed;
           return (
-            <li key={activity}>
+            <li key={activity} className={villagePosition(activity)}>
               {learningReady ? (
-                <div className="relative isolate grid h-60 grid-rows-[auto_1fr_auto] gap-3 overflow-hidden rounded-lg border border-ok/30 bg-card p-4 shadow-card">
+                <div className="relative isolate grid h-60 grid-rows-[auto_1fr_auto] gap-3 overflow-hidden rounded-2xl border border-[#d9e7c2] bg-[#fffdf5] p-4 shadow-[0_5px_0_#e5dfc9,0_10px_24px_rgba(87,104,64,0.10)]">
                   <ActivityArtwork activity={activity} className="pointer-events-none absolute inset-y-0 end-0 -z-10 h-full w-[72%] opacity-30" />
                   <button type="button" onClick={() => { setStartBasic(true); setStartAdvanced(false); setActiveActivity("learn"); }} className="relative flex w-full items-center gap-3 text-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                     <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
@@ -104,7 +105,7 @@ function SectionPage({ sectionId }: { sectionId: string }) {
                   </div>
                 </div>
               ) : (
-                <button type="button" onClick={() => { setStartAdvanced(false); setStartBasic(false); setActiveActivity(activity); }} className="relative isolate flex h-60 w-full flex-col items-start justify-between gap-4 overflow-hidden rounded-lg border border-line bg-card p-4 text-start shadow-card transition-colors hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                <button type="button" onClick={() => { setStartAdvanced(false); setStartBasic(false); setActiveActivity(activity); }} className="relative isolate flex h-60 w-full flex-col items-start justify-between gap-4 overflow-hidden rounded-2xl border border-[#e6dec9] bg-[#fffdf5] p-4 text-start shadow-[0_5px_0_#e5dfc9,0_10px_24px_rgba(87,104,64,0.10)] transition-transform hover:-translate-y-0.5 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                   <ActivityArtwork activity={activity} className="pointer-events-none absolute inset-y-0 end-0 -z-10 h-full w-[72%] opacity-30" />
                   <span className="flex size-11 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
                   <span className="min-w-0 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
@@ -114,7 +115,7 @@ function SectionPage({ sectionId }: { sectionId: string }) {
             </li>
           );
         })}
-      </ul>
+      </VillageMap>
       {next ? (
         <Link to="/course/$sectionId" params={{ sectionId: next.id }} className="mt-4 inline-flex min-h-9 items-center rounded-full border border-line bg-card px-4 py-2 text-sm font-semibold shadow-sm hover:bg-paper">
           {t("Next Section")}
