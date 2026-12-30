@@ -193,25 +193,24 @@ export function A1LessonStages({ course, unit, section, activity, done, context,
 
   if (view === "choices") {
     return (
-      <section aria-label={title} className="grid gap-4">
-        <Card className="border border-ok/30">
+      <section aria-label={title} className="grid gap-4 rounded-xl border border-ok/30 bg-card p-4 shadow-card">
+        <div>
           <p className="text-xs font-semibold uppercase tracking-wide text-ok">{t("Basic completed")}</p>
-          <button type="button" className="mt-1 w-full text-start" onClick={() => setView("basic")} aria-label={t("Open Basic again")}>
-            <span className="block text-xl font-semibold">{t("Basic")}</span>
-            <span className="mt-1 block text-sm text-muted">{t("Revisit the essential part of this activity.")}</span>
-          </button>
-          <div className="mt-4 grid grid-cols-2 gap-2">
-            <div className="min-w-0">
-              <Button className="w-full" variant="secondary" onClick={() => setView("advanced")}>
-                <span className="truncate">{advancedDone ? t("Review Advanced") : t("Explore Advanced")}</span>
-              </Button>
-              {advancedDone ? <p className="mt-1 text-center text-xs font-semibold text-ok">✓ {t("Advanced completed")}</p> : null}
-            </div>
-            <div className="min-w-0">
-              <PracticeWithAI compact activity={content.ai} only={[content.ai]} context={() => ({ ...context(), question: `I have completed the Basic ${ACTIVITY_LABEL[activity]} stage for French A1 greetings. Give me one short, activity-specific challenge at a time. Compare French with English, explain in simple English, and wait for my answer before giving feedback.` })} />
-            </div>
+          <h2 className="mt-1 text-xl font-semibold">{t("Well done!")}</h2>
+          <p className="mt-1 text-sm text-muted">{t("You have completed the essential part. Continue with Advanced or practise with AI.")}</p>
+        </div>
+        <button type="button" className="text-start text-sm font-semibold text-accent underline-offset-4 hover:underline" onClick={() => setView("basic")} aria-label={t("Open Basic again")}>
+          {t("Review Basic")}
+        </button>
+        <div className="grid grid-cols-2 gap-2">
+          <Button className="w-full" variant="secondary" onClick={() => setView("advanced")}>
+            <span className="truncate">{advancedDone ? t("Review Advanced") : t("Explore Advanced")}</span>
+          </Button>
+          <div className="min-w-0">
+            <PracticeWithAI compact activity={content.ai} only={[content.ai]} context={() => ({ ...context(), question: `I have completed the Basic ${ACTIVITY_LABEL[activity]} stage for French A1 greetings. Give me one short, activity-specific challenge at a time. Compare French with English, explain in simple English, and wait for my answer before giving feedback.` })} />
           </div>
-        </Card>
+        </div>
+        {onBack ? <Button variant="ghost" className="w-full" onClick={onBack}>{t("Back to lesson activities")}</Button> : null}
       </section>
     );
   }
@@ -249,11 +248,6 @@ export function A1LessonStages({ course, unit, section, activity, done, context,
                 progressRepository.completeStage(unit, section, activity, "advanced");
                 setView("choices");
               }}>{t("Complete Advanced")}</Button>
-              <Card>
-                <h3 className="font-semibold">{t("Want extra practice?")}</h3>
-                <p className="mt-1 text-sm text-muted">{t("Optional online practice with your own ChatGPT account.")}</p>
-                <PracticeWithAI compact activity={content.ai} context={() => ({ ...context(), question: `I have completed the optional Advanced ${ACTIVITY_LABEL[activity]} stage for French A1 greetings. Give me one short, activity-specific challenge at a time. Compare French with English, explain in simple English, and wait for my answer before giving feedback.` })} only={[content.ai]} />
-              </Card>
             </>
           )}
         </div>
