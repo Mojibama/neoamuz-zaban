@@ -5,7 +5,7 @@ import type { Course, Exercise, Section, Unit } from "./types.ts";
 export const ACTIVITIES = ["learn", "vocabulary", "conversation", "practice", "review"] as const;
 export type Activity = (typeof ACTIVITIES)[number] | "listen" | "speak" | "compare" | "reallife";
 export const ACTIVITY_NAMES: Record<Activity, string> = {
-  learn: "Learning", vocabulary: "Vocabulary", conversation: "Conversation",
+  learn: "Learning", vocabulary: "New words", conversation: "Conversation",
   practice: "Writing", review: "Review", listen: "Listen", speak: "Speaking",
   compare: "Compare", reallife: "Real-life Use",
 };
