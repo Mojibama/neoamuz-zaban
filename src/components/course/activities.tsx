@@ -316,13 +316,77 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
   return <SlideDeck title={t("Write")} slides={slides} storageKey={`${section.id}/write`} onBack={onBack} />;
 }
 
+
+function VocabularySlides({ course, unit, section, context, done, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const cards = useLearner((p) => p.leitnerCards);
+  const addCard = useProgress((s) => s.addLeitnerCard);
+  const words = section.phrases.slice(0, 10);
+  const pairs = Array.from({ length: Math.ceil(words.length / 2) }, (_, i) => words.slice(i * 2, i * 2 + 2));
+  const slides = [
+    ...pairs.map((pair, i) => <Card key={i}>
+      <p className="text-xs font-semibold uppercase tracking-wide text-accent">Vocabulary · {i * 2 + 1}–{Math.min(i * 2 + 2, words.length)} / {words.length}</p>
+      <div className="mt-3 grid gap-4">
+        {pair.map((word) => {
+          const saved = cards.some((card) => card.target.toLocaleLowerCase() === word.target.toLocaleLowerCase());
+          const example = section.dialogue.find((line) => line.text.toLocaleLowerCase().includes(word.target.toLocaleLowerCase()));
+          return <div key={word.id} className="rounded-lg border border-line bg-paper p-3">
+            <p lang={course.target} dir="auto" className="text-xl font-semibold">{word.target}</p>
+            <p lang={course.source} dir="auto" className="mt-1 text-sm text-muted">{word.source ?? "—"}</p>
+            <div className="mt-2 flex flex-wrap items-center gap-2">
+              <ListenButton text={word.target} code={course.target} />
+              <Button size="sm" variant="secondary" disabled={saved || !word.source} onClick={() => addCard({ target: word.target, base: word.source!, level: course.level, example: example?.text })}>
+                {saved ? "✓ " + t("Leitner") : "+ " + t("Add to Leitner")}
+              </Button>
+            </div>
+            <p className="mt-2 text-sm text-muted">{example ? t("Lesson example") + ": " + example.text : t("Practise the word in a short sentence of your own.")}</p>
+          </div>;
+        })}
+      </div>
+    </Card>),
+    <div key="finish" className="grid gap-3">
+      <DoneButton unit={unit} section={section} activity="vocabulary" done={done} />
+      <AiPractice context={context} activity="vocabulary" />
+    </div>,
+  ];
+  return <SlideDeck title={t("Vocabulary")} slides={slides} storageKey={section.id + "/vocabulary"} onBack={onBack} />;
+}
+
+function ConversationSlides({ course, unit, section, context, done, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const [mode, setMode] = useState<"guided" | "free" | null>(null);
+  const guidedContext = () => ({ ...context(), question: "Speaking & Listening mode: Act as a patient French A1 pronunciation and listening coach for this exact lesson. First practise its key phrases with me, then give one short listening-comprehension question at a time using a short French utterance and ask me what I understood. Invite me to repeat and say a sentence aloud. Correct pronunciation only when voice/audio input actually lets you assess it; otherwise explain mouth position and sounds without pretending to hear me. Correct grammar and word choice gently, explain in English, compare French with English, and wait after every question." });
+  const freeContext = () => ({ ...context(), question: "Free Conversation mode: Start a natural, friendly role-play in French at CEFR A1 around this lesson's topic and vocabulary. Stay in character, ask one short question at a time, and let me lead the exchange. Keep French simple and realistic. After each answer, briefly show a corrected natural version when needed and explain the most useful correction in English. Recycle lesson vocabulary without turning this into a quiz." });
+  const slides = [
+    <Card key="choose">
+      <h2 className="text-lg font-semibold">{t("Choose your conversation practice")}</h2>
+      <p className="mt-2 text-sm text-muted">{t("Both modes use this lesson and your French A1 level.")}</p>
+      <div className="mt-4 grid gap-3">
+        <Button className="w-full justify-start" onClick={() => setMode("guided")}>{t("Speaking & Listening")}</Button>
+        <p className="text-sm text-muted">{t("Practise lesson phrases, pronunciation and listening comprehension with guided feedback.")}</p>
+        <Button variant="secondary" className="w-full justify-start" onClick={() => setMode("free")}>{t("Free Conversation")}</Button>
+        <p className="text-sm text-muted">{t("Have a natural role-play about the lesson topic, with gentle corrections.")}</p>
+      </div>
+    </Card>,
+    ...(mode ? [
+      <Card key="mode">
+        <p className="text-xs font-semibold uppercase tracking-wide text-accent">{mode === "guided" ? t("Speaking & Listening") : t("Free Conversation")}</p>
+        <h2 className="mt-2 text-lg font-semibold">{section.title}</h2>
+        {mode === "guided" ? <><p className="mt-2 text-sm text-muted">{t("Listen to the lesson dialogue, follow the transcript and repeat key phrases.")}</p><Dialogue course={course} section={section} /></> : <><p className="mt-2 text-sm text-muted">{t("Use these lesson expressions as a starting point for a natural exchange.")}</p><Phrases course={course} unit={unit} section={section} /></>}
+        <Button variant="ghost" className="mt-3" onClick={() => setMode(null)}>{t("Choose another mode")}</Button>
+      </Card>,
+      <AiPractice context={mode === "guided" ? guidedContext : freeContext} activity={mode === "guided" ? "speaking" : "conversation"} />,
+    ] : []),
+    <div key="finish"><DoneButton unit={unit} section={section} activity="conversation" done={done} /></div>,
+  ];
+  return <SlideDeck title={t("Conversation")} slides={slides} storageKey={section.id + "/conversation"} onBack={onBack} />;
+}
+
 export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext }) {
-  if (props.section.id === "a1-u01-l01-s" && (activity === "learn" || activity === "listen" || activity === "speak" || activity === "practice" || activity === "review")) {
+  if (props.section.id === "a1-u01-l01-s" && (activity === "learn" || activity === "practice" || activity === "review")) {
     return <A1LessonStages {...props} activity={activity} done={done} />;
   }
   if (activity === "learn" || activity === "compare") return <LearnSlides {...props} done={done} />;
-  if (activity === "listen") return <ListenSlides {...props} done={done} />;
-  if (activity === "speak") return <SpeakSlides {...props} done={done} />;
+  if (activity === "vocabulary") return <VocabularySlides {...props} done={done} />;
+  if (activity === "conversation") return <ConversationSlides {...props} done={done} />;
   if (activity === "practice") return <WriteSlides {...props} done={done} />;
   return <LearnSlides {...props} done={done} />;
 }
