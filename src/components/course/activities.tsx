@@ -353,18 +353,29 @@ function VocabularySlides({ course, unit, section, context, done, onBack }: Prop
       <p className="text-xs font-semibold uppercase tracking-wide text-accent">Vocabulary · {i * 2 + 1}–{Math.min(i * 2 + 2, words.length)} / {words.length}</p>
       <div className="mt-3 grid gap-4">
         {pair.map((word) => {
-          const saved = cards.some((card) => card.target.toLocaleLowerCase() === word.target.toLocaleLowerCase());
-          const example = section.dialogue.find((line) => line.text.toLocaleLowerCase().includes(word.target.toLocaleLowerCase()));
+          const normalize = (value: string) => value.toLocaleLowerCase().replace(/[.!?,]/g, "").trim();
+          const saved = cards.some((card) => normalize(card.target) === normalize(word.target));
+          const example = section.dialogue.find((line) => normalize(line.text).includes(normalize(word.target)));
+          const exampleTranslation = example
+            ? section.phrases.find((phrase) => normalize(phrase.target) === normalize(example.text))?.source
+            : undefined;
           return <div key={word.id} className="rounded-lg border border-line bg-paper p-3">
-            <p lang={course.target} dir="auto" className="text-xl font-semibold">{word.target}</p>
+            <p className="text-xs font-semibold uppercase tracking-wide text-accent">{t("Useful expression")}</p>
+            <p lang={course.target} dir="auto" className="mt-1 text-xl font-semibold">{word.target}</p>
             <p lang={course.source} dir="auto" className="mt-1 text-sm text-muted">{word.source ?? "—"}</p>
-            <div className="mt-2 flex flex-wrap items-center gap-2">
+            <div className="mt-3 flex flex-wrap items-center gap-2">
               <ListenButton text={word.target} code={course.target} />
               <Button size="sm" variant="secondary" disabled={saved || !word.source} onClick={() => addCard({ target: word.target, base: word.source!, level: course.level, example: example?.text })}>
                 {saved ? "✓ " + t("Leitner") : "+ " + t("Add to Leitner")}
               </Button>
             </div>
-            <p className="mt-2 text-sm text-muted">{example ? t("Lesson example") + ": " + example.text : t("Practise the word in a short sentence of your own.")}</p>
+            {example ? (
+              <div className="mt-3 rounded-md bg-card p-3">
+                <p className="text-xs font-semibold text-muted">{t("Example from this lesson")}</p>
+                <p lang={course.target} dir="auto" className="mt-1 text-sm font-medium">{example.text}</p>
+                {exampleTranslation ? <p lang={course.source} dir="auto" className="mt-1 text-sm text-muted">{exampleTranslation}</p> : null}
+              </div>
+            ) : <p className="mt-3 text-sm text-muted">{t("Use this expression in a short sentence of your own.")}</p>}
           </div>;
         })}
       </div>
