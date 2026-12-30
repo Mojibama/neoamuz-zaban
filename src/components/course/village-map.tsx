@@ -31,10 +31,10 @@ export function VillageMap({ children }: { children: ReactNode }) {
 export function villagePosition(activity: string) {
   switch (activity) {
     case "vocabulary": return "col-start-1 row-start-1";
-    case "conversation": return "col-start-2 row-start-1";
+    case "conversation": return "col-start-2 row-start-1 sm:col-start-3";
     case "learn": return "col-span-2 col-start-1 row-start-2 sm:col-span-1 sm:col-start-2 sm:row-start-2";
     case "practice": return "col-start-1 row-start-3";
-    case "review": return "col-start-2 row-start-3";
+    case "review": return "col-start-2 row-start-3 sm:col-start-3";
     default: return "col-span-2 sm:col-span-1";
   }
 }
