@@ -25,7 +25,7 @@ type Props = { course: Course; unit: Unit; section: Section; onBack?: () => void
 
 export function DoneButton({ unit, section, activity, done, onBack }: { unit: Unit; section: Section; activity: Activity; done: boolean; onBack?: () => void }) {
   return (
-    <Button size="lg" className="mt-4 w-full" variant={done ? "success" : "secondary"} onClick={() => {
+    <Button size="lg" className="mt-4 w-full" variant="primary" onClick={() => {
       progressRepository.complete(unit, section, activity);
       onBack?.();
     }}>{t("Done")}</Button>
@@ -373,14 +373,13 @@ function VocabularySlides({ course, unit, section, context, done, onBack }: Prop
                 <p lang={course.target} dir="auto" className="mt-1 text-sm font-medium">{example.text}</p>
                 {exampleTranslation ? <p lang={course.source} dir="auto" className="mt-1 text-sm text-muted">{exampleTranslation}</p> : null}
               </div>
-            ) : <p className="mt-3 text-sm text-muted">{t("Use this expression in a short sentence of your own.")}</p>}
+            ) : null}
           </div>;
         })}
       </div>
     </Card>),
     <div key="finish" className="grid gap-3">
       <DoneButton unit={unit} section={section} activity="vocabulary" done={done} onBack={onBack} />
-      {onBack ? <Button variant="secondary" className="w-full" onClick={onBack}>{t("Back to lesson activities")}</Button> : null}
     </div>,
   ];
   return <SlideDeck title={t("Vocabulary")} slides={slides} storageKey={section.id + "/vocabulary"} onBack={onBack} />;
