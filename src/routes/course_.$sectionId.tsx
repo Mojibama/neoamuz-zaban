@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookOpen, ClipboardCheck, Ear, Languages, MessagesSquare, Mic, PenLine } from "lucide-react";
+import { BookOpen, ClipboardCheck, Languages, MessagesSquare, PenLine, BookMarked, MessageCircle } from "lucide-react";
 import { useEffect } from "react";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
@@ -11,7 +11,7 @@ import { useHydrated } from "@/lib/progress";
 
 export const Route = createFileRoute("/course_/$sectionId")({ component: SectionRoute });
 
-const ICONS = { learn: BookOpen, compare: Languages, listen: Ear, speak: Mic, practice: PenLine, review: ClipboardCheck, reallife: MessagesSquare };
+const ICONS = { learn: BookOpen, vocabulary: BookMarked, conversation: MessageCircle, practice: PenLine, review: ClipboardCheck, compare: Languages, listen: MessageCircle, speak: MessageCircle, reallife: MessagesSquare };
 
 function SectionRoute() {
   const hydrated = useHydrated();
