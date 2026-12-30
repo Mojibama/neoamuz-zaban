@@ -15,7 +15,7 @@ import { useLearner } from "@/lib/progress";
 type StageContent = { basic: string[]; advanced: string[]; ai: AiActivity };
 type StageProps = {
   course: Course; unit: Unit; section: Section; activity: Extract<Activity, "learn" | "listen" | "speak" | "practice" | "review">;
-  done: boolean; context: () => AiContext; onBack?: () => void; startAdvanced?: boolean;
+  done: boolean; context: () => AiContext; onBack?: () => void; startAdvanced?: boolean; startBasic?: boolean;
 };
 
 const CONTENT: Record<StageProps["activity"], StageContent> = {
@@ -174,13 +174,13 @@ function stageKey(sectionId: string, activity: Activity, stage: "basic" | "advan
   return `${sectionId}/${activity}/${stage}`;
 }
 
-export function A1LessonStages({ course, unit, section, activity, done, context, onBack, startAdvanced }: StageProps) {
+export function A1LessonStages({ course, unit, section, activity, done, context, onBack, startAdvanced, startBasic }: StageProps) {
   const content = CONTENT[activity];
   const basicRecord = useLearner((p) => p.course.activities[stageKey(section.id, activity, "basic")]);
   const advancedRecord = useLearner((p) => p.course.activities[stageKey(section.id, activity, "advanced")]);
   const basicDone = done || basicRecord?.status === "completed";
   const advancedDone = advancedRecord?.status === "completed";
-  const [view, setView] = useState<"basic" | "choices" | "advanced">(startAdvanced ? "advanced" : activity === "learn" && basicDone ? "choices" : "basic");
+  const [view, setView] = useState<"basic" | "choices" | "advanced">(startAdvanced ? "advanced" : startBasic ? "basic" : activity === "learn" && basicDone ? "choices" : "basic");
   const [index, setIndex] = useState(0);
 
   useEffect(() => { setIndex(0); }, [view]);
@@ -220,7 +220,7 @@ export function A1LessonStages({ course, unit, section, activity, done, context,
         <span className="shrink-0 text-xs font-semibold tabular-nums text-muted">{index + 1}/{slides.length}</span>
       </div>
       <div className="mb-4 h-2.5 overflow-hidden rounded-full bg-accent/15" role="progressbar" aria-label={t("Slide progress")} aria-valuemin={0} aria-valuemax={slides.length} aria-valuenow={index + 1}>
-        <div className="h-full rounded-full bg-ok transition-[width]" style={{ width: `${((index + 1) / slides.length) * 100}%` }} />
+        <div className="h-full rounded-full bg-accent transition-[width]" style={{ width: `${((index + 1) / slides.length) * 100}%` }} />
       </div>
       <div key={`${view}-${index}`} className="slide-in min-h-40">
         {activity === "practice" ? (
