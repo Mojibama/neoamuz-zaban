@@ -38,23 +38,25 @@ export function SlideDeck({ title, slides, storageKey, onBack }: { title: string
           aria-valuenow={index + 1}
           className="h-2.5 flex-1 overflow-hidden rounded-full bg-accent/15"
         >
-          <div className="h-full rounded-full bg-ok transition-[width]" style={{ width: `${((index + 1) / total) * 100}%` }} />
+          <div className="h-full rounded-full bg-accent transition-[width]" style={{ width: `${((index + 1) / total) * 100}%` }} />
         </div>
         <span className="shrink-0 text-xs font-semibold tabular-nums text-muted">{index + 1}/{total}</span>
       </div>
       <div key={index} className="slide-in min-h-40">
         {slides[index]}
       </div>
-      <div className="mt-5 flex gap-2">
-        <Button type="button" variant="secondary" className="flex-1" disabled={index === 0 && !onBack} onClick={() => index > 0 ? setIndex((n) => Math.max(0, n - 1)) : onBack?.()}>
-          <ArrowLeft className="size-4 rtl:rotate-180" />
-          {t("Back")}
-        </Button>
-        <Button type="button" className="flex-1" disabled={last} onClick={() => setIndex((n) => Math.min(total - 1, n + 1))}>
-          {t("Continue")}
-          <ArrowRight className="size-4 rtl:rotate-180" />
-        </Button>
-      </div>
+      {!last ? (
+        <div className="mt-5 flex gap-2">
+          <Button type="button" variant="secondary" className="flex-1" disabled={index === 0 && !onBack} onClick={() => index > 0 ? setIndex((n) => Math.max(0, n - 1)) : onBack?.()}>
+            <ArrowLeft className="size-4 rtl:rotate-180" />
+            {t("Back")}
+          </Button>
+          <Button type="button" className="flex-1" onClick={() => setIndex((n) => Math.min(total - 1, n + 1))}>
+            {t("Continue")}
+            <ArrowRight className="size-4 rtl:rotate-180" />
+          </Button>
+        </div>
+      ) : null}
     </section>
   );
 }
