@@ -29,6 +29,7 @@ function SectionPage({ sectionId }: { sectionId: string }) {
   const { course, record, unit, section } = useSection(sectionId);
   const [activeActivity, setActiveActivity] = useState<Activity | null>(null);
   const [startAdvanced, setStartAdvanced] = useState(false);
+  const [startBasic, setStartBasic] = useState(false);
   const { path } = usePath();
   const profile = useProgress((s) => s.profile);
   useEffect(() => {
@@ -58,7 +59,7 @@ function SectionPage({ sectionId }: { sectionId: string }) {
   if (activeActivity) {
     return (
       <div>
-        <button type="button" onClick={() => { setActiveActivity(null); setStartAdvanced(false); }} className="text-sm font-semibold text-accent">← {section.title}</button>
+        <button type="button" onClick={() => { setActiveActivity(null); setStartAdvanced(false); setStartBasic(false); }} className="text-sm font-semibold text-accent">← {section.title}</button>
         <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
         <h1 className="mb-4 mt-2 text-2xl">{t(ACTIVITY_NAMES[activeActivity])}</h1>
         <ActivityView
@@ -68,7 +69,8 @@ function SectionPage({ sectionId }: { sectionId: string }) {
           activity={activeActivity}
           done={activityState(record, section.id, activeActivity) === "completed"}
           startAdvanced={startAdvanced}
-          onBack={() => { setActiveActivity(null); setStartAdvanced(false); }}
+          startBasic={startBasic}
+          onBack={() => { setActiveActivity(null); setStartAdvanced(false); setStartBasic(false); }}
           context={context}
         />
       </div>
@@ -88,11 +90,11 @@ function SectionPage({ sectionId }: { sectionId: string }) {
             <li key={activity}>
               {learningReady ? (
                 <div className="grid gap-3 rounded-lg border border-ok/30 bg-card p-4 shadow-card">
-                  <div className="flex items-center gap-3">
+                  <button type="button" onClick={() => { setStartBasic(true); setStartAdvanced(false); setActiveActivity("learn"); }} className="flex w-full items-center gap-3 text-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                     <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
                     <span className="min-w-0 flex-1 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
                     <StateBadge state="completed" />
-                  </div>
+                  </button>
                   <div>
                     <h2 className="text-lg font-semibold">{t("Well done!")}</h2>
                     <p className="mt-1 text-sm text-muted">{t("You have completed the essential part. Continue with Advanced or practise with AI.")}</p>
