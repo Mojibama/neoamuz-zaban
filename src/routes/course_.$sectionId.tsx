@@ -94,10 +94,10 @@ function SectionPage({ sectionId }: { sectionId: string }) {
                   <ActivityArtwork activity={activity} className="pointer-events-none absolute inset-y-0 end-0 -z-10 h-full w-[72%] opacity-30" />
                   <button type="button" onClick={() => { setStartBasic(true); setStartAdvanced(false); setActiveActivity("learn"); }} className="relative flex w-full items-center gap-3 text-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                     <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
-                    <span className="min-w-0 flex-1 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
+                    <span className="min-w-0 flex-1 text-start font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
                     <StateBadge state="completed" />
                   </button>
-                  <p className="text-sm leading-6 text-muted"><span className="font-semibold text-ink">{t("Well done!")}</span> {t("You have completed the essential part. Continue with Advanced or practise with AI.")}</p>
+                  <p className="text-sm leading-5 text-muted"><span className="font-semibold text-ink">{t("Well done!")}</span> {t("You have completed the essential part.")}</p>
                   <div className="grid grid-cols-2 items-stretch gap-2">
                     <button type="button" onClick={() => { setStartAdvanced(true); setStartBasic(false); setActiveActivity("learn"); }} className="min-h-11 h-full rounded-md bg-accent px-3 py-2 text-sm font-semibold text-white hover:opacity-90">{t("Explore Advanced")}</button>
                     <PracticeWithAI compact activity="grammar" only={["grammar"]} context={() => ({ ...context(), question: "I have completed the Basic French A1 lesson on greetings. Give me one short, activity-specific challenge at a time. Compare French with English, explain simply, and wait for my answer before feedback." })} />
