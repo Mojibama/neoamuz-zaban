@@ -1,0 +1,24 @@
+--- a/scripts/compare-a1.mjs
++++ b/scripts/compare-a1.mjs
+@@ -5,7 +5,7 @@
+ const json = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8"));
+ const units = json("../src/legacy/en-fr/path.json");
+ const course = json("../src/courses/en-fr-a1.json");
+-const norm = (s) => s.toLowerCase().replace(/[’]/g, "'").replace(/[\[\].!?,;:…]/g, "").replace(/\s+/g, " ").trim();
++const norm = (s) => s.toLowerCase().replace(/[’]/g, "'").replaceAll("[", "").replaceAll("]", "").replace(/[.!?,;:…]/g, "").replace(/\s+/g, " ").trim();
+ 
+ const topics = units.flatMap((u, i) => u.steps.map((t) => ({ id: t.id, title: `${i + 1}. ${t.title}`, set: new Set([...t.sentences.map((s) => s.target), ...t.pairs.map((p) => p[0])].map(norm)) })));
+ const rows = course.units.flatMap((u) => u.sections).map((s) => {
+--- a/src/lib/app-data/client.server.ts
++++ b/src/lib/app-data/client.server.ts
+@@ -278,7 +278,9 @@
+             .digest("base64url");
+         }
+       }
+-    } catch {}
++    } catch {
++      // Ignore malformed token payloads; hash the original token below.
++    }
+   }
+   return createHash("sha256").update(token).digest("base64url");
+ }

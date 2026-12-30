@@ -38,3 +38,7 @@ moved into `paths["en-fr"]`. Unreadable data is moved to `premiers-pas-progress.
 cases are never silently discarded; anything that cannot be moved is reported on screen.
 
 Uninstalling the Android app deletes this storage, backups included.
+
+## New A1 course
+See `COURSE.md`. The original A1 roadmap is at `/classic` (Practice → Previous A1 course) and the
+original lessons stay under Practice → Lessons.

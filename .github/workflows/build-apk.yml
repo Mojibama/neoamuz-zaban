@@ -36,8 +36,13 @@ jobs:
 
       - name: Check content and engine
         run: |
-          node scripts/validate-content.mjs
-          node --test scripts/frenchie-core.test.mjs scripts/frenchie-extensibility.test.mjs scripts/neoamuz-architecture.test.mjs
+          npm run check:version
+          node --experimental-strip-types scripts/validate-content.mjs
+          node scripts/build-a1.mjs --check
+          node --experimental-strip-types --test scripts/frenchie-core.test.mjs scripts/frenchie-extensibility.test.mjs scripts/neoamuz-architecture.test.mjs scripts/neoamuz-course.test.mjs
+
+      - name: Lint
+        run: npx eslint src
 
       - name: Create client-only mobile entry
         run: |
@@ -131,9 +136,7 @@ jobs:
       - name: Build web app
         run: npx vite build --config vite.mobile.config.ts
 
-      # Reports type errors in the log without stopping the build.
       - name: Type check
-        continue-on-error: true
         run: npx tsc --noEmit
 
       - name: Create Android project
@@ -144,12 +147,51 @@ jobs:
           cp -r mobile-icons/res/. android/app/src/main/res/
           sed -i 's#</manifest>#<queries><intent><action android:name="android.intent.action.TTS_SERVICE" /></intent><package android:name="com.openai.chatgpt" /></queries></manifest>#' android/app/src/main/AndroidManifest.xml
 
+      - name: Apply Android version and prepare build metadata
+        id: build_meta
+        run: |
+          node scripts/apply-android-version.mjs
+          VERSION_NAME="$(node -p "require('./src/brand/version.json').versionName")"
+          VERSION_CODE="$(node -p "require('./src/brand/version.json').androidVersionCode")"
+          SHORT_SHA="${GITHUB_SHA::8}"
+          BUILD_TIME="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+
+          echo "version_name=$VERSION_NAME" >> "$GITHUB_OUTPUT"
+          echo "version_code=$VERSION_CODE" >> "$GITHUB_OUTPUT"
+          echo "short_sha=$SHORT_SHA" >> "$GITHUB_OUTPUT"
+
+          VERSION_NAME="$VERSION_NAME" VERSION_CODE="$VERSION_CODE" \
+          FULL_SHA="$GITHUB_SHA" SHORT_SHA="$SHORT_SHA" BUILD_TIME="$BUILD_TIME" \
+          node -e '
+            const fs = require("fs");
+            const info = {
+              product: "NeoAmuz Zaban",
+              versionName: process.env.VERSION_NAME,
+              androidVersionCode: Number(process.env.VERSION_CODE),
+              gitCommit: process.env.FULL_SHA,
+              buildId: process.env.SHORT_SHA,
+              buildTimeUTC: process.env.BUILD_TIME
+            };
+            fs.writeFileSync("build-info.json", JSON.stringify(info, null, 2) + "\n");
+          '
+
       - name: Build APK
+        env:
+          VERSION_NAME: ${{ steps.build_meta.outputs.version_name }}
+          SHORT_SHA: ${{ steps.build_meta.outputs.short_sha }}
         run: |
           cd android
           ./gradlew assembleDebug
+          mkdir -p ../artifacts
+          cp app/build/outputs/apk/debug/app-debug.apk \
+            "../artifacts/NeoAmuz-Zaban-v${VERSION_NAME}-${SHORT_SHA}.apk"
 
       - uses: actions/upload-artifact@v4
         with:
           name: neoamuz-zaban-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: artifacts/*.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neoamuz-zaban-build-info
+          path: build-info.json

@@ -43,7 +43,7 @@ export function EngineRoadmap({ path }: { path: LearningPath }) {
         if (!own.length) return null;
         return (
           <section key={unit.id} className="mt-6">
-            <div className="rounded-3xl bg-gradient-to-br from-[#2450d8] to-[#5b32bd] p-4 text-white shadow-lg">
+            <div className="rounded-3xl bg-accent p-4 text-white shadow-lg">
               <p className="text-xs font-semibold uppercase opacity-90">{unit.level}</p>
               <Lang code={path.source} className="text-2xl">{unit.title}</Lang>
               {unit.targetTitle ? <Lang code={path.target} className="text-sm opacity-90">{unit.targetTitle}</Lang> : null}

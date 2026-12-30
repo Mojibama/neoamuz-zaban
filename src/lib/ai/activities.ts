@@ -8,6 +8,8 @@ export const AI_ACTIVITIES = {
   roleplay: "Role-play",
   speaking: "Listening and speaking practice",
   assessment: "Adaptive assessment",
+  compare: "Compare and explain",
+  exercises: "Personalised exercises",
 } as const;
 export type AiActivity = keyof typeof AI_ACTIVITIES;
 
@@ -19,5 +21,7 @@ export const TASKS: Record<AiActivity, (target: string) => string> = {
   correction: (t) => `Ask me to write sentences in ${t} about this lesson and correct each one.`,
   roleplay: (t) => `Role-play a situation in ${t} that needs this lesson. Stay in character and keep your turns short.`,
   speaking: (t) => `Practise listening and speaking in ${t} with me. I may use voice input; say clearly if you cannot judge pronunciation from what you receive.`,
+  compare: (t) => `Compare how ${t} and my source language express the ideas of this lesson, with examples, then check my understanding.`,
+  exercises: (t) => `Write short ${t} exercises that target my mistakes and weak points in this lesson, one at a time.`,
   assessment: () => "Test me with questions that get easier or harder according to my answers, one at a time, then summarise what to study.",
 };

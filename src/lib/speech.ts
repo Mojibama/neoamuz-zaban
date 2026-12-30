@@ -4,7 +4,7 @@ import { activeProgress, useProgress } from "@/lib/progress";
 import { engineAvailable, engineSpeak, engineStop } from "@/lib/speech-engine";
 
 function clean(text: string) {
-  return text.replace(/\(e\)/g, "").replace(/…/g, "").replace(/\s+/g, " ").trim();
+  return text.replace(/\s\/\s/g, ", ").replace(/\(e\)/g, "").replace(/…/g, "").replace(/\s+/g, " ").trim();
 }
 
 export function speechSettings(code?: string) {

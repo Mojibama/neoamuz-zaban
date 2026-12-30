@@ -1,0 +1,498 @@
+--- a/.github/workflows/build-apk.yml
++++ b/.github/workflows/build-apk.yml
+@@ -36,13 +36,12 @@
+ 
+       - name: Check content and engine
+         run: |
+-          node scripts/validate-content.mjs
++          npm run check:version
++          node --experimental-strip-types scripts/validate-content.mjs
+           node scripts/build-a1.mjs --check
+-          node --test scripts/frenchie-core.test.mjs scripts/frenchie-extensibility.test.mjs scripts/neoamuz-architecture.test.mjs scripts/neoamuz-course.test.mjs
++          node --experimental-strip-types --test scripts/frenchie-core.test.mjs scripts/frenchie-extensibility.test.mjs scripts/neoamuz-architecture.test.mjs scripts/neoamuz-course.test.mjs
+ 
+-      # Reports problems in the log without stopping the build.
+       - name: Lint
+-        continue-on-error: true
+         run: npx eslint src
+ 
+       - name: Create client-only mobile entry
+@@ -137,9 +136,7 @@
+       - name: Build web app
+         run: npx vite build --config vite.mobile.config.ts
+ 
+-      # Reports type errors in the log without stopping the build.
+       - name: Type check
+-        continue-on-error: true
+         run: npx tsc --noEmit
+ 
+       - name: Create Android project
+--- a/README.md
++++ b/README.md
+@@ -19,12 +19,16 @@
+ 
+ ## Checks (Node 22)
+ 
++    npm ci
+     npm run check:version
+-    node scripts/validate-content.mjs
+-    node --test scripts/frenchie-core.test.mjs scripts/frenchie-extensibility.test.mjs scripts/neoamuz-architecture.test.mjs
++    npm run check:content
++    node scripts/build-a1.mjs --check
++    npm test
++    npm run typecheck
++    npm run lint
+ 
+ ## Documentation
+ 
+ `docs/`: ARCHITECTURE, CONTENT-AUTHORING, MIGRATION, AI, BRAND, FUTURE, LICENSING, VERSIONING.
+ 
+-**Licensing:** the current word list is non-commercial (CC BY-NC-SA 4.0). See `docs/LICENSING.md`.
++**Licensing:** the original word list is non-commercial (CC BY-NC-SA 4.0). It is retained for reference and is not imported by the application. See `docs/LICENSING.md`.
+--- a/docs/AI.md
++++ b/docs/AI.md
+@@ -8,7 +8,7 @@
+ | Concern | Where |
+ | --- | --- |
+ | Educational content | `src/content/`, `src/legacy/` |
+-| Context contract (version 1) | `src/lib/ai/context.ts` |
++| Context contract (version 2) | `src/lib/ai/context.ts` |
+ | Activities and their instructions | `src/lib/ai/activities.ts` |
+ | Plain-text rendering | `src/lib/ai/prompt.ts` |
+ | Provider interfaces, shared across products | `src/platform/ai/` |
+@@ -16,11 +16,12 @@
+ | Which provider is used | `src/lib/ai/providers/index.ts` |
+ | Learner progress | `src/core/progress/`; never stored by a provider |
+ 
+-## Context version 1
++## Context version 2
+ `version`, `activity`, `source`, `target`, `sourceLevel`, `targetLevel`, `level` (CEFR), `lessonTitle`,
+ and optionally `lessonId`, `objective`, `concepts`, `structures`, `vocabulary`, `examples`,
+-`commonMistakes`, `completedExercises`, `mistakes`, `history`, `scenario`, `instructions`.
+-Raise the version when a field changes meaning; adding an optional field does not.
++`commonMistakes`, `completedExercises`, `mistakes`, `history`, `scenario`, `instructions`, `unit`,
++`grammar`, `currentActivity`, `progress`, and the learner's optional `question`. Raise the version
++when a field changes meaning; adding an optional field does not.
+ 
+ Lesson material is never cut. The learner's own records are limited to the latest 30 and the text
+ says so.
+--- a/docs/BETTER-AUTH-1.7.32-UPGRADE.md
++++ b/docs/BETTER-AUTH-1.7.32-UPGRADE.md
+@@ -39,4 +39,4 @@
+ 
+ ## Lockfile
+ 
+-`package.json` is updated to `~1.7.32`. `package-lock.json` still needs to be regenerated with `npm install` in an environment that can reach the npm registry. Do this before using `npm ci` or committing the upgrade.
++`package.json` and the lockfile root dependency declaration target `~1.7.32`. The resolved package entries in `package-lock.json` still need to be regenerated with `npm install` in an environment that can reach the npm registry. Do this before running CI, `npm ci`, or committing the upgrade. The app build must not be treated as verified until the generated lockfile is checked in.
+--- a/docs/VERIFY.md
++++ b/docs/VERIFY.md
+@@ -3,14 +3,17 @@
+ ## Without building
+ Node 22 and `zod` installed:
+ 
++    npm run check:version
+     node scripts/build-a1.mjs --check
+-    node scripts/validate-content.mjs
+-    node --test scripts/frenchie-core.test.mjs scripts/frenchie-extensibility.test.mjs \
+-      scripts/neoamuz-architecture.test.mjs scripts/neoamuz-course.test.mjs
++    node --experimental-strip-types scripts/validate-content.mjs
++    node --experimental-strip-types --test scripts/frenchie-core.test.mjs \
++      scripts/frenchie-extensibility.test.mjs scripts/neoamuz-architecture.test.mjs \
++      scripts/neoamuz-course.test.mjs
+ 
+ ## Type check, lint and web development server
+-    npm install
+-    npx tsc --noEmit
++    npm install  # regenerate the Better Auth 1.7.32 lockfile when needed
++    npm ci
++    npm run typecheck
+     npm run lint
+     npm run dev        # http://localhost:8080 ; no environment variables are needed for the course
+ 
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -1,10 +1,10 @@
+ {
+-  "name": "app-builder-workspace",
++  "name": "neoamuz-zaban",
+   "lockfileVersion": 3,
+   "requires": true,
+   "packages": {
+     "": {
+-      "name": "app-builder-workspace",
++      "name": "neoamuz-zaban",
+       "dependencies": {
+         "@capacitor-community/text-to-speech": "^6.1.0",
+         "@capacitor/android": "^7.6.11",
+@@ -41,7 +41,7 @@
+         "@tanstack/react-table": "^8.21.0",
+         "@tanstack/router-plugin": "^1.168.0",
+         "@vitejs/plugin-react": "^5.2.0",
+-        "better-auth": "~1.6.30",
++        "better-auth": "~1.7.32",
+         "class-variance-authority": "^0.7.1",
+         "clsx": "^2.1.1",
+         "cmdk": "^1.1.1",
+@@ -84,7 +84,8 @@
+         "playwright": "^1.62.0",
+         "prettier": "^3.4.0",
+         "typescript-eslint": "^8.56.1"
+-      }
++      },
++      "version": "1.0.0"
+     },
+     "node_modules/@babel/code-frame": {
+       "version": "7.29.20",
+@@ -8262,5 +8263,6 @@
+         }
+       }
+     }
+-  }
++  },
++  "version": "1.0.0"
+ }
+--- a/package.json
++++ b/package.json
+@@ -1,5 +1,5 @@
+ {
+-  "name": "app-builder-workspace",
++  "name": "neoamuz-zaban",
+   "private": true,
+   "sideEffects": false,
+   "type": "module",
+@@ -16,9 +16,11 @@
+     "preview:stop": "node scripts/preview.mjs stop",
+     "typecheck": "tsc --noEmit",
+     "check:auth": "node scripts/check-auth-invariant.mjs",
+-    "test": "node --test 'scripts/**/*.test.mjs' && node --experimental-strip-types --test src/lib/app-data/app-data.test.ts src/lib/app-data/readiness-schedule.test.ts src/lib/auth/gate-identity.test.ts src/lib/auth/sign-in-gate.test.ts src/lib/preview-path-prefix.test.ts",
++    "test": "node --experimental-strip-types --test scripts/frenchie-core.test.mjs scripts/frenchie-extensibility.test.mjs scripts/neoamuz-architecture.test.mjs scripts/neoamuz-course.test.mjs src/lib/app-data/app-data.test.ts src/lib/app-data/readiness-schedule.test.ts src/lib/auth/gate-identity.test.ts src/lib/auth/sign-in-gate.test.ts src/lib/preview-path-prefix.test.ts",
+     "lint": "eslint .",
+-    "format": "prettier --write ."
++    "format": "prettier --write .",
++    "check:version": "node scripts/check-version.mjs",
++    "check:content": "node --experimental-strip-types scripts/validate-content.mjs"
+   },
+   "dependencies": {
+     "@capacitor-community/text-to-speech": "^6.1.0",
+@@ -56,7 +58,7 @@
+     "@tanstack/react-table": "^8.21.0",
+     "@tanstack/router-plugin": "^1.168.0",
+     "@vitejs/plugin-react": "^5.2.0",
+-    "better-auth": "~1.6.30",
++    "better-auth": "~1.7.32",
+     "class-variance-authority": "^0.7.1",
+     "clsx": "^2.1.1",
+     "cmdk": "^1.1.1",
+@@ -99,5 +101,6 @@
+     "playwright": "^1.62.0",
+     "prettier": "^3.4.0",
+     "typescript-eslint": "^8.56.1"
+-  }
++  },
++  "version": "1.0.0"
+ }
+--- a/scripts/neoamuz-course.test.mjs
++++ b/scripts/neoamuz-course.test.mjs
+@@ -6,6 +6,7 @@
+ import { fileURLToPath } from "node:url";
+ import { matchesKey } from "../src/core/course/answers.ts";
+ import { sectionContext } from "../src/core/course/context.ts";
++import { usesCourseEngine } from "../src/core/course/source.ts";
+ import { activitiesOf, allSections, localRecommendation, sectionSummary } from "../src/core/course/progress.ts";
+ import { BACKUP_KEY, BACKUP_V2_KEY, EQUIVALENTS, SCHEMA_VERSION, STORAGE_KEY, emptyCourse, guardStorage, migrate } from "../src/core/progress/model.ts";
+ import { buildPrompt } from "../src/lib/ai/prompt.ts";
+@@ -17,6 +18,12 @@
+ const source = read("../content/source/Frenchie_A1_Original_Content_for_Claude.md");
+ const course = JSON.parse(read("../src/courses/en-fr-a1.json"));
+ const sections = allSections(course);
++
++test("the new course stays hidden until its path selects the engine", () => {
++  assert.equal(usesCourseEngine("legacy"), false);
++  assert.equal(usesCourseEngine("engine"), true);
++  assert.equal(usesCourseEngine(undefined), false);
++});
+ 
+ test("12 units, 48 lessons, stable ids", () => {
+   assert.equal(course.units.length, 12);
+--- a/src/components/course/use-course.ts
++++ b/src/components/course/use-course.ts
+@@ -1,12 +1,14 @@
+ import { contentRepository } from "@/data/repositories/content";
+ import { findSection } from "@/core/course/progress";
++import { usesCourseEngine } from "@/core/course/source";
+ import { usePath } from "@/lib/learning";
+ import { useLearner } from "@/lib/progress";
+ 
+-/** The course of the active path, if it has one, with the learner's record of it. */
++/** The course of the active path, if the path explicitly publishes the new engine. */
+ export function useCourse() {
+-  const { id } = usePath();
+-  const course = contentRepository.courseFor(id);
++  const { id, path } = usePath();
++  // The bundled A1 course must not silently replace the legacy course before migration approval.
++  const course = usesCourseEngine(path?.contentSource) ? contentRepository.courseFor(id) : null;
+   const record = useLearner((p) => p.course);
+   return { course, record };
+ }
+--- /dev/null
++++ b/src/components/legacy/classic-path.tsx
+@@ -0,0 +1,105 @@
++import { Link } from "@tanstack/react-router";
++import { BookA, BookOpen, Check, MessagesSquare, Newspaper, PenLine, Trophy } from "lucide-react";
++import { useEffect, useRef } from "react";
++import { config } from "@/legacy";
++import { nodes, units } from "@/data/course/path";
++import { t } from "@/lib/i18n";
++import { cn } from "@/lib/cn";
++import { useHydrated, useLearner } from "@/lib/progress";
++
++/** The roadmap of the original A1 course, kept with its progress. */
++const ICONS = { words: BookA, practice: PenLine, talk: MessagesSquare, read: Newspaper, check: Trophy };
++const SHIFT = [0, 44, 72, 44, 0, -44, -72, -44];
++const COLORS = ["#2450d8", "#5b32bd", "#08637a", "#1763c4", "#8f3aa8"];
++
++export function ClassicPathPage() {
++  const hydrated = useHydrated();
++  const done = useLearner((s) => s.pathDone);
++  const current = nodes.findIndex((n) => done[n.id] === undefined);
++  const here = useRef<HTMLLIElement>(null);
++  useEffect(() => {
++    if (hydrated && current > 2) here.current?.scrollIntoView({ block: "center" });
++  }, [hydrated]);
++  const finished = nodes.filter((n) => done[n.id] !== undefined).length;
++
++  return (
++    <div>
++      <h1 className="text-3xl">{t("Previous A1 course")}</h1>
++      <p className="mt-1 text-sm text-muted">
++        {t("{done} of {total} steps done", { done: hydrated ? finished : 0, total: nodes.length })}
++      </p>
++      <div className="mt-2 h-4 overflow-hidden rounded-full bg-accent/15">
++        <div className="bar h-full rounded-full bg-ok" style={{ width: `${hydrated ? (finished / nodes.length) * 100 : 0}%` }} />
++      </div>
++
++      {units.map((unit, u) => {
++        const color = COLORS[u % COLORS.length]!;
++        const own = nodes.filter((n) => n.unit === u);
++        const count = hydrated ? own.filter((n) => done[n.id] !== undefined).length : 0;
++        return (
++          <section key={unit.title} className="mt-8">
++            <Link
++              to="/unit/$unit"
++              params={{ unit: String(u + 1) }}
++              className="reveal relative block overflow-hidden rounded-3xl border-b-[6px] border-black/20 p-5 text-white shadow-lg transition-transform active:translate-y-1 active:border-b-2"
++              style={{ background: `linear-gradient(135deg, ${color}, color-mix(in srgb, ${color}, white 22%))` }}
++            >
++              <span aria-hidden="true" className="float absolute -right-6 -top-8 size-28 rounded-full bg-white/15" />
++              <span aria-hidden="true" className="float absolute -bottom-10 right-16 size-20 rounded-full bg-white/10 [animation-delay:-2s]" />
++              <p className="flex justify-between text-xs font-semibold uppercase opacity-90">
++                <span>{t("Unit {n}", { n: u + 1 })}</span>
++                <span>{count}/{own.length}</span>
++              </p>
++              <h2 lang={config.target.code} className="mt-1 text-2xl">{unit.title}</h2>
++              <p className="text-sm opacity-90">{unit.base}</p>
++              <span className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/20 px-3 py-1.5 text-sm font-semibold">
++                <BookOpen className="size-4" /> {t("Grammar")} →
++              </span>
++            </Link>
++            <ol className="mt-5 grid justify-items-center gap-5">
++              {nodes.map((node, i) => {
++                if (node.unit !== u) return null;
++                const isDone = hydrated && done[node.id] !== undefined;
++                const isNext = hydrated && i === current;
++                const Icon = ICONS[node.kind];
++                return (
++                  <li
++                    key={node.id}
++                    ref={isNext ? here : undefined}
++                    className="flex flex-col items-center"
++                    style={{ transform: `translateX(${SHIFT[i % SHIFT.length]}px)` }}
++                  >
++                    <div className="reveal flex flex-col items-center">
++                      {isNext ? (
++                        <span className="mb-3 animate-bounce rounded-xl border-2 border-line bg-card px-3 py-1 text-xs font-bold shadow-card" style={{ color }}>
++                          {t("START")}
++                        </span>
++                      ) : null}
++                      <Link to="/path/$nodeId" params={{ nodeId: node.id }} aria-label={node.title} className="group relative block">
++                        {isNext ? <span aria-hidden="true" className="pulse absolute inset-0 rounded-full" style={{ background: color }} /> : null}
++                        <span
++                          className={cn(
++                            "relative flex size-20 items-center justify-center rounded-full border-b-8 border-black/20 text-white shadow-lg",
++                            "transition-[transform,border-width] duration-100 group-active:translate-y-1 group-active:border-b-2",
++                          )}
++                          style={{ background: isDone ? "var(--color-ok)" : color }}
++                        >
++                          <Icon className="size-9" />
++                        </span>
++                        {isDone ? (
++                          <span className="pop absolute -right-1 -top-1 flex size-7 items-center justify-center rounded-full border-2 border-ok bg-card text-ok">
++                            <Check className="size-4" />
++                          </span>
++                        ) : null}
++                      </Link>
++                    </div>
++                  </li>
++                );
++              })}
++            </ol>
++          </section>
++        );
++      })}
++    </div>
++  );
++}
+--- a/src/components/practice-with-ai.tsx
++++ b/src/components/practice-with-ai.tsx
+@@ -55,7 +55,10 @@
+         className="mt-3 w-full"
+         onClick={() => {
+           const prompt = buildPrompt(context(), activity);
+-          void assistant.send({ text: prompt }).then((result) => setSent({ prompt, result }));
++          void assistant.send({ text: prompt }).then(
++            (result) => setSent({ prompt, result }),
++            () => setSent({ prompt, result: { opened: "none", copied: false, inLink: false, offline: navigator.onLine === false } }),
++          );
+           onOpen?.(activity);
+         }}
+       >
+--- /dev/null
++++ b/src/core/course/source.ts
+@@ -0,0 +1,3 @@
++/** A bundled course is visible only after its learning path explicitly selects the engine. */
++export type ContentSource = "legacy" | "engine";
++export const usesCourseEngine = (source: ContentSource | undefined): boolean => source === "engine";
+--- a/src/routes/classic.tsx
++++ b/src/routes/classic.tsx
+@@ -1,107 +1,5 @@
+-import { createFileRoute, Link } from "@tanstack/react-router";
+-import { BookA, BookOpen, Check, MessagesSquare, Newspaper, PenLine, Trophy } from "lucide-react";
+-import { useEffect, useRef } from "react";
+-import { config } from "@/legacy";
+-import { nodes, units } from "@/data/course/path";
+-import { t } from "@/lib/i18n";
+-import { cn } from "@/lib/cn";
+-import { useHydrated, useLearner } from "@/lib/progress";
++import { createFileRoute } from "@tanstack/react-router";
++import { ClassicPathPage } from "@/components/legacy/classic-path";
+ 
+ /** The roadmap of the original A1 course, kept with its progress. */
+-export const Route = createFileRoute("/classic")({ component: PathPage });
+-
+-const ICONS = { words: BookA, practice: PenLine, talk: MessagesSquare, read: Newspaper, check: Trophy };
+-const SHIFT = [0, 44, 72, 44, 0, -44, -72, -44];
+-const COLORS = ["#2450d8", "#5b32bd", "#08637a", "#1763c4", "#8f3aa8"];
+-
+-function PathPage() {
+-  const hydrated = useHydrated();
+-  const done = useLearner((s) => s.pathDone);
+-  const current = nodes.findIndex((n) => done[n.id] === undefined);
+-  const here = useRef<HTMLLIElement>(null);
+-  useEffect(() => {
+-    if (hydrated && current > 2) here.current?.scrollIntoView({ block: "center" });
+-  }, [hydrated]);
+-  const finished = nodes.filter((n) => done[n.id] !== undefined).length;
+-
+-  return (
+-    <div>
+-      <h1 className="text-3xl">{t("Previous A1 course")}</h1>
+-      <p className="mt-1 text-sm text-muted">
+-        {t("{done} of {total} steps done", { done: hydrated ? finished : 0, total: nodes.length })}
+-      </p>
+-      <div className="mt-2 h-4 overflow-hidden rounded-full bg-accent/15">
+-        <div className="bar h-full rounded-full bg-ok" style={{ width: `${hydrated ? (finished / nodes.length) * 100 : 0}%` }} />
+-      </div>
+-
+-      {units.map((unit, u) => {
+-        const color = COLORS[u % COLORS.length]!;
+-        const own = nodes.filter((n) => n.unit === u);
+-        const count = hydrated ? own.filter((n) => done[n.id] !== undefined).length : 0;
+-        return (
+-          <section key={unit.title} className="mt-8">
+-            <Link
+-              to="/unit/$unit"
+-              params={{ unit: String(u + 1) }}
+-              className="reveal relative block overflow-hidden rounded-3xl border-b-[6px] border-black/20 p-5 text-white shadow-lg transition-transform active:translate-y-1 active:border-b-2"
+-              style={{ background: `linear-gradient(135deg, ${color}, color-mix(in srgb, ${color}, white 22%))` }}
+-            >
+-              <span aria-hidden="true" className="float absolute -right-6 -top-8 size-28 rounded-full bg-white/15" />
+-              <span aria-hidden="true" className="float absolute -bottom-10 right-16 size-20 rounded-full bg-white/10 [animation-delay:-2s]" />
+-              <p className="flex justify-between text-xs font-semibold uppercase opacity-90">
+-                <span>{t("Unit {n}", { n: u + 1 })}</span>
+-                <span>{count}/{own.length}</span>
+-              </p>
+-              <h2 lang={config.target.code} className="mt-1 text-2xl">{unit.title}</h2>
+-              <p className="text-sm opacity-90">{unit.base}</p>
+-              <span className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/20 px-3 py-1.5 text-sm font-semibold">
+-                <BookOpen className="size-4" /> {t("Grammar")} →
+-              </span>
+-            </Link>
+-            <ol className="mt-5 grid justify-items-center gap-5">
+-              {nodes.map((node, i) => {
+-                if (node.unit !== u) return null;
+-                const isDone = hydrated && done[node.id] !== undefined;
+-                const isNext = hydrated && i === current;
+-                const Icon = ICONS[node.kind];
+-                return (
+-                  <li
+-                    key={node.id}
+-                    ref={isNext ? here : undefined}
+-                    className="flex flex-col items-center"
+-                    style={{ transform: `translateX(${SHIFT[i % SHIFT.length]}px)` }}
+-                  >
+-                    <div className="reveal flex flex-col items-center">
+-                      {isNext ? (
+-                        <span className="mb-3 animate-bounce rounded-xl border-2 border-line bg-card px-3 py-1 text-xs font-bold shadow-card" style={{ color }}>
+-                          {t("START")}
+-                        </span>
+-                      ) : null}
+-                      <Link to="/path/$nodeId" params={{ nodeId: node.id }} aria-label={node.title} className="group relative block">
+-                        {isNext ? <span aria-hidden="true" className="pulse absolute inset-0 rounded-full" style={{ background: color }} /> : null}
+-                        <span
+-                          className={cn(
+-                            "relative flex size-20 items-center justify-center rounded-full border-b-8 border-black/20 text-white shadow-lg",
+-                            "transition-[transform,border-width] duration-100 group-active:translate-y-1 group-active:border-b-2",
+-                          )}
+-                          style={{ background: isDone ? "var(--color-ok)" : color }}
+-                        >
+-                          <Icon className="size-9" />
+-                        </span>
+-                        {isDone ? (
+-                          <span className="pop absolute -right-1 -top-1 flex size-7 items-center justify-center rounded-full border-2 border-ok bg-card text-ok">
+-                            <Check className="size-4" />
+-                          </span>
+-                        ) : null}
+-                      </Link>
+-                    </div>
+-                  </li>
+-                );
+-              })}
+-            </ol>
+-          </section>
+-        );
+-      })}
+-    </div>
+-  );
+-}
++export const Route = createFileRoute("/classic")({ component: ClassicPathPage });
+--- a/src/routes/path.tsx
++++ b/src/routes/path.tsx
+@@ -1,4 +1,5 @@
+ import { CourseRoadmap } from "@/components/course/roadmap";
++import { ClassicPathPage } from "@/components/legacy/classic-path";
+ import { useCourse } from "@/components/course/use-course";
+ import { EngineRoadmap } from "@/components/engine/roadmap";
+ import { Unavailable } from "@/components/engine/unavailable";
+@@ -15,10 +16,11 @@
+ 
+ function RoadmapRoute() {
+   const hydrated = useHydrated();
+-  const { path } = usePath();
++  const { path, legacy } = usePath();
+   const { course } = useCourse();
+   const { unit } = Route.useSearch();
+   if (!hydrated) return <LoadingState />;
++  if (legacy) return <ClassicPathPage />;
+   if (course) return <CourseRoadmap course={course} unitId={unit} />;
+   return path ? <EngineRoadmap path={path} /> : <Unavailable />;
+ }

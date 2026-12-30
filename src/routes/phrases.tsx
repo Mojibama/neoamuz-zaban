@@ -45,7 +45,7 @@ function PhrasesRoute() {
             <button
               type="button"
               onClick={() => void navigate({ search: { theme: item.id } })}
-              className="relative flex h-full min-h-28 w-full items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-[#2a62ee] to-[#6b3fd4] p-3 text-center font-semibold text-white shadow-md active:scale-[0.98]"
+              className="relative flex h-full min-h-28 w-full items-center justify-center overflow-hidden rounded-xl bg-accent p-3 text-center font-semibold text-white shadow-md active:scale-[0.98]"
             >
               <Icon className="absolute -right-2 -bottom-2 size-20 opacity-25" strokeWidth={1.5} aria-hidden="true" />
               <span className="relative">{item.title}</span>

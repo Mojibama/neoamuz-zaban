@@ -3,11 +3,12 @@
 This is a register, not legal advice. Licences below are as recorded in the project; they have not
 been re-checked against the sources.
 
-**The app must not be sold, or earn money, with the current word list.**
+**The non-commercial word list (`vocab.json`) is no longer part of the app.** It is still in the
+repository (nothing was deleted), so do not redistribute the repository commercially with it.
 
 | Material | Files | Origin | Licence | Commercial use |
 | --- | --- | --- | --- | --- |
-| Word list, 5132 entries with examples | `src/legacy/en-fr/vocab.json` | Mon Vocab (Lexique 4, Wiktionary, Tatoeba, FLELex), converted | CC BY-NC-SA 4.0 | **No** |
+| Old word list, 5132 entries (not shipped) | `src/legacy/en-fr/vocab.json` | Mon Vocab (Lexique 4, Wiktionary, Tatoeba, FLELex), converted | CC BY-NC-SA 4.0 | **No** |
 | Verb tables, phrase book | `src/legacy/en-fr/verbs.json`, `expressions.json`; old copies `src/data/verbs.json`, `expressions.json` in the repository | Adapted from *Learn French for Beginners*, Avtar Singh | CC BY-SA 4.0 | Yes, with credit; adaptations stay CC BY-SA |
 | Lessons, roadmap | `src/legacy/en-fr/course.json`, `path.json` | Recorded as written for this project; lesson plan modelled on `FrenchStudy/French-Study-App` and may draw on it. The owner states permission. Not verified | No written licence on file | **Confirm first** |
 | Conversations, grammar tables | `src/data/dialogues.ts`, `grammar.ts`; `legacy/en-fr/pronunciation.ts` | Recorded as written for this project | Owner's, to confirm | Confirm |
@@ -20,13 +21,15 @@ been re-checked against the sources.
 Application code is separate from these datasets; putting a dataset in the app does not change the
 dataset's licence. No audio files are shipped: speech comes from the device.
 
-## Replacing the restricted word list (needs approval)
-1. Keep it, with credit, while the app is free and earns nothing. Or ask the authors for a
-   commercial licence; each underlying source's terms still apply.
-2. Otherwise write an own A1/A2 word list alongside the new lessons, or use data whose licence
-   permits commercial use, checked source by source.
-3. Switch new lessons to the new words first. Saved Leitner cards hold their own text, so they
-   survive; then remove the old file and its word search together, and tell learners.
+## The word list in the app
+`src/data/words.ts` builds it from the app's own lessons: the new A1 course (original material,
+proprietary, as declared in `content/source/`) and the word lists of the original A2 lessons
+(licence still to be confirmed, see the table). It is much smaller than the old list and has no
+pronunciation, example or extra notes. Saved Leitner cards hold their own text and are unchanged.
+
+## The new A1 course
+`content/source/Frenchie_A1_Original_Content_for_Claude.md`, supplied by the owner and declared
+original. Have a proficient French speaker review it before public release, as it asks.
 
 ## New content
 Every new file needs a recorded author and licence here before release. Do not copy textbooks,

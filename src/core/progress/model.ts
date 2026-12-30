@@ -5,7 +5,8 @@ import type { Proficiency } from "../levels.ts";
 export const STORAGE_KEY = "premiers-pas-progress";
 export const BACKUP_KEY = `${STORAGE_KEY}.backup-v1`;
 export const BROKEN_KEY = `${STORAGE_KEY}.unreadable`;
-export const SCHEMA_VERSION = 2;
+export const BACKUP_V2_KEY = `${STORAGE_KEY}.backup-v2`;
+export const SCHEMA_VERSION = 3;
 /** All progress saved before paths existed was for this one. */
 export const LEGACY_PATH = "en-fr";
 
@@ -33,6 +34,23 @@ export type LessonRecord = { completed: boolean; score: number; updated: string 
 export type ExerciseRecord = { lesson: string; concept: string; right: number; wrong: number; lastCorrect: boolean };
 export type ConversationRecord = { lesson: string; activity: string; at: string };
 
+/** Progress in a unit-and-section course. Kept apart from the original course's records. */
+export type CourseRecord = {
+  started: boolean;
+  /** Key: "<section id>/<activity>". */
+  activities: Record<string, { status: "in_progress" | "completed"; updated: string }>;
+  answers: Record<string, { correct: boolean; at: string }>;
+  lastSection: string;
+  history: { at: string; what: string; status: "in_progress" | "completed" }[];
+};
+export const emptyCourse = (): CourseRecord => ({ started: false, activities: {}, answers: {}, lastSection: "", history: [] });
+
+/**
+ * Old lesson or roadmap id → new section id, only for pairs checked by hand to be equivalent.
+ * None has been verified (see docs/A1-CONTENT-COMPARISON.md), so nothing is transferred.
+ */
+export const EQUIVALENTS: Record<string, string> = {};
+
 export type PathProgress = {
   pathId: string;
   source: string;
@@ -54,6 +72,7 @@ export type PathProgress = {
   quizScores: Record<string, number>;
   wrong: string[];
   pathDone: Record<string, number>;
+  course: CourseRecord;
 };
 
 export type Profile = {
@@ -77,7 +96,7 @@ export const LEGACY_PAIR: Pair = { source: "en", target: "fr" };
 export function emptyPath(pathId: string, { source, target }: Pair): PathProgress {
   return {
     pathId, source, target, streak: 0, lastDay: "", lastLesson: "", lessons: {}, exercises: {}, conversations: [], leitnerCards: [],
-    mastery: {}, misses: [], knownPhrases: {}, doneTalks: {}, rounds: 0, quizScores: {}, wrong: [], pathDone: {},
+    mastery: {}, misses: [], knownPhrases: {}, doneTalks: {}, rounds: 0, quizScores: {}, wrong: [], pathDone: {}, course: emptyCourse(),
   };
 }
 
@@ -97,7 +116,14 @@ const object = (v: unknown): v is Record<string, unknown> => typeof v === "objec
  */
 export function migrate(stored: unknown, version: number): Stored {
   const state = defaultState();
-  if (version >= SCHEMA_VERSION && object(stored)) return { ...state, ...(stored as Partial<Stored>) };
+  // Version 2 already has paths; version 3 only adds the course record to each.
+  if (version >= 2 && object(stored)) {
+    const saved = { ...state, ...(stored as Partial<Stored>) };
+    const paths = Object.fromEntries(
+      Object.entries(saved.paths).map(([id, p]) => [id, { ...emptyPath(id, { source: p.source, target: p.target }), ...p, course: { ...emptyCourse(), ...p.course } }]),
+    );
+    return { ...saved, paths };
+  }
   if (!object(stored)) return { ...state, migrationIssue: "Saved progress was not in a known format." };
 
   const old = stored as Old;
@@ -105,7 +131,7 @@ export function migrate(stored: unknown, version: number): Stored {
   const skipped: string[] = [];
   for (const key of Object.keys(target) as (keyof PathProgress)[]) {
     const value = old[key];
-    if (value === undefined || key === "leitnerCards" || key === "pathId" || key === "source" || key === "target") continue;
+    if (value === undefined || key === "course" || key === "leitnerCards" || key === "pathId" || key === "source" || key === "target") continue;
     const sample = target[key];
     const fits = Array.isArray(sample) ? Array.isArray(value) : object(sample) ? object(value) : typeof value === typeof sample;
     if (fits) (target as Record<string, unknown>)[key] = value;
@@ -148,7 +174,9 @@ export function guardStorage(storage: Store): string {
   try {
     const saved = JSON.parse(raw) as { version?: number; state?: unknown };
     if (!object(saved) || !object(saved.state)) throw new Error("not a progress record");
-    if ((saved.version ?? 0) < SCHEMA_VERSION && storage.getItem(BACKUP_KEY) === null) storage.setItem(BACKUP_KEY, raw);
+    const version = saved.version ?? 0;
+    const key = version < 2 ? BACKUP_KEY : BACKUP_V2_KEY;
+    if (version < SCHEMA_VERSION && storage.getItem(key) === null) storage.setItem(key, raw);
     return "";
   } catch {
     storage.setItem(BROKEN_KEY, raw);

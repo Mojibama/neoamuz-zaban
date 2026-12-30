@@ -16,7 +16,6 @@ import {
 import { GATE_SESSION_MARKER_COOKIE } from "./gate-session-marker";
 
 export const GATE_PROVIDER_ID = "grok-gate";
-const GATE_ACCOUNT_ISSUER = "https://grok.com";
 const LOG = "[gate-identity]";
 
 type GateAccount = Parameters<typeof handleOAuthUserInfo>[1]["account"];
@@ -282,7 +281,6 @@ export function gateIdentitySessions() {
                 userInfo: gateIdentityUserInfo(identity),
                 account: {
                   providerId: GATE_PROVIDER_ID,
-                  issuer: GATE_ACCOUNT_ISSUER,
                   accountId: identity.sub,
                 } as GateAccount,
               });

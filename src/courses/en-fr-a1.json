@@ -1,0 +1,5046 @@
+{
+ "id": "en-fr-a1",
+ "pathId": "en-fr",
+ "level": "A1",
+ "source": "en",
+ "target": "fr",
+ "version": "1.0",
+ "origin": {
+  "origin": "original",
+  "createdBy": "Frenchie",
+  "license": "proprietary",
+  "commercialUseAllowed": true,
+  "adaptedFrom": null,
+  "audioPurpose": "listening-and-repetition",
+  "pronunciationAssessment": "not_supported"
+ },
+ "clusters": [
+  {
+   "id": "people",
+   "title": "People and identity",
+   "units": [
+    "a1-u01",
+    "a1-u02",
+    "a1-u03"
+   ]
+  },
+  {
+   "id": "daily",
+   "title": "Daily life and tastes",
+   "units": [
+    "a1-u04",
+    "a1-u05",
+    "a1-u06"
+   ]
+  },
+  {
+   "id": "places",
+   "title": "Home, town and shopping",
+   "units": [
+    "a1-u07",
+    "a1-u08",
+    "a1-u09"
+   ]
+  },
+  {
+   "id": "plans",
+   "title": "Needs, weather and plans",
+   "units": [
+    "a1-u10",
+    "a1-u11",
+    "a1-u12"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "a1-u01",
+   "number": 1,
+   "title": "Greetings & First Encounters",
+   "outcome": "The learner can greet someone, ask how they are, exchange names, and manage a short first encounter.",
+   "review": "Greet a person, ask how they are, introduce yourself, and choose tu or vous appropriately.",
+   "sections": [
+    {
+     "id": "a1-u01-l01-s",
+     "lessons": [
+      "a1-u01-l01"
+     ],
+     "number": 1,
+     "title": "Saying Hello and Goodbye",
+     "goals": [
+      "Greet someone at different times of day.",
+      "Choose a suitable greeting or farewell in a simple social situation."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u01-l01-p1",
+       "target": "Bonjour.",
+       "source": "Hello / Good morning / Good afternoon."
+      },
+      {
+       "id": "a1-u01-l01-p2",
+       "target": "Salut !",
+       "source": "Hi! / Bye! (informal)"
+      },
+      {
+       "id": "a1-u01-l01-p3",
+       "target": "Bonsoir.",
+       "source": "Good evening."
+      },
+      {
+       "id": "a1-u01-l01-p4",
+       "target": "Au revoir.",
+       "source": "Goodbye."
+      },
+      {
+       "id": "a1-u01-l01-p5",
+       "target": "À bientôt.",
+       "source": "See you soon."
+      },
+      {
+       "id": "a1-u01-l01-p6",
+       "target": "Bonne journée !",
+       "source": "Have a nice day!"
+      },
+      {
+       "id": "a1-u01-l01-p7",
+       "target": "Bonne soirée !",
+       "source": "Have a nice evening!"
+      },
+      {
+       "id": "a1-u01-l01-p8",
+       "target": "Bonne nuit.",
+       "source": "Good night (when someone is going to bed)."
+      }
+     ],
+     "note": "English often distinguishes “Good morning” and “Good afternoon.” French commonly uses **Bonjour** for both. **Bonsoir** is used when greeting someone in the evening. **Bonne nuit** is not the normal way to greet someone at night; it is a bedtime farewell. **Salut** is informal and can mean either “hi” or “bye.”",
+     "dialogue": [
+      {
+       "id": "a1-u01-l01-d1",
+       "speaker": "A",
+       "text": "Bonjour !"
+      },
+      {
+       "id": "a1-u01-l01-d2",
+       "speaker": "B",
+       "text": "Bonjour ! Comment ça va ?"
+      },
+      {
+       "id": "a1-u01-l01-d3",
+       "speaker": "A",
+       "text": "Très bien, merci. Au revoir !"
+      },
+      {
+       "id": "a1-u01-l01-d4",
+       "speaker": "B",
+       "text": "À bientôt !"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u01-l01-e1",
+       "prompt": "You enter a small shop during the day. Choose: `Bonjour` / `Bonne nuit`.",
+       "answer": "Bonjour.",
+       "type": "choice",
+       "choices": [
+        "Bonjour",
+        "Bonne nuit"
+       ],
+       "correct": 0
+      },
+      {
+       "id": "a1-u01-l01-e2",
+       "prompt": "You say goodbye to a friend informally. Choose: `Salut` / `Bonsoir`.",
+       "answer": "Salut.",
+       "type": "choice",
+       "choices": [
+        "Salut",
+        "Bonsoir"
+       ],
+       "correct": 0
+      },
+      {
+       "id": "a1-u01-l01-e3",
+       "prompt": "Complete: “Have a nice day!” → `__________ !`",
+       "answer": "Bonne journée.",
+       "type": "typed"
+      }
+     ],
+     "task": "Write a two-line greeting and farewell for (a) a shopkeeper and (b) a friend.",
+     "criteria": [
+      "Correctly distinguishes daytime greeting, evening greeting, informal greeting, and bedtime farewell."
+     ]
+    },
+    {
+     "id": "a1-u01-l02-s",
+     "lessons": [
+      "a1-u01-l02"
+     ],
+     "number": 2,
+     "title": "Asking How Someone Is",
+     "goals": [
+      "Ask how someone is.",
+      "Give a short positive, neutral, or negative answer.",
+      "Ask the question back."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u01-l02-p1",
+       "target": "Comment allez-vous ?",
+       "source": "How are you? (polite / plural)"
+      },
+      {
+       "id": "a1-u01-l02-p2",
+       "target": "Comment vas-tu ?",
+       "source": "How are you? (informal singular)"
+      },
+      {
+       "id": "a1-u01-l02-p3",
+       "target": "Comment ça va ?",
+       "source": "How are things? / How are you?"
+      },
+      {
+       "id": "a1-u01-l02-p4",
+       "target": "Ça va ?",
+       "source": "You okay? / How's it going?"
+      },
+      {
+       "id": "a1-u01-l02-p5",
+       "target": "Ça va bien, merci.",
+       "source": "I'm fine, thank you."
+      },
+      {
+       "id": "a1-u01-l02-p6",
+       "target": "Très bien, merci.",
+       "source": "Very well, thank you."
+      },
+      {
+       "id": "a1-u01-l02-p7",
+       "target": "Ça va.",
+       "source": "I'm okay."
+      },
+      {
+       "id": "a1-u01-l02-p8",
+       "target": "Pas très bien.",
+       "source": "Not very well."
+      },
+      {
+       "id": "a1-u01-l02-p9",
+       "target": "Et vous ?",
+       "source": "And you? (polite / plural)"
+      },
+      {
+       "id": "a1-u01-l02-p10",
+       "target": "Et toi ?",
+       "source": "And you? (informal singular)"
+      }
+     ],
+     "note": "French uses different verb forms with **tu** and **vous**. Use **Comment vas-tu ? / Et toi ?** together in an informal exchange, and **Comment allez-vous ? / Et vous ?** in a polite or plural exchange. **Comment ça va ?** and **Ça va ?** are common conversational options and do not contain tu/vous.",
+     "dialogue": [
+      {
+       "id": "a1-u01-l02-d1",
+       "speaker": "A",
+       "text": "Bonjour, Léa ! Comment ça va ?"
+      },
+      {
+       "id": "a1-u01-l02-d2",
+       "speaker": "B",
+       "text": "Ça va très bien, merci. Et toi ?"
+      },
+      {
+       "id": "a1-u01-l02-d3",
+       "speaker": "A",
+       "text": "Ça va bien, merci !"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u01-l02-e1",
+       "prompt": "Complete the polite pair: `Comment allez-vous ? — Et ______ ?`",
+       "answer": "vous",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u01-l02-e2",
+       "prompt": "Complete the informal pair: `Comment vas-tu ? — Et ______ ?`",
+       "answer": "toi",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u01-l02-e3",
+       "prompt": "Choose a natural short answer to “Ça va ?”: `Ça va, merci.` / `Je m'appelle Paul.`",
+       "answer": "Ça va, merci.",
+       "type": "choice",
+       "choices": [
+        "Ça va, merci.",
+        "Je m'appelle Paul."
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "Create a three-turn exchange with a classmate. Ask, answer, and return the question.",
+     "criteria": [
+      "Uses matching tu/vous forms and gives an appropriate short response."
+     ]
+    },
+    {
+     "id": "a1-u01-l03-s",
+     "lessons": [
+      "a1-u01-l03"
+     ],
+     "number": 3,
+     "title": "Introducing Yourself",
+     "goals": [
+      "Say your name.",
+      "Give a simple introduction.",
+      "Ask someone’s name."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u01-l03-p1",
+       "target": "Je m'appelle Emma.",
+       "source": "My name is Emma."
+      },
+      {
+       "id": "a1-u01-l03-p2",
+       "target": "Moi, c'est Lucas.",
+       "source": "I'm Lucas. / Me, I'm Lucas."
+      },
+      {
+       "id": "a1-u01-l03-p3",
+       "target": "Et toi ?",
+       "source": "And you?"
+      },
+      {
+       "id": "a1-u01-l03-p4",
+       "target": "Enchanté.",
+       "source": "Nice to meet you. (masculine speaker)"
+      },
+      {
+       "id": "a1-u01-l03-p5",
+       "target": "Enchantée.",
+       "source": "Nice to meet you. (feminine speaker)"
+      },
+      {
+       "id": "a1-u01-l03-p6",
+       "target": "Ravi de te rencontrer.",
+       "source": "Pleased to meet you. (masculine speaker)"
+      },
+      {
+       "id": "a1-u01-l03-p7",
+       "target": "Ravie de te rencontrer.",
+       "source": "Pleased to meet you. (feminine speaker)"
+      }
+     ],
+     "note": "English “My name is…” maps naturally to **Je m'appelle…**. In casual conversation, **Moi, c'est…** is also very common. The final written `-e` in **enchantée/ravie** reflects agreement in writing; the final consonant is not pronounced in these forms.",
+     "dialogue": [
+      {
+       "id": "a1-u01-l03-d1",
+       "speaker": "A",
+       "text": "Salut ! Je m'appelle Emma. Et toi ?"
+      },
+      {
+       "id": "a1-u01-l03-d2",
+       "speaker": "B",
+       "text": "Moi, c'est Noah."
+      },
+      {
+       "id": "a1-u01-l03-d3",
+       "speaker": "A",
+       "text": "Enchantée !"
+      },
+      {
+       "id": "a1-u01-l03-d4",
+       "speaker": "B",
+       "text": "Enchanté !"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u01-l03-e1",
+       "prompt": "Put the words in order: `m'appelle / Je / Sofia`.",
+       "answer": "Je m'appelle Sofia.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u01-l03-e2",
+       "prompt": "Complete: `Moi, c'______ Adam.`",
+       "answer": "est",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u01-l03-e3",
+       "prompt": "A female speaker writes: `Enchanté` or `Enchantée`?",
+       "answer": "Enchantée.",
+       "type": "choice",
+       "choices": [
+        "Enchanté",
+        "Enchantée"
+       ],
+       "correct": 1
+      }
+     ],
+     "task": "Introduce yourself in two or three sentences. Use your real name or an invented name.",
+     "criteria": [
+      "Produces a clear self-introduction and responds naturally to another person's introduction."
+     ]
+    },
+    {
+     "id": "a1-u01-l04-s",
+     "lessons": [
+      "a1-u01-l04"
+     ],
+     "number": 4,
+     "title": "Formal or Informal?",
+     "goals": [
+      "Recognize when to use tu and vous.",
+      "Choose a consistent form of address in a short exchange."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u01-l04-p1",
+       "target": "Tu t'appelles comment ?",
+       "source": "What's your name? (informal)"
+      },
+      {
+       "id": "a1-u01-l04-p2",
+       "target": "Comment vous appelez-vous ?",
+       "source": "What is your name? (polite)"
+      },
+      {
+       "id": "a1-u01-l04-p3",
+       "target": "Tu vas bien ?",
+       "source": "Are you well? (informal)"
+      },
+      {
+       "id": "a1-u01-l04-p4",
+       "target": "Vous allez bien ?",
+       "source": "Are you well? (polite / plural)"
+      },
+      {
+       "id": "a1-u01-l04-p5",
+       "target": "S'il vous plaît.",
+       "source": "Please (polite)."
+      },
+      {
+       "id": "a1-u01-l04-p6",
+       "target": "S'il te plaît.",
+       "source": "Please (informal)."
+      }
+     ],
+     "note": "**Tu** addresses one person informally. **Vous** addresses more than one person, or one person in a polite/formal interaction. English “you” does not show this distinction in the pronoun itself, so the social context matters. Avoid mixing forms in the same exchange unless there is a clear reason.",
+     "dialogue": [
+      {
+       "id": "a1-u01-l04-d1",
+       "speaker": "A",
+       "text": "Bonjour Madame. Comment vous appelez-vous ?"
+      },
+      {
+       "id": "a1-u01-l04-d2",
+       "speaker": "B",
+       "text": "Je m'appelle Claire Martin. Et vous ?"
+      },
+      {
+       "id": "a1-u01-l04-d3",
+       "speaker": "A",
+       "text": "Je m'appelle David. Enchanté."
+      },
+      {
+       "id": "a1-u01-l04-d4",
+       "speaker": "B",
+       "text": "Enchantée."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u01-l04-e1",
+       "prompt": "Talking to a close friend: `tu` or `vous`?",
+       "answer": "tu",
+       "type": "choice",
+       "choices": [
+        "tu",
+        "vous"
+       ],
+       "correct": 0
+      },
+      {
+       "id": "a1-u01-l04-e2",
+       "prompt": "Talking politely to an adult you do not know: `tu` or `vous` is the safer starting point?",
+       "answer": "vous",
+       "type": "choice",
+       "choices": [
+        "tu",
+        "vous"
+       ],
+       "correct": 1
+      },
+      {
+       "id": "a1-u01-l04-e3",
+       "prompt": "Complete the polite request: `S'il ______ plaît.`",
+       "answer": "vous.",
+       "type": "typed"
+      }
+     ],
+     "task": "Write one informal and one polite greeting exchange. Keep the pronouns and verb forms consistent.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u02",
+   "number": 2,
+   "title": "Personal Information",
+   "outcome": "The learner can exchange basic information about identity, age, nationality, languages, and contact details.",
+   "review": "Give a 5–6 sentence personal introduction using information from all four lessons.",
+   "sections": [
+    {
+     "id": "a1-u02-l01-s",
+     "lessons": [
+      "a1-u02-l01"
+     ],
+     "number": 1,
+     "title": "Saying Where You Are From",
+     "goals": [
+      "Say where you are from.",
+      "Ask another person where they are from."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u02-l01-p1",
+       "target": "Tu viens d'où ?",
+       "source": "Where are you from? (informal)"
+      },
+      {
+       "id": "a1-u02-l01-p2",
+       "target": "Vous venez d'où ?",
+       "source": "Where are you from? (polite)"
+      },
+      {
+       "id": "a1-u02-l01-p3",
+       "target": "Je viens du Canada.",
+       "source": "I'm from Canada."
+      },
+      {
+       "id": "a1-u02-l01-p4",
+       "target": "Je viens de France.",
+       "source": "I'm from France."
+      },
+      {
+       "id": "a1-u02-l01-p5",
+       "target": "Je viens des États-Unis.",
+       "source": "I'm from the United States."
+      },
+      {
+       "id": "a1-u02-l01-p6",
+       "target": "Je viens d'Iran.",
+       "source": "I'm from Iran."
+      },
+      {
+       "id": "a1-u02-l01-p7",
+       "target": "J'habite à Toronto.",
+       "source": "I live in Toronto."
+      }
+     ],
+     "note": "French place names are often introduced by **de**, **du**, **de la**, **des**, or **d'**. The form depends on the name and its grammatical gender/number. Learn the preposition together with each country rather than translating English “from” mechanically.",
+     "dialogue": [
+      {
+       "id": "a1-u02-l01-d1",
+       "speaker": "A",
+       "text": "Tu viens d'où, Maya ?"
+      },
+      {
+       "id": "a1-u02-l01-d2",
+       "speaker": "B",
+       "text": "Je viens du Canada. Et toi ?"
+      },
+      {
+       "id": "a1-u02-l01-d3",
+       "speaker": "A",
+       "text": "Je viens de France, mais j'habite à Boston."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u02-l01-e1",
+       "prompt": "Complete: `Je viens ______ France.`",
+       "answer": "de",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u02-l01-e2",
+       "prompt": "Complete: `Je viens ______ Canada.`",
+       "answer": "du",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u02-l01-e3",
+       "prompt": "Translate into French: “I live in Boston.” Use `J'habite à…`.",
+       "answer": "J'habite à Boston.",
+       "type": "typed"
+      }
+     ],
+     "task": "Say where you are from and where you live. These can be different places.",
+     "criteria": [
+      "Uses a suitable place preposition in familiar examples and distinguishes origin from current residence."
+     ]
+    },
+    {
+     "id": "a1-u02-l02-s",
+     "lessons": [
+      "a1-u02-l02"
+     ],
+     "number": 2,
+     "title": "Nationalities",
+     "goals": [
+      "State a nationality.",
+      "Ask about nationality.",
+      "Recognize basic masculine and feminine forms."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u02-l02-p1",
+       "target": "Tu es de quelle nationalité ?",
+       "source": "What's your nationality?"
+      },
+      {
+       "id": "a1-u02-l02-p2",
+       "target": "Je suis canadien.",
+       "source": "I'm Canadian. (masculine)"
+      },
+      {
+       "id": "a1-u02-l02-p3",
+       "target": "Je suis canadienne.",
+       "source": "I'm Canadian. (feminine)"
+      },
+      {
+       "id": "a1-u02-l02-p4",
+       "target": "Je suis français.",
+       "source": "I'm French. (masculine)"
+      },
+      {
+       "id": "a1-u02-l02-p5",
+       "target": "Je suis française.",
+       "source": "I'm French. (feminine)"
+      },
+      {
+       "id": "a1-u02-l02-p6",
+       "target": "Je suis américain.",
+       "source": "I'm American. (masculine)"
+      },
+      {
+       "id": "a1-u02-l02-p7",
+       "target": "Je suis américaine.",
+       "source": "I'm American. (feminine)"
+      }
+     ],
+     "note": "Many nationality adjectives change form to agree with the person described. In French, nationality adjectives are normally lowercase when used as adjectives: **un étudiant français**. Country names are capitalized. Some nationality forms are irregular; learn common forms as pairs.",
+     "dialogue": [
+      {
+       "id": "a1-u02-l02-d1",
+       "speaker": "A",
+       "text": "Tu es de quelle nationalité ?"
+      },
+      {
+       "id": "a1-u02-l02-d2",
+       "speaker": "B",
+       "text": "Je suis canadienne. Et toi ?"
+      },
+      {
+       "id": "a1-u02-l02-d3",
+       "speaker": "A",
+       "text": "Je suis français."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u02-l02-e1",
+       "prompt": "Choose the feminine form: `canadien` / `canadienne`.",
+       "answer": "canadienne",
+       "type": "choice",
+       "choices": [
+        "canadien",
+        "canadienne"
+       ],
+       "correct": 1
+      },
+      {
+       "id": "a1-u02-l02-e2",
+       "prompt": "Complete: `Je ______ américaine.`",
+       "answer": "suis",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u02-l02-e3",
+       "prompt": "Correct the capitalization: `Je suis Français.` when describing nationality as an adjective.",
+       "answer": "Je suis français.",
+       "type": "typed"
+      }
+     ],
+     "task": "Write two sentences: one about your nationality and one about a person from another country.",
+     "criteria": [
+      "Uses être with a nationality adjective and recognizes common gender agreement."
+     ]
+    },
+    {
+     "id": "a1-u02-l03-s",
+     "lessons": [
+      "a1-u02-l03"
+     ],
+     "number": 3,
+     "title": "Age and Numbers",
+     "goals": [
+      "Ask and give age.",
+      "Understand and use numbers from 0 to 20.",
+      "Give a simple phone number digit by digit."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u02-l03-p1",
+       "target": "Quel âge as-tu ?",
+       "source": "How old are you?"
+      },
+      {
+       "id": "a1-u02-l03-p2",
+       "target": "J'ai vingt ans.",
+       "source": "I'm twenty years old."
+      },
+      {
+       "id": "a1-u02-l03-p3",
+       "target": "zéro, un, deux, trois, quatre, cinq"
+      },
+      {
+       "id": "a1-u02-l03-p4",
+       "target": "six, sept, huit, neuf, dix"
+      },
+      {
+       "id": "a1-u02-l03-p5",
+       "target": "onze, douze, treize, quatorze, quinze"
+      },
+      {
+       "id": "a1-u02-l03-p6",
+       "target": "seize, dix-sept, dix-huit, dix-neuf, vingt"
+      },
+      {
+       "id": "a1-u02-l03-p7",
+       "target": "Quel est ton numéro ?",
+       "source": "What's your number?"
+      }
+     ],
+     "note": "French uses **avoir** (“to have”) for age: literally, “I have twenty years.” Do not use **être** for age. Phone numbers are commonly read as separate number groups or digits depending on context; at beginner level, practice saying each digit clearly.",
+     "dialogue": [
+      {
+       "id": "a1-u02-l03-d1",
+       "speaker": "A",
+       "text": "Quel âge as-tu ?"
+      },
+      {
+       "id": "a1-u02-l03-d2",
+       "speaker": "B",
+       "text": "J'ai dix-neuf ans. Et toi ?"
+      },
+      {
+       "id": "a1-u02-l03-d3",
+       "speaker": "A",
+       "text": "J'ai vingt ans."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u02-l03-e1",
+       "prompt": "Complete: `J'______ dix-huit ans.`",
+       "answer": "ai",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u02-l03-e2",
+       "prompt": "Translate: “How old are you?” (informal)",
+       "answer": "Quel âge as-tu ?",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u02-l03-e3",
+       "prompt": "Write 14 in French.",
+       "answer": "quatorze.",
+       "type": "typed"
+      }
+     ],
+     "task": "Say your age (real or fictional) and spell out a fictional four-digit code one digit at a time.",
+     "criteria": [
+      "Uses avoir for age and recognizes numbers 0–20."
+     ]
+    },
+    {
+     "id": "a1-u02-l04-s",
+     "lessons": [
+      "a1-u02-l04"
+     ],
+     "number": 4,
+     "title": "Languages and Contact Details",
+     "goals": [
+      "Say which languages you speak.",
+      "Ask for a phone number or email address.",
+      "Spell a name or simple email address slowly."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u02-l04-p1",
+       "target": "Tu parles quelles langues ?",
+       "source": "What languages do you speak?"
+      },
+      {
+       "id": "a1-u02-l04-p2",
+       "target": "Je parle anglais et français.",
+       "source": "I speak English and French."
+      },
+      {
+       "id": "a1-u02-l04-p3",
+       "target": "Je parle un peu français.",
+       "source": "I speak a little French."
+      },
+      {
+       "id": "a1-u02-l04-p4",
+       "target": "Je ne parle pas espagnol.",
+       "source": "I don't speak Spanish."
+      },
+      {
+       "id": "a1-u02-l04-p5",
+       "target": "Quelle est ton adresse e-mail ?",
+       "source": "What's your email address?"
+      },
+      {
+       "id": "a1-u02-l04-p6",
+       "target": "Mon numéro de téléphone, c'est…",
+       "source": "My phone number is…"
+      },
+      {
+       "id": "a1-u02-l04-p7",
+       "target": "Ça s'écrit comment ?",
+       "source": "How do you spell that?"
+      }
+     ],
+     "note": "Use **parler** for languages. In French, language names are lowercase: **le français**, **l'anglais**. To say you do not speak a language, use **ne… pas** around the conjugated verb: **Je ne parle pas…** In everyday speech, the first **ne** is often dropped, but learners should first master the complete form.",
+     "dialogue": [
+      {
+       "id": "a1-u02-l04-d1",
+       "speaker": "A",
+       "text": "Tu parles quelles langues ?"
+      },
+      {
+       "id": "a1-u02-l04-d2",
+       "speaker": "B",
+       "text": "Je parle anglais et un peu français."
+      },
+      {
+       "id": "a1-u02-l04-d3",
+       "speaker": "A",
+       "text": "Quelle est ton adresse e-mail ?"
+      },
+      {
+       "id": "a1-u02-l04-d4",
+       "speaker": "B",
+       "text": "C'est lea.martin@example.com."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u02-l04-e1",
+       "prompt": "Complete: `Je ______ anglais.`",
+       "answer": "parle",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u02-l04-e2",
+       "prompt": "Make the sentence negative: `Je parle allemand.`",
+       "answer": "Je ne parle pas allemand.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u02-l04-e3",
+       "prompt": "Translate: “I speak a little French.”",
+       "answer": "Je parle un peu français.",
+       "type": "typed"
+      }
+     ],
+     "task": "Create a short personal profile with your name, age, city, nationality, languages, and a fictional contact detail.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u03",
+   "number": 3,
+   "title": "Family & People",
+   "outcome": "The learner can name close family members and give simple descriptions of people.",
+   "review": "Present a fictional family or friend group using family words, possessives, adjectives, and `il/elle`.",
+   "sections": [
+    {
+     "id": "a1-u03-l01-s",
+     "lessons": [
+      "a1-u03-l01"
+     ],
+     "number": 1,
+     "title": "Family Members",
+     "goals": [
+      "Name close family members.",
+      "Say who someone is in your family."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u03-l01-p1",
+       "target": "la famille",
+       "source": "family"
+      },
+      {
+       "id": "a1-u03-l01-p2",
+       "target": "la mère",
+       "source": "mother"
+      },
+      {
+       "id": "a1-u03-l01-p3",
+       "target": "le père",
+       "source": "father"
+      },
+      {
+       "id": "a1-u03-l01-p4",
+       "target": "les parents",
+       "source": "parents"
+      },
+      {
+       "id": "a1-u03-l01-p5",
+       "target": "le frère",
+       "source": "brother"
+      },
+      {
+       "id": "a1-u03-l01-p6",
+       "target": "la sœur",
+       "source": "sister"
+      },
+      {
+       "id": "a1-u03-l01-p7",
+       "target": "le fils",
+       "source": "son"
+      },
+      {
+       "id": "a1-u03-l01-p8",
+       "target": "la fille",
+       "source": "daughter"
+      },
+      {
+       "id": "a1-u03-l01-p9",
+       "target": "C'est ma sœur.",
+       "source": "This is my sister."
+      }
+     ],
+     "note": "French possessives agree with the noun that follows, not with the owner's gender: **mon frère**, **ma sœur**, **mes parents**. Use **c'est** to identify a person or thing.",
+     "dialogue": [
+      {
+       "id": "a1-u03-l01-d1",
+       "speaker": "A",
+       "text": "Qui est-ce ?"
+      },
+      {
+       "id": "a1-u03-l01-d2",
+       "speaker": "B",
+       "text": "C'est mon frère, Hugo."
+      },
+      {
+       "id": "a1-u03-l01-d3",
+       "speaker": "A",
+       "text": "Et elle ?"
+      },
+      {
+       "id": "a1-u03-l01-d4",
+       "speaker": "B",
+       "text": "C'est ma sœur, Nina."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u03-l01-e1",
+       "prompt": "Complete: `C'est ______ mère.` (my)",
+       "answer": "ma",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u03-l01-e2",
+       "prompt": "Complete: `Ce sont ______ parents.` (my)",
+       "answer": "mes",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u03-l01-e3",
+       "prompt": "Choose: `mon sœur` / `ma sœur`.",
+       "answer": "ma sœur.",
+       "type": "choice",
+       "choices": [
+        "mon sœur",
+        "ma sœur"
+       ],
+       "correct": 1
+      }
+     ],
+     "task": "Introduce three fictional family members using `C'est…` or `Ce sont…`.",
+     "criteria": [
+      "Names close relatives and selects mon/ma/mes correctly in familiar examples."
+     ]
+    },
+    {
+     "id": "a1-u03-l02-s",
+     "lessons": [
+      "a1-u03-l02"
+     ],
+     "number": 2,
+     "title": "Describing People",
+     "goals": [
+      "Describe someone's basic appearance.",
+      "Use common adjectives with simple agreement."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u03-l02-p1",
+       "target": "grand / grande",
+       "source": "tall"
+      },
+      {
+       "id": "a1-u03-l02-p2",
+       "target": "petit / petite",
+       "source": "short / small"
+      },
+      {
+       "id": "a1-u03-l02-p3",
+       "target": "jeune",
+       "source": "young"
+      },
+      {
+       "id": "a1-u03-l02-p4",
+       "target": "âgé / âgée",
+       "source": "elderly"
+      },
+      {
+       "id": "a1-u03-l02-p5",
+       "target": "sympa",
+       "source": "nice / friendly"
+      },
+      {
+       "id": "a1-u03-l02-p6",
+       "target": "drôle",
+       "source": "funny"
+      },
+      {
+       "id": "a1-u03-l02-p7",
+       "target": "Il est grand.",
+       "source": "He is tall."
+      },
+      {
+       "id": "a1-u03-l02-p8",
+       "target": "Elle est petite.",
+       "source": "She is short."
+      }
+     ],
+     "note": "Many French adjectives change spelling to agree with the person or thing described. A common pattern adds **-e** for the feminine form, but not every adjective follows the same pattern. **Sympa** and **drôle** have the same spoken form for masculine and feminine.",
+     "dialogue": [
+      {
+       "id": "a1-u03-l02-d1",
+       "speaker": "A",
+       "text": "Comment est ta sœur ?"
+      },
+      {
+       "id": "a1-u03-l02-d2",
+       "speaker": "B",
+       "text": "Elle est jeune et très sympa."
+      },
+      {
+       "id": "a1-u03-l02-d3",
+       "speaker": "A",
+       "text": "Et ton frère ?"
+      },
+      {
+       "id": "a1-u03-l02-d4",
+       "speaker": "B",
+       "text": "Il est grand et drôle."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u03-l02-e1",
+       "prompt": "Feminine form of `grand`: ______.",
+       "answer": "grande",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u03-l02-e2",
+       "prompt": "Complete: `Elle ______ petite.`",
+       "answer": "est",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u03-l02-e3",
+       "prompt": "Does `sympa` change pronunciation between masculine and feminine?",
+       "answer": "No.",
+       "type": "typed"
+      }
+     ],
+     "task": "Describe two people using two adjectives each. Avoid sensitive or judgmental descriptions.",
+     "criteria": [
+      "Uses être plus adjective and makes basic agreement in common forms."
+     ]
+    },
+    {
+     "id": "a1-u03-l03-s",
+     "lessons": [
+      "a1-u03-l03"
+     ],
+     "number": 3,
+     "title": "Possession and Personal Objects",
+     "goals": [
+      "Say who owns a familiar object.",
+      "Use mon, ma, mes, ton, ta, tes."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u03-l03-p1",
+       "target": "mon téléphone",
+       "source": "my phone"
+      },
+      {
+       "id": "a1-u03-l03-p2",
+       "target": "ma clé",
+       "source": "my key"
+      },
+      {
+       "id": "a1-u03-l03-p3",
+       "target": "mes livres",
+       "source": "my books"
+      },
+      {
+       "id": "a1-u03-l03-p4",
+       "target": "ton sac",
+       "source": "your bag (informal)"
+      },
+      {
+       "id": "a1-u03-l03-p5",
+       "target": "ta voiture",
+       "source": "your car (informal)"
+      },
+      {
+       "id": "a1-u03-l03-p6",
+       "target": "tes lunettes",
+       "source": "your glasses (informal)"
+      },
+      {
+       "id": "a1-u03-l03-p7",
+       "target": "C'est à moi.",
+       "source": "It's mine."
+      },
+      {
+       "id": "a1-u03-l03-p8",
+       "target": "C'est à toi ?",
+       "source": "Is it yours?"
+      }
+     ],
+     "note": "Choose the possessive according to the noun: masculine singular, feminine singular, or plural. Before a feminine singular noun beginning with a vowel sound, French uses **mon** for easier pronunciation: **mon amie**.",
+     "dialogue": [
+      {
+       "id": "a1-u03-l03-d1",
+       "speaker": "A",
+       "text": "C'est ton téléphone ?"
+      },
+      {
+       "id": "a1-u03-l03-d2",
+       "speaker": "B",
+       "text": "Non, c'est mon téléphone."
+      },
+      {
+       "id": "a1-u03-l03-d3",
+       "speaker": "A",
+       "text": "Et ces clés ?"
+      },
+      {
+       "id": "a1-u03-l03-d4",
+       "speaker": "B",
+       "text": "Ce sont mes clés."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u03-l03-e1",
+       "prompt": "`______ voiture` (my)",
+       "answer": "ma",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u03-l03-e2",
+       "prompt": "`______ livres` (your, informal)",
+       "answer": "tes",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u03-l03-e3",
+       "prompt": "Choose the correct form: `mon amie` / `ma amie`.",
+       "answer": "mon amie.",
+       "type": "choice",
+       "choices": [
+        "mon amie",
+        "ma amie"
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "List five objects you own and describe them with mon, ma, or mes.",
+     "criteria": [
+      "Selects possessives by noun gender and number."
+     ]
+    },
+    {
+     "id": "a1-u03-l04-s",
+     "lessons": [
+      "a1-u03-l04"
+     ],
+     "number": 4,
+     "title": "Who Is This? Introducing Other People",
+     "goals": [
+      "Introduce another person.",
+      "Ask who someone is.",
+      "Distinguish `il`, `elle`, and `ils/elles` in simple contexts."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u03-l04-p1",
+       "target": "Qui est-ce ?",
+       "source": "Who is it?"
+      },
+      {
+       "id": "a1-u03-l04-p2",
+       "target": "C'est mon ami.",
+       "source": "This is my friend. (male)"
+      },
+      {
+       "id": "a1-u03-l04-p3",
+       "target": "C'est mon amie.",
+       "source": "This is my friend. (female)"
+      },
+      {
+       "id": "a1-u03-l04-p4",
+       "target": "Il s'appelle Karim.",
+       "source": "His name is Karim."
+      },
+      {
+       "id": "a1-u03-l04-p5",
+       "target": "Elle s'appelle Zoé.",
+       "source": "Her name is Zoé."
+      },
+      {
+       "id": "a1-u03-l04-p6",
+       "target": "Ils sont étudiants.",
+       "source": "They are students. (masculine/mixed group)"
+      },
+      {
+       "id": "a1-u03-l04-p7",
+       "target": "Elles sont étudiantes.",
+       "source": "They are students. (all-female group)"
+      }
+     ],
+     "note": "**C'est** is commonly used to identify a person: **C'est mon ami.** Use **il/elle** to continue talking about that person. In the plural, **ils** is used for an all-male or mixed group; **elles** is used for an all-female group.",
+     "dialogue": [
+      {
+       "id": "a1-u03-l04-d1",
+       "speaker": "A",
+       "text": "Qui est-ce ?"
+      },
+      {
+       "id": "a1-u03-l04-d2",
+       "speaker": "B",
+       "text": "C'est mon amie, Zoé."
+      },
+      {
+       "id": "a1-u03-l04-d3",
+       "speaker": "A",
+       "text": "Elle habite ici ?"
+      },
+      {
+       "id": "a1-u03-l04-d4",
+       "speaker": "B",
+       "text": "Oui, elle habite à Lyon."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u03-l04-e1",
+       "prompt": "“Her name is Zoé.” → `______ s'appelle Zoé.`",
+       "answer": "Elle",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u03-l04-e2",
+       "prompt": "A group of two women: `ils` or `elles`?",
+       "answer": "elles",
+       "type": "choice",
+       "choices": [
+        "ils",
+        "elles"
+       ],
+       "correct": 1
+      },
+      {
+       "id": "a1-u03-l04-e3",
+       "prompt": "Complete: `C'______ mon ami.`",
+       "answer": "est.",
+       "type": "typed"
+      }
+     ],
+     "task": "Introduce two friends and say where they live.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u04",
+   "number": 4,
+   "title": "Daily Life & Time",
+   "outcome": "The learner can describe a simple daily routine, say the time, and talk about days and frequency.",
+   "review": "Describe a weekday and a weekend day, including times and frequency words.",
+   "sections": [
+    {
+     "id": "a1-u04-l01-s",
+     "lessons": [
+      "a1-u04-l01"
+     ],
+     "number": 1,
+     "title": "Everyday Actions",
+     "goals": [
+      "Name common daily activities.",
+      "Describe a simple routine in the present tense."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u04-l01-p1",
+       "target": "se réveiller",
+       "source": "to wake up"
+      },
+      {
+       "id": "a1-u04-l01-p2",
+       "target": "se lever",
+       "source": "to get up"
+      },
+      {
+       "id": "a1-u04-l01-p3",
+       "target": "prendre le petit-déjeuner",
+       "source": "to have breakfast"
+      },
+      {
+       "id": "a1-u04-l01-p4",
+       "target": "travailler",
+       "source": "to work"
+      },
+      {
+       "id": "a1-u04-l01-p5",
+       "target": "étudier",
+       "source": "to study"
+      },
+      {
+       "id": "a1-u04-l01-p6",
+       "target": "rentrer à la maison",
+       "source": "to go home"
+      },
+      {
+       "id": "a1-u04-l01-p7",
+       "target": "dîner",
+       "source": "to have dinner"
+      },
+      {
+       "id": "a1-u04-l01-p8",
+       "target": "Je travaille le matin.",
+       "source": "I work in the morning."
+      }
+     ],
+     "note": "French present-tense verbs change according to the subject. For regular **-er** verbs, the endings are commonly **-e, -es, -e, -ons, -ez, -ent**. The final **-ent** in the third-person plural is silent. Reflexive verbs such as **se lever** use a reflexive pronoun: **je me lève**.",
+     "dialogue": [
+      {
+       "id": "a1-u04-l01-d1",
+       "speaker": "A",
+       "text": "Tu travailles le matin ?"
+      },
+      {
+       "id": "a1-u04-l01-d2",
+       "speaker": "B",
+       "text": "Oui, je travaille le matin et j'étudie le soir."
+      },
+      {
+       "id": "a1-u04-l01-d3",
+       "speaker": "A",
+       "text": "Tu rentres à quelle heure ?"
+      },
+      {
+       "id": "a1-u04-l01-d4",
+       "speaker": "B",
+       "text": "Je rentre à six heures."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u04-l01-e1",
+       "prompt": "Complete: `Je ______ (travailler) le soir.`",
+       "answer": "travaille",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u04-l01-e2",
+       "prompt": "Complete: `Nous ______ (étudier) le français.`",
+       "answer": "étudions",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u04-l01-e3",
+       "prompt": "Choose: `Je me lève` / `Je me lever`.",
+       "answer": "Je me lève.",
+       "type": "choice",
+       "choices": [
+        "Je me lève",
+        "Je me lever"
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "Write four sentences about a typical weekday.",
+     "criteria": [
+      "Uses common present-tense forms and at least one reflexive routine verb."
+     ]
+    },
+    {
+     "id": "a1-u04-l02-s",
+     "lessons": [
+      "a1-u04-l02"
+     ],
+     "number": 2,
+     "title": "Telling the Time",
+     "goals": [
+      "Ask and tell the time.",
+      "Say when an activity happens."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u04-l02-p1",
+       "target": "Quelle heure est-il ?",
+       "source": "What time is it?"
+      },
+      {
+       "id": "a1-u04-l02-p2",
+       "target": "Il est huit heures.",
+       "source": "It's eight o'clock."
+      },
+      {
+       "id": "a1-u04-l02-p3",
+       "target": "Il est huit heures et demie.",
+       "source": "It's half past eight."
+      },
+      {
+       "id": "a1-u04-l02-p4",
+       "target": "Il est neuf heures quinze.",
+       "source": "It's 9:15."
+      },
+      {
+       "id": "a1-u04-l02-p5",
+       "target": "à sept heures",
+       "source": "at seven o'clock"
+      },
+      {
+       "id": "a1-u04-l02-p6",
+       "target": "vers midi",
+       "source": "around noon"
+      },
+      {
+       "id": "a1-u04-l02-p7",
+       "target": "à minuit",
+       "source": "at midnight"
+      }
+     ],
+     "note": "French tells clock time with **Il est…**. For scheduled activities, use **à** before the time: **Je commence à neuf heures.** In everyday conversation, both the 24-hour clock and familiar 12-hour expressions may be heard; learn the basic hour structure first.",
+     "dialogue": [
+      {
+       "id": "a1-u04-l02-d1",
+       "speaker": "A",
+       "text": "Quelle heure est-il ?"
+      },
+      {
+       "id": "a1-u04-l02-d2",
+       "speaker": "B",
+       "text": "Il est sept heures et demie."
+      },
+      {
+       "id": "a1-u04-l02-d3",
+       "speaker": "A",
+       "text": "Le cours commence à quelle heure ?"
+      },
+      {
+       "id": "a1-u04-l02-d4",
+       "speaker": "B",
+       "text": "À huit heures."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u04-l02-e1",
+       "prompt": "Translate: “It's six o'clock.”",
+       "answer": "Il est six heures.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u04-l02-e2",
+       "prompt": "Complete: `Le film commence ______ neuf heures.`",
+       "answer": "à",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u04-l02-e3",
+       "prompt": "What does `midi` mean?",
+       "answer": "noon.",
+       "type": "typed"
+      }
+     ],
+     "task": "Write your morning schedule with three times.",
+     "criteria": [
+      "Asks and gives the time and uses `à` for a scheduled event."
+     ]
+    },
+    {
+     "id": "a1-u04-l03-s",
+     "lessons": [
+      "a1-u04-l03"
+     ],
+     "number": 3,
+     "title": "Days and Weekly Schedules",
+     "goals": [
+      "Name the days of the week.",
+      "Talk about a weekly activity."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u04-l03-p1",
+       "target": "lundi, mardi, mercredi, jeudi"
+      },
+      {
+       "id": "a1-u04-l03-p2",
+       "target": "vendredi, samedi, dimanche"
+      },
+      {
+       "id": "a1-u04-l03-p3",
+       "target": "aujourd'hui",
+       "source": "today"
+      },
+      {
+       "id": "a1-u04-l03-p4",
+       "target": "demain",
+       "source": "tomorrow"
+      },
+      {
+       "id": "a1-u04-l03-p5",
+       "target": "le lundi",
+       "source": "on Mondays"
+      },
+      {
+       "id": "a1-u04-l03-p6",
+       "target": "lundi prochain",
+       "source": "next Monday"
+      },
+      {
+       "id": "a1-u04-l03-p7",
+       "target": "Je travaille le samedi.",
+       "source": "I work on Saturdays."
+      }
+     ],
+     "note": "Days of the week are not capitalized in French. Use **le** before a day to express a regular activity: **le lundi** means every Monday / on Mondays. Without **le**, a day can refer to a particular day depending on context.",
+     "dialogue": [
+      {
+       "id": "a1-u04-l03-d1",
+       "speaker": "A",
+       "text": "Tu étudies le samedi ?"
+      },
+      {
+       "id": "a1-u04-l03-d2",
+       "speaker": "B",
+       "text": "Non, j'étudie le lundi et le mercredi."
+      },
+      {
+       "id": "a1-u04-l03-d3",
+       "speaker": "A",
+       "text": "Et dimanche ?"
+      },
+      {
+       "id": "a1-u04-l03-d4",
+       "speaker": "B",
+       "text": "Je me repose."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u04-l03-e1",
+       "prompt": "Which day comes after mercredi?",
+       "answer": "jeudi",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u04-l03-e2",
+       "prompt": "Complete: `Je travaille ______ vendredi.` (every Friday)",
+       "answer": "le",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u04-l03-e3",
+       "prompt": "Translate: “tomorrow”.",
+       "answer": "demain.",
+       "type": "typed"
+      }
+     ],
+     "task": "Describe your weekly schedule using at least four days.",
+     "criteria": [
+      "Names all seven days and distinguishes a regular weekly activity."
+     ]
+    },
+    {
+     "id": "a1-u04-l04-s",
+     "lessons": [
+      "a1-u04-l04"
+     ],
+     "number": 4,
+     "title": "Frequency and Free Time",
+     "goals": [
+      "Say how often you do an activity.",
+      "Describe simple free-time habits."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u04-l04-p1",
+       "target": "toujours",
+       "source": "always"
+      },
+      {
+       "id": "a1-u04-l04-p2",
+       "target": "souvent",
+       "source": "often"
+      },
+      {
+       "id": "a1-u04-l04-p3",
+       "target": "parfois",
+       "source": "sometimes"
+      },
+      {
+       "id": "a1-u04-l04-p4",
+       "target": "rarement",
+       "source": "rarely"
+      },
+      {
+       "id": "a1-u04-l04-p5",
+       "target": "jamais",
+       "source": "never"
+      },
+      {
+       "id": "a1-u04-l04-p6",
+       "target": "le week-end",
+       "source": "at the weekend"
+      },
+      {
+       "id": "a1-u04-l04-p7",
+       "target": "Je lis souvent.",
+       "source": "I often read."
+      },
+      {
+       "id": "a1-u04-l04-p8",
+       "target": "Je ne travaille jamais le dimanche.",
+       "source": "I never work on Sundays."
+      }
+     ],
+     "note": "Frequency adverbs usually appear after the conjugated verb: **Je travaille souvent.** In a basic negative sentence, **ne… jamais** surrounds the verb: **Je ne travaille jamais.** English word order is not always identical, so learn the French position as a phrase pattern.",
+     "dialogue": [
+      {
+       "id": "a1-u04-l04-d1",
+       "speaker": "A",
+       "text": "Tu fais du sport le week-end ?"
+      },
+      {
+       "id": "a1-u04-l04-d2",
+       "speaker": "B",
+       "text": "Oui, je joue souvent au tennis."
+      },
+      {
+       "id": "a1-u04-l04-d3",
+       "speaker": "A",
+       "text": "Tu regardes la télévision ?"
+      },
+      {
+       "id": "a1-u04-l04-d4",
+       "speaker": "B",
+       "text": "Rarement."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u04-l04-e1",
+       "prompt": "Put in order: `souvent / Je / lis`.",
+       "answer": "Je lis souvent.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u04-l04-e2",
+       "prompt": "Complete: `Je ne travaille ______ le dimanche.` (never)",
+       "answer": "jamais",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u04-l04-e3",
+       "prompt": "Which means “sometimes”: `parfois` / `toujours`?",
+       "answer": "parfois.",
+       "type": "choice",
+       "choices": [
+        "parfois",
+        "toujours"
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "Write five sentences about how often you do different activities.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u05",
+   "number": 5,
+   "title": "Likes, Dislikes & Hobbies",
+   "outcome": "The learner can express preferences and talk about simple leisure activities.",
+   "review": "Talk about hobbies, preferences, and invite someone to do one activity.",
+   "sections": [
+    {
+     "id": "a1-u05-l01-s",
+     "lessons": [
+      "a1-u05-l01"
+     ],
+     "number": 1,
+     "title": "Saying What You Like",
+     "goals": [
+      "Express likes and dislikes.",
+      "Name familiar activities and interests."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u05-l01-p1",
+       "target": "J'aime la musique.",
+       "source": "I like music."
+      },
+      {
+       "id": "a1-u05-l01-p2",
+       "target": "J'adore le cinéma.",
+       "source": "I love the cinema."
+      },
+      {
+       "id": "a1-u05-l01-p3",
+       "target": "Je n'aime pas le sport.",
+       "source": "I don't like sports."
+      },
+      {
+       "id": "a1-u05-l01-p4",
+       "target": "Je déteste attendre.",
+       "source": "I hate waiting."
+      },
+      {
+       "id": "a1-u05-l01-p5",
+       "target": "aimer",
+       "source": "to like"
+      },
+      {
+       "id": "a1-u05-l01-p6",
+       "target": "adorer",
+       "source": "to love"
+      },
+      {
+       "id": "a1-u05-l01-p7",
+       "target": "préférer",
+       "source": "to prefer"
+      },
+      {
+       "id": "a1-u05-l01-p8",
+       "target": "les jeux vidéo",
+       "source": "video games"
+      }
+     ],
+     "note": "When **aimer** expresses a general preference, it is commonly followed by a definite article: **J'aime la musique**, not a bare noun. Before another verb, use the infinitive: **J'aime danser.** The negative **ne… pas** surrounds the conjugated verb.",
+     "dialogue": [
+      {
+       "id": "a1-u05-l01-d1",
+       "speaker": "A",
+       "text": "Tu aimes la musique ?"
+      },
+      {
+       "id": "a1-u05-l01-d2",
+       "speaker": "B",
+       "text": "Oui, j'adore la musique. Et toi ?"
+      },
+      {
+       "id": "a1-u05-l01-d3",
+       "speaker": "A",
+       "text": "J'aime le cinéma, mais je n'aime pas les jeux vidéo."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u05-l01-e1",
+       "prompt": "Complete: `J'aime ______ musique.`",
+       "answer": "la",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u05-l01-e2",
+       "prompt": "Make negative: `J'adore le sport.`",
+       "answer": "Je n'adore pas le sport.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u05-l01-e3",
+       "prompt": "Choose: `J'aime danser` / `J'aime danse`.",
+       "answer": "J'aime danser.",
+       "type": "choice",
+       "choices": [
+        "J'aime danser",
+        "J'aime danse"
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "Write three things you like and two things you do not like.",
+     "criteria": [
+      "Uses aimer/adorer and a basic negative accurately."
+     ]
+    },
+    {
+     "id": "a1-u05-l02-s",
+     "lessons": [
+      "a1-u05-l02"
+     ],
+     "number": 2,
+     "title": "Hobbies and Activities",
+     "goals": [
+      "Talk about common hobbies.",
+      "Ask someone what they do in their free time."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u05-l02-p1",
+       "target": "Qu'est-ce que tu aimes faire ?",
+       "source": "What do you like doing?"
+      },
+      {
+       "id": "a1-u05-l02-p2",
+       "target": "J'aime lire.",
+       "source": "I like reading."
+      },
+      {
+       "id": "a1-u05-l02-p3",
+       "target": "Je joue au football.",
+       "source": "I play football."
+      },
+      {
+       "id": "a1-u05-l02-p4",
+       "target": "Je fais du vélo.",
+       "source": "I ride a bike."
+      },
+      {
+       "id": "a1-u05-l02-p5",
+       "target": "Je regarde des films.",
+       "source": "I watch films."
+      },
+      {
+       "id": "a1-u05-l02-p6",
+       "target": "Je cuisine.",
+       "source": "I cook."
+      },
+      {
+       "id": "a1-u05-l02-p7",
+       "target": "Je danse.",
+       "source": "I dance."
+      },
+      {
+       "id": "a1-u05-l02-p8",
+       "target": "pendant mon temps libre",
+       "source": "in my free time"
+      }
+     ],
+     "note": "French commonly uses **jouer à** for many games and sports, and **faire de** for many activities: **jouer au tennis**, **faire du vélo**. The article contracts with **à** and **de** in common forms: **à + le = au**, **de + le = du**.",
+     "dialogue": [
+      {
+       "id": "a1-u05-l02-d1",
+       "speaker": "A",
+       "text": "Qu'est-ce que tu aimes faire pendant ton temps libre ?"
+      },
+      {
+       "id": "a1-u05-l02-d2",
+       "speaker": "B",
+       "text": "J'aime cuisiner et regarder des films."
+      },
+      {
+       "id": "a1-u05-l02-d3",
+       "speaker": "A",
+       "text": "Tu fais du sport ?"
+      },
+      {
+       "id": "a1-u05-l02-d4",
+       "speaker": "B",
+       "text": "Oui, je fais du vélo."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u05-l02-e1",
+       "prompt": "Complete: `Je joue ______ tennis.`",
+       "answer": "au",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u05-l02-e2",
+       "prompt": "Complete: `Je fais ______ vélo.`",
+       "answer": "du",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u05-l02-e3",
+       "prompt": "Translate: “I like reading.”",
+       "answer": "J'aime lire.",
+       "type": "typed"
+      }
+     ],
+     "task": "Ask and answer about three hobbies in a short exchange.",
+     "criteria": [
+      "Uses an infinitive after aimer and chooses common jouer à / faire de patterns."
+     ]
+    },
+    {
+     "id": "a1-u05-l03-s",
+     "lessons": [
+      "a1-u05-l03"
+     ],
+     "number": 3,
+     "title": "Preferences and Choices",
+     "goals": [
+      "Compare two simple options.",
+      "Say what you prefer and ask another person's preference."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u05-l03-p1",
+       "target": "Tu préfères le thé ou le café ?",
+       "source": "Do you prefer tea or coffee?"
+      },
+      {
+       "id": "a1-u05-l03-p2",
+       "target": "Je préfère le thé.",
+       "source": "I prefer tea."
+      },
+      {
+       "id": "a1-u05-l03-p3",
+       "target": "Je préfère rester à la maison.",
+       "source": "I prefer staying at home."
+      },
+      {
+       "id": "a1-u05-l03-p4",
+       "target": "plutôt",
+       "source": "rather"
+      },
+      {
+       "id": "a1-u05-l03-p5",
+       "target": "les deux",
+       "source": "both"
+      },
+      {
+       "id": "a1-u05-l03-p6",
+       "target": "aucun / aucune",
+       "source": "neither / none"
+      },
+      {
+       "id": "a1-u05-l03-p7",
+       "target": "Ça dépend.",
+       "source": "It depends."
+      }
+     ],
+     "note": "Use **préférer** to express a choice. To present two options, French commonly uses **ou** (“or”). **Les deux** means both. At this level, focus on short preference statements rather than complex comparisons.",
+     "dialogue": [
+      {
+       "id": "a1-u05-l03-d1",
+       "speaker": "A",
+       "text": "Tu préfères le thé ou le café ?"
+      },
+      {
+       "id": "a1-u05-l03-d2",
+       "speaker": "B",
+       "text": "Je préfère le café. Et toi ?"
+      },
+      {
+       "id": "a1-u05-l03-d3",
+       "speaker": "A",
+       "text": "Les deux ! Ça dépend du jour."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u05-l03-e1",
+       "prompt": "Complete: `Tu préfères le thé ______ le café ?`",
+       "answer": "ou",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u05-l03-e2",
+       "prompt": "Translate: “I prefer staying at home.”",
+       "answer": "Je préfère rester à la maison.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u05-l03-e3",
+       "prompt": "What does `les deux` mean?",
+       "answer": "both.",
+       "type": "typed"
+      }
+     ],
+     "task": "Make three “A or B?” questions and answer each with a preference.",
+     "criteria": [
+      "Asks a choice question and gives a clear preference."
+     ]
+    },
+    {
+     "id": "a1-u05-l04-s",
+     "lessons": [
+      "a1-u05-l04"
+     ],
+     "number": 4,
+     "title": "Inviting Someone to an Activity",
+     "goals": [
+      "Make a simple invitation.",
+      "Accept or decline politely."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u05-l04-p1",
+       "target": "Tu veux aller au cinéma ?",
+       "source": "Do you want to go to the cinema?"
+      },
+      {
+       "id": "a1-u05-l04-p2",
+       "target": "On va au café ?",
+       "source": "Shall we go to the café?"
+      },
+      {
+       "id": "a1-u05-l04-p3",
+       "target": "Oui, avec plaisir !",
+       "source": "Yes, gladly!"
+      },
+      {
+       "id": "a1-u05-l04-p4",
+       "target": "Bonne idée !",
+       "source": "Good idea!"
+      },
+      {
+       "id": "a1-u05-l04-p5",
+       "target": "Désolé, je ne peux pas.",
+       "source": "Sorry, I can't. (masculine speaker)"
+      },
+      {
+       "id": "a1-u05-l04-p6",
+       "target": "Désolée, je ne peux pas.",
+       "source": "Sorry, I can't. (feminine speaker)"
+      },
+      {
+       "id": "a1-u05-l04-p7",
+       "target": "Une autre fois.",
+       "source": "Another time."
+      }
+     ],
+     "note": "**On** is widely used in everyday French to mean “we” in conversational speech. **Tu veux… ?** is a direct but common informal invitation. A short polite refusal can include an apology and an alternative.",
+     "dialogue": [
+      {
+       "id": "a1-u05-l04-d1",
+       "speaker": "A",
+       "text": "Tu veux aller au cinéma samedi ?"
+      },
+      {
+       "id": "a1-u05-l04-d2",
+       "speaker": "B",
+       "text": "Bonne idée ! À quelle heure ?"
+      },
+      {
+       "id": "a1-u05-l04-d3",
+       "speaker": "A",
+       "text": "À dix-huit heures."
+      },
+      {
+       "id": "a1-u05-l04-d4",
+       "speaker": "B",
+       "text": "Avec plaisir !"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u05-l04-e1",
+       "prompt": "Choose an acceptance: `Avec plaisir !` / `Je ne peux pas.`",
+       "answer": "Avec plaisir !",
+       "type": "choice",
+       "choices": [
+        "Avec plaisir !",
+        "Je ne peux pas."
+       ],
+       "correct": 0
+      },
+      {
+       "id": "a1-u05-l04-e2",
+       "prompt": "Complete: `On ______ au café ?`",
+       "answer": "va",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u05-l04-e3",
+       "prompt": "Write a polite refusal using `Désolé(e)`.",
+       "answer": "Example: Désolé, je ne peux pas. Une autre fois ?",
+       "type": "open"
+      }
+     ],
+     "task": "Write a short invitation, an acceptance, and a polite refusal.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u06",
+   "number": 6,
+   "title": "Food & Drinks",
+   "outcome": "The learner can name common food and drinks, order simply, and ask for a price.",
+   "review": "Role-play ordering a drink, a meal, and asking for the bill.",
+   "sections": [
+    {
+     "id": "a1-u06-l01-s",
+     "lessons": [
+      "a1-u06-l01"
+     ],
+     "number": 1,
+     "title": "Food and Drinks",
+     "goals": [
+      "Identify common foods and drinks.",
+      "Say what you eat and drink."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u06-l01-p1",
+       "target": "le pain",
+       "source": "bread"
+      },
+      {
+       "id": "a1-u06-l01-p2",
+       "target": "le fromage",
+       "source": "cheese"
+      },
+      {
+       "id": "a1-u06-l01-p3",
+       "target": "la salade",
+       "source": "salad"
+      },
+      {
+       "id": "a1-u06-l01-p4",
+       "target": "le poulet",
+       "source": "chicken"
+      },
+      {
+       "id": "a1-u06-l01-p5",
+       "target": "le poisson",
+       "source": "fish"
+      },
+      {
+       "id": "a1-u06-l01-p6",
+       "target": "les légumes",
+       "source": "vegetables"
+      },
+      {
+       "id": "a1-u06-l01-p7",
+       "target": "l'eau",
+       "source": "water"
+      },
+      {
+       "id": "a1-u06-l01-p8",
+       "target": "le café / le thé",
+       "source": "coffee / tea"
+      },
+      {
+       "id": "a1-u06-l01-p9",
+       "target": "Je mange du pain.",
+       "source": "I eat some bread."
+      },
+      {
+       "id": "a1-u06-l01-p10",
+       "target": "Je bois de l'eau.",
+       "source": "I drink water."
+      }
+     ],
+     "note": "French often uses partitive articles (**du, de la, de l', des**) to talk about an unspecified quantity of food or drink. The article depends on the noun. After a negative expression, the partitive often becomes **de/d'**: **Je ne bois pas de café.**",
+     "dialogue": [
+      {
+       "id": "a1-u06-l01-d1",
+       "speaker": "A",
+       "text": "Tu prends du café ?"
+      },
+      {
+       "id": "a1-u06-l01-d2",
+       "speaker": "B",
+       "text": "Non, je bois du thé."
+      },
+      {
+       "id": "a1-u06-l01-d3",
+       "speaker": "A",
+       "text": "Tu manges du fromage ?"
+      },
+      {
+       "id": "a1-u06-l01-d4",
+       "speaker": "B",
+       "text": "Oui, j'aime beaucoup le fromage."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u06-l01-e1",
+       "prompt": "Complete: `Je bois ______ eau.`",
+       "answer": "de l'",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u06-l01-e2",
+       "prompt": "Complete: `Je mange ______ pain.`",
+       "answer": "du",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u06-l01-e3",
+       "prompt": "Make negative: `Je bois du café.`",
+       "answer": "Je ne bois pas de café.",
+       "type": "typed"
+      }
+     ],
+     "task": "Describe a simple breakfast using four food or drink words.",
+     "criteria": [
+      "Names common foods and uses basic partitive forms in affirmative sentences."
+     ]
+    },
+    {
+     "id": "a1-u06-l02-s",
+     "lessons": [
+      "a1-u06-l02"
+     ],
+     "number": 2,
+     "title": "Ordering at a Café",
+     "goals": [
+      "Order a drink or snack.",
+      "Use a polite request.",
+      "Understand a basic café interaction."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u06-l02-p1",
+       "target": "Je voudrais un café, s'il vous plaît.",
+       "source": "I'd like a coffee, please."
+      },
+      {
+       "id": "a1-u06-l02-p2",
+       "target": "Un thé, s'il vous plaît.",
+       "source": "A tea, please."
+      },
+      {
+       "id": "a1-u06-l02-p3",
+       "target": "Vous désirez ?",
+       "source": "What would you like?"
+      },
+      {
+       "id": "a1-u06-l02-p4",
+       "target": "Sur place ou à emporter ?",
+       "source": "For here or to take away?"
+      },
+      {
+       "id": "a1-u06-l02-p5",
+       "target": "Sur place.",
+       "source": "For here."
+      },
+      {
+       "id": "a1-u06-l02-p6",
+       "target": "À emporter.",
+       "source": "To take away."
+      },
+      {
+       "id": "a1-u06-l02-p7",
+       "target": "C'est tout, merci.",
+       "source": "That's all, thank you."
+      }
+     ],
+     "note": "**Je voudrais** is a polite way to say “I would like.” It is more courteous than simply naming an item. In a café, staff may ask **Vous désirez ?** or **Sur place ou à emporter ?**",
+     "dialogue": [
+      {
+       "id": "a1-u06-l02-d1",
+       "speaker": "Serveur",
+       "text": "Bonjour, vous désirez ?"
+      },
+      {
+       "id": "a1-u06-l02-d2",
+       "speaker": "Client",
+       "text": "Je voudrais un thé et un croissant, s'il vous plaît."
+      },
+      {
+       "id": "a1-u06-l02-d3",
+       "speaker": "Serveur",
+       "text": "Sur place ou à emporter ?"
+      },
+      {
+       "id": "a1-u06-l02-d4",
+       "speaker": "Client",
+       "text": "Sur place, merci."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u06-l02-e1",
+       "prompt": "Which is more polite: `Je voudrais un café` or `Café`?",
+       "answer": "Je voudrais un café.",
+       "type": "choice",
+       "choices": [
+        "Je voudrais un café",
+        "Café"
+       ],
+       "correct": 0
+      },
+      {
+       "id": "a1-u06-l02-e2",
+       "prompt": "What does `à emporter` mean?",
+       "answer": "to take away",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u06-l02-e3",
+       "prompt": "Complete: `Je voudrais un thé, s'il vous ______.`",
+       "answer": "plaît.",
+       "type": "typed"
+      }
+     ],
+     "task": "Write a café order with two items and specify for here or takeaway.",
+     "criteria": [
+      "Makes a polite order and understands the two service options."
+     ]
+    },
+    {
+     "id": "a1-u06-l03-s",
+     "lessons": [
+      "a1-u06-l03"
+     ],
+     "number": 3,
+     "title": "At a Restaurant",
+     "goals": [
+      "Ask for a table and order a simple meal.",
+      "Ask for the menu.",
+      "Request the bill."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u06-l03-p1",
+       "target": "Une table pour deux, s'il vous plaît.",
+       "source": "A table for two, please."
+      },
+      {
+       "id": "a1-u06-l03-p2",
+       "target": "La carte, s'il vous plaît.",
+       "source": "The menu, please."
+      },
+      {
+       "id": "a1-u06-l03-p3",
+       "target": "Comme entrée…",
+       "source": "For a starter…"
+      },
+      {
+       "id": "a1-u06-l03-p4",
+       "target": "Comme plat…",
+       "source": "For the main course…"
+      },
+      {
+       "id": "a1-u06-l03-p5",
+       "target": "En dessert…",
+       "source": "For dessert…"
+      },
+      {
+       "id": "a1-u06-l03-p6",
+       "target": "L'addition, s'il vous plaît.",
+       "source": "The bill, please."
+      },
+      {
+       "id": "a1-u06-l03-p7",
+       "target": "C'était très bon.",
+       "source": "It was very good."
+      }
+     ],
+     "note": "A restaurant meal may be organized as **entrée**, **plat**, and **dessert**. In French restaurant vocabulary, **entrée** usually means starter, not the English “main entrée.” **L'addition** is the bill.",
+     "dialogue": [
+      {
+       "id": "a1-u06-l03-d1",
+       "speaker": "Client",
+       "text": "Bonsoir. Une table pour deux, s'il vous plaît."
+      },
+      {
+       "id": "a1-u06-l03-d2",
+       "speaker": "Serveuse",
+       "text": "Bien sûr. Voici la carte."
+      },
+      {
+       "id": "a1-u06-l03-d3",
+       "speaker": "Client",
+       "text": "Comme plat, je voudrais le poulet."
+      },
+      {
+       "id": "a1-u06-l03-d4",
+       "speaker": "Serveuse",
+       "text": "Très bien."
+      },
+      {
+       "id": "a1-u06-l03-d5",
+       "speaker": "Client",
+       "text": "L'addition, s'il vous plaît."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u06-l03-e1",
+       "prompt": "Translate: “A table for two, please.”",
+       "answer": "Une table pour deux, s'il vous plaît.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u06-l03-e2",
+       "prompt": "In a French menu, does `entrée` usually mean starter or main course?",
+       "answer": "starter",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u06-l03-e3",
+       "prompt": "What do you say to ask for the bill?",
+       "answer": "L'addition, s'il vous plaît.",
+       "type": "typed"
+      }
+     ],
+     "task": "Create a four-line restaurant exchange from arrival to ordering.",
+     "criteria": [
+      "Uses polite restaurant expressions and understands basic meal vocabulary."
+     ]
+    },
+    {
+     "id": "a1-u06-l04-s",
+     "lessons": [
+      "a1-u06-l04"
+     ],
+     "number": 4,
+     "title": "Quantities and Preferences",
+     "goals": [
+      "Ask for a quantity.",
+      "Say what you want more or less of.",
+      "Mention a simple food preference."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u06-l04-p1",
+       "target": "un kilo de pommes",
+       "source": "a kilo of apples"
+      },
+      {
+       "id": "a1-u06-l04-p2",
+       "target": "un litre d'eau",
+       "source": "a litre of water"
+      },
+      {
+       "id": "a1-u06-l04-p3",
+       "target": "un peu de sucre",
+       "source": "a little sugar"
+      },
+      {
+       "id": "a1-u06-l04-p4",
+       "target": "beaucoup de lait",
+       "source": "a lot of milk"
+      },
+      {
+       "id": "a1-u06-l04-p5",
+       "target": "sans sucre",
+       "source": "without sugar"
+      },
+      {
+       "id": "a1-u06-l04-p6",
+       "target": "avec du lait",
+       "source": "with milk"
+      },
+      {
+       "id": "a1-u06-l04-p7",
+       "target": "Je suis végétarien. / Je suis végétarienne.",
+       "source": "I'm vegetarian."
+      }
+     ],
+     "note": "After a quantity expression such as **un kilo**, **un peu**, or **beaucoup**, use **de/d'**: **un kilo de pommes**, **beaucoup d'eau**. **Avec** and **sans** are useful for simple preferences and requests.",
+     "dialogue": [
+      {
+       "id": "a1-u06-l04-d1",
+       "speaker": "A",
+       "text": "Vous prenez du sucre ?"
+      },
+      {
+       "id": "a1-u06-l04-d2",
+       "speaker": "B",
+       "text": "Non, merci. Un café sans sucre."
+      },
+      {
+       "id": "a1-u06-l04-d3",
+       "speaker": "A",
+       "text": "Et du lait ?"
+      },
+      {
+       "id": "a1-u06-l04-d4",
+       "speaker": "B",
+       "text": "Un peu de lait, s'il vous plaît."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u06-l04-e1",
+       "prompt": "Complete: `un kilo ______ tomates`",
+       "answer": "de",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u06-l04-e2",
+       "prompt": "Complete: `beaucoup ______ eau`",
+       "answer": "d'",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u06-l04-e3",
+       "prompt": "Translate: “without sugar”.",
+       "answer": "sans sucre.",
+       "type": "typed"
+      }
+     ],
+     "task": "Make three food or drink requests using a quantity, `avec`, or `sans`.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u07",
+   "number": 7,
+   "title": "Home & Living",
+   "outcome": "The learner can describe a home, name common rooms and objects, and say where things are.",
+   "review": "Describe a home, its rooms, its furniture, and where two objects are located.",
+   "sections": [
+    {
+     "id": "a1-u07-l01-s",
+     "lessons": [
+      "a1-u07-l01"
+     ],
+     "number": 1,
+     "title": "Rooms in a Home",
+     "goals": [
+      "Name common rooms.",
+      "Describe the type of home you live in."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u07-l01-p1",
+       "target": "la maison",
+       "source": "house / home"
+      },
+      {
+       "id": "a1-u07-l01-p2",
+       "target": "l'appartement",
+       "source": "apartment"
+      },
+      {
+       "id": "a1-u07-l01-p3",
+       "target": "la cuisine",
+       "source": "kitchen"
+      },
+      {
+       "id": "a1-u07-l01-p4",
+       "target": "le salon",
+       "source": "living room"
+      },
+      {
+       "id": "a1-u07-l01-p5",
+       "target": "la chambre",
+       "source": "bedroom"
+      },
+      {
+       "id": "a1-u07-l01-p6",
+       "target": "la salle de bains",
+       "source": "bathroom"
+      },
+      {
+       "id": "a1-u07-l01-p7",
+       "target": "le jardin",
+       "source": "garden"
+      },
+      {
+       "id": "a1-u07-l01-p8",
+       "target": "J'habite dans un appartement.",
+       "source": "I live in an apartment."
+      }
+     ],
+     "note": "Use **habiter** or **vivre** to talk about where you live. **Dans** means “in/inside” and is used for a home or building: **dans un appartement**. **À** is used with a town or city: **à Paris**.",
+     "dialogue": [
+      {
+       "id": "a1-u07-l01-d1",
+       "speaker": "A",
+       "text": "Tu habites dans une maison ?"
+      },
+      {
+       "id": "a1-u07-l01-d2",
+       "speaker": "B",
+       "text": "Non, j'habite dans un appartement."
+      },
+      {
+       "id": "a1-u07-l01-d3",
+       "speaker": "A",
+       "text": "Il y a combien de chambres ?"
+      },
+      {
+       "id": "a1-u07-l01-d4",
+       "speaker": "B",
+       "text": "Il y a deux chambres."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u07-l01-e1",
+       "prompt": "Complete: `J'habite ______ un appartement.`",
+       "answer": "dans",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u07-l01-e2",
+       "prompt": "Which means bedroom: `la chambre` / `la cuisine`?",
+       "answer": "la chambre",
+       "type": "choice",
+       "choices": [
+        "la chambre",
+        "la cuisine"
+       ],
+       "correct": 0
+      },
+      {
+       "id": "a1-u07-l01-e3",
+       "prompt": "Translate: “I live in a house.”",
+       "answer": "J'habite dans une maison.",
+       "type": "typed"
+      }
+     ],
+     "task": "Describe your home in three short sentences.",
+     "criteria": [
+      "Names at least four rooms and says what kind of home someone lives in."
+     ]
+    },
+    {
+     "id": "a1-u07-l02-s",
+     "lessons": [
+      "a1-u07-l02"
+     ],
+     "number": 2,
+     "title": "Furniture and Objects",
+     "goals": [
+      "Name familiar furniture and household objects.",
+      "Say what is in a room."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u07-l02-p1",
+       "target": "une table",
+       "source": "a table"
+      },
+      {
+       "id": "a1-u07-l02-p2",
+       "target": "une chaise",
+       "source": "a chair"
+      },
+      {
+       "id": "a1-u07-l02-p3",
+       "target": "un lit",
+       "source": "a bed"
+      },
+      {
+       "id": "a1-u07-l02-p4",
+       "target": "un canapé",
+       "source": "a sofa"
+      },
+      {
+       "id": "a1-u07-l02-p5",
+       "target": "une porte",
+       "source": "a door"
+      },
+      {
+       "id": "a1-u07-l02-p6",
+       "target": "une fenêtre",
+       "source": "a window"
+      },
+      {
+       "id": "a1-u07-l02-p7",
+       "target": "une lampe",
+       "source": "a lamp"
+      },
+      {
+       "id": "a1-u07-l02-p8",
+       "target": "Il y a une table.",
+       "source": "There is a table."
+      }
+     ],
+     "note": "French uses **il y a** for both “there is” and “there are.” The expression does not change for singular and plural: **Il y a une chaise. / Il y a trois chaises.** This differs from English, which changes the verb.",
+     "dialogue": [
+      {
+       "id": "a1-u07-l02-d1",
+       "speaker": "A",
+       "text": "Qu'est-ce qu'il y a dans le salon ?"
+      },
+      {
+       "id": "a1-u07-l02-d2",
+       "speaker": "B",
+       "text": "Il y a un canapé, une table et deux lampes."
+      },
+      {
+       "id": "a1-u07-l02-d3",
+       "speaker": "A",
+       "text": "Il y a une télévision ?"
+      },
+      {
+       "id": "a1-u07-l02-d4",
+       "speaker": "B",
+       "text": "Oui, près de la fenêtre."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u07-l02-e1",
+       "prompt": "Translate: “There are two chairs.”",
+       "answer": "Il y a deux chaises.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u07-l02-e2",
+       "prompt": "Complete: `Il y ______ un lit.`",
+       "answer": "a",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u07-l02-e3",
+       "prompt": "What does `une fenêtre` mean?",
+       "answer": "a window.",
+       "type": "typed"
+      }
+     ],
+     "task": "Describe one room and list five objects in it.",
+     "criteria": [
+      "Uses `il y a` with singular and plural nouns."
+     ]
+    },
+    {
+     "id": "a1-u07-l03-s",
+     "lessons": [
+      "a1-u07-l03"
+     ],
+     "number": 3,
+     "title": "Where Things Are",
+     "goals": [
+      "Say where an object is.",
+      "Understand simple location prepositions."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u07-l03-p1",
+       "target": "sur",
+       "source": "on"
+      },
+      {
+       "id": "a1-u07-l03-p2",
+       "target": "sous",
+       "source": "under"
+      },
+      {
+       "id": "a1-u07-l03-p3",
+       "target": "dans",
+       "source": "in"
+      },
+      {
+       "id": "a1-u07-l03-p4",
+       "target": "devant",
+       "source": "in front of"
+      },
+      {
+       "id": "a1-u07-l03-p5",
+       "target": "derrière",
+       "source": "behind"
+      },
+      {
+       "id": "a1-u07-l03-p6",
+       "target": "à côté de",
+       "source": "next to"
+      },
+      {
+       "id": "a1-u07-l03-p7",
+       "target": "Le livre est sur la table.",
+       "source": "The book is on the table."
+      },
+      {
+       "id": "a1-u07-l03-p8",
+       "target": "Les clés sont dans le sac.",
+       "source": "The keys are in the bag."
+      }
+     ],
+     "note": "Use **être** to locate a specific object: **Le livre est sur la table.** The preposition **à côté de** is followed by the relevant noun phrase. In everyday speech, location descriptions often combine **il y a** and a preposition.",
+     "dialogue": [
+      {
+       "id": "a1-u07-l03-d1",
+       "speaker": "A",
+       "text": "Où sont les clés ?"
+      },
+      {
+       "id": "a1-u07-l03-d2",
+       "speaker": "B",
+       "text": "Elles sont sur la table."
+      },
+      {
+       "id": "a1-u07-l03-d3",
+       "speaker": "A",
+       "text": "Et le téléphone ?"
+      },
+      {
+       "id": "a1-u07-l03-d4",
+       "speaker": "B",
+       "text": "Il est dans le sac."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u07-l03-e1",
+       "prompt": "Complete: `Le chat est ______ la table.` (under)",
+       "answer": "sous",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u07-l03-e2",
+       "prompt": "Translate: “The book is in the bag.”",
+       "answer": "Le livre est dans le sac.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u07-l03-e3",
+       "prompt": "Choose: `Les clés est` / `Les clés sont`.",
+       "answer": "Les clés sont.",
+       "type": "choice",
+       "choices": [
+        "Les clés est",
+        "Les clés sont"
+       ],
+       "correct": 1
+      }
+     ],
+     "task": "Write four sentences locating objects in a room.",
+     "criteria": [
+      "Uses être and common prepositions to locate objects."
+     ]
+    },
+    {
+     "id": "a1-u07-l04-s",
+     "lessons": [
+      "a1-u07-l04"
+     ],
+     "number": 4,
+     "title": "Describing Your Home",
+     "goals": [
+      "Describe a home with simple adjectives.",
+      "Say what you like about a home."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u07-l04-p1",
+       "target": "grand / grande",
+       "source": "big"
+      },
+      {
+       "id": "a1-u07-l04-p2",
+       "target": "petit / petite",
+       "source": "small"
+      },
+      {
+       "id": "a1-u07-l04-p3",
+       "target": "lumineux / lumineuse",
+       "source": "bright"
+      },
+      {
+       "id": "a1-u07-l04-p4",
+       "target": "calme",
+       "source": "quiet"
+      },
+      {
+       "id": "a1-u07-l04-p5",
+       "target": "moderne",
+       "source": "modern"
+      },
+      {
+       "id": "a1-u07-l04-p6",
+       "target": "confortable",
+       "source": "comfortable"
+      },
+      {
+       "id": "a1-u07-l04-p7",
+       "target": "Mon appartement est petit mais confortable.",
+       "source": "My apartment is small but comfortable."
+      },
+      {
+       "id": "a1-u07-l04-p8",
+       "target": "J'aime ma cuisine.",
+       "source": "I like my kitchen."
+      }
+     ],
+     "note": "Adjectives usually agree with the noun they describe. Their position varies: many common descriptive adjectives follow the noun, while some frequent short adjectives come before it. At A1, learn each adjective in a useful phrase rather than relying on one universal word-order rule.",
+     "dialogue": [
+      {
+       "id": "a1-u07-l04-d1",
+       "speaker": "A",
+       "text": "Comment est ta maison ?"
+      },
+      {
+       "id": "a1-u07-l04-d2",
+       "speaker": "B",
+       "text": "Elle est petite, calme et lumineuse."
+      },
+      {
+       "id": "a1-u07-l04-d3",
+       "speaker": "A",
+       "text": "Tu l'aimes ?"
+      },
+      {
+       "id": "a1-u07-l04-d4",
+       "speaker": "B",
+       "text": "Oui, elle est très confortable."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u07-l04-e1",
+       "prompt": "Feminine form of `lumineux`: ______.",
+       "answer": "lumineuse",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u07-l04-e2",
+       "prompt": "Complete: `Ma chambre est ______.` (small)",
+       "answer": "petite",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u07-l04-e3",
+       "prompt": "Translate: “My apartment is modern.”",
+       "answer": "Mon appartement est moderne.",
+       "type": "typed"
+      }
+     ],
+     "task": "Write a short description of an imaginary apartment using four adjectives.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u08",
+   "number": 8,
+   "title": "City & Directions",
+   "outcome": "The learner can name common places in a town, ask where something is, and understand simple directions.",
+   "review": "Ask for a place, understand directions, and explain how you travel there.",
+   "sections": [
+    {
+     "id": "a1-u08-l01-s",
+     "lessons": [
+      "a1-u08-l01"
+     ],
+     "number": 1,
+     "title": "Places in Town",
+     "goals": [
+      "Name common places in a town.",
+      "Say where you are going."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u08-l01-p1",
+       "target": "la gare",
+       "source": "train station"
+      },
+      {
+       "id": "a1-u08-l01-p2",
+       "target": "l'école",
+       "source": "school"
+      },
+      {
+       "id": "a1-u08-l01-p3",
+       "target": "la banque",
+       "source": "bank"
+      },
+      {
+       "id": "a1-u08-l01-p4",
+       "target": "la pharmacie",
+       "source": "pharmacy"
+      },
+      {
+       "id": "a1-u08-l01-p5",
+       "target": "le supermarché",
+       "source": "supermarket"
+      },
+      {
+       "id": "a1-u08-l01-p6",
+       "target": "le restaurant",
+       "source": "restaurant"
+      },
+      {
+       "id": "a1-u08-l01-p7",
+       "target": "le parc",
+       "source": "park"
+      },
+      {
+       "id": "a1-u08-l01-p8",
+       "target": "Je vais à la gare.",
+       "source": "I'm going to the station."
+      }
+     ],
+     "note": "Use **aller à** to say you are going to a place. The preposition contracts with articles: **à + le = au**, **à + les = aux**. Before a feminine noun or a vowel sound, use **à la** or **à l'**.",
+     "dialogue": [
+      {
+       "id": "a1-u08-l01-d1",
+       "speaker": "A",
+       "text": "Où vas-tu ?"
+      },
+      {
+       "id": "a1-u08-l01-d2",
+       "speaker": "B",
+       "text": "Je vais à la pharmacie."
+      },
+      {
+       "id": "a1-u08-l01-d3",
+       "speaker": "A",
+       "text": "Et après ?"
+      },
+      {
+       "id": "a1-u08-l01-d4",
+       "speaker": "B",
+       "text": "Je vais au supermarché."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u08-l01-e1",
+       "prompt": "Complete: `Je vais ______ cinéma.` (masculine noun with le)",
+       "answer": "au",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u08-l01-e2",
+       "prompt": "Complete: `Je vais ______ banque.`",
+       "answer": "à la",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u08-l01-e3",
+       "prompt": "Complete: `Je vais ______ école.`",
+       "answer": "à l'.",
+       "type": "typed"
+      }
+     ],
+     "task": "Say where you go on three different days.",
+     "criteria": [
+      "Names common town places and uses basic `à` contractions."
+     ]
+    },
+    {
+     "id": "a1-u08-l02-s",
+     "lessons": [
+      "a1-u08-l02"
+     ],
+     "number": 2,
+     "title": "Asking Where a Place Is",
+     "goals": [
+      "Ask where a place is.",
+      "Understand simple location answers."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u08-l02-p1",
+       "target": "Où est la gare ?",
+       "source": "Where is the station?"
+      },
+      {
+       "id": "a1-u08-l02-p2",
+       "target": "C'est près d'ici.",
+       "source": "It's near here."
+      },
+      {
+       "id": "a1-u08-l02-p3",
+       "target": "C'est loin.",
+       "source": "It's far."
+      },
+      {
+       "id": "a1-u08-l02-p4",
+       "target": "C'est à gauche.",
+       "source": "It's on the left."
+      },
+      {
+       "id": "a1-u08-l02-p5",
+       "target": "C'est à droite.",
+       "source": "It's on the right."
+      },
+      {
+       "id": "a1-u08-l02-p6",
+       "target": "tout droit",
+       "source": "straight ahead"
+      },
+      {
+       "id": "a1-u08-l02-p7",
+       "target": "au coin de la rue",
+       "source": "at the street corner"
+      }
+     ],
+     "note": "**Où est… ?** asks for a location. A short answer can begin with **C'est…**. **Près de** and **loin de** describe distance; **à gauche** and **à droite** describe direction.",
+     "dialogue": [
+      {
+       "id": "a1-u08-l02-d1",
+       "speaker": "A",
+       "text": "Excusez-moi, où est la gare ?"
+      },
+      {
+       "id": "a1-u08-l02-d2",
+       "speaker": "B",
+       "text": "Allez tout droit. C'est à gauche."
+      },
+      {
+       "id": "a1-u08-l02-d3",
+       "speaker": "A",
+       "text": "C'est loin ?"
+      },
+      {
+       "id": "a1-u08-l02-d4",
+       "speaker": "B",
+       "text": "Non, c'est près d'ici."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u08-l02-e1",
+       "prompt": "Translate: “Where is the pharmacy?”",
+       "answer": "Où est la pharmacie ?",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u08-l02-e2",
+       "prompt": "What does `tout droit` mean?",
+       "answer": "straight ahead",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u08-l02-e3",
+       "prompt": "Complete: `C'est à ______.` (right)",
+       "answer": "droite.",
+       "type": "typed"
+      }
+     ],
+     "task": "Ask for directions to two places and write a short answer for each.",
+     "criteria": [
+      "Asks where a place is and understands basic direction vocabulary."
+     ]
+    },
+    {
+     "id": "a1-u08-l03-s",
+     "lessons": [
+      "a1-u08-l03"
+     ],
+     "number": 3,
+     "title": "Giving Simple Directions",
+     "goals": [
+      "Give a short route using simple instructions.",
+      "Recognize common imperative forms."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u08-l03-p1",
+       "target": "Allez tout droit.",
+       "source": "Go straight ahead. (polite/plural)"
+      },
+      {
+       "id": "a1-u08-l03-p2",
+       "target": "Tournez à gauche.",
+       "source": "Turn left. (polite/plural)"
+      },
+      {
+       "id": "a1-u08-l03-p3",
+       "target": "Tournez à droite.",
+       "source": "Turn right. (polite/plural)"
+      },
+      {
+       "id": "a1-u08-l03-p4",
+       "target": "Traversez la rue.",
+       "source": "Cross the street."
+      },
+      {
+       "id": "a1-u08-l03-p5",
+       "target": "Continuez jusqu'au feu.",
+       "source": "Continue to the traffic light."
+      },
+      {
+       "id": "a1-u08-l03-p6",
+       "target": "Prenez la première rue.",
+       "source": "Take the first street."
+      }
+     ],
+     "note": "These are polite/plural commands using **vous** forms. The imperative is used to give instructions. For a polite stranger, use **Allez**, **Tournez**, and **Prenez** rather than informal commands.",
+     "dialogue": [
+      {
+       "id": "a1-u08-l03-d1",
+       "speaker": "A",
+       "text": "Pour aller au musée, s'il vous plaît ?"
+      },
+      {
+       "id": "a1-u08-l03-d2",
+       "speaker": "B",
+       "text": "Allez tout droit, puis tournez à droite."
+      },
+      {
+       "id": "a1-u08-l03-d3",
+       "speaker": "A",
+       "text": "Et ensuite ?"
+      },
+      {
+       "id": "a1-u08-l03-d4",
+       "speaker": "B",
+       "text": "Prenez la première rue à gauche."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u08-l03-e1",
+       "prompt": "Which means “turn left”: `Tournez à gauche` / `Tournez à droite`?",
+       "answer": "Tournez à gauche",
+       "type": "choice",
+       "choices": [
+        "Tournez à gauche",
+        "Tournez à droite"
+       ],
+       "correct": 0
+      },
+      {
+       "id": "a1-u08-l03-e2",
+       "prompt": "Complete: `Allez tout ______.`",
+       "answer": "droit",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u08-l03-e3",
+       "prompt": "Is `Tournez` a polite instruction or an informal singular instruction?",
+       "answer": "polite/plural instruction.",
+       "type": "typed"
+      }
+     ],
+     "task": "Give a three-step route from a station to a café.",
+     "criteria": [
+      "Produces at least three understandable direction steps."
+     ]
+    },
+    {
+     "id": "a1-u08-l04-s",
+     "lessons": [
+      "a1-u08-l04"
+     ],
+     "number": 4,
+     "title": "Transport and Getting Around",
+     "goals": [
+      "Name common transport options.",
+      "Say how you travel to a place.",
+      "Ask a simple transport question."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u08-l04-p1",
+       "target": "le bus",
+       "source": "bus"
+      },
+      {
+       "id": "a1-u08-l04-p2",
+       "target": "le métro",
+       "source": "subway"
+      },
+      {
+       "id": "a1-u08-l04-p3",
+       "target": "le train",
+       "source": "train"
+      },
+      {
+       "id": "a1-u08-l04-p4",
+       "target": "le vélo",
+       "source": "bicycle"
+      },
+      {
+       "id": "a1-u08-l04-p5",
+       "target": "à pied",
+       "source": "on foot"
+      },
+      {
+       "id": "a1-u08-l04-p6",
+       "target": "en voiture",
+       "source": "by car"
+      },
+      {
+       "id": "a1-u08-l04-p7",
+       "target": "Je vais au travail en bus.",
+       "source": "I go to work by bus."
+      },
+      {
+       "id": "a1-u08-l04-p8",
+       "target": "C'est combien de stations ?",
+       "source": "How many stops is it?"
+      }
+     ],
+     "note": "Use **en** with many forms of transport: **en bus**, **en train**, **en voiture**. Use **à pied** for walking and **à vélo** for cycling. The preposition is part of the expression and should be learned with the transport word.",
+     "dialogue": [
+      {
+       "id": "a1-u08-l04-d1",
+       "speaker": "A",
+       "text": "Tu vas au centre-ville comment ?"
+      },
+      {
+       "id": "a1-u08-l04-d2",
+       "speaker": "B",
+       "text": "Je prends le métro."
+      },
+      {
+       "id": "a1-u08-l04-d3",
+       "speaker": "A",
+       "text": "C'est loin ?"
+      },
+      {
+       "id": "a1-u08-l04-d4",
+       "speaker": "B",
+       "text": "Non, c'est cinq stations."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u08-l04-e1",
+       "prompt": "Complete: `Je vais à l'école ______ bus.`",
+       "answer": "en",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u08-l04-e2",
+       "prompt": "How do you say “on foot”?",
+       "answer": "à pied",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u08-l04-e3",
+       "prompt": "Translate: “I take the train.”",
+       "answer": "Je prends le train.",
+       "type": "typed"
+      }
+     ],
+     "task": "Describe how you get to work, school, or a familiar place.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u09",
+   "number": 9,
+   "title": "Shopping & Prices",
+   "outcome": "The learner can ask for items, understand basic prices, and complete a simple purchase.",
+   "review": "Buy an item, ask its price and size, and pay politely.",
+   "sections": [
+    {
+     "id": "a1-u09-l01-s",
+     "lessons": [
+      "a1-u09-l01"
+     ],
+     "number": 1,
+     "title": "At a Shop",
+     "goals": [
+      "Ask whether an item is available.",
+      "Request a simple product.",
+      "Use polite shop expressions."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u09-l01-p1",
+       "target": "Je cherche un cadeau.",
+       "source": "I'm looking for a gift."
+      },
+      {
+       "id": "a1-u09-l01-p2",
+       "target": "Vous avez des pommes ?",
+       "source": "Do you have apples?"
+      },
+      {
+       "id": "a1-u09-l01-p3",
+       "target": "Je voudrais cette chemise.",
+       "source": "I'd like this shirt."
+      },
+      {
+       "id": "a1-u09-l01-p4",
+       "target": "C'est tout ?",
+       "source": "Is that all?"
+      },
+      {
+       "id": "a1-u09-l01-p5",
+       "target": "Oui, merci.",
+       "source": "Yes, thank you."
+      },
+      {
+       "id": "a1-u09-l01-p6",
+       "target": "Non, c'est tout.",
+       "source": "No, that's all."
+      },
+      {
+       "id": "a1-u09-l01-p7",
+       "target": "autre chose",
+       "source": "anything else"
+      }
+     ],
+     "note": "**Je cherche…** is a useful way to explain what you are looking for. **Vous avez… ?** asks whether the shop has an item. **Je voudrais…** is a polite request. Demonstratives such as **ce/cette/ces** point to a specific item.",
+     "dialogue": [
+      {
+       "id": "a1-u09-l01-d1",
+       "speaker": "Vendeur",
+       "text": "Bonjour, je peux vous aider ?"
+      },
+      {
+       "id": "a1-u09-l01-d2",
+       "speaker": "Client",
+       "text": "Oui, je cherche un cadeau."
+      },
+      {
+       "id": "a1-u09-l01-d3",
+       "speaker": "Vendeur",
+       "text": "Vous cherchez quelque chose en particulier ?"
+      },
+      {
+       "id": "a1-u09-l01-d4",
+       "speaker": "Client",
+       "text": "Je voudrais cette boîte, s'il vous plaît."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u09-l01-e1",
+       "prompt": "Translate: “I'm looking for a gift.”",
+       "answer": "Je cherche un cadeau.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u09-l01-e2",
+       "prompt": "Complete: `Je voudrais ______ chemise.` (feminine “this”)",
+       "answer": "cette",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u09-l01-e3",
+       "prompt": "Which is a polite request: `Je veux` / `Je voudrais`?",
+       "answer": "Je voudrais.",
+       "type": "choice",
+       "choices": [
+        "Je veux",
+        "Je voudrais"
+       ],
+       "correct": 1
+      }
+     ],
+     "task": "Write a short exchange in which you ask for a product and choose one.",
+     "criteria": [
+      "Uses `je cherche`, `vous avez`, and `je voudrais` in a shop context."
+     ]
+    },
+    {
+     "id": "a1-u09-l02-s",
+     "lessons": [
+      "a1-u09-l02"
+     ],
+     "number": 2,
+     "title": "Prices and Numbers",
+     "goals": [
+      "Ask how much something costs.",
+      "Understand basic prices.",
+      "Use numbers up to 100 in familiar shopping situations."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u09-l02-p1",
+       "target": "C'est combien ?",
+       "source": "How much is it?"
+      },
+      {
+       "id": "a1-u09-l02-p2",
+       "target": "Ça coûte dix euros.",
+       "source": "It costs ten euros."
+      },
+      {
+       "id": "a1-u09-l02-p3",
+       "target": "C'est vingt euros.",
+       "source": "It's twenty euros."
+      },
+      {
+       "id": "a1-u09-l02-p4",
+       "target": "cher / chère",
+       "source": "expensive"
+      },
+      {
+       "id": "a1-u09-l02-p5",
+       "target": "pas cher",
+       "source": "inexpensive"
+      },
+      {
+       "id": "a1-u09-l02-p6",
+       "target": "euros",
+       "source": "euros"
+      },
+      {
+       "id": "a1-u09-l02-p7",
+       "target": "trente, quarante, cinquante, soixante"
+      },
+      {
+       "id": "a1-u09-l02-p8",
+       "target": "soixante-dix, quatre-vingts, quatre-vingt-dix, cent"
+      }
+     ],
+     "note": "French numbers from 70 to 99 use combinations that may feel unfamiliar to English speakers: **soixante-dix** (60 + 10), **quatre-vingts** (4 × 20), **quatre-vingt-dix** (4 × 20 + 10). Learn them through repeated listening and price practice.",
+     "dialogue": [
+      {
+       "id": "a1-u09-l02-d1",
+       "speaker": "Client",
+       "text": "Excusez-moi, c'est combien ?"
+      },
+      {
+       "id": "a1-u09-l02-d2",
+       "speaker": "Vendeur",
+       "text": "C'est trente-deux euros."
+      },
+      {
+       "id": "a1-u09-l02-d3",
+       "speaker": "Client",
+       "text": "D'accord. Ce n'est pas trop cher."
+      },
+      {
+       "id": "a1-u09-l02-d4",
+       "speaker": "Vendeur",
+       "text": "Vous le prenez ?"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u09-l02-e1",
+       "prompt": "Write 40 in French.",
+       "answer": "quarante",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u09-l02-e2",
+       "prompt": "Write 80 in French.",
+       "answer": "quatre-vingts",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u09-l02-e3",
+       "prompt": "Translate: “How much is it?”",
+       "answer": "C'est combien ?",
+       "type": "typed"
+      }
+     ],
+     "task": "Write five imaginary prices in French words and read them aloud with TTS.",
+     "criteria": [
+      "Asks for a price and recognizes common tens up to 100."
+     ]
+    },
+    {
+     "id": "a1-u09-l03-s",
+     "lessons": [
+      "a1-u09-l03"
+     ],
+     "number": 3,
+     "title": "Colors, Sizes, and Clothing",
+     "goals": [
+      "Name basic clothing items and colors.",
+      "Ask for a size.",
+      "Describe a simple clothing preference."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u09-l03-p1",
+       "target": "un pantalon",
+       "source": "trousers"
+      },
+      {
+       "id": "a1-u09-l03-p2",
+       "target": "une chemise",
+       "source": "shirt"
+      },
+      {
+       "id": "a1-u09-l03-p3",
+       "target": "une robe",
+       "source": "dress"
+      },
+      {
+       "id": "a1-u09-l03-p4",
+       "target": "des chaussures",
+       "source": "shoes"
+      },
+      {
+       "id": "a1-u09-l03-p5",
+       "target": "rouge, bleu / bleue, noir / noire, blanc / blanche"
+      },
+      {
+       "id": "a1-u09-l03-p6",
+       "target": "Quelle taille ?",
+       "source": "What size?"
+      },
+      {
+       "id": "a1-u09-l03-p7",
+       "target": "C'est trop grand.",
+       "source": "It's too big."
+      },
+      {
+       "id": "a1-u09-l03-p8",
+       "target": "C'est trop petit.",
+       "source": "It's too small."
+      }
+     ],
+     "note": "Color adjectives generally agree with the noun in gender and number, though some color words have special patterns. **Trop** means “too” when something exceeds what is wanted. **Quelle taille ?** is a short, natural question in a shop.",
+     "dialogue": [
+      {
+       "id": "a1-u09-l03-d1",
+       "speaker": "Client",
+       "text": "Je peux essayer cette robe ?"
+      },
+      {
+       "id": "a1-u09-l03-d2",
+       "speaker": "Vendeuse",
+       "text": "Bien sûr. Quelle taille ?"
+      },
+      {
+       "id": "a1-u09-l03-d3",
+       "speaker": "Client",
+       "text": "Taille M, s'il vous plaît."
+      },
+      {
+       "id": "a1-u09-l03-d4",
+       "speaker": "Vendeuse",
+       "text": "Voilà."
+      },
+      {
+       "id": "a1-u09-l03-d5",
+       "speaker": "Client",
+       "text": "Merci. Elle est un peu grande."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u09-l03-e1",
+       "prompt": "Complete: `une chemise ______` (blue, feminine)",
+       "answer": "bleue",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u09-l03-e2",
+       "prompt": "What does `trop petit` mean?",
+       "answer": "too small",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u09-l03-e3",
+       "prompt": "Translate: “What size?”",
+       "answer": "Quelle taille ?",
+       "type": "typed"
+      }
+     ],
+     "task": "Describe an outfit using three clothing words and two colors.",
+     "criteria": [
+      "Names basic clothes and asks for a size."
+     ]
+    },
+    {
+     "id": "a1-u09-l04-s",
+     "lessons": [
+      "a1-u09-l04"
+     ],
+     "number": 4,
+     "title": "Paying and Finishing a Purchase",
+     "goals": [
+      "Ask to pay.",
+      "Understand common payment questions.",
+      "Finish a simple purchase politely."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u09-l04-p1",
+       "target": "Je peux payer par carte ?",
+       "source": "Can I pay by card?"
+      },
+      {
+       "id": "a1-u09-l04-p2",
+       "target": "en espèces",
+       "source": "in cash"
+      },
+      {
+       "id": "a1-u09-l04-p3",
+       "target": "par carte",
+       "source": "by card"
+      },
+      {
+       "id": "a1-u09-l04-p4",
+       "target": "Vous avez de la monnaie ?",
+       "source": "Do you have change?"
+      },
+      {
+       "id": "a1-u09-l04-p5",
+       "target": "Voici.",
+       "source": "Here you are."
+      },
+      {
+       "id": "a1-u09-l04-p6",
+       "target": "Gardez la monnaie.",
+       "source": "Keep the change."
+      },
+      {
+       "id": "a1-u09-l04-p7",
+       "target": "Merci, bonne journée !",
+       "source": "Thank you, have a nice day!"
+      }
+     ],
+     "note": "Use **payer par carte** for paying by card and **payer en espèces** for paying cash. A short question with **Je peux… ?** asks whether something is possible. The phrase **Voici** can accompany handing something over.",
+     "dialogue": [
+      {
+       "id": "a1-u09-l04-d1",
+       "speaker": "Client",
+       "text": "Je peux payer par carte ?"
+      },
+      {
+       "id": "a1-u09-l04-d2",
+       "speaker": "Vendeur",
+       "text": "Oui, bien sûr."
+      },
+      {
+       "id": "a1-u09-l04-d3",
+       "speaker": "Client",
+       "text": "Voilà."
+      },
+      {
+       "id": "a1-u09-l04-d4",
+       "speaker": "Vendeur",
+       "text": "Merci. Bonne journée !"
+      },
+      {
+       "id": "a1-u09-l04-d5",
+       "speaker": "Client",
+       "text": "Merci, au revoir !"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u09-l04-e1",
+       "prompt": "Translate: “by card”.",
+       "answer": "par carte",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u09-l04-e2",
+       "prompt": "Complete: `Je peux ______ par carte ?`",
+       "answer": "payer",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u09-l04-e3",
+       "prompt": "Choose the suitable farewell: `Bonne journée` / `Quel âge as-tu ?`",
+       "answer": "Bonne journée.",
+       "type": "choice",
+       "choices": [
+        "Bonne journée",
+        "Quel âge as-tu ?"
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "Write a complete shop interaction: request, price, payment, farewell.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u10",
+   "number": 10,
+   "title": "Ability, Needs & Requests",
+   "outcome": "The learner can express ability, needs, permission, and simple requests.",
+   "review": "Ask for help, permission, repetition, and express a need.",
+   "sections": [
+    {
+     "id": "a1-u10-l01-s",
+     "lessons": [
+      "a1-u10-l01"
+     ],
+     "number": 1,
+     "title": "What You Can and Cannot Do",
+     "goals": [
+      "Say what you can or cannot do.",
+      "Ask whether another person can do something."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u10-l01-p1",
+       "target": "Je peux parler français.",
+       "source": "I can speak French."
+      },
+      {
+       "id": "a1-u10-l01-p2",
+       "target": "Je ne peux pas venir.",
+       "source": "I can't come."
+      },
+      {
+       "id": "a1-u10-l01-p3",
+       "target": "Tu peux m'aider ?",
+       "source": "Can you help me?"
+      },
+      {
+       "id": "a1-u10-l01-p4",
+       "target": "Vous pouvez répéter ?",
+       "source": "Can you repeat? (polite)"
+      },
+      {
+       "id": "a1-u10-l01-p5",
+       "target": "pouvoir",
+       "source": "can / to be able to"
+      },
+      {
+       "id": "a1-u10-l01-p6",
+       "target": "bien sûr",
+       "source": "of course"
+      },
+      {
+       "id": "a1-u10-l01-p7",
+       "target": "Désolé, je ne peux pas.",
+       "source": "Sorry, I can't."
+      }
+     ],
+     "note": "**Pouvoir** is followed by an infinitive: **Je peux parler**, **Tu peux venir**. It is irregular, so learn the common forms as complete chunks. The negative surrounds the conjugated verb: **Je ne peux pas venir.**",
+     "dialogue": [
+      {
+       "id": "a1-u10-l01-d1",
+       "speaker": "A",
+       "text": "Tu peux m'aider ?"
+      },
+      {
+       "id": "a1-u10-l01-d2",
+       "speaker": "B",
+       "text": "Oui, bien sûr."
+      },
+      {
+       "id": "a1-u10-l01-d3",
+       "speaker": "A",
+       "text": "Tu peux ouvrir la fenêtre ?"
+      },
+      {
+       "id": "a1-u10-l01-d4",
+       "speaker": "B",
+       "text": "Oui, pas de problème."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u10-l01-e1",
+       "prompt": "Complete: `Je peux ______ français.` (speak)",
+       "answer": "parler",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u10-l01-e2",
+       "prompt": "Make negative: `Je peux venir.`",
+       "answer": "Je ne peux pas venir.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u10-l01-e3",
+       "prompt": "Translate: “Can you repeat, please?” (polite)",
+       "answer": "Vous pouvez répéter, s'il vous plaît ?",
+       "type": "typed"
+      }
+     ],
+     "task": "Write three things you can do and two things you cannot do.",
+     "criteria": [
+      "Uses pouvoir plus infinitive in simple affirmative and negative sentences."
+     ]
+    },
+    {
+     "id": "a1-u10-l02-s",
+     "lessons": [
+      "a1-u10-l02"
+     ],
+     "number": 2,
+     "title": "Wants and Needs",
+     "goals": [
+      "Express a want or a need.",
+      "Ask what someone wants or needs."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u10-l02-p1",
+       "target": "Je veux un café.",
+       "source": "I want a coffee."
+      },
+      {
+       "id": "a1-u10-l02-p2",
+       "target": "Je voudrais un café.",
+       "source": "I would like a coffee."
+      },
+      {
+       "id": "a1-u10-l02-p3",
+       "target": "J'ai besoin d'aide.",
+       "source": "I need help."
+      },
+      {
+       "id": "a1-u10-l02-p4",
+       "target": "J'ai besoin de repos.",
+       "source": "I need rest."
+      },
+      {
+       "id": "a1-u10-l02-p5",
+       "target": "Tu veux venir ?",
+       "source": "Do you want to come?"
+      },
+      {
+       "id": "a1-u10-l02-p6",
+       "target": "De quoi avez-vous besoin ?",
+       "source": "What do you need?"
+      },
+      {
+       "id": "a1-u10-l02-p7",
+       "target": "avoir besoin de",
+       "source": "to need"
+      }
+     ],
+     "note": "**Vouloir** expresses wanting and is often more direct than **je voudrais**, which is more polite. **Avoir besoin de** literally uses “to have” and must be learned as a phrase. Before a noun, the article may contract: **besoin d'un stylo**.",
+     "dialogue": [
+      {
+       "id": "a1-u10-l02-d1",
+       "speaker": "A",
+       "text": "Tu veux un café ?"
+      },
+      {
+       "id": "a1-u10-l02-d2",
+       "speaker": "B",
+       "text": "Oui, je voudrais un café, merci."
+      },
+      {
+       "id": "a1-u10-l02-d3",
+       "speaker": "A",
+       "text": "Tu as besoin de sucre ?"
+      },
+      {
+       "id": "a1-u10-l02-d4",
+       "speaker": "B",
+       "text": "Non, merci."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u10-l02-e1",
+       "prompt": "Which is more polite: `Je veux` / `Je voudrais`?",
+       "answer": "Je voudrais",
+       "type": "choice",
+       "choices": [
+        "Je veux",
+        "Je voudrais"
+       ],
+       "correct": 1
+      },
+      {
+       "id": "a1-u10-l02-e2",
+       "prompt": "Complete: `J'ai besoin ______ aide.`",
+       "answer": "d'",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u10-l02-e3",
+       "prompt": "Translate: “I need a pen.”",
+       "answer": "J'ai besoin d'un stylo.",
+       "type": "typed"
+      }
+     ],
+     "task": "Write a short exchange about offering something and asking what the other person needs.",
+     "criteria": [
+      "Distinguishes a direct want from a polite request and uses `avoir besoin de`."
+     ]
+    },
+    {
+     "id": "a1-u10-l03-s",
+     "lessons": [
+      "a1-u10-l03"
+     ],
+     "number": 3,
+     "title": "Asking for Permission",
+     "goals": [
+      "Ask permission in a simple situation.",
+      "Give or refuse permission politely."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u10-l03-p1",
+       "target": "Je peux entrer ?",
+       "source": "May I come in?"
+      },
+      {
+       "id": "a1-u10-l03-p2",
+       "target": "Est-ce que je peux m'asseoir ?",
+       "source": "Can I sit down?"
+      },
+      {
+       "id": "a1-u10-l03-p3",
+       "target": "Oui, bien sûr.",
+       "source": "Yes, of course."
+      },
+      {
+       "id": "a1-u10-l03-p4",
+       "target": "Allez-y.",
+       "source": "Go ahead. (polite)"
+      },
+      {
+       "id": "a1-u10-l03-p5",
+       "target": "Désolé, pas maintenant.",
+       "source": "Sorry, not now."
+      },
+      {
+       "id": "a1-u10-l03-p6",
+       "target": "C'est possible ?",
+       "source": "Is it possible?"
+      },
+      {
+       "id": "a1-u10-l03-p7",
+       "target": "Excusez-moi.",
+       "source": "Excuse me."
+      }
+     ],
+     "note": "French often uses **pouvoir** to ask permission. Context and tone make the request polite. **Est-ce que** is a common way to form a yes/no question and can be used with normal subject–verb order.",
+     "dialogue": [
+      {
+       "id": "a1-u10-l03-d1",
+       "speaker": "A",
+       "text": "Excusez-moi, est-ce que je peux m'asseoir ici ?"
+      },
+      {
+       "id": "a1-u10-l03-d2",
+       "speaker": "B",
+       "text": "Oui, bien sûr. Allez-y."
+      },
+      {
+       "id": "a1-u10-l03-d3",
+       "speaker": "A",
+       "text": "Merci beaucoup."
+      },
+      {
+       "id": "a1-u10-l03-d4",
+       "speaker": "B",
+       "text": "Je vous en prie."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u10-l03-e1",
+       "prompt": "Complete: `Est-ce que je ______ entrer ?`",
+       "answer": "peux",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u10-l03-e2",
+       "prompt": "What does `Allez-y` communicate here?",
+       "answer": "Go ahead / please do.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u10-l03-e3",
+       "prompt": "Translate: “May I sit down?”",
+       "answer": "Est-ce que je peux m'asseoir ?",
+       "type": "typed"
+      }
+     ],
+     "task": "Create two permission requests and two possible responses.",
+     "criteria": [
+      "Forms a polite permission question with pouvoir."
+     ]
+    },
+    {
+     "id": "a1-u10-l04-s",
+     "lessons": [
+      "a1-u10-l04"
+     ],
+     "number": 4,
+     "title": "Simple Instructions and Help",
+     "goals": [
+      "Ask someone to repeat or speak more slowly.",
+      "Understand basic classroom instructions.",
+      "Use polite requests."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u10-l04-p1",
+       "target": "Répétez, s'il vous plaît.",
+       "source": "Repeat, please."
+      },
+      {
+       "id": "a1-u10-l04-p2",
+       "target": "Parlez plus lentement, s'il vous plaît.",
+       "source": "Speak more slowly, please."
+      },
+      {
+       "id": "a1-u10-l04-p3",
+       "target": "Comment dit-on … en français ?",
+       "source": "How do you say … in French?"
+      },
+      {
+       "id": "a1-u10-l04-p4",
+       "target": "Comment ça s'écrit ?",
+       "source": "How is it written?"
+      },
+      {
+       "id": "a1-u10-l04-p5",
+       "target": "Je ne comprends pas.",
+       "source": "I don't understand."
+      },
+      {
+       "id": "a1-u10-l04-p6",
+       "target": "Je comprends.",
+       "source": "I understand."
+      },
+      {
+       "id": "a1-u10-l04-p7",
+       "target": "Aidez-moi, s'il vous plaît.",
+       "source": "Help me, please."
+      }
+     ],
+     "note": "These expressions help learners manage communication when they do not understand. The imperative with **vous** is a polite form for a teacher, stranger, or group. **Comment dit-on… ?** is a useful fixed question for asking how to say something.",
+     "dialogue": [
+      {
+       "id": "a1-u10-l04-d1",
+       "speaker": "A",
+       "text": "Ouvrez le livre à la page dix."
+      },
+      {
+       "id": "a1-u10-l04-d2",
+       "speaker": "B",
+       "text": "Pardon, je ne comprends pas."
+      },
+      {
+       "id": "a1-u10-l04-d3",
+       "speaker": "A",
+       "text": "Ouvrez le livre, page dix."
+      },
+      {
+       "id": "a1-u10-l04-d4",
+       "speaker": "B",
+       "text": "Ah, d'accord. Merci."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u10-l04-e1",
+       "prompt": "Translate: “I don't understand.”",
+       "answer": "Je ne comprends pas.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u10-l04-e2",
+       "prompt": "Complete: `Parlez plus ______, s'il vous plaît.` (slowly)",
+       "answer": "lentement",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u10-l04-e3",
+       "prompt": "Which asks how to spell something: `Comment ça s'écrit ?` / `Où est la gare ?`",
+       "answer": "Comment ça s'écrit ?",
+       "type": "choice",
+       "choices": [
+        "Comment ça s'écrit ?",
+        "Où est la gare ?"
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "Write a mini classroom conversation using at least three help expressions.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u11",
+   "number": 11,
+   "title": "Weather, Seasons & Clothes",
+   "outcome": "The learner can describe basic weather, talk about seasons, and choose suitable clothes.",
+   "review": "Describe the weather, choose clothes, and say what you are going to do.",
+   "sections": [
+    {
+     "id": "a1-u11-l01-s",
+     "lessons": [
+      "a1-u11-l01"
+     ],
+     "number": 1,
+     "title": "The Weather",
+     "goals": [
+      "Ask about the weather.",
+      "Describe basic weather conditions."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u11-l01-p1",
+       "target": "Quel temps fait-il ?",
+       "source": "What's the weather like?"
+      },
+      {
+       "id": "a1-u11-l01-p2",
+       "target": "Il fait beau.",
+       "source": "The weather is nice."
+      },
+      {
+       "id": "a1-u11-l01-p3",
+       "target": "Il fait mauvais.",
+       "source": "The weather is bad."
+      },
+      {
+       "id": "a1-u11-l01-p4",
+       "target": "Il fait chaud.",
+       "source": "It's hot."
+      },
+      {
+       "id": "a1-u11-l01-p5",
+       "target": "Il fait froid.",
+       "source": "It's cold."
+      },
+      {
+       "id": "a1-u11-l01-p6",
+       "target": "Il pleut.",
+       "source": "It's raining."
+      },
+      {
+       "id": "a1-u11-l01-p7",
+       "target": "Il neige.",
+       "source": "It's snowing."
+      },
+      {
+       "id": "a1-u11-l01-p8",
+       "target": "Il y a du soleil.",
+       "source": "It's sunny."
+      }
+     ],
+     "note": "French commonly uses **il fait** for temperature and general weather descriptions, and **il pleut / il neige** for rain and snow. English “it” does not refer to a specific object here; French uses the impersonal **il**.",
+     "dialogue": [
+      {
+       "id": "a1-u11-l01-d1",
+       "speaker": "A",
+       "text": "Quel temps fait-il aujourd'hui ?"
+      },
+      {
+       "id": "a1-u11-l01-d2",
+       "speaker": "B",
+       "text": "Il fait froid et il pleut."
+      },
+      {
+       "id": "a1-u11-l01-d3",
+       "speaker": "A",
+       "text": "Ah bon ! Je prends mon manteau."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u11-l01-e1",
+       "prompt": "Translate: “It's hot.”",
+       "answer": "Il fait chaud.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u11-l01-e2",
+       "prompt": "Complete: `Il ______.` (It's raining.)",
+       "answer": "pleut",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u11-l01-e3",
+       "prompt": "What does `Il neige` mean?",
+       "answer": "It's snowing.",
+       "type": "typed"
+      }
+     ],
+     "task": "Describe the weather today and the weather you prefer.",
+     "criteria": [
+      "Asks about weather and uses at least four weather expressions."
+     ]
+    },
+    {
+     "id": "a1-u11-l02-s",
+     "lessons": [
+      "a1-u11-l02"
+     ],
+     "number": 2,
+     "title": "Seasons and Months",
+     "goals": [
+      "Name the four seasons.",
+      "Name common months.",
+      "Say when you like to travel or do an activity."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u11-l02-p1",
+       "target": "le printemps",
+       "source": "spring"
+      },
+      {
+       "id": "a1-u11-l02-p2",
+       "target": "l'été",
+       "source": "summer"
+      },
+      {
+       "id": "a1-u11-l02-p3",
+       "target": "l'automne",
+       "source": "autumn"
+      },
+      {
+       "id": "a1-u11-l02-p4",
+       "target": "l'hiver",
+       "source": "winter"
+      },
+      {
+       "id": "a1-u11-l02-p5",
+       "target": "janvier, février, mars, avril"
+      },
+      {
+       "id": "a1-u11-l02-p6",
+       "target": "mai, juin, juillet, août"
+      },
+      {
+       "id": "a1-u11-l02-p7",
+       "target": "septembre, octobre, novembre, décembre"
+      },
+      {
+       "id": "a1-u11-l02-p8",
+       "target": "en été",
+       "source": "in summer"
+      }
+     ],
+     "note": "Use **en** with seasons in many general time expressions: **en été**, **en hiver**. For spring, use **au printemps**. Month names are not capitalized in French. Use **en** with months: **en juillet**.",
+     "dialogue": [
+      {
+       "id": "a1-u11-l02-d1",
+       "speaker": "A",
+       "text": "Tu préfères quelle saison ?"
+      },
+      {
+       "id": "a1-u11-l02-d2",
+       "speaker": "B",
+       "text": "Je préfère le printemps."
+      },
+      {
+       "id": "a1-u11-l02-d3",
+       "speaker": "A",
+       "text": "Pourquoi ?"
+      },
+      {
+       "id": "a1-u11-l02-d4",
+       "speaker": "B",
+       "text": "Il fait doux et j'aime les fleurs."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u11-l02-e1",
+       "prompt": "What is `l'automne`?",
+       "answer": "autumn",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u11-l02-e2",
+       "prompt": "Complete: `Je voyage ______ juillet.`",
+       "answer": "en",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u11-l02-e3",
+       "prompt": "Complete: `______ printemps, il fait souvent doux.`",
+       "answer": "Au.",
+       "type": "typed"
+      }
+     ],
+     "task": "Say your favorite season and month and give one simple reason.",
+     "criteria": [
+      "Names the four seasons and uses basic time prepositions with seasons and months."
+     ]
+    },
+    {
+     "id": "a1-u11-l03-s",
+     "lessons": [
+      "a1-u11-l03"
+     ],
+     "number": 3,
+     "title": "Clothes for the Weather",
+     "goals": [
+      "Name common weather-related clothes.",
+      "Say what you wear in a particular condition."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u11-l03-p1",
+       "target": "un manteau",
+       "source": "coat"
+      },
+      {
+       "id": "a1-u11-l03-p2",
+       "target": "une veste",
+       "source": "jacket"
+      },
+      {
+       "id": "a1-u11-l03-p3",
+       "target": "un pull",
+       "source": "sweater"
+      },
+      {
+       "id": "a1-u11-l03-p4",
+       "target": "un tee-shirt",
+       "source": "T-shirt"
+      },
+      {
+       "id": "a1-u11-l03-p5",
+       "target": "une écharpe",
+       "source": "scarf"
+      },
+      {
+       "id": "a1-u11-l03-p6",
+       "target": "des bottes",
+       "source": "boots"
+      },
+      {
+       "id": "a1-u11-l03-p7",
+       "target": "Je porte un manteau.",
+       "source": "I'm wearing a coat."
+      },
+      {
+       "id": "a1-u11-l03-p8",
+       "target": "Je mets une veste.",
+       "source": "I'm putting on a jacket."
+      }
+     ],
+     "note": "**Porter** describes what someone wears; **mettre** often describes the action of putting something on. English uses “wear” for both contexts more flexibly, so notice the difference in French.",
+     "dialogue": [
+      {
+       "id": "a1-u11-l03-d1",
+       "speaker": "A",
+       "text": "Il fait froid. Tu portes quoi ?"
+      },
+      {
+       "id": "a1-u11-l03-d2",
+       "speaker": "B",
+       "text": "Je porte un manteau et une écharpe."
+      },
+      {
+       "id": "a1-u11-l03-d3",
+       "speaker": "A",
+       "text": "Et demain ?"
+      },
+      {
+       "id": "a1-u11-l03-d4",
+       "speaker": "B",
+       "text": "Je mets un pull."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u11-l03-e1",
+       "prompt": "Which verb describes wearing something: `porter` / `mettre`?",
+       "answer": "porter",
+       "type": "choice",
+       "choices": [
+        "porter",
+        "mettre"
+       ],
+       "correct": 0
+      },
+      {
+       "id": "a1-u11-l03-e2",
+       "prompt": "Translate: “I'm putting on a jacket.”",
+       "answer": "Je mets une veste.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u11-l03-e3",
+       "prompt": "Name two items you wear when it is cold.",
+       "answer": "Example: un manteau, une écharpe.",
+       "type": "open"
+      }
+     ],
+     "task": "Describe what you wear on a hot day and on a cold day.",
+     "criteria": [
+      "Names at least five clothing items and distinguishes porter from mettre in basic contexts."
+     ]
+    },
+    {
+     "id": "a1-u11-l04-s",
+     "lessons": [
+      "a1-u11-l04"
+     ],
+     "number": 4,
+     "title": "Making Simple Weather Plans",
+     "goals": [
+      "Suggest a simple activity based on the weather.",
+      "Say what you are going to do."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u11-l04-p1",
+       "target": "On va au parc ?",
+       "source": "Shall we go to the park?"
+      },
+      {
+       "id": "a1-u11-l04-p2",
+       "target": "Il fait beau, allons nous promener.",
+       "source": "The weather is nice; let's go for a walk."
+      },
+      {
+       "id": "a1-u11-l04-p3",
+       "target": "Je vais rester à la maison.",
+       "source": "I'm going to stay at home."
+      },
+      {
+       "id": "a1-u11-l04-p4",
+       "target": "Je vais prendre un parapluie.",
+       "source": "I'm going to take an umbrella."
+      },
+      {
+       "id": "a1-u11-l04-p5",
+       "target": "un parapluie",
+       "source": "an umbrella"
+      },
+      {
+       "id": "a1-u11-l04-p6",
+       "target": "se promener",
+       "source": "to go for a walk"
+      },
+      {
+       "id": "a1-u11-l04-p7",
+       "target": "peut-être",
+       "source": "maybe"
+      }
+     ],
+     "note": "The near future is formed with **aller + infinitive**: **Je vais sortir**, **Nous allons marcher**. It is useful for simple plans and intentions. Do not confuse the conjugated form of **aller** with the infinitive that follows.",
+     "dialogue": [
+      {
+       "id": "a1-u11-l04-d1",
+       "speaker": "A",
+       "text": "Il fait beau. On va au parc ?"
+      },
+      {
+       "id": "a1-u11-l04-d2",
+       "speaker": "B",
+       "text": "Bonne idée ! On va marcher."
+      },
+      {
+       "id": "a1-u11-l04-d3",
+       "speaker": "A",
+       "text": "Il va pleuvoir demain."
+      },
+      {
+       "id": "a1-u11-l04-d4",
+       "speaker": "B",
+       "text": "Alors, je vais prendre un parapluie."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u11-l04-e1",
+       "prompt": "Complete: `Je vais ______ (rester) à la maison.`",
+       "answer": "rester",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u11-l04-e2",
+       "prompt": "Translate: “I'm going to take an umbrella.”",
+       "answer": "Je vais prendre un parapluie.",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u11-l04-e3",
+       "prompt": "Identify the near-future structure: `aller + infinitive` / `être + adjective`.",
+       "answer": "aller + infinitive.",
+       "type": "choice",
+       "choices": [
+        "aller + infinitive",
+        "être + adjective"
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "Make three simple plans for different weather conditions.",
+     "criteria": []
+    }
+   ]
+  },
+  {
+   "id": "a1-u12",
+   "number": 12,
+   "title": "Plans, Invitations & Everyday Interaction",
+   "outcome": "The learner can make simple plans, arrange a time and place, and manage a short everyday exchange.",
+   "review": "This lesson is the A1 capstone. Use the integrated task as a practical demonstration, not as a high-stakes exam.",
+   "sections": [
+    {
+     "id": "a1-u12-l01-s",
+     "lessons": [
+      "a1-u12-l01"
+     ],
+     "number": 1,
+     "title": "Talking About Near-Future Plans",
+     "goals": [
+      "Say what you are going to do.",
+      "Ask another person about a plan."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u12-l01-p1",
+       "target": "Qu'est-ce que tu vas faire demain ?",
+       "source": "What are you going to do tomorrow?"
+      },
+      {
+       "id": "a1-u12-l01-p2",
+       "target": "Je vais étudier.",
+       "source": "I'm going to study."
+      },
+      {
+       "id": "a1-u12-l01-p3",
+       "target": "Nous allons voyager.",
+       "source": "We're going to travel."
+      },
+      {
+       "id": "a1-u12-l01-p4",
+       "target": "Elle va travailler.",
+       "source": "She's going to work."
+      },
+      {
+       "id": "a1-u12-l01-p5",
+       "target": "Je vais visiter Paris.",
+       "source": "I'm going to visit Paris."
+      },
+      {
+       "id": "a1-u12-l01-p6",
+       "target": "ce soir",
+       "source": "this evening"
+      },
+      {
+       "id": "a1-u12-l01-p7",
+       "target": "la semaine prochaine",
+       "source": "next week"
+      }
+     ],
+     "note": "Use **aller + infinitive** for the near future. The verb **aller** changes with the subject; the second verb stays in the infinitive: **je vais faire**, **tu vas sortir**, **nous allons voyager**.",
+     "dialogue": [
+      {
+       "id": "a1-u12-l01-d1",
+       "speaker": "A",
+       "text": "Qu'est-ce que tu vas faire ce soir ?"
+      },
+      {
+       "id": "a1-u12-l01-d2",
+       "speaker": "B",
+       "text": "Je vais regarder un film."
+      },
+      {
+       "id": "a1-u12-l01-d3",
+       "speaker": "A",
+       "text": "Et demain ?"
+      },
+      {
+       "id": "a1-u12-l01-d4",
+       "speaker": "B",
+       "text": "Je vais travailler."
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u12-l01-e1",
+       "prompt": "Complete: `Tu ______ aller au cinéma.`",
+       "answer": "vas",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u12-l01-e2",
+       "prompt": "Complete: `Nous allons ______ (visiter) Lyon.`",
+       "answer": "visiter",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u12-l01-e3",
+       "prompt": "Translate: “She's going to study.”",
+       "answer": "Elle va étudier.",
+       "type": "typed"
+      }
+     ],
+     "task": "Write three plans: tonight, tomorrow, and next week.",
+     "criteria": [
+      "Forms the near future with the correct form of aller plus infinitive."
+     ]
+    },
+    {
+     "id": "a1-u12-l02-s",
+     "lessons": [
+      "a1-u12-l02"
+     ],
+     "number": 2,
+     "title": "Arranging a Time and Place",
+     "goals": [
+      "Suggest a time and place to meet.",
+      "Confirm or change a simple arrangement."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u12-l02-p1",
+       "target": "On se retrouve où ?",
+       "source": "Where shall we meet?"
+      },
+      {
+       "id": "a1-u12-l02-p2",
+       "target": "On se retrouve à quelle heure ?",
+       "source": "What time shall we meet?"
+      },
+      {
+       "id": "a1-u12-l02-p3",
+       "target": "devant le café",
+       "source": "in front of the café"
+      },
+      {
+       "id": "a1-u12-l02-p4",
+       "target": "à quinze heures",
+       "source": "at 3 p.m."
+      },
+      {
+       "id": "a1-u12-l02-p5",
+       "target": "Ça te va ?",
+       "source": "Does that work for you?"
+      },
+      {
+       "id": "a1-u12-l02-p6",
+       "target": "Oui, ça me va.",
+       "source": "Yes, that works for me."
+      },
+      {
+       "id": "a1-u12-l02-p7",
+       "target": "Je suis en retard.",
+       "source": "I'm late."
+      },
+      {
+       "id": "a1-u12-l02-p8",
+       "target": "J'arrive.",
+       "source": "I'm on my way / I'm arriving."
+      }
+     ],
+     "note": "**On se retrouve… ?** is a common conversational way to arrange a meeting. **Ça te va ?** checks whether a suggestion works for the other person. For a polite arrangement, adapt the wording to **vous** where appropriate.",
+     "dialogue": [
+      {
+       "id": "a1-u12-l02-d1",
+       "speaker": "A",
+       "text": "On se retrouve où ?"
+      },
+      {
+       "id": "a1-u12-l02-d2",
+       "speaker": "B",
+       "text": "Devant le café."
+      },
+      {
+       "id": "a1-u12-l02-d3",
+       "speaker": "A",
+       "text": "À quinze heures ?"
+      },
+      {
+       "id": "a1-u12-l02-d4",
+       "speaker": "B",
+       "text": "Oui, ça me va. À tout à l'heure !"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u12-l02-e1",
+       "prompt": "Translate: “What time shall we meet?”",
+       "answer": "On se retrouve à quelle heure ?",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u12-l02-e2",
+       "prompt": "Complete: `Oui, ça me ______.`",
+       "answer": "va",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u12-l02-e3",
+       "prompt": "What does `Je suis en retard` mean?",
+       "answer": "I'm late.",
+       "type": "typed"
+      }
+     ],
+     "task": "Arrange a meeting with a friend using a place, a time, and a confirmation.",
+     "criteria": [
+      "Suggests and confirms a simple meeting arrangement."
+     ]
+    },
+    {
+     "id": "a1-u12-l03-s",
+     "lessons": [
+      "a1-u12-l03"
+     ],
+     "number": 3,
+     "title": "Invitations, Responses, and Changes",
+     "goals": [
+      "Invite someone to an event.",
+      "Accept, decline, or suggest another time.",
+      "Give a simple reason."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u12-l03-p1",
+       "target": "Tu es libre samedi ?",
+       "source": "Are you free on Saturday?"
+      },
+      {
+       "id": "a1-u12-l03-p2",
+       "target": "Tu veux venir chez moi ?",
+       "source": "Do you want to come to my place?"
+      },
+      {
+       "id": "a1-u12-l03-p3",
+       "target": "Avec plaisir !",
+       "source": "I'd love to!"
+      },
+      {
+       "id": "a1-u12-l03-p4",
+       "target": "Désolé, je suis occupé.",
+       "source": "Sorry, I'm busy. (masculine speaker)"
+      },
+      {
+       "id": "a1-u12-l03-p5",
+       "target": "Désolée, je suis occupée.",
+       "source": "Sorry, I'm busy. (feminine speaker)"
+      },
+      {
+       "id": "a1-u12-l03-p6",
+       "target": "On peut faire ça dimanche.",
+       "source": "We can do that on Sunday."
+      },
+      {
+       "id": "a1-u12-l03-p7",
+       "target": "Ça marche !",
+       "source": "That works!"
+      }
+     ],
+     "note": "Use **être libre** to ask whether someone is available. **Occupé/occupée** agrees with the speaker. **On peut + infinitive** offers a possible alternative. Keep the response short and friendly.",
+     "dialogue": [
+      {
+       "id": "a1-u12-l03-d1",
+       "speaker": "A",
+       "text": "Tu es libre samedi ? Tu veux venir chez moi ?"
+      },
+      {
+       "id": "a1-u12-l03-d2",
+       "speaker": "B",
+       "text": "Avec plaisir ! À quelle heure ?"
+      },
+      {
+       "id": "a1-u12-l03-d3",
+       "speaker": "A",
+       "text": "Vers dix-neuf heures."
+      },
+      {
+       "id": "a1-u12-l03-d4",
+       "speaker": "B",
+       "text": "Désolée, je suis occupée samedi. On peut faire ça dimanche ?"
+      },
+      {
+       "id": "a1-u12-l03-d5",
+       "speaker": "A",
+       "text": "Oui, ça marche !"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u12-l03-e1",
+       "prompt": "Translate: “Are you free on Saturday?”",
+       "answer": "Tu es libre samedi ?",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u12-l03-e2",
+       "prompt": "Complete: `On peut ______ ça dimanche.` (do)",
+       "answer": "faire",
+       "type": "typed"
+      },
+      {
+       "id": "a1-u12-l03-e3",
+       "prompt": "Choose an alternative suggestion: `On peut faire ça dimanche.` / `Je m'appelle Anna.`",
+       "answer": "On peut faire ça dimanche.",
+       "type": "choice",
+       "choices": [
+        "On peut faire ça dimanche.",
+        "Je m'appelle Anna."
+       ],
+       "correct": 0
+      }
+     ],
+     "task": "Write an invitation, a decline with a reason, and a new suggestion.",
+     "criteria": [
+      "Handles an invitation with an acceptance or a polite alternative."
+     ]
+    },
+    {
+     "id": "a1-u12-l04-s",
+     "lessons": [
+      "a1-u12-l04"
+     ],
+     "number": 4,
+     "title": "A Complete A1 Everyday Conversation",
+     "goals": [
+      "Combine greetings, personal information, preferences, plans, and simple requests.",
+      "Sustain a short, prepared everyday conversation.",
+      "Recognize when to use polite or informal forms."
+     ],
+     "phrases": [
+      {
+       "id": "a1-u12-l04-p1",
+       "target": "Bonjour, comment ça va ?"
+      },
+      {
+       "id": "a1-u12-l04-p2",
+       "target": "Je m'appelle…"
+      },
+      {
+       "id": "a1-u12-l04-p3",
+       "target": "J'habite à…"
+      },
+      {
+       "id": "a1-u12-l04-p4",
+       "target": "Je parle un peu français."
+      },
+      {
+       "id": "a1-u12-l04-p5",
+       "target": "J'aime…"
+      },
+      {
+       "id": "a1-u12-l04-p6",
+       "target": "Je voudrais…"
+      },
+      {
+       "id": "a1-u12-l04-p7",
+       "target": "Est-ce que tu peux… ?"
+      },
+      {
+       "id": "a1-u12-l04-p8",
+       "target": "On se retrouve à… ?"
+      },
+      {
+       "id": "a1-u12-l04-p9",
+       "target": "À bientôt !"
+      }
+     ],
+     "note": "",
+     "dialogue": [
+      {
+       "id": "a1-u12-l04-d1",
+       "speaker": "A",
+       "text": "Salut ! Je m'appelle Camille. Et toi ?"
+      },
+      {
+       "id": "a1-u12-l04-d2",
+       "speaker": "B",
+       "text": "Moi, c'est Alex. Enchanté !"
+      },
+      {
+       "id": "a1-u12-l04-d3",
+       "speaker": "A",
+       "text": "Tu habites ici ?"
+      },
+      {
+       "id": "a1-u12-l04-d4",
+       "speaker": "B",
+       "text": "Oui, j'habite à Lille. Je parle anglais et un peu français."
+      },
+      {
+       "id": "a1-u12-l04-d5",
+       "speaker": "A",
+       "text": "Tu aimes le cinéma ?"
+      },
+      {
+       "id": "a1-u12-l04-d6",
+       "speaker": "B",
+       "text": "Oui, j'adore les films. Et toi ?"
+      },
+      {
+       "id": "a1-u12-l04-d7",
+       "speaker": "A",
+       "text": "Moi aussi. Tu es libre samedi ?"
+      },
+      {
+       "id": "a1-u12-l04-d8",
+       "speaker": "B",
+       "text": "Oui, avec plaisir !"
+      },
+      {
+       "id": "a1-u12-l04-d9",
+       "speaker": "A",
+       "text": "On se retrouve devant le cinéma à dix-huit heures ?"
+      },
+      {
+       "id": "a1-u12-l04-d10",
+       "speaker": "B",
+       "text": "Ça me va. À samedi !"
+      },
+      {
+       "id": "a1-u12-l04-d11",
+       "speaker": "A",
+       "text": "À samedi !"
+      }
+     ],
+     "exercises": [
+      {
+       "id": "a1-u12-l04-e1",
+       "prompt": "Introduce yourself in 4–5 sentences.",
+       "answer": "Je m'appelle Alex. J'habite à Lille. Je parle anglais et un peu français.",
+       "type": "open"
+      },
+      {
+       "id": "a1-u12-l04-e2",
+       "prompt": "Ask another person where they live and which languages they speak.",
+       "answer": "Tu habites où ? Tu parles quelles langues ?",
+       "type": "open"
+      },
+      {
+       "id": "a1-u12-l04-e3",
+       "prompt": "Ask about a preference and respond with your own.",
+       "answer": "Tu aimes le cinéma ? Oui, j'aime beaucoup le cinéma.",
+       "type": "open"
+      },
+      {
+       "id": "a1-u12-l04-e4",
+       "prompt": "Invite the person to an activity and agree on a time and place.",
+       "answer": "Tu es libre samedi ? On se retrouve devant le cinéma à dix-huit heures ?",
+       "type": "open"
+      },
+      {
+       "id": "a1-u12-l04-e5",
+       "prompt": "Ask for repetition politely if you do not understand.",
+       "answer": "Vous pouvez répéter, s'il vous plaît ?",
+       "type": "open"
+      }
+     ],
+     "task": "Record or write a 10–12 line conversation that includes a greeting, introduction, one personal detail, one preference, one invitation, a time/place arrangement, and a farewell.",
+     "criteria": [
+      "Can exchange basic personal information.",
+      "Can use familiar present-tense patterns in short sentences.",
+      "Can ask and answer simple questions.",
+      "Can express likes, needs, ability, and near-future plans.",
+      "Can manage common café, shop, home, and direction interactions.",
+      "Can use a basic polite register with `vous` and informal register with `tu`.",
+      "Can ask for repetition or clarification when communication breaks down."
+     ]
+    }
+   ]
+  }
+ ]
+}

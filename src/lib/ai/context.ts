@@ -4,7 +4,7 @@
  */
 import type { AiActivity } from "./activities.ts";
 
-export const CONTEXT_VERSION = 1;
+export const CONTEXT_VERSION = 2;
 
 export type AiContext = {
   source: string;
@@ -26,6 +26,12 @@ export type AiContext = {
   history?: string[];
   scenario?: string;
   instructions?: string;
+  unit?: string;
+  grammar?: string[];
+  currentActivity?: string;
+  progress?: string;
+  /** What the learner asked for help with, in their own words. */
+  question?: string;
 };
 
 export type EducationalContext = AiContext & { version: typeof CONTEXT_VERSION; activity: AiActivity };

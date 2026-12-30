@@ -15,11 +15,11 @@ function UnitGrammar() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [number]);
-  if (!unit) return <Link to="/path">← {t("Roadmap")}</Link>;
+  if (!unit) return <Link to="/classic">← {t("Roadmap")}</Link>;
 
   return (
     <div>
-      <Link to="/path" className="text-sm font-semibold text-accent">← {t("Roadmap")}</Link>
+      <Link to="/classic" className="text-sm font-semibold text-accent">← {t("Roadmap")}</Link>
       <p className="mt-3 text-sm font-medium text-accent">
         {t("Unit {n}", { n: number })} · {t("Grammar")}
       </p>

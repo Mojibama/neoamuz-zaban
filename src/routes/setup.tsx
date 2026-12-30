@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Credits } from "@/brand/credits";
 import { BrandLockup } from "@/brand/lockup";
 import { Button } from "@/components/ui/button";
+import { FIELD, SelectField } from "@/components/ui/field";
 import { catalog, findPath, isPathAvailable } from "@/core/content";
 import { sourceOptions, targetOptions } from "@/core/content/selector";
 import { language, languages, type Language } from "@/core/languages/registry";
@@ -13,8 +14,6 @@ import { speak } from "@/lib/speech";
 import { voiceAvailable } from "@/lib/speech-engine";
 
 export const Route = createFileRoute("/setup")({ component: SetupRoute });
-
-const FIELD = "mt-1 h-12 w-full rounded-xl border border-line bg-card px-3 text-base text-ink";
 
 function SetupRoute() {
   const hydrated = useHydrated();
@@ -56,22 +55,16 @@ function Setup() {
     <div>
       <h1 className="text-3xl">{t("Your learning path")}</h1>
       <div className="mt-4 grid gap-4">
-        <label className="block text-sm font-semibold text-muted">
-          {t("I learn from (explanations)")}
-          <select className={FIELD} value={source} onChange={(e) => {
-            const next = e.target.value;
-            setSource(next);
-            if (next === target) setTarget(languages.codes().find((c) => c !== next)!);
-          }}>
-            {sourceOptions(catalog).map((l) => <option key={l.code} value={l.code}>{label(l)}</option>)}
-          </select>
-        </label>
-        <label className="block text-sm font-semibold text-muted">
-          {t("I want to learn")}
-          <select className={FIELD} value={target} onChange={(e) => setTarget(e.target.value)}>
-            {targetOptions(catalog, source).map((l) => <option key={l.code} value={l.code}>{label(l)}</option>)}
-          </select>
-        </label>
+        <SelectField label={t("I learn from (explanations)")} value={source} onChange={(e) => {
+          const next = e.target.value;
+          setSource(next);
+          if (next === target) setTarget(languages.codes().find((c) => c !== next)!);
+        }}>
+          {sourceOptions(catalog).map((l) => <option key={l.code} value={l.code}>{label(l)}</option>)}
+        </SelectField>
+        <SelectField label={t("I want to learn")} value={target} onChange={(e) => setTarget(e.target.value)}>
+          {targetOptions(catalog, source).map((l) => <option key={l.code} value={l.code}>{label(l)}</option>)}
+        </SelectField>
         <div className="grid grid-cols-2 gap-3">
           <label className="block text-sm font-semibold text-muted">
             {t("My {language} level", { language: language(source).englishName })}
@@ -84,7 +77,7 @@ function Setup() {
         </div>
         <label className="block text-sm font-semibold text-muted">
           {t("Speech speed")} · {profile.speechRate.toFixed(2)}×
-          <input type="range" min={0.5} max={1.3} step={0.05} value={profile.speechRate} onChange={(e) => setProfile({ speechRate: Number(e.target.value) })} className="mt-2 w-full accent-[#2450d8]" />
+          <input type="range" min={0.5} max={1.3} step={0.05} value={profile.speechRate} onChange={(e) => setProfile({ speechRate: Number(e.target.value) })} className="mt-2 w-full accent-[#2874a8]" />
         </label>
         {path?.samples ? (
           <Button variant="secondary" onClick={() => speak(path.samples!.sentence, target)}>{t("Play a sample")}</Button>

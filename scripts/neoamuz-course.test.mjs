@@ -1,0 +1,128 @@
+// The new A1 course, progress migration, recommendation, tutor context and events.
+import assert from "node:assert/strict";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+import { test } from "node:test";
+import { fileURLToPath } from "node:url";
+import { matchesKey } from "../src/core/course/answers.ts";
+import { sectionContext } from "../src/core/course/context.ts";
+import { usesCourseEngine } from "../src/core/course/source.ts";
+import { activitiesOf, allSections, localRecommendation, sectionSummary } from "../src/core/course/progress.ts";
+import { BACKUP_KEY, BACKUP_V2_KEY, EQUIVALENTS, SCHEMA_VERSION, STORAGE_KEY, emptyCourse, guardStorage, migrate } from "../src/core/progress/model.ts";
+import { buildPrompt } from "../src/lib/ai/prompt.ts";
+import { createTracker } from "../src/platform/analytics/index.ts";
+import { buildCourse, plays } from "./build-a1.mjs";
+
+const at = (p) => fileURLToPath(new URL(p, import.meta.url));
+const read = (p) => readFileSync(at(p), "utf8");
+const source = read("../content/source/Frenchie_A1_Original_Content_for_Claude.md");
+const course = JSON.parse(read("../src/courses/en-fr-a1.json"));
+const sections = allSections(course);
+
+test("the new course stays hidden until its path selects the engine", () => {
+  assert.equal(usesCourseEngine("legacy"), false);
+  assert.equal(usesCourseEngine("engine"), true);
+  assert.equal(usesCourseEngine(undefined), false);
+});
+
+test("12 units, 48 lessons, stable ids", () => {
+  assert.equal(course.units.length, 12);
+  assert.deepEqual(sections.flatMap((s) => s.lessons), course.units.flatMap((u, i) => [1, 2, 3, 4].map((l) => `a1-u${String(i + 1).padStart(2, "0")}-l0${l}`)));
+  const ids = sections.flatMap((s) => [s.id, ...s.phrases.map((p) => p.id), ...s.dialogue.map((d) => d.id), ...s.exercises.map((e) => e.id)]);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.deepEqual(course.clusters.flatMap((c) => c.units), course.units.map((u) => u.id));
+});
+
+test("the course file matches the authored document word for word", () => {
+  assert.deepEqual(buildCourse(source), course);
+  const marked = source.split("\n").filter((l) => l.startsWith("- **[PLAY]**")).map((l) => l.replace("- **[PLAY]** ", ""));
+  assert.deepEqual(plays(), marked);
+  assert.equal(sections.flatMap((s) => s.phrases).length, marked.length);
+  for (const s of sections) {
+    for (const text of [s.title, s.note, s.task, ...s.goals, ...s.dialogue.map((d) => d.text), ...s.exercises.map((e) => e.prompt)])
+      for (const line of text.split("\n")) assert.ok(source.includes(line), line);
+  }
+});
+
+test("every exercise has a usable answer; activities exist only with material", () => {
+  for (const s of sections) {
+    assert.ok(s.exercises.length, s.id);
+    for (const e of s.exercises) {
+      assert.ok(e.answer, e.id);
+      if (e.type === "choice") assert.ok(e.choices[e.correct], e.id);
+      if (e.type === "typed") assert.ok(matchesKey(e.answer.toUpperCase(), e.answer), e.id);
+    }
+    assert.equal(activitiesOf(s).includes("compare"), /\bEnglish\b/.test(s.note), s.id);
+  }
+  assert.ok(matchesKey(" je m’appelle sofia ", "Je m'appelle Sofia."));
+  assert.ok(!matchesKey("francais", "français"), "accents count");
+});
+
+const v2 = {
+  version: 2,
+  state: {
+    activePathId: "en-fr", profile: { proficiency: {}, speechRate: 1 }, migrationIssue: "",
+    paths: { "en-fr": { pathId: "en-fr", source: "en", target: "fr", streak: 5, lastDay: "2026-12-28", pathDone: { "u1-x1": 100, "u1-talk": 100 }, quizScores: { "a1-1": 90 }, wrong: ["a1-1:0"], leitnerCards: [{ id: "c", target: "oui", base: "yes", box: 3 }] } },
+  },
+};
+
+test("version 2 progress keeps every record and gains an empty course record", () => {
+  const out = migrate(structuredClone(v2.state), 2);
+  const before = v2.state.paths["en-fr"];
+  const after = out.paths["en-fr"];
+  for (const key of Object.keys(before)) assert.deepEqual(after[key], before[key], key);
+  assert.deepEqual(after.course, emptyCourse());
+  assert.deepEqual(EQUIVALENTS, {}, "no unverified mapping");
+  assert.equal(SCHEMA_VERSION, 3);
+  const again = migrate(structuredClone(out), 3);
+  assert.deepEqual(again.paths["en-fr"], after);
+});
+
+test("a copy of version 2 data is kept before it is rewritten", () => {
+  const data = { [STORAGE_KEY]: JSON.stringify(v2) };
+  const storage = { getItem: (k) => data[k] ?? null, setItem: (k, v) => (data[k] = v), removeItem: (k) => delete data[k] };
+  assert.equal(guardStorage(storage), "");
+  assert.equal(data[BACKUP_V2_KEY], JSON.stringify(v2));
+  assert.equal(data[BACKUP_KEY], undefined);
+});
+
+test("recommendation: resume, then mistakes, then the first section not started", () => {
+  const record = emptyCourse();
+  const [first, second] = sections;
+  assert.deepEqual(localRecommendation(course, record, 0), { kind: "next", sectionId: first.id });
+  assert.deepEqual(localRecommendation(course, record, 2), { kind: "review" });
+  record.answers[second.exercises[0].id] = { correct: false, at: "1" };
+  assert.deepEqual(localRecommendation(course, record, 0), { kind: "mistakes", sectionId: second.id, activity: "practice" });
+  record.activities[`${first.id}/listen`] = { status: "in_progress", updated: "2" };
+  assert.deepEqual(localRecommendation(course, record, 0), { kind: "resume", sectionId: first.id, activity: "listen" });
+  for (const a of activitiesOf(first)) record.activities[`${first.id}/${a}`] = { status: "completed", updated: "3" };
+  assert.equal(sectionSummary(record, first).state, "completed");
+});
+
+test("the tutor receives the section, the mistakes and the progress", () => {
+  const unit = course.units[0];
+  const section = unit.sections[0];
+  const record = emptyCourse();
+  record.answers[section.exercises[0].id] = { correct: false, at: "1" };
+  const prompt = buildPrompt(sectionContext(course, unit, section, record, { sourceLevel: "B1", targetLevel: "A1" }, "practice", "bonne nuit?"), "correction");
+  for (const part of ["Unit: 1. " + unit.title, section.title, "Bonjour.", "How the language works here", "Mistakes I have made", "0 of", "What I need help with: bonne nuit?", "I am on the activity: Practice"])
+    assert.ok(prompt.includes(part), part);
+});
+
+test("events are dropped without consent", () => {
+  const seen = [];
+  let consent = false;
+  const track = createTracker(() => consent, { record: (e) => seen.push(e) });
+  track({ name: "unit_opened", pathId: "en-fr" });
+  assert.equal(seen.length, 0);
+  consent = true;
+  track({ name: "unit_opened", pathId: "en-fr" });
+  assert.equal(seen.length, 1);
+  assert.match(read("../src/config/app.ts"), /analyticsConsent: false/);
+});
+
+test("the non-commercial word list is not imported anywhere", () => {
+  const files = readdirSync(at("../src"), { recursive: true }).filter((f) => /\.tsx?$/.test(f));
+  for (const f of files) assert.doesNotMatch(readFileSync(join(at("../src"), f), "utf8"), /from ["'][^"']*vocab\.json|import\(["'][^"']*vocab\.json/, f);
+  assert.ok(existsSync(at("../src/legacy/en-fr/vocab.json")), "kept in the repository, not shipped");
+});

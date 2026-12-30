@@ -168,6 +168,9 @@ const grokOAuthPlugin = authConfigured
         // `prompt=select_account`, the user always gets the account chooser
         // and can pick (or switch) which account to sign in with.
         authorizationUrlParams: { idp, prompt: "login" },
+        // Better Auth 1.7 enables PKCE by default; keep it explicit because
+        // the broker must accept S256 code challenges on its authorization flow.
+        pkce: true,
       })),
     })
   : null;

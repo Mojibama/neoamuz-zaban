@@ -3,7 +3,7 @@ import { Credits } from "@/brand/credits";
 import { usePath } from "@/lib/learning";
 import { t } from "@/lib/i18n";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Dumbbell, House, Map } from "lucide-react";
+import { Dumbbell, House, Map, Sparkles } from "lucide-react";
 import { useRef, type ReactNode } from "react";
 import { useSwipe } from "@/lib/swipe";
 import { useHydrated, useProgress } from "@/lib/progress";
@@ -16,12 +16,12 @@ const NAV = [
 ] as const;
 
 /** Pages reached through the Practice tab. */
-const PRACTICE = ["/lessons", "/leitner", "/phrases", "/exam"];
+const PRACTICE = ["/lessons", "/leitner", "/phrases", "/exam", "/classic"];
 
 /** Which of the three tabs a page belongs to; -1 for pages outside them. */
 function tabOf(path: string) {
   if (path === "/") return 0;
-  if (path.startsWith("/path") || path.startsWith("/unit") || path.startsWith("/learn")) return 1;
+  if (path.startsWith("/path") || path.startsWith("/unit") || path.startsWith("/course") || path.startsWith("/learn")) return 1;
   if (path.startsWith("/practice") || PRACTICE.some((p) => path === p || path.startsWith(`${p}/`) || path.startsWith(`${p}_`))) return 2;
   return -1;
 }
@@ -70,13 +70,17 @@ export function Shell({ children }: { children: ReactNode }) {
             );
           })}
         </nav>
+        <Link to="/tutor" className="mt-4 flex h-11 items-center gap-3 rounded-md bg-ai-strong px-3 text-sm font-semibold text-white">
+          <Sparkles className="size-4" aria-hidden="true" />
+          {t("AI Tutor")}
+        </Link>
         <Credits className="mt-auto px-2 pt-8" />
       </aside>
 
       <div className="min-w-0">
         <main {...swipe} className="mx-auto w-full max-w-3xl px-4 py-6 pb-[calc(8rem+env(safe-area-inset-bottom))] md:px-8 md:py-10 md:pb-12">
           <div key={path} className={cn("page", last.current.slide)}>
-            {["/lessons", "/leitner", "/phrases"].includes(path) ? (
+            {["/lessons", "/leitner", "/phrases", "/classic"].includes(path) ? (
               <Link to="/practice" className="mb-3 inline-block text-sm font-semibold text-accent">← {t("Practice")}</Link>
             ) : null}
             {hydrated && issue ? (
@@ -90,44 +94,35 @@ export function Shell({ children }: { children: ReactNode }) {
         </main>
       </div>
 
+      {path === "/tutor" ? null : (
+        <Link
+          to="/tutor"
+          aria-label={t("AI Tutor")}
+          className="fixed end-4 bottom-[calc(5.5rem+env(safe-area-inset-bottom))] z-20 flex h-12 items-center gap-2 rounded-full bg-ai-strong px-4 text-sm font-semibold text-white shadow-lg md:hidden"
+        >
+          <Sparkles className="size-5" aria-hidden="true" />
+          {t("AI Tutor")}
+        </Link>
+      )}
+
       <nav
-        className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom))] z-20 rounded-3xl bg-card/95 p-1.5 shadow-[0_8px_30px_rgb(11,20,64,0.22)] backdrop-blur md:hidden"
+        className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-card pb-[env(safe-area-inset-bottom)] md:hidden"
         aria-label="Primary"
       >
-        {tab >= 0 ? (
-          <span
-            aria-hidden="true"
-            className="absolute inset-y-1.5 start-1.5 rounded-2xl bg-accent-soft transition-transform duration-300 ease-[var(--ease-smooth)]"
-            style={{ width: "calc((100% - 0.75rem) / 3)", transform: `translateX(calc(var(--flip, 1) * ${tab * 100}%))` }}
-          />
-        ) : null}
-        <ul className="relative grid grid-cols-3">
+        <ul className="grid grid-cols-3">
           {NAV.map((item, i) => {
             const Icon = item.icon;
             const active = tab === i;
-            const middle = i === 1;
             return (
               <li key={item.to}>
                 <Link
                   to={item.to}
-                  className={cn(
-                    "flex h-14 flex-col items-center justify-center gap-0.5 text-xs font-semibold transition-transform active:scale-90",
-                    active ? "text-accent" : "text-muted",
-                  )}
+                  className={cn("flex h-16 flex-col items-center justify-center gap-1 text-xs font-semibold", active ? "text-accent" : "text-muted")}
                   aria-current={active ? "page" : undefined}
                 >
-                  {middle ? (
-                    <span
-                      className={cn(
-                        "-mt-8 flex size-14 items-center justify-center rounded-full border-4 border-card bg-gradient-to-br from-[#2a62ee] to-[#2447c2] text-white shadow-lg transition-transform duration-300",
-                        active && "scale-110",
-                      )}
-                    >
-                      <Icon className="size-6" aria-hidden="true" />
-                    </span>
-                  ) : (
-                    <Icon className={cn("size-6", active && "pop")} aria-hidden="true" />
-                  )}
+                  <span className={cn("flex h-7 w-14 items-center justify-center rounded-full", active && "bg-accent-soft")}>
+                    <Icon className="size-5" aria-hidden="true" />
+                  </span>
                   {t(item.label)}
                 </Link>
               </li>

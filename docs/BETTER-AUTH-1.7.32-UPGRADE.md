@@ -39,4 +39,4 @@ Resolve any returned rows before enabling the upgraded auth service. The local P
 
 ## Lockfile
 
-`package.json` is updated to `~1.7.32`. `package-lock.json` still needs to be regenerated with `npm install` in an environment that can reach the npm registry. Do this before using `npm ci` or committing the upgrade.
+`package.json` and the lockfile root dependency declaration target `~1.7.32`. The resolved package entries in `package-lock.json` still need to be regenerated with `npm install` in an environment that can reach the npm registry. Do this before running CI, `npm ci`, or committing the upgrade. The app build must not be treated as verified until the generated lockfile is checked in.

@@ -22,7 +22,7 @@ function NodeRoute() {
   const at = nodes.findIndex((n) => n.id === nodeId);
   const node = nodes[at];
   if (!hydrated) return null;
-  if (!node) return <Link to="/path">← {t("Roadmap")}</Link>;
+  if (!node) return <Link to="/classic">← {t("Roadmap")}</Link>;
   return <Session key={node.id} node={node} next={nodes[at + 1]} />;
 }
 
@@ -72,7 +72,7 @@ function Session({ node, next }: { node: PathNode; next?: PathNode }) {
 
   const header = (
     <div className="flex items-center gap-3">
-      <Link to="/path" aria-label={t("Close")} className="text-muted">
+      <Link to="/classic" aria-label={t("Close")} className="text-muted">
         <X className="size-6" />
       </Link>
       <div className="h-3 flex-1 overflow-hidden rounded-full bg-accent/15">
@@ -143,7 +143,7 @@ function Session({ node, next }: { node: PathNode; next?: PathNode }) {
           ) : null}
           {passed ? (
             <Button asChild variant="secondary" size="lg">
-              <Link to="/path">{t("Back to roadmap")}</Link>
+              <Link to="/classic">{t("Back to roadmap")}</Link>
             </Button>
           ) : (
             <Button size="lg" onClick={restart}>

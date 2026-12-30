@@ -8,7 +8,7 @@ lesson content → EducationalContext → text → provider adapter → the lear
 | Concern | Where |
 | --- | --- |
 | Educational content | `src/content/`, `src/legacy/` |
-| Context contract (version 1) | `src/lib/ai/context.ts` |
+| Context contract (version 2) | `src/lib/ai/context.ts` |
 | Activities and their instructions | `src/lib/ai/activities.ts` |
 | Plain-text rendering | `src/lib/ai/prompt.ts` |
 | Provider interfaces, shared across products | `src/platform/ai/` |
@@ -16,11 +16,12 @@ lesson content → EducationalContext → text → provider adapter → the lear
 | Which provider is used | `src/lib/ai/providers/index.ts` |
 | Learner progress | `src/core/progress/`; never stored by a provider |
 
-## Context version 1
+## Context version 2
 `version`, `activity`, `source`, `target`, `sourceLevel`, `targetLevel`, `level` (CEFR), `lessonTitle`,
 and optionally `lessonId`, `objective`, `concepts`, `structures`, `vocabulary`, `examples`,
-`commonMistakes`, `completedExercises`, `mistakes`, `history`, `scenario`, `instructions`.
-Raise the version when a field changes meaning; adding an optional field does not.
+`commonMistakes`, `completedExercises`, `mistakes`, `history`, `scenario`, `instructions`, `unit`,
+`grammar`, `currentActivity`, `progress`, and the learner's optional `question`. Raise the version
+when a field changes meaning; adding an optional field does not.
 
 Lesson material is never cut. The learner's own records are limited to the latest 30 and the text
 says so.
@@ -44,3 +45,8 @@ engine do not change. A provider that answers inside the app also needs a screen
 
 Before a local model: check its licence permits commercial use, its size and memory needs, and the
 Android runtime; download it on request, outside the APK. Lessons must keep working without it.
+
+## Shared AI Tutor (context version 2)
+`/tutor` offers "I want to learn", "I want to practice" and "I need help". The context adds the
+unit, section, how the language works there, the current progress and an optional question. It is
+still a prompt and link for the learner's own assistant; nothing is read back.

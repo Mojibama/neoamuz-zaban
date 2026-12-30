@@ -1,34 +1,44 @@
 @import "tailwindcss";
 
-/* NeoAmuz colours: deep navy, electric blue, cyan and purple. */
+/* NeoAmuz Zaban design tokens: see docs/DESIGN-SYSTEM.md. */
 @theme {
   --font-display: "Outfit", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Outfit", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
 
-  --color-paper: #f5f7ff;
-  --color-paper-deep: #e9eefd;
+  --color-paper: #f6f8fb;
+  --color-paper-deep: #ebeff5;
   --color-card: #ffffff;
-  --color-ink: #0b1440;
-  --color-muted: #545b7c;
-  --color-line: #e4e9fa;
-  --color-accent: #2450d8;
-  --color-accent-hover: #1b3fb0;
+  --color-ink: #14213d;
+  --color-muted: #55607a;
+  --color-line: #dfe5ee;
+
+  /* Brand colours are for bars, icons and fills. The "strong" forms carry text (4.5:1 or more on white). */
+  --color-source: #3287c8;
+  --color-target: #269cba;
+  --color-ai: #8975d5;
+  --color-target-strong: #1a6f85;
+  --color-ai-strong: #6f5bb5;
+  --color-target-soft: #e3f3f7;
+  --color-ai-soft: #efecfa;
+
+  --color-accent: #2874a8;
+  --color-accent-hover: #1f5c87;
   --color-accent-fg: #ffffff;
-  --color-accent-soft: #e8eeff;
-  --color-blue: #2f6bff;
-  --color-cyan: #19c3d6;
-  --color-purple: #6b3fd4;
+  --color-accent-soft: #e7f1f9;
+  --color-blue: #3287c8;
+  --color-cyan: #269cba;
+  --color-purple: #6f5bb5;
   --color-ok: #0f7652;
   --color-ok-soft: #dcf5ea;
-  --color-danger: #c2334d;
+  --color-danger: #b42a46;
   --color-danger-soft: #fde7eb;
 
-  --radius-sm: 0.875rem;
-  --radius-md: 1.125rem;
-  --radius-lg: 1.5rem;
-  --radius-xl: 2rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
 
-  --shadow-card: 0 10px 30px rgb(11 20 64 / 0.09);
+  --shadow-card: 0 1px 3px rgb(20 33 61 / 0.08);
 }
 
 :root {
@@ -85,7 +95,6 @@
   padding-bottom: env(safe-area-inset-bottom);
 }
 
-body { background: linear-gradient(180deg, #e8efff 0%, #f5f7ff 40%, #f6f2ff 100%) fixed; }
 .page { animation: page-in 260ms var(--ease-out); touch-action: pan-y; min-height: 70vh; }
 @keyframes page-in { from { opacity: 0; transform: translateY(8px); } }
 

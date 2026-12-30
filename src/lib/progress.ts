@@ -5,10 +5,12 @@ import {
   STORAGE_KEY,
   SCHEMA_VERSION,
   defaultState,
+  emptyCourse,
   emptyPath,
   guardStorage,
   migrate,
   type ConversationRecord,
+  type CourseRecord,
   type LeitnerCard,
   type Pair,
   type PathProgress,
@@ -17,7 +19,7 @@ import {
 } from "@/core/progress/model";
 import { catalog } from "@/core/content";
 
-export type { LeitnerCard, PathProgress } from "@/core/progress/model";
+export type { CourseRecord, LeitnerCard, PathProgress } from "@/core/progress/model";
 
 type NewCard = Pick<LeitnerCard, "target" | "base"> &
   Partial<Pick<LeitnerCard, "example" | "exampleTranslation" | "pronunciation" | "vocabId" | "concept" | "level">>;
@@ -41,6 +43,10 @@ type ProgressState = Stored & {
   updateLeitnerCard: (id: string, patch: Partial<Pick<LeitnerCard, "target" | "base" | "example">>) => void;
   removeLeitnerCard: (id: string, pathId?: string) => void;
   reviewLeitnerCard: (id: string, known: boolean, pathId?: string) => void;
+  visitSection: (sectionId: string) => void;
+  /** A completed activity stays completed when it is opened again. */
+  setActivity: (key: string, status: "in_progress" | "completed") => void;
+  answerExercise: (id: string, correct: boolean) => void;
   /** Clears the active path. Other paths are kept. */
   reset: () => void;
 };
@@ -76,6 +82,13 @@ const newId = () => `l-${Date.now().toString(36)}-${Math.random().toString(36).s
 /** A path that has been removed from the content keeps the languages stored with its records. */
 function pairOf(state: Stored, pathId: string): Pair {
   return catalog.paths.get(pathId) ?? state.paths[pathId] ?? { source: "", target: "" };
+}
+
+function inCourse(state: Stored, change: (c: CourseRecord) => Partial<CourseRecord>) {
+  return inPath(state, (p) => {
+    const course = { ...emptyCourse(), ...p.course };
+    return { course: { ...course, ...change(course) }, ...touch(p) };
+  });
 }
 
 function inPath(state: Stored, change: (p: PathProgress) => Partial<PathProgress>, pathId = state.activePathId) {
@@ -186,6 +199,21 @@ export const useProgress = create<ProgressState>()(
             pathId,
           ),
         ),
+      visitSection: (sectionId) =>
+        set((s) => inPath(s, (p) => ({ course: { ...emptyCourse(), ...p.course, started: true, lastSection: sectionId } }))),
+      setActivity: (key, status) =>
+        set((s) =>
+          inCourse(s, (c) => {
+            const before = c.activities[key]?.status;
+            const next = before === "completed" ? before : status;
+            const at = new Date().toISOString();
+            return {
+              activities: { ...c.activities, [key]: { status: next, updated: at } },
+              history: before === next ? c.history : [...c.history, { at, what: key, status: next }].slice(-200),
+            };
+          }),
+        ),
+      answerExercise: (id, correct) => set((s) => inCourse(s, (c) => ({ answers: { ...c.answers, [id]: { correct, at: new Date().toISOString() } } }))),
       reset: () => set((s) => ({ paths: { ...s.paths, [s.activePathId]: emptyPath(s.activePathId, pairOf(s, s.activePathId)) } })),
     }),
     { name: STORAGE_KEY, skipHydration: true, version: SCHEMA_VERSION, migrate: (stored, version) => migrate(stored, version) as ProgressState },

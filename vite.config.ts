@@ -100,9 +100,11 @@ function authPopupPlugin(): Plugin {
               requestHeaders.set(key, value);
             }
           }
-          // Ensure Host is the public preview host so Better Auth's dynamic
-          // baseURL / redirect_uri match the popup origin.
-          if (!requestHeaders.has("host")) requestHeaders.set("host", host);
+          // Normalize Host to the public preview host so Better Auth 1.7's
+          // dynamic baseURL resolves from the validated Host header. In 1.7,
+          // forwarded headers are not trusted by default; avoid enabling global
+          // trustedProxyHeaders just for this popup route.
+          requestHeaders.set("host", host);
 
           const request = new Request(`${proto}://${host}${rawUrl}`, {
             method: "GET",

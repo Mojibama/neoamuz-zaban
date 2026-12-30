@@ -21,10 +21,13 @@ export function PracticeWithAI({
   context,
   activity: initial = "conversation",
   onOpen,
+  only,
 }: {
   context: () => AiContext;
   activity?: AiActivity;
   onOpen?: (activity: AiActivity) => void;
+  /** Limits the list to the activities that fit where the learner came from. */
+  only?: readonly AiActivity[];
 }) {
   const [activity, setActivity] = useState<AiActivity>(initial);
   const [sent, setSent] = useState<{ prompt: string; result: HandoffResult } | null>(null);
@@ -41,7 +44,7 @@ export function PracticeWithAI({
           }}
           className="mt-1 h-11 w-full rounded-md border border-line bg-paper px-3 text-base text-ink"
         >
-          {Object.entries(AI_ACTIVITIES).map(([key, label]) => (
+          {Object.entries(AI_ACTIVITIES).filter(([key]) => !only || only.includes(key as AiActivity)).map(([key, label]) => (
             <option key={key} value={key}>{t(label)}</option>
           ))}
         </select>
@@ -52,7 +55,10 @@ export function PracticeWithAI({
         className="mt-3 w-full"
         onClick={() => {
           const prompt = buildPrompt(context(), activity);
-          void assistant.send({ text: prompt }).then((result) => setSent({ prompt, result }));
+          void assistant.send({ text: prompt }).then(
+            (result) => setSent({ prompt, result }),
+            () => setSent({ prompt, result: { opened: "none", copied: false, inLink: false, offline: navigator.onLine === false } }),
+          );
           onOpen?.(activity);
         }}
       >

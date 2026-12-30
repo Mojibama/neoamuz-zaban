@@ -10,18 +10,41 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ClassicRouteImport } from './routes/classic'
 import { Route as GrammarRouteImport } from './routes/grammar'
 import { Route as LeitnerRouteImport } from './routes/leitner'
+import { Route as LessonsRouteImport } from './routes/lessons'
+import { Route as PathRouteImport } from './routes/path'
 import { Route as PhrasesRouteImport } from './routes/phrases'
 import { Route as PracticeRouteImport } from './routes/practice'
+import { Route as ReviewRouteImport } from './routes/review'
+import { Route as SetupRouteImport } from './routes/setup'
+import { Route as SpeakRouteImport } from './routes/speak'
+import { Route as StudioRouteImport } from './routes/studio'
 import { Route as TalkRouteImport } from './routes/talk'
+import { Route as TutorRouteImport } from './routes/tutor'
 import { Route as VerbsRouteImport } from './routes/verbs'
+import { Route as CourseSectionIdRouteImport } from './routes/course_.$sectionId'
+import { Route as ExamExamIdRouteImport } from './routes/exam_.$examId'
+import { Route as LearnPathIdRouteImport } from './routes/learn.$pathId'
+import { Route as LessonsLessonIdRouteImport } from './routes/lessons_.$lessonId'
+import { Route as PathNodeIdRouteImport } from './routes/path_.$nodeId'
 import { Route as TalkDialogueIdRouteImport } from './routes/talk_.$dialogueId'
+import { Route as UnitUnitRouteImport } from './routes/unit_.$unit'
 import { Route as VerbsVerbIdRouteImport } from './routes/verbs_.$verbId'
+import { Route as WordRefRouteImport } from './routes/word_.$ref'
+import { Route as CourseSectionIdActivityRouteImport } from './routes/course_.$sectionId_.$activity'
+import { Route as LearnPathIdLessonIdRouteImport } from './routes/learn.$pathId_.$lessonId'
+import { Route as LessonsLessonIdPartRouteImport } from './routes/lessons_.$lessonId_.$part'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClassicRoute = ClassicRouteImport.update({
+  id: '/classic',
+  path: '/classic',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GrammarRoute = GrammarRouteImport.update({
@@ -34,6 +57,16 @@ const LeitnerRoute = LeitnerRouteImport.update({
   path: '/leitner',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LessonsRoute = LessonsRouteImport.update({
+  id: '/lessons',
+  path: '/lessons',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PathRoute = PathRouteImport.update({
+  id: '/path',
+  path: '/path',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PhrasesRoute = PhrasesRouteImport.update({
   id: '/phrases',
   path: '/phrases',
@@ -44,9 +77,34 @@ const PracticeRoute = PracticeRouteImport.update({
   path: '/practice',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReviewRoute = ReviewRouteImport.update({
+  id: '/review',
+  path: '/review',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SetupRoute = SetupRouteImport.update({
+  id: '/setup',
+  path: '/setup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpeakRoute = SpeakRouteImport.update({
+  id: '/speak',
+  path: '/speak',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StudioRoute = StudioRouteImport.update({
+  id: '/studio',
+  path: '/studio',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TalkRoute = TalkRouteImport.update({
   id: '/talk',
   path: '/talk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TutorRoute = TutorRouteImport.update({
+  id: '/tutor',
+  path: '/tutor',
   getParentRoute: () => rootRouteImport,
 } as any)
 const VerbsRoute = VerbsRouteImport.update({
@@ -54,9 +112,39 @@ const VerbsRoute = VerbsRouteImport.update({
   path: '/verbs',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CourseSectionIdRoute = CourseSectionIdRouteImport.update({
+  id: '/course_/$sectionId',
+  path: '/course/$sectionId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExamExamIdRoute = ExamExamIdRouteImport.update({
+  id: '/exam_/$examId',
+  path: '/exam/$examId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LearnPathIdRoute = LearnPathIdRouteImport.update({
+  id: '/learn/$pathId',
+  path: '/learn/$pathId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LessonsLessonIdRoute = LessonsLessonIdRouteImport.update({
+  id: '/lessons_/$lessonId',
+  path: '/lessons/$lessonId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PathNodeIdRoute = PathNodeIdRouteImport.update({
+  id: '/path_/$nodeId',
+  path: '/path/$nodeId',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TalkDialogueIdRoute = TalkDialogueIdRouteImport.update({
   id: '/talk_/$dialogueId',
   path: '/talk/$dialogueId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UnitUnitRoute = UnitUnitRouteImport.update({
+  id: '/unit_/$unit',
+  path: '/unit/$unit',
   getParentRoute: () => rootRouteImport,
 } as any)
 const VerbsVerbIdRoute = VerbsVerbIdRouteImport.update({
@@ -64,87 +152,233 @@ const VerbsVerbIdRoute = VerbsVerbIdRouteImport.update({
   path: '/verbs/$verbId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WordRefRoute = WordRefRouteImport.update({
+  id: '/word_/$ref',
+  path: '/word/$ref',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CourseSectionIdActivityRoute = CourseSectionIdActivityRouteImport.update({
+  id: '/course_/$sectionId_/$activity',
+  path: '/course/$sectionId/$activity',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LearnPathIdLessonIdRoute = LearnPathIdLessonIdRouteImport.update({
+  id: '/learn/$pathId_/$lessonId',
+  path: '/learn/$pathId/$lessonId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LessonsLessonIdPartRoute = LessonsLessonIdPartRouteImport.update({
+  id: '/lessons_/$lessonId_/$part',
+  path: '/lessons/$lessonId/$part',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/classic': typeof ClassicRoute
   '/grammar': typeof GrammarRoute
   '/leitner': typeof LeitnerRoute
+  '/lessons': typeof LessonsRoute
+  '/path': typeof PathRoute
   '/phrases': typeof PhrasesRoute
   '/practice': typeof PracticeRoute
+  '/review': typeof ReviewRoute
+  '/setup': typeof SetupRoute
+  '/speak': typeof SpeakRoute
+  '/studio': typeof StudioRoute
   '/talk': typeof TalkRoute
+  '/tutor': typeof TutorRoute
   '/verbs': typeof VerbsRoute
+  '/course/$sectionId': typeof CourseSectionIdRoute
+  '/exam/$examId': typeof ExamExamIdRoute
+  '/learn/$pathId': typeof LearnPathIdRoute
+  '/lessons/$lessonId': typeof LessonsLessonIdRoute
+  '/path/$nodeId': typeof PathNodeIdRoute
   '/talk/$dialogueId': typeof TalkDialogueIdRoute
+  '/unit/$unit': typeof UnitUnitRoute
   '/verbs/$verbId': typeof VerbsVerbIdRoute
+  '/word/$ref': typeof WordRefRoute
+  '/course/$sectionId/$activity': typeof CourseSectionIdActivityRoute
+  '/learn/$pathId/$lessonId': typeof LearnPathIdLessonIdRoute
+  '/lessons/$lessonId/$part': typeof LessonsLessonIdPartRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/classic': typeof ClassicRoute
   '/grammar': typeof GrammarRoute
   '/leitner': typeof LeitnerRoute
+  '/lessons': typeof LessonsRoute
+  '/path': typeof PathRoute
   '/phrases': typeof PhrasesRoute
   '/practice': typeof PracticeRoute
+  '/review': typeof ReviewRoute
+  '/setup': typeof SetupRoute
+  '/speak': typeof SpeakRoute
+  '/studio': typeof StudioRoute
   '/talk': typeof TalkRoute
+  '/tutor': typeof TutorRoute
   '/verbs': typeof VerbsRoute
+  '/course/$sectionId': typeof CourseSectionIdRoute
+  '/exam/$examId': typeof ExamExamIdRoute
+  '/learn/$pathId': typeof LearnPathIdRoute
+  '/lessons/$lessonId': typeof LessonsLessonIdRoute
+  '/path/$nodeId': typeof PathNodeIdRoute
   '/talk/$dialogueId': typeof TalkDialogueIdRoute
+  '/unit/$unit': typeof UnitUnitRoute
   '/verbs/$verbId': typeof VerbsVerbIdRoute
+  '/word/$ref': typeof WordRefRoute
+  '/course/$sectionId/$activity': typeof CourseSectionIdActivityRoute
+  '/learn/$pathId/$lessonId': typeof LearnPathIdLessonIdRoute
+  '/lessons/$lessonId/$part': typeof LessonsLessonIdPartRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/classic': typeof ClassicRoute
   '/grammar': typeof GrammarRoute
   '/leitner': typeof LeitnerRoute
+  '/lessons': typeof LessonsRoute
+  '/path': typeof PathRoute
   '/phrases': typeof PhrasesRoute
   '/practice': typeof PracticeRoute
+  '/review': typeof ReviewRoute
+  '/setup': typeof SetupRoute
+  '/speak': typeof SpeakRoute
+  '/studio': typeof StudioRoute
   '/talk': typeof TalkRoute
+  '/tutor': typeof TutorRoute
   '/verbs': typeof VerbsRoute
+  '/course_/$sectionId': typeof CourseSectionIdRoute
+  '/exam_/$examId': typeof ExamExamIdRoute
+  '/learn/$pathId': typeof LearnPathIdRoute
+  '/lessons_/$lessonId': typeof LessonsLessonIdRoute
+  '/path_/$nodeId': typeof PathNodeIdRoute
   '/talk_/$dialogueId': typeof TalkDialogueIdRoute
+  '/unit_/$unit': typeof UnitUnitRoute
   '/verbs_/$verbId': typeof VerbsVerbIdRoute
+  '/word_/$ref': typeof WordRefRoute
+  '/course_/$sectionId_/$activity': typeof CourseSectionIdActivityRoute
+  '/learn/$pathId_/$lessonId': typeof LearnPathIdLessonIdRoute
+  '/lessons_/$lessonId_/$part': typeof LessonsLessonIdPartRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/classic'
     | '/grammar'
     | '/leitner'
+    | '/lessons'
+    | '/path'
     | '/phrases'
     | '/practice'
+    | '/review'
+    | '/setup'
+    | '/speak'
+    | '/studio'
     | '/talk'
+    | '/tutor'
     | '/verbs'
+    | '/course/$sectionId'
+    | '/exam/$examId'
+    | '/learn/$pathId'
+    | '/lessons/$lessonId'
+    | '/path/$nodeId'
     | '/talk/$dialogueId'
+    | '/unit/$unit'
     | '/verbs/$verbId'
+    | '/word/$ref'
+    | '/course/$sectionId/$activity'
+    | '/learn/$pathId/$lessonId'
+    | '/lessons/$lessonId/$part'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/classic'
     | '/grammar'
     | '/leitner'
+    | '/lessons'
+    | '/path'
     | '/phrases'
     | '/practice'
+    | '/review'
+    | '/setup'
+    | '/speak'
+    | '/studio'
     | '/talk'
+    | '/tutor'
     | '/verbs'
+    | '/course/$sectionId'
+    | '/exam/$examId'
+    | '/learn/$pathId'
+    | '/lessons/$lessonId'
+    | '/path/$nodeId'
     | '/talk/$dialogueId'
+    | '/unit/$unit'
     | '/verbs/$verbId'
+    | '/word/$ref'
+    | '/course/$sectionId/$activity'
+    | '/learn/$pathId/$lessonId'
+    | '/lessons/$lessonId/$part'
   id:
     | '__root__'
     | '/'
+    | '/classic'
     | '/grammar'
     | '/leitner'
+    | '/lessons'
+    | '/path'
     | '/phrases'
     | '/practice'
+    | '/review'
+    | '/setup'
+    | '/speak'
+    | '/studio'
     | '/talk'
+    | '/tutor'
     | '/verbs'
+    | '/course_/$sectionId'
+    | '/exam_/$examId'
+    | '/learn/$pathId'
+    | '/lessons_/$lessonId'
+    | '/path_/$nodeId'
     | '/talk_/$dialogueId'
+    | '/unit_/$unit'
     | '/verbs_/$verbId'
+    | '/word_/$ref'
+    | '/course_/$sectionId_/$activity'
+    | '/learn/$pathId_/$lessonId'
+    | '/lessons_/$lessonId_/$part'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ClassicRoute: typeof ClassicRoute
   GrammarRoute: typeof GrammarRoute
   LeitnerRoute: typeof LeitnerRoute
+  LessonsRoute: typeof LessonsRoute
+  PathRoute: typeof PathRoute
   PhrasesRoute: typeof PhrasesRoute
   PracticeRoute: typeof PracticeRoute
+  ReviewRoute: typeof ReviewRoute
+  SetupRoute: typeof SetupRoute
+  SpeakRoute: typeof SpeakRoute
+  StudioRoute: typeof StudioRoute
   TalkRoute: typeof TalkRoute
+  TutorRoute: typeof TutorRoute
   VerbsRoute: typeof VerbsRoute
+  CourseSectionIdRoute: typeof CourseSectionIdRoute
+  ExamExamIdRoute: typeof ExamExamIdRoute
+  LearnPathIdRoute: typeof LearnPathIdRoute
+  LessonsLessonIdRoute: typeof LessonsLessonIdRoute
+  PathNodeIdRoute: typeof PathNodeIdRoute
   TalkDialogueIdRoute: typeof TalkDialogueIdRoute
+  UnitUnitRoute: typeof UnitUnitRoute
   VerbsVerbIdRoute: typeof VerbsVerbIdRoute
+  WordRefRoute: typeof WordRefRoute
+  CourseSectionIdActivityRoute: typeof CourseSectionIdActivityRoute
+  LearnPathIdLessonIdRoute: typeof LearnPathIdLessonIdRoute
+  LessonsLessonIdPartRoute: typeof LessonsLessonIdPartRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -154,6 +388,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/classic': {
+      id: '/classic'
+      path: '/classic'
+      fullPath: '/classic'
+      preLoaderRoute: typeof ClassicRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/grammar': {
@@ -170,6 +411,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LeitnerRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/lessons': {
+      id: '/lessons'
+      path: '/lessons'
+      fullPath: '/lessons'
+      preLoaderRoute: typeof LessonsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/path': {
+      id: '/path'
+      path: '/path'
+      fullPath: '/path'
+      preLoaderRoute: typeof PathRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/phrases': {
       id: '/phrases'
       path: '/phrases'
@@ -184,11 +439,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PracticeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/review': {
+      id: '/review'
+      path: '/review'
+      fullPath: '/review'
+      preLoaderRoute: typeof ReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/setup': {
+      id: '/setup'
+      path: '/setup'
+      fullPath: '/setup'
+      preLoaderRoute: typeof SetupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/speak': {
+      id: '/speak'
+      path: '/speak'
+      fullPath: '/speak'
+      preLoaderRoute: typeof SpeakRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/studio': {
+      id: '/studio'
+      path: '/studio'
+      fullPath: '/studio'
+      preLoaderRoute: typeof StudioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/talk': {
       id: '/talk'
       path: '/talk'
       fullPath: '/talk'
       preLoaderRoute: typeof TalkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tutor': {
+      id: '/tutor'
+      path: '/tutor'
+      fullPath: '/tutor'
+      preLoaderRoute: typeof TutorRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/verbs': {
@@ -198,11 +488,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VerbsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/course_/$sectionId': {
+      id: '/course_/$sectionId'
+      path: '/course/$sectionId'
+      fullPath: '/course/$sectionId'
+      preLoaderRoute: typeof CourseSectionIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exam_/$examId': {
+      id: '/exam_/$examId'
+      path: '/exam/$examId'
+      fullPath: '/exam/$examId'
+      preLoaderRoute: typeof ExamExamIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/learn/$pathId': {
+      id: '/learn/$pathId'
+      path: '/learn/$pathId'
+      fullPath: '/learn/$pathId'
+      preLoaderRoute: typeof LearnPathIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lessons_/$lessonId': {
+      id: '/lessons_/$lessonId'
+      path: '/lessons/$lessonId'
+      fullPath: '/lessons/$lessonId'
+      preLoaderRoute: typeof LessonsLessonIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/path_/$nodeId': {
+      id: '/path_/$nodeId'
+      path: '/path/$nodeId'
+      fullPath: '/path/$nodeId'
+      preLoaderRoute: typeof PathNodeIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/talk_/$dialogueId': {
       id: '/talk_/$dialogueId'
       path: '/talk/$dialogueId'
       fullPath: '/talk/$dialogueId'
       preLoaderRoute: typeof TalkDialogueIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/unit_/$unit': {
+      id: '/unit_/$unit'
+      path: '/unit/$unit'
+      fullPath: '/unit/$unit'
+      preLoaderRoute: typeof UnitUnitRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/verbs_/$verbId': {
@@ -212,19 +544,65 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VerbsVerbIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/word_/$ref': {
+      id: '/word_/$ref'
+      path: '/word/$ref'
+      fullPath: '/word/$ref'
+      preLoaderRoute: typeof WordRefRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/course_/$sectionId_/$activity': {
+      id: '/course_/$sectionId_/$activity'
+      path: '/course/$sectionId/$activity'
+      fullPath: '/course/$sectionId/$activity'
+      preLoaderRoute: typeof CourseSectionIdActivityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/learn/$pathId_/$lessonId': {
+      id: '/learn/$pathId_/$lessonId'
+      path: '/learn/$pathId/$lessonId'
+      fullPath: '/learn/$pathId/$lessonId'
+      preLoaderRoute: typeof LearnPathIdLessonIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lessons_/$lessonId_/$part': {
+      id: '/lessons_/$lessonId_/$part'
+      path: '/lessons/$lessonId/$part'
+      fullPath: '/lessons/$lessonId/$part'
+      preLoaderRoute: typeof LessonsLessonIdPartRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ClassicRoute: ClassicRoute,
   GrammarRoute: GrammarRoute,
   LeitnerRoute: LeitnerRoute,
+  LessonsRoute: LessonsRoute,
+  PathRoute: PathRoute,
   PhrasesRoute: PhrasesRoute,
   PracticeRoute: PracticeRoute,
+  ReviewRoute: ReviewRoute,
+  SetupRoute: SetupRoute,
+  SpeakRoute: SpeakRoute,
+  StudioRoute: StudioRoute,
   TalkRoute: TalkRoute,
+  TutorRoute: TutorRoute,
   VerbsRoute: VerbsRoute,
+  CourseSectionIdRoute: CourseSectionIdRoute,
+  ExamExamIdRoute: ExamExamIdRoute,
+  LearnPathIdRoute: LearnPathIdRoute,
+  LessonsLessonIdRoute: LessonsLessonIdRoute,
+  PathNodeIdRoute: PathNodeIdRoute,
   TalkDialogueIdRoute: TalkDialogueIdRoute,
+  UnitUnitRoute: UnitUnitRoute,
   VerbsVerbIdRoute: VerbsVerbIdRoute,
+  WordRefRoute: WordRefRoute,
+  CourseSectionIdActivityRoute: CourseSectionIdActivityRoute,
+  LearnPathIdLessonIdRoute: LearnPathIdLessonIdRoute,
+  LessonsLessonIdPartRoute: LessonsLessonIdPartRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
