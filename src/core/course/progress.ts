@@ -75,7 +75,8 @@ export const localRecommendation: RecommendationProvider = (course, record, lega
     .filter(([, r]) => r.status === "in_progress")
     .sort((a, b) => b[1].updated.localeCompare(a[1].updated));
   for (const [key] of open) {
-    const [sectionId, activity] = key.split("/") as [string, Activity];
+    const [sectionId, storedActivity] = key.split("/") as [string, Activity];
+    const activity: Activity = storedActivity === "listen" || storedActivity === "speak" ? "conversation" : storedActivity;
     const section = sections.find((s) => s.id === sectionId);
     if (section && activitiesOf(section).includes(activity)) return { kind: "resume", sectionId, activity };
   }
