@@ -94,7 +94,7 @@ function SectionPage({ sectionId }: { sectionId: string }) {
                   <ActivityArtwork activity={activity} className="pointer-events-none absolute inset-y-0 end-0 -z-10 h-full w-[72%] opacity-30" />
                   <button type="button" onClick={() => { setStartBasic(true); setStartAdvanced(false); setActiveActivity("learn"); }} className="relative flex w-full items-center gap-3 text-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                     <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
-                    <span className="min-w-0 flex-1 text-start font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
+                    <span className="min-w-0 flex-1 whitespace-nowrap text-start font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
                     <StateBadge state="completed" />
                   </button>
                   <p className="text-sm leading-5 text-muted"><span className="font-semibold text-ink">{t("Well done!")}</span> {t("You have completed the essential part.")}</p>
