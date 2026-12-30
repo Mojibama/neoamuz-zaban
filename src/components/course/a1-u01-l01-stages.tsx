@@ -128,8 +128,10 @@ function WriteExercise({ item, unit, section, index }: { item: WriteExerciseData
       {item.kind === "choice" ? (
         <div className="mt-3 grid gap-2">
           {item.choices.map((choice, i) => (
-            <Button key={choice} type="button" variant={picked === i ? (i === item.answer ? "success" : "danger") : "secondary"} className="w-full justify-start text-start" onClick={() => { setPicked(i); submit(i === item.answer); }}>
-              {choice}
+            <Button key={choice} type="button" variant={picked === i ? (i === item.answer ? "success" : "danger") : "secondary"} className="h-auto min-h-11 w-full justify-start whitespace-normal text-start" onClick={() => { setPicked(i); submit(i === item.answer); }}>
+              <span className="grid gap-1">
+                {choice.split(" — ").map((line, lineIndex) => <span key={lineIndex} className="block">{line}</span>)}
+              </span>
             </Button>
           ))}
         </div>
