@@ -28,7 +28,18 @@ export type Section = {
   criteria: string[];
   supplemental?: SupplementalLesson[];
 };
-export type Unit = { id: string; number: number; title: string; outcome: string; review: string; sections: Section[] };
+export type UnitCurriculum = {
+  coreVerbs: { verb: string; focus: string }[];
+  supportingLinks: { core: string; verb: string; focus: string }[];
+  mainLearningSequence: string[];
+  grammar: { basic: string[]; advanced: string[] };
+  newWords: {
+    basic: { fr: string; en: string }[];
+    advanced: { fr: string; en: string }[];
+  };
+  aiPracticeScope: string;
+};
+export type Unit = { id: string; number: number; title: string; outcome: string; review: string; curriculum?: UnitCurriculum; sections: Section[] };
 export type Course = {
   id: string;
   pathId: string;
