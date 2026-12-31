@@ -216,7 +216,7 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
   const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   // Units 1–5 use the authored four-stage learning sequence as the complete Main Learning flow.
   // Do not prepend legacy objectives or append the old grammar/vocabulary/activity blocks here.
-  if (/^a1-u0[1-5]-l\\d{2}-s$/.test(section.id) && expandedSlides.length === 4) {
+  if (/^a1-u0[1-5]-l\d{2}-s$/.test(section.id) && expandedSlides.length === 4) {
     const slides = expandedSlides.map((slide, i) => (
       <Card key={`four-part-slide-${i}`}>
         <p className="text-xs font-semibold uppercase tracking-wide text-accent">Main Learning · {i + 1}/4</p>
