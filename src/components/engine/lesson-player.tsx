@@ -78,7 +78,7 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
   };
 
   return (
-    <div>
+    <div className="min-h-[70vh] rounded-3xl bg-[#fbf8f0] p-3 sm:p-5">
       <div className="flex items-center gap-3">
         <Link to="/learn/$pathId" params={{ pathId: path.id }} aria-label={t("Close")} className="text-muted">
           <X className="size-6" />
