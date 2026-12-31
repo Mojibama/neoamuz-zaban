@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import { ActivityView } from "@/components/course/activities";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
-import { ACTIVITY_NAMES, activitiesOf, activityState, type Activity } from "@/core/course/progress";
+import { activityName, activitiesOf, activityState, type Activity } from "@/core/course/progress";
 import { progressRepository } from "@/data/repositories/progress";
 import { sectionContext } from "@/core/course/context";
 import { levels, usePath } from "@/lib/learning";
@@ -38,7 +38,7 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: Ac
   return (
     <div>
       <Link to="/course/$sectionId" params={{ sectionId }} className="text-sm font-semibold text-accent">← {section.title}</Link>
-      <h1 className="mb-4 mt-2 text-2xl">{t(ACTIVITY_NAMES[activity])}</h1>
+      <h1 className="mb-4 mt-2 text-2xl">{t(activityName(section, activity))}</h1>
       <ActivityView course={course} unit={unit} section={section} activity={activity} done={activityState(record, sectionId, activity) === "completed"} onBack={() => navigate({ to: "/course/$sectionId", params: { sectionId } })} context={() => aiContext() ?? {
         source: course.source, target: course.target,
         sourceLevel: profile.proficiency[course.source] ?? course.level,
