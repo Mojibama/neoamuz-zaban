@@ -91,6 +91,16 @@ jobs:
           export type SpeakOptions = { lang: string; rate: number; onEnd?: () => void; onError?: () => void };
 
           export const engineAvailable = () => true;
+          export const engineCanInstallVoice = () => true;
+
+          export async function engineInstallVoice(): Promise<boolean> {
+            try {
+              await TextToSpeech.openInstall();
+              return true;
+            } catch {
+              return false;
+            }
+          }
 
           export function engineSpeak(text: string, { lang, rate, onEnd, onError }: SpeakOptions) {
             void TextToSpeech.speak({ text, lang, rate }).then(() => onEnd?.(), () => onError?.());
