@@ -1,9 +1,33 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookOpen, ChevronRight, Layers, Quote, Sparkles } from "lucide-react";
+import { BookOpen, ChevronRight, Layers, Quote, Search, Sparkles } from "lucide-react";
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
 import { t } from "@/lib/i18n";
 import { useHydrated, useLearner } from "@/lib/progress";
 
 export const Route = createFileRoute("/practice")({ component: PracticePage });
+
+function DictionaryLookup() {
+  const [query, setQuery] = useState("");
+  const submit = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const word = query.trim();
+    if (word) window.location.assign(`/dictionary/${encodeURIComponent(word)}`);
+  };
+  return (
+    <section className="rounded-2xl border border-line bg-card p-4 shadow-card sm:p-5">
+      <div className="flex items-center gap-2">
+        <span className="flex size-10 items-center justify-center rounded-xl bg-[#e7f0ff] text-[#3569bd]"><Search className="size-5" /></span>
+        <div><h2 className="font-bold">French–English Dictionary</h2><p className="text-xs text-muted">Look up a French word online.</p></div>
+      </div>
+      <form onSubmit={submit} className="mt-4 flex flex-col gap-2 sm:flex-row">
+        <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Enter a French word, e.g. maison" aria-label="French word" autoComplete="off" className="h-12 min-w-0 flex-1 rounded-xl border border-line bg-paper px-4 text-base text-ink outline-none focus:border-accent focus:ring-2 focus:ring-accent/20" />
+        <Button type="submit" disabled={!query.trim()} className="h-12 sm:px-6"><Search className="size-4" /> Search</Button>
+      </form>
+      <p className="mt-2 text-xs text-muted">Results include English definitions, pronunciation, examples and word forms when available.</p>
+    </section>
+  );
+}
 
 function PracticePage() {
   const hydrated = useHydrated();
@@ -51,6 +75,8 @@ function PracticePage() {
           {t("Practice in one place")}
         </div>
       </section>
+
+      <DictionaryLookup />
 
       <section aria-label={t("Practice")}>
         <div className="mb-3 flex items-end justify-between gap-3">
