@@ -73,8 +73,8 @@ The following structured map is part of the canonical authored course content. T
 {
   "a1-u01": {
     "title": "First Contact — Premier contact",
-    "outcome": "Greet someone, introduce yourself and another person, exchange names, and give a simple place-of-origin or residence detail.",
-    "review": "Hold a short first-meeting conversation: greet someone, exchange names, say where you come from or live, and ask one simple follow-up question.",
+    "outcome": "Greet someone, introduce yourself and another person, exchange names, ask how someone is, and give a simple detail about where you come from or live.",
+    "review": "Have a six-to-eight-line first-meeting conversation with greetings, names, a Ça va ? exchange, and one origin or residence detail.",
     "curriculum": {
       "coreVerbs": [
         {
@@ -117,13 +117,15 @@ The following structured map is part of the canonical authored course content. T
       ],
       "grammar": {
         "basic": [
-          "Subject pronouns and the present forms of être: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.",
-          "s'appeler in the present: je m'appelle, tu t'appelles, il/elle s'appelle; introduce reflexive pronouns as fixed patterns.",
-          "Short questions with intonation and question words qui / comment; distinguish tu and vous."
+          "être in the present: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont; use it to identify yourself and others.",
+          "s'appeler in useful present forms: je m'appelle, tu t'appelles, il/elle s'appelle; learn these first as complete spoken patterns.",
+          "aller in the common questions Ça va ? and Comment allez-vous ?; recognise the link to aller before learning its full conjugation.",
+          "Simple questions through intonation, comment and où; distinguish informal tu from polite or plural vous."
         ],
         "advanced": [
-          "saluer and dire in common fixed expressions: Bonjour, je m'appelle…; Comment tu t'appelles ?; Je m'appelle…",
-          "venir de + place for origin and habiter à + city for residence; keep these as short chunks before full conjugation practice."
+          "saluer: use bonjour, bonsoir, salut and au revoir appropriately in first encounters.",
+          "dire: recognise dire in short expressions such as Je te dis…; do not require its full irregular conjugation yet.",
+          "venir de + place and habiter à + city as useful chunks for origin and residence; detailed conjugation is deferred."
         ]
       },
       "newWords": {
@@ -141,14 +143,14 @@ The following structured map is part of the canonical authored course content. T
             "en": "pleased to meet you"
           },
           {
-            "fr": "ami(e)",
-            "en": "friend"
+            "fr": "au revoir",
+            "en": "goodbye"
           }
         ],
         "advanced": [
           {
-            "fr": "ici",
-            "en": "here"
+            "fr": "prénom",
+            "en": "first name"
           },
           {
             "fr": "France",
@@ -159,12 +161,12 @@ The following structured map is part of the canonical authored course content. T
             "en": "city"
           },
           {
-            "fr": "nom",
-            "en": "name"
+            "fr": "ici",
+            "en": "here"
           }
         ]
       },
-      "aiPracticeScope": "Practise first meetings using only greetings, être, s'appeler, aller (Ça va ?), and the listed supporting expressions. Ask one short question at a time; do not introduce future-unit grammar."
+      "aiPracticeScope": "Practise a first meeting: greet and say goodbye, exchange names, ask Ça va ?, and ask where someone comes from or lives. Use être, s'appeler and the common aller expressions; use saluer, dire, venir and habiter only in the expressions introduced in this unit. Ask one short question at a time and do not introduce future-unit grammar."
     }
   },
   "a1-u02": {
