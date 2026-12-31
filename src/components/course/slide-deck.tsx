@@ -28,7 +28,7 @@ export function SlideDeck({ title, slides, storageKey, onBack }: { title: string
     window.scrollTo(0, 0);
   }, [index]);
   return (
-    <section aria-label={title}>
+    <section aria-label={title} className="rounded-3xl bg-[#fbf8f0] p-3 sm:p-5">
       <div className="mb-4 flex items-center gap-3">
         <div
           role="progressbar"
