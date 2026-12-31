@@ -82,11 +82,12 @@ function Body({ exercise: e, path, locked, onAnswer }: { exercise: Exercise; pat
   useEffect(() => {
     let live = true;
     setVoiceReady(null);
+    if (e.type !== "listening") return () => { live = false; };
     void voiceAvailable(language(path.target).ttsLang).then((available) => {
       if (live) setVoiceReady(available);
     });
     return () => { live = false; };
-  }, [path.target]);
+  }, [e.type, path.target]);
 
   switch (e.type) {
     case "multiple_choice":
