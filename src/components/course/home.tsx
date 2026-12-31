@@ -3,7 +3,7 @@ import { ArrowRight, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
-import { ACTIVITY_NAMES, findSection, localRecommendation, unitSummary, type Recommendation } from "@/core/course/progress";
+import { activityName, findSection, localRecommendation, unitSummary, type Recommendation } from "@/core/course/progress";
 import type { Course } from "@/core/course/types";
 import { t } from "@/lib/i18n";
 import { useLearner, type CourseRecord } from "@/lib/progress";
@@ -29,7 +29,7 @@ function RecommendationCard({ course, record, mistakes }: { course: Course; reco
           </p>
           <p className="text-sm text-muted">
             {found ? `${t("Unit {n}", { n: found.unit.number })} · ${found.unit.title}` : null}
-            {pick.activity ? ` · ${t(ACTIVITY_NAMES[pick.activity])}` : null}
+            {pick.activity ? ` · ${t(activityName(found.section, pick.activity))}` : null}
           </p>
           <p className="mt-2 text-sm">{t(REASONS[pick.kind])}</p>
           <Button asChild className="mt-3 w-full">
