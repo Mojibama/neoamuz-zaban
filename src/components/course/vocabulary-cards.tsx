@@ -1,0 +1,108 @@
+import { Link } from "@tanstack/react-router";
+import { BookOpen, Plus, Check } from "lucide-react";
+import { ListenButton } from "@/components/listen";
+import { Button } from "@/components/ui/button";
+import type { SupplementalBlock } from "@/core/course/types";
+import { config } from "@/config/language-pair";
+import { useHydrated, useLearner, useProgress } from "@/lib/progress";
+
+type VocabularyItem = {
+  fr: string;
+  en: string;
+  partOfSpeech?: string;
+  ipa?: string;
+  example?: string;
+};
+
+const clean = (value: string) => value.replace(/^\\*+|\\*+$/g, "").replace(/<[^>]*>/g, "").trim();
+
+function parseVocabulary(blocks: SupplementalBlock[]): VocabularyItem[] {
+  const found: VocabularyItem[] = [];
+  for (const block of blocks) {
+    const lines = block.body.split(/\\r?\\n/);
+    const headerIndex = lines.findIndex((line) => /\\|\\s*french\\s*\\|/i.test(line));
+    if (headerIndex >= 0) {
+      const headers = lines[headerIndex]!.split("|").map((cell) => clean(cell).toLowerCase());
+      for (const line of lines.slice(headerIndex + 2)) {
+        if (!line.includes("|")) break;
+        const cells = line.split("|").slice(1, -1).map((cell) => clean(cell));
+        const get = (...names: string[]) => {
+          const index = headers.findIndex((header) => names.some((name) => header.includes(name)));
+          return index >= 0 ? cells[index] ?? "" : "";
+        };
+        const fr = get("french");
+        const en = get("english");
+        if (!fr || !en || /^[-: ]+$/.test(fr)) continue;
+        found.push({
+          fr, en,
+          partOfSpeech: get("part of speech", "word class") || undefined,
+          ipa: get("ipa", "pronunciation") || undefined,
+          example: get("example") || undefined,
+        });
+      }
+      continue;
+    }
+    for (const line of lines) {
+      const match = line.match(/^\\s*[-*]\\s+\\*?([^*—–]+?)\\*?\\s*[—–:]\\s*(.+)$/);
+      if (match) found.push({ fr: clean(match[1]!), en: clean(match[2]!) });
+    }
+  }
+  return found.filter((item, index, all) => all.findIndex((other) => other.fr.toLowerCase() === item.fr.toLowerCase()) === index);
+}
+
+export function VocabularyCards({
+  blocks, basic, advanced,
+}: {
+  blocks: SupplementalBlock[];
+  basic: { fr: string; en: string }[];
+  advanced: { fr: string; en: string }[];
+}) {
+  const hydrated = useHydrated();
+  const savedCards = useLearner((state) => state.leitnerCards);
+  const addLeitnerCard = useProgress((state) => state.addLeitnerCard);
+  const parsed = parseVocabulary(blocks);
+  const items = parsed.length ? parsed : [...basic, ...advanced].map((word) => ({ ...word }));
+  if (!items.length) return <p className="text-sm text-muted">There is no vocabulary content for this lesson yet.</p>;
+
+  return (
+    <div className="grid gap-3 sm:grid-cols-2">
+      {items.map((item, index) => {
+        const saved = savedCards.some((card) => card.target.toLocaleLowerCase() === item.fr.toLocaleLowerCase());
+        return (
+          <article key={`${item.fr}-${index}`} className="rounded-2xl border border-line bg-card p-4 shadow-card">
+            <div className="flex items-start justify-between gap-3">
+              <div className="min-w-0">
+                <Link
+                  to="/dictionary/$word"
+                  params={{ word: item.fr }}
+                  className="text-lg font-bold text-accent underline-offset-4 hover:underline"
+                >
+                  <span lang="fr">{item.fr}</span>
+                </Link>
+                <p className="mt-1 text-sm font-medium text-ink">{item.en}</p>
+              </div>
+              {item.partOfSpeech ? <span className="shrink-0 rounded-full bg-paper px-2 py-1 text-xs text-muted">{item.partOfSpeech}</span> : null}
+            </div>
+            {item.ipa ? <p className="mt-2 text-xs text-muted">{item.ipa}</p> : null}
+            {item.example ? <div className="mt-3 rounded-xl bg-paper p-3"><p lang="fr" className="text-sm font-medium">{item.example}</p></div> : null}
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <ListenButton text={item.fr} code={config.target.code} label="Listen" className="h-9 px-3" />
+              <Button
+                size="sm"
+                variant={saved ? "success" : "secondary"}
+                disabled={!hydrated || saved}
+                onClick={() => addLeitnerCard({ target: item.fr, base: item.en, example: item.example })}
+              >
+                {saved ? <Check className="size-4" /> : <Plus className="size-4" />}
+                {saved ? "In Leitner" : "Add to Leitner"}
+              </Button>
+            </div>
+            <Link to="/dictionary/$word" params={{ word: item.fr }} className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-muted hover:text-accent">
+              <BookOpen className="size-3.5" /> More word information
+            </Link>
+          </article>
+        );
+      })}
+    </div>
+  );
+}
