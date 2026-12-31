@@ -1,5 +1,5 @@
 import { Volume2 } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ChoiceList } from "@/components/choices";
 import { Lang } from "@/components/engine/text";
 import { PracticeWithAI } from "@/components/practice-with-ai";
@@ -12,6 +12,7 @@ import type { AiContext } from "@/lib/ai/prompt";
 import { cn } from "@/lib/cn";
 import { t } from "@/lib/i18n";
 import { canSpeak, speak } from "@/lib/speech";
+import { voiceAvailable } from "@/lib/speech-engine";
 
 const shuffle = <T,>(items: T[]) => [...items].sort(() => Math.random() - 0.5);
 const TILE = "min-h-12 rounded-2xl border-2 border-b-4 border-[#e5e1d7] bg-white px-4 py-2.5 text-lg font-semibold shadow-sm transition-colors hover:border-accent/40";
@@ -77,6 +78,16 @@ export function ExerciseCard({ exercise, path, context, onDone, onConversation }
 }
 
 function Body({ exercise: e, path, locked, onAnswer }: { exercise: Exercise; path: LearningPath; locked: boolean; onAnswer: (a: Answer) => void }) {
+  const [voiceReady, setVoiceReady] = useState<boolean | null>(null);
+  useEffect(() => {
+    let live = true;
+    setVoiceReady(null);
+    void voiceAvailable(language(path.target).ttsLang).then((available) => {
+      if (live) setVoiceReady(available);
+    });
+    return () => { live = false; };
+  }, [path.target]);
+
   switch (e.type) {
     case "multiple_choice":
       return (
@@ -96,13 +107,13 @@ function Body({ exercise: e, path, locked, onAnswer }: { exercise: Exercise; pat
     case "listening":
       return (
         <>
-          {canSpeak() ? (
+          {canSpeak() && voiceReady === true ? (
             <button type="button" onClick={() => speak(e.audioText, path.target)} aria-label={t("Play")} className="mx-auto mb-5 flex size-[4.5rem] items-center justify-center rounded-2xl border-b-4 border-[#c95012] bg-[#ed6a1a] text-white shadow-sm transition-transform active:scale-95">
               <Volume2 className="size-10" />
             </button>
           ) : (
             <>
-              <p className="text-sm text-danger">{t("This device cannot play speech, so the text is shown.")}</p>
+              <p className="text-sm text-muted">{t(voiceReady === false ? "No {language} voice was found on this device." : "Speech is being checked; the text is available below.", { language: language(path.target).englishName })}</p>
               <Lang code={path.target} className="my-2 text-xl">{e.audioText}</Lang>
             </>
           )}
