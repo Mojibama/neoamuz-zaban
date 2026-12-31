@@ -1,5 +1,5 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { ActivityView } from "@/components/course/activities";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
@@ -51,7 +51,7 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: st
 }
 
 
-type Slide = { title: string; body: React.ReactNode };
+type Slide = { title: string; body: ReactNode };
 
 function LessonPartSlides({ section, unit, part }: { section: NonNullable<ReturnType<typeof useSection>["section"]>; unit: NonNullable<ReturnType<typeof useSection>["unit"]>; part: string }) {
   const [index, setIndex] = useState(0);
@@ -75,7 +75,7 @@ function LessonPartSlides({ section, unit, part }: { section: NonNullable<Return
   ] : [
     { title: "Your conversation goal", body: <><p>{curriculum?.aiPracticeScope ?? "Practise the greetings and introductions from this lesson."}</p><p className="mt-3">{section.task}</p></> },
     { title: "Conversation model", body: <div className="grid gap-2">{dialogue.map((line) => <p key={line.id} className="rounded-lg bg-paper p-3"><span className="me-2 text-xs font-bold text-muted">{line.speaker}</span><span lang="fr">{line.text}</span></p>)}</div> },
-    { title: "Your turn", body: <><p>Imagine you are meeting someone for the first time. Complete this short exchange using your own name.</p><div className="mt-3 grid gap-2 rounded-lg bg-paper p-3"><p lang="fr">A: Bonjour !</p><p lang="fr">B: Bonjour !</p><p lang="fr">A: Je suis …</p><p lang="fr">B: Je suis … Enchanté(e) !</p><p lang="fr">A: Au revoir !</p></div><p className="mt-3 text-sm text-muted">Use the existing practice activity for interactive practice if it is available in this lesson.</p></> },
+    { title: "Your turn", body: <><p>Imagine you are meeting someone for the first time. Complete this short exchange using your own name.</p><div className="mt-3 grid gap-2 rounded-lg bg-paper p-3"><p lang="fr">A: Bonjour !</p><p lang="fr">B: Bonjour !</p><p lang="fr">A: Je suis …</p><p lang="fr">B: Je suis … Enchanté(e) !</p><p lang="fr">A: Au revoir !</p></div><p className="mt-3 text-sm text-muted">Use the existing practice activity for interactive practice if it is available in this lesson.</p>{activitiesOf(section).includes("practice") ? <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "practice" }} className="mt-3 inline-flex rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white">Open practice activity</Link> : null}</> },
   ];
   const current = slides[index]!;
   useEffect(() => { window.scrollTo(0, 0); }, [part]);
