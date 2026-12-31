@@ -142,7 +142,7 @@ function Question({ course, unit, section, item, n }: Props & { item: Exercise; 
           {item.type === "typed" ? (
             <input value={given} onChange={(e) => setGiven(e.target.value)} readOnly={shown} dir="auto" autoCapitalize="off" autoCorrect="off" spellCheck={false} aria-label={t("Your answer")} placeholder={t("Your answer")} className="h-14 w-full min-w-0 rounded-2xl border-2 border-[#e5e1d7] bg-white px-5 text-lg shadow-sm placeholder:text-muted/60 focus:border-accent focus-visible:outline-2 focus-visible:outline-accent" />
           ) : null}
-          {!shown ? <Button type="submit" variant="secondary" className={cn(item.type === "open" && "w-full")}>{item.type === "typed" ? t("Check") : t("Show a suggested answer")}</Button> : null}
+          {!shown ? <Button type="submit" variant="primary" className={cn("min-h-12 rounded-2xl border-0 bg-[#ed6a1a] text-white hover:bg-[#d85b12]", item.type === "open" && "w-full")}>{item.type === "typed" ? t("Check") : t("Show a suggested answer")}</Button> : null}
         </form>
       )}
       {shown ? (
