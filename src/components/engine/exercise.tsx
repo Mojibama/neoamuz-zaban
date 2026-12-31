@@ -14,7 +14,7 @@ import { t } from "@/lib/i18n";
 import { canSpeak, speak } from "@/lib/speech";
 
 const shuffle = <T,>(items: T[]) => [...items].sort(() => Math.random() - 0.5);
-const TILE = "min-h-11 rounded-xl border-2 border-b-4 border-line bg-card px-4 py-2 text-lg";
+const TILE = "min-h-12 rounded-2xl border-2 border-b-4 border-[#e5e1d7] bg-white px-4 py-2.5 text-lg font-semibold shadow-sm transition-colors hover:border-accent/40";
 
 type Props = {
   exercise: Exercise;
@@ -37,9 +37,12 @@ export function ExerciseCard({ exercise, path, context, onDone, onConversation }
   const open = exercise.type === "speaking" || exercise.type === "conversation";
 
   return (
-    <div>
-      <Lang code={path.source} className="text-sm font-semibold text-muted">{exercise.prompt}</Lang>
-      <div className="mt-3">
+    <div className="rounded-3xl border border-[#eee8dc] bg-[#fffefa] p-4 shadow-[0_3px_0_#eee8dc,0_10px_28px_rgba(20,33,61,0.05)] sm:p-6">
+      <div className="mb-4 inline-flex rounded-full bg-[#fff0e5] px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-[#d96520]">
+        {t("Question")}
+      </div>
+      <Lang code={path.source} className="block text-xl font-bold leading-snug text-ink sm:text-2xl">{exercise.prompt}</Lang>
+      <div className="mt-5">
         <Body exercise={exercise} path={path} locked={Boolean(result)} onAnswer={answer} />
       </div>
       {exercise.hint && !result ? (
@@ -60,8 +63,11 @@ export function ExerciseCard({ exercise, path, context, onDone, onConversation }
         </>
       ) : null}
       {result && result.correct !== null ? (
-        <div role="status" className={cn("mt-4 rounded-2xl p-4", result.correct ? "rise bg-ok-soft text-ok" : "shake bg-danger-soft text-danger")}>
-          <p className="font-bold">{result.correct ? t("Correct!") : t("Not quite")}</p>
+        <div role="status" className={cn("rise mt-5 rounded-3xl border p-5", result.correct ? "border-[#b8e4d0] bg-ok-soft text-ok" : "shake border-[#f1c8c3] bg-danger-soft text-danger")}>
+          <div className="flex items-center gap-3">
+            <span className={cn("flex size-11 shrink-0 items-center justify-center rounded-full text-2xl font-bold text-white", result.correct ? "bg-ok" : "bg-danger")}>{result.correct ? "✓" : "×"}</span>
+            <p className="text-xl font-bold">{result.correct ? t("Good work") : t("Not quite")}</p>
+          </div>
           {!result.correct && result.expected ? <Lang code={path.target} className="mt-1">{result.expected}</Lang> : null}
           {result.feedback ? <Lang code={path.source} className="mt-1">{result.feedback}</Lang> : null}
         </div>
@@ -82,7 +88,7 @@ function Body({ exercise: e, path, locked, onAnswer }: { exercise: Exercise; pat
     case "reading":
       return (
         <>
-          <Lang code={path.target} className="rounded-2xl bg-card p-4 text-lg leading-8 shadow-card">{e.passage}</Lang>
+          <Lang code={path.target} className="rounded-2xl border-2 border-[#e9e4d9] bg-white p-5 text-lg leading-8 shadow-sm">{e.passage}</Lang>
           <Lang code={path.target} className="my-4 text-xl font-medium">{e.question}</Lang>
           <Choices items={e.choices} answer={e.answer} onPick={onAnswer} />
         </>
@@ -91,7 +97,7 @@ function Body({ exercise: e, path, locked, onAnswer }: { exercise: Exercise; pat
       return (
         <>
           {canSpeak() ? (
-            <button type="button" onClick={() => speak(e.audioText, path.target)} aria-label={t("Play")} className="mx-auto mb-4 flex size-24 items-center justify-center rounded-3xl border-b-[6px] border-black/20 bg-accent text-white active:scale-95">
+            <button type="button" onClick={() => speak(e.audioText, path.target)} aria-label={t("Play")} className="mx-auto mb-5 flex size-[4.5rem] items-center justify-center rounded-2xl border-b-4 border-[#c95012] bg-[#ed6a1a] text-white shadow-sm transition-transform active:scale-95">
               <Volume2 className="size-10" />
             </button>
           ) : (
@@ -175,7 +181,7 @@ function Typed({ shown, shownCode, code, locked, onAnswer }: { shown: string; sh
         autoCapitalize="off"
         autoCorrect="off"
         spellCheck={false}
-        className="h-12 w-full rounded-xl border-2 border-line bg-card px-4 text-lg focus-visible:outline-2 focus-visible:outline-accent"
+        className="h-14 w-full rounded-2xl border-2 border-[#e5e1d7] bg-white px-5 text-lg shadow-sm placeholder:text-muted/60 focus:border-accent focus-visible:outline-2 focus-visible:outline-accent"
       />
       {!locked ? <Button type="submit" size="lg" className="mt-3 w-full" disabled={!value.trim()}>{t("Check")}</Button> : null}
     </form>
@@ -189,7 +195,7 @@ function Build({ exercise, path, locked, onAnswer }: { exercise: Extract<Exercis
   return (
     <>
       <Lang code={path.source} className="text-xl font-medium">{exercise.meaning}</Lang>
-      <div dir={dir} className="mt-4 flex min-h-28 flex-wrap content-start gap-2 border-y-2 border-line py-3">
+      <div dir={dir} className="mt-4 flex min-h-32 flex-wrap content-start gap-2 rounded-2xl border-2 border-dashed border-[#ddd7ca] bg-[#fbf9f2] p-4">
         {used.map((i) => (
           <button key={i} type="button" dir="auto" disabled={locked} className={TILE} onClick={() => setUsed(used.filter((u) => u !== i))}>{words[i]}</button>
         ))}
