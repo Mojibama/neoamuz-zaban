@@ -206,14 +206,6 @@ function AiPractice({ context, activity }: { context: () => AiContext; activity:
   );
 }
 
-
-function WordPractice({ words, code }: { words: string[]; code: string }) {
-  return <ul className="mt-3 grid gap-2">{words.map((word, i) => {
-    const [term, meaning] = word.split(" — ");
-    return <li key={word} className="flex items-center gap-2 rounded-lg bg-paper p-3"><span className="text-xs font-semibold text-muted">{i + 1}</span><span className="min-w-0 flex-1"><span lang={code} className="block font-semibold">{term}</span><span className="text-xs text-muted">{meaning}</span></span><ListenButton text={term ?? word} code={code} /></li>;
-  })}</ul>;
-}
-
 function LearnSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
   const supplemental = section.supplemental ?? [];
   const label = (title: string) => title.split("—").at(-1)?.trim() || title;
@@ -222,56 +214,6 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
   const expandedGrammar = supplemental.flatMap((lesson) => lesson.grammar.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedVocabulary = supplemental.flatMap((lesson) => lesson.vocabulary.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
-
-  // Units 1–5 use the unit-level Core/Supporting roadmap as a staged listening-first assessment.
-  if (/^a1-u0[1-5]-l\\d{2}-s$/.test(section.id) && unit.learningDesign) {
-    const design = unit.learningDesign;
-    const cards = [
-      <Card key="core-listening">
-        <p className="text-xs font-semibold uppercase tracking-wide text-accent">Stage 1 · Basic Grammar</p>
-        <h2 className="mt-1 text-lg">Listen and identify the Core verbs</h2>
-        <p className="mt-2 text-sm text-muted">Listen to each infinitive. Identify the verb and its meaning before reviewing the conjugated forms.</p>
-        <div className="mt-3 grid gap-2">{design.coreVerbs.map((v) => <div key={v.verb} className="rounded-lg bg-paper p-3"><div className="flex items-center justify-between gap-2"><span lang="fr" className="font-semibold">{v.verb}</span><ListenButton text={v.verb} code={course.target} /></div><p className="mt-1 text-sm text-muted">{v.meaning}</p><p className="mt-2 text-xs text-muted" lang="fr">{v.forms}</p></div>)}</div>
-      </Card>,
-      <Card key="core-use">
-        <p className="text-xs font-semibold uppercase tracking-wide text-accent">Stage 2 · Basic Grammar</p>
-        <h2 className="mt-1 text-lg">Recognize the verb in use</h2>
-        <p className="mt-2 text-sm text-muted">Answer the lesson questions using the Core verb patterns.</p>
-        {section.exercises.map((item, i) => <Question key={item.id} course={course} unit={unit} section={section} item={item} n={i + 1} />)}
-      </Card>,
-      <Card key="expressions">
-        <p className="text-xs font-semibold uppercase tracking-wide text-accent">Stage 3 · Basic expressions</p>
-        <h2 className="mt-1 text-lg">Listen and recognize expressions</h2>
-        <ul className="mt-3 grid gap-2">{section.phrases.slice(0, 8).map((p) => <li key={p.id} className="flex items-center gap-2 rounded-lg bg-paper p-3"><span className="min-w-0 flex-1"><span lang="fr" className="block font-semibold">{p.target}</span>{p.source ? <span className="text-xs text-muted">{p.source}</span> : null}</span><ListenButton text={p.target} code={course.target} /></li>)}</ul>
-        {section.dialogue.length ? <div className="mt-4"><Dialogue course={course} section={section} /></div> : null}
-      </Card>,
-      <Card key="basic-words">
-        <p className="text-xs font-semibold uppercase tracking-wide text-accent">Stage 4 · Basic New Words</p>
-        <h2 className="mt-1 text-lg">Listen and recognize the four new words</h2>
-        <WordPractice words={design.words.basic} code={course.target} />
-      </Card>,
-      <Card key="supporting-listening">
-        <p className="text-xs font-semibold uppercase tracking-wide text-target-strong">Stage 5 · Advanced Grammar</p>
-        <h2 className="mt-1 text-lg">Listen and identify Supporting verbs</h2>
-        <div className="mt-3 grid gap-2">{design.supportingVerbs.map((v) => <div key={v.verb} className="rounded-lg bg-paper p-3"><div className="flex items-center justify-between gap-2"><span lang="fr" className="font-semibold">{v.verb}</span><ListenButton text={v.verb} code={course.target} /></div><p className="mt-1 text-sm text-muted">{v.meaning}</p><p className="mt-2 text-xs text-muted" lang="fr">{v.forms}</p></div>)}</div>
-      </Card>,
-      <Card key="advanced-words">
-        <p className="text-xs font-semibold uppercase tracking-wide text-target-strong">Stage 6 · Advanced New Words</p>
-        <h2 className="mt-1 text-lg">Listen and recognize the additional words</h2>
-        <WordPractice words={design.words.advanced} code={course.target} />
-      </Card>,
-      <Card key="mixed">
-        <p className="text-xs font-semibold uppercase tracking-wide text-target-strong">Stage 7 · Mixed practice</p>
-        <h2 className="mt-1 text-lg">Use Core and Supporting verbs together</h2>
-        <p className="mt-2 text-sm">{section.task}</p>
-        <p className="mt-3 text-sm text-muted">Review the Basic and Advanced words, then make a short spoken response using at least one Core and one Supporting verb.</p>
-        <DoneButton unit={unit} section={section} activity="learn" done={done} />
-        <AiPractice context={context} activity="grammar" />
-      </Card>,
-    ];
-    return <SlideDeck title={t("Main Learning")} slides={cards} storageKey={`${section.id}/main-learning-v3`} onBack={onBack} />;
-  }
-
   // Units 1–5 use the authored four-stage learning sequence as the complete Main Learning flow.
   // Do not prepend legacy objectives or append the old grammar/vocabulary/activity blocks here.
   if (/^a1-u0[1-5]-l\d{2}-s$/.test(section.id) && expandedSlides.length === 4) {
