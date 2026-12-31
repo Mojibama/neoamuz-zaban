@@ -26,7 +26,8 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: st
   const aiContext = () => course && unit && section && path
     ? sectionContext(course, unit, section, record, levels(path, profile), activity)
     : null;
-  const exists = Boolean(section && activitiesOf(section).includes(activity));
+  const lessonPart = ["grammar", "main-learning", "new-words", "practice-with-ai"].includes(activity);
+  const exists = Boolean(section && (lessonPart || activitiesOf(section).includes(activity)));
   useEffect(() => {
     window.scrollTo(0, 0);
     if (!unit || !section || !exists) return;
@@ -35,6 +36,7 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: st
   }, [unit, section, exists, activity, lessonPart]);
   if (!course || !unit || !section || !exists)
     return <EmptyState title={t("This activity was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
+  if (lessonPart) return <LessonPartSlides section={section} unit={unit} part={activity} />;
   return (
     <div>
       <Link to="/course/$sectionId" params={{ sectionId }} className="text-sm font-semibold text-accent">← {section.title}</Link>
