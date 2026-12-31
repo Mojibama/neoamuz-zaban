@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { PracticeWithAI } from "@/components/practice-with-ai";
-import { A1LessonStages } from "@/components/course/a1-u01-l01-stages";
 import { can } from "@/platform/entitlements";
 import { SlideDeck } from "@/components/course/slide-deck";
 import { SupplementalBlocks } from "@/components/course/supplemental-content";
@@ -215,6 +214,25 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
   const expandedGrammar = supplemental.flatMap((lesson) => lesson.grammar.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedVocabulary = supplemental.flatMap((lesson) => lesson.vocabulary.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
+  // Units 1–5 use the authored four-stage learning sequence as the complete Main Learning flow.
+  // Do not prepend legacy objectives or append the old grammar/vocabulary/activity blocks here.
+  if (/^a1-u0[1-5]-l\\d{2}-s$/.test(section.id) && expandedSlides.length === 4) {
+    const slides = expandedSlides.map((slide, i) => (
+      <Card key={`four-part-slide-${i}`}>
+        <p className="text-xs font-semibold uppercase tracking-wide text-accent">Main Learning · {i + 1}/4</p>
+        <h2 className="mt-1 text-lg">{slide.title}</h2>
+        <div className="mt-3"><MarkdownContent text={slide.body} lang={course.target} /></div>
+        {i === 3 ? (
+          <div className="mt-5 grid gap-3">
+            <DoneButton unit={unit} section={section} activity="learn" done={done} />
+            <AiPractice context={context} activity="grammar" />
+          </div>
+        ) : null}
+      </Card>
+    ));
+    return <SlideDeck title={t("Main Learning")} slides={slides} storageKey={`${section.id}/main-learning-v2`} onBack={onBack} />;
+  }
+
   const slides = [
     ...(section.goals.length ? [<Card key="goals"><h2 className="text-lg">{t("You will be able to")}</h2><ul className="mt-2 list-disc ps-5 text-sm">{section.goals.map((g) => <li key={g}><RichText text={g} lang={course.target} /></li>)}</ul></Card>] : []),
     ...(expandedObjectives.length ? [<SupplementalBlocks key="expanded-objectives" title="Expanded learning objectives" blocks={expandedObjectives} lang={course.target} />] : []),
@@ -317,9 +335,6 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
 }
 
 export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext }) {
-  if (props.section.id === "a1-u01-l01-s" && (activity === "learn" || activity === "listen" || activity === "speak" || activity === "practice" || activity === "review")) {
-    return <A1LessonStages {...props} activity={activity} done={done} />;
-  }
   if (activity === "learn" || activity === "compare") return <LearnSlides {...props} done={done} />;
   if (activity === "listen") return <ListenSlides {...props} done={done} />;
   if (activity === "speak") return <SpeakSlides {...props} done={done} />;
