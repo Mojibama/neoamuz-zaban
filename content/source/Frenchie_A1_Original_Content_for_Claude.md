@@ -856,9 +856,6 @@ Keep the conjugated verb inside the negative frame: subject + ne/n' + verb + pas
 - **[PLAY]** Non, je ne travaille pas le soir. — No, I do not work in the evening.
 - **[PLAY]** Elle n'est pas ici. — She is not here.
 
-**Meaning and use**
-Choose the correct verb first, then place ne/n' ... pas around that conjugated verb. Reuse familiar affirmative and negative patterns. Listen for pas and the verb form to identify a negative answer. Do not introduce advanced negative forms such as ne ... jamais yet.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu es étudiant ?
 - B: Oui, je suis étudiant.
@@ -866,6 +863,9 @@ Choose the correct verb first, then place ne/n' ... pas around that conjugated v
 - B: Non, je n'ai pas d'ordinateur.
 - A: Tu travailles le week-end ?
 - B: Non, je ne travaille pas le week-end.
+
+**Meaning and use**
+Choose the correct verb first, then place ne/n' ... pas around that conjugated verb. Reuse familiar affirmative and negative patterns. Listen for pas and the verb form to identify a negative answer. Do not introduce advanced negative forms such as ne ... jamais yet.
 
 **Practice**
 1. Make negative: Elle est ici.
@@ -906,14 +906,14 @@ Choose the correct verb first, then place ne/n' ... pas around that conjugated v
 - **[PLAY]** Je mange du pain. — I eat some bread.
 - **[PLAY]** Je bois de l'eau. — I drink water.
 
-**Meaning and use**
-French often uses partitive articles (**du, de la, de l', des**) to talk about an unspecified quantity of food or drink. The article depends on the noun. After a negative expression, the partitive often becomes **de/d'**: **Je ne bois pas de café.**
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu prends du café ?
 - B: Non, je bois du thé.
 - A: Tu manges du fromage ?
 - B: Oui, j'aime beaucoup le fromage.
+
+**Meaning and use**
+French often uses partitive articles (**du, de la, de l', des**) to talk about an unspecified quantity of food or drink. The article depends on the noun. After a negative expression, the partitive often becomes **de/d'**: **Je ne bois pas de café.**
 
 **Practice**
 1. Complete: `Je bois ______ eau.`
@@ -943,14 +943,14 @@ French often uses partitive articles (**du, de la, de l', des**) to talk about a
 - **[PLAY]** À emporter. — To take away.
 - **[PLAY]** C'est tout, merci. — That's all, thank you.
 
-**Meaning and use**
-**Je voudrais** is a polite way to say “I would like.” It is more courteous than simply naming an item. In a café, staff may ask **Vous désirez ?** or **Sur place ou à emporter ?**
-
 **Mini-dialogue [PLAY ALL]**
 - Serveur: Bonjour, vous désirez ?
 - Client: Je voudrais un thé et un croissant, s'il vous plaît.
 - Serveur: Sur place ou à emporter ?
 - Client: Sur place, merci.
+
+**Meaning and use**
+**Je voudrais** is a polite way to say “I would like.” It is more courteous than simply naming an item. In a café, staff may ask **Vous désirez ?** or **Sur place ou à emporter ?**
 
 **Practice**
 1. Which is more polite: `Je voudrais un café` or `Café`?
@@ -980,15 +980,15 @@ French often uses partitive articles (**du, de la, de l', des**) to talk about a
 - **[PLAY]** L'addition, s'il vous plaît. — The bill, please.
 - **[PLAY]** C'était très bon. — It was very good.
 
-**Meaning and use**
-A restaurant meal may be organized as **entrée**, **plat**, and **dessert**. In French restaurant vocabulary, **entrée** usually means starter, not the English “main entrée.” **L'addition** is the bill.
-
 **Mini-dialogue [PLAY ALL]**
 - Client: Bonsoir. Une table pour deux, s'il vous plaît.
 - Serveuse: Bien sûr. Voici la carte.
 - Client: Comme plat, je voudrais le poulet.
 - Serveuse: Très bien.
 - Client: L'addition, s'il vous plaît.
+
+**Meaning and use**
+A restaurant meal may be organized as **entrée**, **plat**, and **dessert**. In French restaurant vocabulary, **entrée** usually means starter, not the English “main entrée.” **L'addition** is the bill.
 
 **Practice**
 1. Translate: “A table for two, please.”
@@ -1018,14 +1018,14 @@ A restaurant meal may be organized as **entrée**, **plat**, and **dessert**. In
 - **[PLAY]** avec du lait — with milk
 - **[PLAY]** Je suis végétarien. / Je suis végétarienne. — I'm vegetarian.
 
-**Meaning and use**
-After a quantity expression such as **un kilo**, **un peu**, or **beaucoup**, use **de/d'**: **un kilo de pommes**, **beaucoup d'eau**. **Avec** and **sans** are useful for simple preferences and requests.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Vous prenez du sucre ?
 - B: Non, merci. Un café sans sucre.
 - A: Et du lait ?
 - B: Un peu de lait, s'il vous plaît.
+
+**Meaning and use**
+After a quantity expression such as **un kilo**, **un peu**, or **beaucoup**, use **de/d'**: **un kilo de pommes**, **beaucoup d'eau**. **Avec** and **sans** are useful for simple preferences and requests.
 
 **Practice**
 1. Complete: `un kilo ______ tomates`
@@ -1061,14 +1061,14 @@ After a quantity expression such as **un kilo**, **un peu**, or **beaucoup**, us
 - **[PLAY]** le jardin — garden
 - **[PLAY]** J'habite dans un appartement. — I live in an apartment.
 
-**Meaning and use**
-Use **habiter** or **vivre** to talk about where you live. **Dans** means “in/inside” and is used for a home or building: **dans un appartement**. **À** is used with a town or city: **à Paris**.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu habites dans une maison ?
 - B: Non, j'habite dans un appartement.
 - A: Il y a combien de chambres ?
 - B: Il y a deux chambres.
+
+**Meaning and use**
+Use **habiter** or **vivre** to talk about where you live. **Dans** means “in/inside” and is used for a home or building: **dans un appartement**. **À** is used with a town or city: **à Paris**.
 
 **Practice**
 1. Complete: `J'habite ______ un appartement.`
@@ -1098,14 +1098,14 @@ Use **habiter** or **vivre** to talk about where you live. **Dans** means “in/
 - **[PLAY]** une lampe — a lamp
 - **[PLAY]** Il y a une table. — There is a table.
 
-**Meaning and use**
-French uses **il y a** for both “there is” and “there are.” The expression does not change for singular and plural: **Il y a une chaise. / Il y a trois chaises.** This differs from English, which changes the verb.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Qu'est-ce qu'il y a dans le salon ?
 - B: Il y a un canapé, une table et deux lampes.
 - A: Il y a une télévision ?
 - B: Oui, près de la fenêtre.
+
+**Meaning and use**
+French uses **il y a** for both “there is” and “there are.” The expression does not change for singular and plural: **Il y a une chaise. / Il y a trois chaises.** This differs from English, which changes the verb.
 
 **Practice**
 1. Translate: “There are two chairs.”
@@ -1135,14 +1135,14 @@ French uses **il y a** for both “there is” and “there are.” The expressi
 - **[PLAY]** Le livre est sur la table. — The book is on the table.
 - **[PLAY]** Les clés sont dans le sac. — The keys are in the bag.
 
-**Meaning and use**
-Use **être** to locate a specific object: **Le livre est sur la table.** The preposition **à côté de** is followed by the relevant noun phrase. In everyday speech, location descriptions often combine **il y a** and a preposition.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Où sont les clés ?
 - B: Elles sont sur la table.
 - A: Et le téléphone ?
 - B: Il est dans le sac.
+
+**Meaning and use**
+Use **être** to locate a specific object: **Le livre est sur la table.** The preposition **à côté de** is followed by the relevant noun phrase. In everyday speech, location descriptions often combine **il y a** and a preposition.
 
 **Practice**
 1. Complete: `Le chat est ______ la table.` (under)
@@ -1172,14 +1172,14 @@ Use **être** to locate a specific object: **Le livre est sur la table.** The pr
 - **[PLAY]** Mon appartement est petit mais confortable. — My apartment is small but comfortable.
 - **[PLAY]** J'aime ma cuisine. — I like my kitchen.
 
-**Meaning and use**
-Adjectives usually agree with the noun they describe. Their position varies: many common descriptive adjectives follow the noun, while some frequent short adjectives come before it. At A1, learn each adjective in a useful phrase rather than relying on one universal word-order rule.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Comment est ta maison ?
 - B: Elle est petite, calme et lumineuse.
 - A: Tu l'aimes ?
 - B: Oui, elle est très confortable.
+
+**Meaning and use**
+Adjectives usually agree with the noun they describe. Their position varies: many common descriptive adjectives follow the noun, while some frequent short adjectives come before it. At A1, learn each adjective in a useful phrase rather than relying on one universal word-order rule.
 
 **Practice**
 1. Feminine form of `lumineux`: ______.
@@ -1215,14 +1215,14 @@ Adjectives usually agree with the noun they describe. Their position varies: man
 - **[PLAY]** le parc — park
 - **[PLAY]** Je vais à la gare. — I'm going to the station.
 
-**Meaning and use**
-Use **aller à** to say you are going to a place. The preposition contracts with articles: **à + le = au**, **à + les = aux**. Before a feminine noun or a vowel sound, use **à la** or **à l'**.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Où vas-tu ?
 - B: Je vais à la pharmacie.
 - A: Et après ?
 - B: Je vais au supermarché.
+
+**Meaning and use**
+Use **aller à** to say you are going to a place. The preposition contracts with articles: **à + le = au**, **à + les = aux**. Before a feminine noun or a vowel sound, use **à la** or **à l'**.
 
 **Practice**
 1. Complete: `Je vais ______ cinéma.` (masculine noun with le)
@@ -1251,14 +1251,14 @@ Use **aller à** to say you are going to a place. The preposition contracts with
 - **[PLAY]** tout droit — straight ahead
 - **[PLAY]** au coin de la rue — at the street corner
 
-**Meaning and use**
-**Où est… ?** asks for a location. A short answer can begin with **C'est…**. **Près de** and **loin de** describe distance; **à gauche** and **à droite** describe direction.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Excusez-moi, où est la gare ?
 - B: Allez tout droit. C'est à gauche.
 - A: C'est loin ?
 - B: Non, c'est près d'ici.
+
+**Meaning and use**
+**Où est… ?** asks for a location. A short answer can begin with **C'est…**. **Près de** and **loin de** describe distance; **à gauche** and **à droite** describe direction.
 
 **Practice**
 1. Translate: “Where is the pharmacy?”
@@ -1286,14 +1286,14 @@ Use **aller à** to say you are going to a place. The preposition contracts with
 - **[PLAY]** Continuez jusqu'au feu. — Continue to the traffic light.
 - **[PLAY]** Prenez la première rue. — Take the first street.
 
-**Meaning and use**
-These are polite/plural commands using **vous** forms. The imperative is used to give instructions. For a polite stranger, use **Allez**, **Tournez**, and **Prenez** rather than informal commands.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Pour aller au musée, s'il vous plaît ?
 - B: Allez tout droit, puis tournez à droite.
 - A: Et ensuite ?
 - B: Prenez la première rue à gauche.
+
+**Meaning and use**
+These are polite/plural commands using **vous** forms. The imperative is used to give instructions. For a polite stranger, use **Allez**, **Tournez**, and **Prenez** rather than informal commands.
 
 **Practice**
 1. Which means “turn left”: `Tournez à gauche` / `Tournez à droite`?
@@ -1324,14 +1324,14 @@ These are polite/plural commands using **vous** forms. The imperative is used to
 - **[PLAY]** Je vais au travail en bus. — I go to work by bus.
 - **[PLAY]** C'est combien de stations ? — How many stops is it?
 
-**Meaning and use**
-Use **en** with many forms of transport: **en bus**, **en train**, **en voiture**. Use **à pied** for walking and **à vélo** for cycling. The preposition is part of the expression and should be learned with the transport word.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu vas au centre-ville comment ?
 - B: Je prends le métro.
 - A: C'est loin ?
 - B: Non, c'est cinq stations.
+
+**Meaning and use**
+Use **en** with many forms of transport: **en bus**, **en train**, **en voiture**. Use **à pied** for walking and **à vélo** for cycling. The preposition is part of the expression and should be learned with the transport word.
 
 **Practice**
 1. Complete: `Je vais à l'école ______ bus.`
@@ -1367,14 +1367,14 @@ Use **en** with many forms of transport: **en bus**, **en train**, **en voiture*
 - **[PLAY]** Non, c'est tout. — No, that's all.
 - **[PLAY]** autre chose — anything else
 
-**Meaning and use**
-**Je cherche…** is a useful way to explain what you are looking for. **Vous avez… ?** asks whether the shop has an item. **Je voudrais…** is a polite request. Demonstratives such as **ce/cette/ces** point to a specific item.
-
 **Mini-dialogue [PLAY ALL]**
 - Vendeur: Bonjour, je peux vous aider ?
 - Client: Oui, je cherche un cadeau.
 - Vendeur: Vous cherchez quelque chose en particulier ?
 - Client: Je voudrais cette boîte, s'il vous plaît.
+
+**Meaning and use**
+**Je cherche…** is a useful way to explain what you are looking for. **Vous avez… ?** asks whether the shop has an item. **Je voudrais…** is a polite request. Demonstratives such as **ce/cette/ces** point to a specific item.
 
 **Practice**
 1. Translate: “I'm looking for a gift.”
@@ -1405,14 +1405,14 @@ Use **en** with many forms of transport: **en bus**, **en train**, **en voiture*
 - **[PLAY]** trente, quarante, cinquante, soixante
 - **[PLAY]** soixante-dix, quatre-vingts, quatre-vingt-dix, cent
 
-**Meaning and use**
-French numbers from 70 to 99 use combinations that may feel unfamiliar to English speakers: **soixante-dix** (60 + 10), **quatre-vingts** (4 × 20), **quatre-vingt-dix** (4 × 20 + 10). Learn them through repeated listening and price practice.
-
 **Mini-dialogue [PLAY ALL]**
 - Client: Excusez-moi, c'est combien ?
 - Vendeur: C'est trente-deux euros.
 - Client: D'accord. Ce n'est pas trop cher.
 - Vendeur: Vous le prenez ?
+
+**Meaning and use**
+French numbers from 70 to 99 use combinations that may feel unfamiliar to English speakers: **soixante-dix** (60 + 10), **quatre-vingts** (4 × 20), **quatre-vingt-dix** (4 × 20 + 10). Learn them through repeated listening and price practice.
 
 **Practice**
 1. Write 40 in French.
@@ -1443,15 +1443,15 @@ French numbers from 70 to 99 use combinations that may feel unfamiliar to Englis
 - **[PLAY]** C'est trop grand. — It's too big.
 - **[PLAY]** C'est trop petit. — It's too small.
 
-**Meaning and use**
-Color adjectives generally agree with the noun in gender and number, though some color words have special patterns. **Trop** means “too” when something exceeds what is wanted. **Quelle taille ?** is a short, natural question in a shop.
-
 **Mini-dialogue [PLAY ALL]**
 - Client: Je peux essayer cette robe ?
 - Vendeuse: Bien sûr. Quelle taille ?
 - Client: Taille M, s'il vous plaît.
 - Vendeuse: Voilà.
 - Client: Merci. Elle est un peu grande.
+
+**Meaning and use**
+Color adjectives generally agree with the noun in gender and number, though some color words have special patterns. **Trop** means “too” when something exceeds what is wanted. **Quelle taille ?** is a short, natural question in a shop.
 
 **Practice**
 1. Complete: `une chemise ______` (blue, feminine)
@@ -1481,15 +1481,15 @@ Color adjectives generally agree with the noun in gender and number, though some
 - **[PLAY]** Gardez la monnaie. — Keep the change.
 - **[PLAY]** Merci, bonne journée ! — Thank you, have a nice day!
 
-**Meaning and use**
-Use **payer par carte** for paying by card and **payer en espèces** for paying cash. A short question with **Je peux… ?** asks whether something is possible. The phrase **Voici** can accompany handing something over.
-
 **Mini-dialogue [PLAY ALL]**
 - Client: Je peux payer par carte ?
 - Vendeur: Oui, bien sûr.
 - Client: Voilà.
 - Vendeur: Merci. Bonne journée !
 - Client: Merci, au revoir !
+
+**Meaning and use**
+Use **payer par carte** for paying by card and **payer en espèces** for paying cash. A short question with **Je peux… ?** asks whether something is possible. The phrase **Voici** can accompany handing something over.
 
 **Practice**
 1. Translate: “by card”.
@@ -1524,14 +1524,14 @@ Use **payer par carte** for paying by card and **payer en espèces** for paying 
 - **[PLAY]** bien sûr — of course
 - **[PLAY]** Désolé, je ne peux pas. — Sorry, I can't.
 
-**Meaning and use**
-**Pouvoir** is followed by an infinitive: **Je peux parler**, **Tu peux venir**. It is irregular, so learn the common forms as complete chunks. The negative surrounds the conjugated verb: **Je ne peux pas venir.**
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu peux m'aider ?
 - B: Oui, bien sûr.
 - A: Tu peux ouvrir la fenêtre ?
 - B: Oui, pas de problème.
+
+**Meaning and use**
+**Pouvoir** is followed by an infinitive: **Je peux parler**, **Tu peux venir**. It is irregular, so learn the common forms as complete chunks. The negative surrounds the conjugated verb: **Je ne peux pas venir.**
 
 **Practice**
 1. Complete: `Je peux ______ français.` (speak)
@@ -1560,14 +1560,14 @@ Use **payer par carte** for paying by card and **payer en espèces** for paying 
 - **[PLAY]** De quoi avez-vous besoin ? — What do you need?
 - **[PLAY]** avoir besoin de — to need
 
-**Meaning and use**
-**Vouloir** expresses wanting and is often more direct than **je voudrais**, which is more polite. **Avoir besoin de** literally uses “to have” and must be learned as a phrase. Before a noun, the article may contract: **besoin d'un stylo**.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu veux un café ?
 - B: Oui, je voudrais un café, merci.
 - A: Tu as besoin de sucre ?
 - B: Non, merci.
+
+**Meaning and use**
+**Vouloir** expresses wanting and is often more direct than **je voudrais**, which is more polite. **Avoir besoin de** literally uses “to have” and must be learned as a phrase. Before a noun, the article may contract: **besoin d'un stylo**.
 
 **Practice**
 1. Which is more polite: `Je veux` / `Je voudrais`?
@@ -1596,14 +1596,14 @@ Use **payer par carte** for paying by card and **payer en espèces** for paying 
 - **[PLAY]** C'est possible ? — Is it possible?
 - **[PLAY]** Excusez-moi. — Excuse me.
 
-**Meaning and use**
-French often uses **pouvoir** to ask permission. Context and tone make the request polite. **Est-ce que** is a common way to form a yes/no question and can be used with normal subject–verb order.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Excusez-moi, est-ce que je peux m'asseoir ici ?
 - B: Oui, bien sûr. Allez-y.
 - A: Merci beaucoup.
 - B: Je vous en prie.
+
+**Meaning and use**
+French often uses **pouvoir** to ask permission. Context and tone make the request polite. **Est-ce que** is a common way to form a yes/no question and can be used with normal subject–verb order.
 
 **Practice**
 1. Complete: `Est-ce que je ______ entrer ?`
@@ -1633,14 +1633,14 @@ French often uses **pouvoir** to ask permission. Context and tone make the reque
 - **[PLAY]** Je comprends. — I understand.
 - **[PLAY]** Aidez-moi, s'il vous plaît. — Help me, please.
 
-**Meaning and use**
-These expressions help learners manage communication when they do not understand. The imperative with **vous** is a polite form for a teacher, stranger, or group. **Comment dit-on… ?** is a useful fixed question for asking how to say something.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Ouvrez le livre à la page dix.
 - B: Pardon, je ne comprends pas.
 - A: Ouvrez le livre, page dix.
 - B: Ah, d'accord. Merci.
+
+**Meaning and use**
+These expressions help learners manage communication when they do not understand. The imperative with **vous** is a polite form for a teacher, stranger, or group. **Comment dit-on… ?** is a useful fixed question for asking how to say something.
 
 **Practice**
 1. Translate: “I don't understand.”
@@ -1676,13 +1676,13 @@ These expressions help learners manage communication when they do not understand
 - **[PLAY]** Il neige. — It's snowing.
 - **[PLAY]** Il y a du soleil. — It's sunny.
 
-**Meaning and use**
-French commonly uses **il fait** for temperature and general weather descriptions, and **il pleut / il neige** for rain and snow. English “it” does not refer to a specific object here; French uses the impersonal **il**.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Quel temps fait-il aujourd'hui ?
 - B: Il fait froid et il pleut.
 - A: Ah bon ! Je prends mon manteau.
+
+**Meaning and use**
+French commonly uses **il fait** for temperature and general weather descriptions, and **il pleut / il neige** for rain and snow. English “it” does not refer to a specific object here; French uses the impersonal **il**.
 
 **Practice**
 1. Translate: “It's hot.”
@@ -1713,14 +1713,14 @@ French commonly uses **il fait** for temperature and general weather description
 - **[PLAY]** septembre, octobre, novembre, décembre
 - **[PLAY]** en été — in summer
 
-**Meaning and use**
-Use **en** with seasons in many general time expressions: **en été**, **en hiver**. For spring, use **au printemps**. Month names are not capitalized in French. Use **en** with months: **en juillet**.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu préfères quelle saison ?
 - B: Je préfère le printemps.
 - A: Pourquoi ?
 - B: Il fait doux et j'aime les fleurs.
+
+**Meaning and use**
+Use **en** with seasons in many general time expressions: **en été**, **en hiver**. For spring, use **au printemps**. Month names are not capitalized in French. Use **en** with months: **en juillet**.
 
 **Practice**
 1. What is `l'automne`?
@@ -1750,14 +1750,14 @@ Use **en** with seasons in many general time expressions: **en été**, **en hiv
 - **[PLAY]** Je porte un manteau. — I'm wearing a coat.
 - **[PLAY]** Je mets une veste. — I'm putting on a jacket.
 
-**Meaning and use**
-**Porter** describes what someone wears; **mettre** often describes the action of putting something on. English uses “wear” for both contexts more flexibly, so notice the difference in French.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Il fait froid. Tu portes quoi ?
 - B: Je porte un manteau et une écharpe.
 - A: Et demain ?
 - B: Je mets un pull.
+
+**Meaning and use**
+**Porter** describes what someone wears; **mettre** often describes the action of putting something on. English uses “wear” for both contexts more flexibly, so notice the difference in French.
 
 **Practice**
 1. Which verb describes wearing something: `porter` / `mettre`?
@@ -1786,14 +1786,14 @@ Use **en** with seasons in many general time expressions: **en été**, **en hiv
 - **[PLAY]** se promener — to go for a walk
 - **[PLAY]** peut-être — maybe
 
-**Meaning and use**
-The near future is formed with **aller + infinitive**: **Je vais sortir**, **Nous allons marcher**. It is useful for simple plans and intentions. Do not confuse the conjugated form of **aller** with the infinitive that follows.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Il fait beau. On va au parc ?
 - B: Bonne idée ! On va marcher.
 - A: Il va pleuvoir demain.
 - B: Alors, je vais prendre un parapluie.
+
+**Meaning and use**
+The near future is formed with **aller + infinitive**: **Je vais sortir**, **Nous allons marcher**. It is useful for simple plans and intentions. Do not confuse the conjugated form of **aller** with the infinitive that follows.
 
 **Practice**
 1. Complete: `Je vais ______ (rester) à la maison.`
@@ -1828,14 +1828,14 @@ The near future is formed with **aller + infinitive**: **Je vais sortir**, **Nou
 - **[PLAY]** ce soir — this evening
 - **[PLAY]** la semaine prochaine — next week
 
-**Meaning and use**
-Use **aller + infinitive** for the near future. The verb **aller** changes with the subject; the second verb stays in the infinitive: **je vais faire**, **tu vas sortir**, **nous allons voyager**.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Qu'est-ce que tu vas faire ce soir ?
 - B: Je vais regarder un film.
 - A: Et demain ?
 - B: Je vais travailler.
+
+**Meaning and use**
+Use **aller + infinitive** for the near future. The verb **aller** changes with the subject; the second verb stays in the infinitive: **je vais faire**, **tu vas sortir**, **nous allons voyager**.
 
 **Practice**
 1. Complete: `Tu ______ aller au cinéma.` 
@@ -1865,14 +1865,14 @@ Use **aller + infinitive** for the near future. The verb **aller** changes with 
 - **[PLAY]** Je suis en retard. — I'm late.
 - **[PLAY]** J'arrive. — I'm on my way / I'm arriving.
 
-**Meaning and use**
-**On se retrouve… ?** is a common conversational way to arrange a meeting. **Ça te va ?** checks whether a suggestion works for the other person. For a polite arrangement, adapt the wording to **vous** where appropriate.
-
 **Mini-dialogue [PLAY ALL]**
 - A: On se retrouve où ?
 - B: Devant le café.
 - A: À quinze heures ?
 - B: Oui, ça me va. À tout à l'heure !
+
+**Meaning and use**
+**On se retrouve… ?** is a common conversational way to arrange a meeting. **Ça te va ?** checks whether a suggestion works for the other person. For a polite arrangement, adapt the wording to **vous** where appropriate.
 
 **Practice**
 1. Translate: “What time shall we meet?”
@@ -1902,15 +1902,15 @@ Use **aller + infinitive** for the near future. The verb **aller** changes with 
 - **[PLAY]** On peut faire ça dimanche. — We can do that on Sunday.
 - **[PLAY]** Ça marche ! — That works!
 
-**Meaning and use**
-Use **être libre** to ask whether someone is available. **Occupé/occupée** agrees with the speaker. **On peut + infinitive** offers a possible alternative. Keep the response short and friendly.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu es libre samedi ? Tu veux venir chez moi ?
 - B: Avec plaisir ! À quelle heure ?
 - A: Vers dix-neuf heures.
 - B: Désolée, je suis occupée samedi. On peut faire ça dimanche ?
 - A: Oui, ça marche !
+
+**Meaning and use**
+Use **être libre** to ask whether someone is available. **Occupé/occupée** agrees with the speaker. **On peut + infinitive** offers a possible alternative. Keep the response short and friendly.
 
 **Practice**
 1. Translate: “Are you free on Saturday?”
