@@ -144,6 +144,7 @@ function SectionCard({ unit, section, record }: { unit: Unit; section: Section; 
 
 function UnitView({ unit, record }: { unit: Unit; record: CourseRecord }) {
   const sum = unitSummary(record, unit);
+  const curriculum = unit.curriculum;
   useEffect(() => {
     window.scrollTo(0, 0);
     progressRepository.openUnit(unit);
@@ -158,13 +159,73 @@ function UnitView({ unit, record }: { unit: Unit; record: CourseRecord }) {
         <Progress className="h-2 flex-1" value={sum.done} max={sum.total} label={unit.title} />
         {t("{done} of {total} sections", { done: sum.sections, total: unit.sections.length })}
       </div>
-      <ul className="mt-5 grid gap-4">
-        {unit.sections.map((section) => (
-          <li key={section.id}>
-            <SectionCard unit={unit} section={section} record={record} />
-          </li>
-        ))}
-      </ul>
+      {curriculum ? (
+        <div className="mt-5 grid gap-4">
+          <Card>
+            <h2 className="text-lg font-bold">Main Learning</h2>
+            <p className="mt-1 text-sm text-muted">Follow the sequence from listening and recognition to guided use.</p>
+            <ol className="mt-3 grid list-decimal gap-2 ps-5 text-sm">
+              {curriculum.mainLearningSequence.map((step) => <li key={step}>{step}</li>)}
+            </ol>
+            <h3 className="mt-4 text-sm font-semibold">Lessons and exercises</h3>
+            <ul className="mt-2 grid gap-3">
+              {unit.sections.map((section) => (
+                <li key={section.id}><SectionCard unit={unit} section={section} record={record} /></li>
+              ))}
+            </ul>
+          </Card>
+          <Card>
+            <h2 className="text-lg font-bold">Grammar</h2>
+            <h3 className="mt-3 text-sm font-semibold">Basic</h3>
+            <ul className="mt-2 grid list-disc gap-2 ps-5 text-sm">
+              {curriculum.grammar.basic.map((item) => <li key={item}>{item}</li>)}
+            </ul>
+            <h3 className="mt-4 text-sm font-semibold">Advanced</h3>
+            <ul className="mt-2 grid list-disc gap-2 ps-5 text-sm">
+              {curriculum.grammar.advanced.map((item) => <li key={item}>{item}</li>)}
+            </ul>
+            <div className="mt-4 border-t border-line pt-3">
+              <p className="text-xs font-semibold uppercase tracking-wide text-muted">Core verbs</p>
+              <ul className="mt-2 grid gap-2 text-sm">
+                {curriculum.coreVerbs.map((item) => <li key={item.verb}><strong>{item.verb}</strong> — {item.focus}</li>)}
+              </ul>
+              <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-muted">Supporting links</p>
+              <ul className="mt-2 grid gap-2 text-sm">
+                {curriculum.supportingLinks.map((item) => <li key={item.verb}><strong>{item.verb}</strong> ↔ {item.core} — {item.focus}</li>)}
+              </ul>
+            </div>
+          </Card>
+          <Card>
+            <h2 className="text-lg font-bold">New Words</h2>
+            <h3 className="mt-3 text-sm font-semibold">Basic</h3>
+            <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
+              {curriculum.newWords.basic.map((word) => <li key={word.fr} className="rounded-md bg-paper p-2"><strong lang="fr">{word.fr}</strong><span className="block text-muted">{word.en}</span></li>)}
+            </ul>
+            <h3 className="mt-4 text-sm font-semibold">Advanced</h3>
+            <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
+              {curriculum.newWords.advanced.map((word) => <li key={word.fr} className="rounded-md bg-paper p-2"><strong lang="fr">{word.fr}</strong><span className="block text-muted">{word.en}</span></li>)}
+            </ul>
+          </Card>
+          <Card>
+            <h2 className="text-lg font-bold">Practice with AI</h2>
+            <p className="mt-2 text-sm leading-6">{curriculum.aiPracticeScope}</p>
+            {unit.sections[0] ? (
+              <Link to="/course/$sectionId" params={{ sectionId: unit.sections[0].id }} className="mt-3 inline-flex rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white">
+                Start AI-supported practice
+              </Link>
+            ) : null}
+            <p className="mt-2 text-xs text-muted">AI practice is available from the lesson learning screen and uses the lesson context.</p>
+          </Card>
+        </div>
+      ) : (
+        <ul className="mt-5 grid gap-4">
+          {unit.sections.map((section) => (
+            <li key={section.id}>
+              <SectionCard unit={unit} section={section} record={record} />
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }
