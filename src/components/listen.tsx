@@ -1,9 +1,25 @@
+import { useEffect, useState } from "react";
 import { t } from "@/lib/i18n";
 import { Volume2 } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { speak } from "@/lib/speech";
+import { canSpeak, speak, speechSettings } from "@/lib/speech";
+import { voiceAvailable } from "@/lib/speech-engine";
 
 export function ListenButton({ text, label = t("Listen"), className, code }: { text: string; label?: string; className?: string; code?: string }) {
+  const [voiceReady, setVoiceReady] = useState<boolean | null>(null);
+  useEffect(() => {
+    let live = true;
+    setVoiceReady(null);
+    void voiceAvailable(speechSettings(code).lang).then((available) => {
+      if (live) setVoiceReady(available);
+    });
+    return () => { live = false; };
+  }, [code]);
+
+  if (!canSpeak() || voiceReady !== true) {
+    return <span className={cn("inline-flex items-center rounded-xl bg-card px-3 py-2 text-sm text-muted", className)}>{text}</span>;
+  }
+
   return (
     <button
       type="button"
