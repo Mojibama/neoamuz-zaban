@@ -8,7 +8,7 @@ export function ListenButton({ text, label = t("Listen"), className, code }: { t
     <button
       type="button"
       className={cn(
-        "inline-flex h-12 items-center gap-2 rounded-2xl border border-[#f2c9ad] bg-[#ed6a1a] px-4 text-sm font-semibold text-white shadow-sm transition-[background-color,transform] duration-[var(--motion-quick)] ease-[var(--ease-out)] hover:bg-[#d85b12] active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+        "inline-flex h-11 items-center gap-2 rounded-full border border-line bg-card px-3 text-sm font-medium text-ink transition-[background-color,transform] duration-[var(--motion-quick)] ease-[var(--ease-out)] hover:bg-paper-deep active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
         className,
       )}
       onClick={() => speak(text, code)}
