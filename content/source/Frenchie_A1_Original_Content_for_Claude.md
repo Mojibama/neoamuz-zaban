@@ -108,10 +108,12 @@ The following structured map is part of the canonical authored course content. T
         }
       ],
       "mainLearningSequence": [
-        "Greeting and responding: Bonjour, Salut, Ça va ?",
-        "Introducing yourself with être and s'appeler",
-        "Asking another person's name and identifying them",
-        "Adding venir de / habiter à as optional supporting information; closing politely"
+        "Listen and identify the Core verbs in short, meaningful phrases.",
+        "Recognise how each Core verb changes the meaning of a simple sentence or question.",
+        "Listen to and identify the useful expressions and short dialogue patterns.",
+        "Listen to and recognise the four Basic New Words before reading their spelling.",
+        "Practise the linked Supporting verbs and Advanced expressions in a new but familiar context.",
+        "Combine Core and Supporting verbs, Basic and Advanced words in a short guided conversation."
       ],
       "grammar": {
         "basic": [
@@ -202,10 +204,12 @@ The following structured map is part of the canonical authored course content. T
         }
       ],
       "mainLearningSequence": [
-        "Ask and answer age with avoir + number + ans",
-        "Ask which languages someone speaks and answer with parler",
-        "Ask and answer where someone lives with habiter à",
-        "Spell a name and exchange a simple number or origin detail"
+        "Listen and identify avoir, parler and habiter in short personal-information exchanges.",
+        "Use Core verbs to ask and answer about age, languages and residence.",
+        "Recognise the question and answer patterns used to request personal information.",
+        "Listen to and recognise the four Basic New Words before reading their spelling.",
+        "Practise donner, épeler and venir as Supporting verbs in short exchanges.",
+        "Combine the information in a short profile and follow-up conversation."
       ],
       "grammar": {
         "basic": [
@@ -296,10 +300,12 @@ The following structured map is part of the canonical authored course content. T
         }
       ],
       "mainLearningSequence": [
-        "Name close family members and say who they are using c'est / il est / elle est",
-        "Give names and ages with s'appeler and avoir",
-        "Describe one simple characteristic using être and décrire",
-        "Add a familiar resemblance or living detail with ressembler à / vivre"
+        "Listen and identify avoir, être and s'appeler in family introductions.",
+        "Use Core verbs to give names, ages and family relationships.",
+        "Recognise short expressions for identifying and describing people.",
+        "Listen to and recognise the four Basic New Words before reading their spelling.",
+        "Practise ressembler, décrire and vivre with familiar people and places.",
+        "Introduce and describe two people in a short guided conversation."
       ],
       "grammar": {
         "basic": [
@@ -390,10 +396,12 @@ The following structured map is part of the canonical authored course content. T
         }
       ],
       "mainLearningSequence": [
-        "Recognise routine verbs in short spoken statements",
-        "Say when you wake up and get up using se réveiller and se lever",
-        "Use prendre for breakfast and common daily actions",
-        "Add commencer, dormir and manger to build a short routine in time order"
+        "Listen and identify se lever, se réveiller and prendre in routine statements.",
+        "Use Core verbs to describe waking up, getting up and breakfast.",
+        "Recognise time expressions and the order of daily activities.",
+        "Listen to and recognise the four Basic New Words before reading their spelling.",
+        "Practise commencer, dormir and manger in a simple daily routine.",
+        "Combine the verbs and time expressions to describe a typical day."
       ],
       "grammar": {
         "basic": [
@@ -484,10 +492,12 @@ The following structured map is part of the canonical authored course content. T
         }
       ],
       "mainLearningSequence": [
-        "Recognise and express likes with aimer + noun / infinitive",
-        "Compare two options with préférer",
-        "Talk about activities with faire and common leisure expressions",
-        "Strengthen opinions with adorer / détester and add jouer à / jouer de patterns"
+        "Listen and identify aimer, préférer and faire in conversations about free time.",
+        "Use Core verbs to express likes, preferences and activities.",
+        "Recognise common question and answer expressions about hobbies.",
+        "Listen to and recognise the four Basic New Words before reading their spelling.",
+        "Practise adorer, détester and jouer to express stronger opinions and name activities.",
+        "Combine preferences and hobbies in a short conversation."
       ],
       "grammar": {
         "basic": [
