@@ -172,6 +172,87 @@
             "Recognize and use at least three common greetings.",
             "Introduce yourself with Je suis…",
             "Choose between a familiar and a more neutral greeting."
+          ],
+          "supplemental": [
+            {
+              "id": "a1-u01-l01",
+              "sectionId": "a1-u01-l01-s",
+              "title": "Greetings and First Introductions",
+              "sourceFile": "a1-u01-l01.md",
+              "provenance": "NeoAmuz original A1 content; editorial review pending",
+              "objectives": [
+                {
+                  "title": "Learning objectives",
+                  "body": "Recognize common greetings and choose an appropriate greeting.\nGreet someone and introduce yourself with a simple être sentence.\nRecognize saluer in common greeting expressions."
+                }
+              ],
+              "slides": [
+                {
+                  "title": "Listen and recognize",
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Bonjour ! — Hello / Good morning!\n- Salut ! — Hi / Bye!\n- Bonsoir ! — Good evening!\n- Au revoir ! — Goodbye!\n- Je suis Alex. — I am Alex.\n- Je suis Emma. — I am Emma.\n- Enchanté ! — Pleased to meet you! (masculine speaker)\n- Enchantée ! — Pleased to meet you! (feminine speaker)"
+                },
+                {
+                  "title": "Speak and use it",
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour !\nB: Bonjour !\nA: Je suis Alex. Enchanté !\nB: Je suis Emma. Enchantée !\nA: Au revoir, Emma !\nB: Au revoir, Alex !\n\nTask: Say hello, introduce yourself with Je suis…, say Enchanté(e), and say goodbye."
+                },
+                {
+                  "title": "Notice the grammar",
+                  "body": "Use bonjour in most daytime first encounters and bonsoir in the evening. Salut is informal and can mean either hi or bye. Je suis gives a simple introduction with être. Enchanté(e) is a conventional response when meeting someone. The verb saluer is useful for describing the act of greeting, while the expressions above are the forms learners should use first."
+                },
+                {
+                  "title": "Read and write",
+                  "body": "Review spelling after oral practice.\n\n1. Choose the appropriate daytime greeting: Bonjour / Bonsoir.\nAnswer: Bonjour\n\n2. Complete: Je ______ Alex.\nAnswer: suis\n\n3. Choose the informal greeting: Bonjour / Salut.\nAnswer: Salut"
+                }
+              ],
+              "grammar": [
+                {
+                  "title": "Grammar focus",
+                  "body": "Use bonjour in most daytime first encounters and bonsoir in the evening. Salut is informal and can mean either hi or bye. Je suis gives a simple introduction with être. Enchanté(e) is a conventional response when meeting someone. The verb saluer is useful for describing the act of greeting, while the expressions above are the forms learners should use first."
+                }
+              ],
+              "vocabulary": [
+                {
+                  "title": "Core vocabulary",
+                  "body": "bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here"
+                }
+              ],
+              "expressions": [
+                {
+                  "title": "Useful expressions",
+                  "body": "- Bonjour ! — Hello / Good morning!\n- Salut ! — Hi / Bye!\n- Bonsoir ! — Good evening!\n- Au revoir ! — Goodbye!\n- Je suis Alex. — I am Alex.\n- Je suis Emma. — I am Emma.\n- Enchanté ! — Pleased to meet you! (masculine speaker)\n- Enchantée ! — Pleased to meet you! (feminine speaker)"
+                }
+              ],
+              "dialogues": [
+                {
+                  "title": "Guided dialogue",
+                  "body": "A: Bonjour !\nB: Bonjour !\nA: Je suis Alex. Enchanté !\nB: Je suis Emma. Enchantée !\nA: Au revoir, Emma !\nB: Au revoir, Alex !"
+                }
+              ],
+              "writing": [
+                {
+                  "title": "Short written practice",
+                  "body": "1. Choose the appropriate daytime greeting: Bonjour / Bonsoir.\nAnswer: Bonjour\n\n2. Complete: Je ______ Alex.\nAnswer: suis\n\n3. Choose the informal greeting: Bonjour / Salut.\nAnswer: Salut"
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Listening and speaking practice",
+                  "body": "Listen without reading, listen again for meaning, repeat the phrases, answer short questions, then review spelling."
+                }
+              ],
+              "assessment": [
+                {
+                  "title": "Success criteria",
+                  "body": "- Recognize and use at least three common greetings.\n- Introduce yourself with Je suis…\n- Choose between a familiar and a more neutral greeting."
+                }
+              ],
+              "aiContext": [
+                {
+                  "title": "Provider-independent AI tutor instructions",
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l01\",\n  \"topic\": \"Greetings and First Introductions\",\n  \"objectives\": [\n    \"Recognize common greetings and choose an appropriate greeting.\",\n    \"Greet someone and introduce yourself with a simple être sentence.\",\n    \"Recognize saluer in common greeting expressions.\"\n  ],\n  \"grammarScope\": [\n    \"Use bonjour in most daytime first encounters and bonsoir in the evening. Salut is informal and can mean either hi or bye. Je suis gives a simple introduction with être. Enchanté(e) is a conventional response when meeting someone. The verb saluer is useful for describing the act of greeting, while the expressions above are the forms learners should use first.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Bonjour !\",\n    \"Salut !\",\n    \"Bonsoir !\",\n    \"Au revoir !\",\n    \"Je suis Alex.\",\n    \"Je suis Emma.\",\n    \"Enchanté !\",\n    \"Enchantée !\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Say hello, introduce yourself with Je suis…, say Enchanté(e), and say goodbye.\"\n}"
+                }
+              ]
+            }
           ]
         },
         {
@@ -281,6 +362,87 @@
             "Ask and answer a name question.",
             "Use je m'appelle and recognise il/elle s'appelle.",
             "Distinguish tu and vous in the model questions."
+          ],
+          "supplemental": [
+            {
+              "id": "a1-u01-l02",
+              "sectionId": "a1-u01-l02-s",
+              "title": "Names: s'appeler and dire",
+              "sourceFile": "a1-u01-l02.md",
+              "provenance": "NeoAmuz original A1 content; editorial review pending",
+              "objectives": [
+                {
+                  "title": "Learning objectives",
+                  "body": "Ask someone their name and give your own name.\nRecognize and use je m'appelle and tu t'appelles.\nUnderstand dire in the expression Je vous dis… / Je te dis… at a basic recognition level."
+                }
+              ],
+              "slides": [
+                {
+                  "title": "Listen and recognize",
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Comment tu t'appelles ? — What's your name? (informal)\n- Comment vous appelez-vous ? — What's your name? (polite)\n- Je m'appelle Lina. — My name is Lina.\n- Il s'appelle Paul. — His name is Paul.\n- Elle s'appelle Emma. — Her name is Emma.\n- Et toi ? — And you? (informal)\n- Et vous ? — And you? (polite)\n- Je te dis mon prénom. — I'll tell you my first name."
+                },
+                {
+                  "title": "Speak and use it",
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour ! Comment tu t'appelles ?\nB: Je m'appelle Lina. Et toi ?\nA: Je m'appelle Paul.\nB: Enchantée, Paul !\nA: Enchanté, Lina !\n\nTask: Ask a partner's name, answer with Je m'appelle…, and ask Et toi ?"
+                },
+                {
+                  "title": "Notice the grammar",
+                  "body": "s'appeler is a pronominal verb. Learn the useful forms as complete sound patterns first: je m'appelle, tu t'appelles, il s'appelle and elle s'appelle. Dire means to say or tell; at this stage, recognise it in short expressions rather than learning its full conjugation. Use tu with friends and people you know; use vous for polite or plural address."
+                },
+                {
+                  "title": "Read and write",
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Je m'______ Lina.\nAnswer: appelle\n\n2. Choose the informal question: Comment tu t'appelles ? / Comment vous appelez-vous ?\nAnswer: Comment tu t'appelles ?\n\n3. Complete: Elle s'______ Emma.\nAnswer: appelle"
+                }
+              ],
+              "grammar": [
+                {
+                  "title": "Grammar focus",
+                  "body": "s'appeler is a pronominal verb. Learn the useful forms as complete sound patterns first: je m'appelle, tu t'appelles, il s'appelle and elle s'appelle. Dire means to say or tell; at this stage, recognise it in short expressions rather than learning its full conjugation. Use tu with friends and people you know; use vous for polite or plural address."
+                }
+              ],
+              "vocabulary": [
+                {
+                  "title": "Core vocabulary",
+                  "body": "bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here"
+                }
+              ],
+              "expressions": [
+                {
+                  "title": "Useful expressions",
+                  "body": "- Comment tu t'appelles ? — What's your name? (informal)\n- Comment vous appelez-vous ? — What's your name? (polite)\n- Je m'appelle Lina. — My name is Lina.\n- Il s'appelle Paul. — His name is Paul.\n- Elle s'appelle Emma. — Her name is Emma.\n- Et toi ? — And you? (informal)\n- Et vous ? — And you? (polite)\n- Je te dis mon prénom. — I'll tell you my first name."
+                }
+              ],
+              "dialogues": [
+                {
+                  "title": "Guided dialogue",
+                  "body": "A: Bonjour ! Comment tu t'appelles ?\nB: Je m'appelle Lina. Et toi ?\nA: Je m'appelle Paul.\nB: Enchantée, Paul !\nA: Enchanté, Lina !"
+                }
+              ],
+              "writing": [
+                {
+                  "title": "Short written practice",
+                  "body": "1. Complete: Je m'______ Lina.\nAnswer: appelle\n\n2. Choose the informal question: Comment tu t'appelles ? / Comment vous appelez-vous ?\nAnswer: Comment tu t'appelles ?\n\n3. Complete: Elle s'______ Emma.\nAnswer: appelle"
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Listening and speaking practice",
+                  "body": "Listen without reading, listen again for meaning, repeat the phrases, answer short questions, then review spelling."
+                }
+              ],
+              "assessment": [
+                {
+                  "title": "Success criteria",
+                  "body": "- Ask and answer a name question.\n- Use je m'appelle and recognise il/elle s'appelle.\n- Distinguish tu and vous in the model questions."
+                }
+              ],
+              "aiContext": [
+                {
+                  "title": "Provider-independent AI tutor instructions",
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l02\",\n  \"topic\": \"Names: s'appeler and dire\",\n  \"objectives\": [\n    \"Ask someone their name and give your own name.\",\n    \"Recognize and use je m'appelle and tu t'appelles.\",\n    \"Understand dire in the expression Je vous dis… / Je te dis… at a basic recognition level.\"\n  ],\n  \"grammarScope\": [\n    \"s'appeler is a pronominal verb. Learn the useful forms as complete sound patterns first: je m'appelle, tu t'appelles, il s'appelle and elle s'appelle. Dire means to say or tell; at this stage, recognise it in short expressions rather than learning its full conjugation. Use tu with friends and people you know; use vous for polite or plural address.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Comment tu t'appelles ?\",\n    \"Comment vous appelez-vous ?\",\n    \"Je m'appelle Lina.\",\n    \"Il s'appelle Paul.\",\n    \"Elle s'appelle Emma.\",\n    \"Et toi ?\",\n    \"Et vous ?\",\n    \"Je te dis mon prénom.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask a partner's name, answer with Je m'appelle…, and ask Et toi ?\"\n}"
+                }
+              ]
+            }
           ]
         },
         {
@@ -390,6 +552,87 @@
             "Recognize Ça va ? as a question about well-being.",
             "Give a short positive or neutral response.",
             "Recognize Comment allez-vous ? as the polite form."
+          ],
+          "supplemental": [
+            {
+              "id": "a1-u01-l03",
+              "sectionId": "a1-u01-l03-s",
+              "title": "Asking How Someone Is: aller",
+              "sourceFile": "a1-u01-l03.md",
+              "provenance": "NeoAmuz original A1 content; editorial review pending",
+              "objectives": [
+                {
+                  "title": "Learning objectives",
+                  "body": "Recognize aller in the common expression Ça va ?\nAsk how someone is and give a short response.\nContinue a first-meeting conversation with a polite follow-up."
+                }
+              ],
+              "slides": [
+                {
+                  "title": "Listen and recognize",
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Ça va ? — How are you? / Is it going well?\n- Ça va bien, merci. — I'm well, thank you.\n- Très bien, merci. — Very well, thank you.\n- Comme ci, comme ça. — So-so.\n- Ça ne va pas très bien. — I'm not doing very well.\n- Et toi ? — And you?\n- Et vous ? — And you? (polite)\n- Comment allez-vous ? — How are you? (polite)"
+                },
+                {
+                  "title": "Speak and use it",
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour, Emma ! Ça va ?\nB: Ça va bien, merci. Et toi ?\nA: Très bien, merci !\nB: Enchantée de te rencontrer.\nA: Moi aussi !\n\nTask: Ask two people Ça va ? and answer with two different short responses."
+                },
+                {
+                  "title": "Notice the grammar",
+                  "body": "Ça va ? is one of the most common ways to ask how someone is. The expression comes from aller, but learn it first as a complete everyday phrase. Comment allez-vous ? is a more formal question. A short Ça va bien, merci is a natural answer; learners do not need the full conjugation of aller yet."
+                },
+                {
+                  "title": "Read and write",
+                  "body": "Review spelling after oral practice.\n\n1. Choose a natural answer to Ça va ?: Ça va bien, merci / Je m'appelle Paul.\nAnswer: Ça va bien, merci\n\n2. Complete the expression: Comment ______-vous ?\nAnswer: allez\n\n3. Match the question Ça va ? with its meaning: What's your name? / How are you?\nAnswer: How are you?"
+                }
+              ],
+              "grammar": [
+                {
+                  "title": "Grammar focus",
+                  "body": "Ça va ? is one of the most common ways to ask how someone is. The expression comes from aller, but learn it first as a complete everyday phrase. Comment allez-vous ? is a more formal question. A short Ça va bien, merci is a natural answer; learners do not need the full conjugation of aller yet."
+                }
+              ],
+              "vocabulary": [
+                {
+                  "title": "Core vocabulary",
+                  "body": "bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here"
+                }
+              ],
+              "expressions": [
+                {
+                  "title": "Useful expressions",
+                  "body": "- Ça va ? — How are you? / Is it going well?\n- Ça va bien, merci. — I'm well, thank you.\n- Très bien, merci. — Very well, thank you.\n- Comme ci, comme ça. — So-so.\n- Ça ne va pas très bien. — I'm not doing very well.\n- Et toi ? — And you?\n- Et vous ? — And you? (polite)\n- Comment allez-vous ? — How are you? (polite)"
+                }
+              ],
+              "dialogues": [
+                {
+                  "title": "Guided dialogue",
+                  "body": "A: Bonjour, Emma ! Ça va ?\nB: Ça va bien, merci. Et toi ?\nA: Très bien, merci !\nB: Enchantée de te rencontrer.\nA: Moi aussi !"
+                }
+              ],
+              "writing": [
+                {
+                  "title": "Short written practice",
+                  "body": "1. Choose a natural answer to Ça va ?: Ça va bien, merci / Je m'appelle Paul.\nAnswer: Ça va bien, merci\n\n2. Complete the expression: Comment ______-vous ?\nAnswer: allez\n\n3. Match the question Ça va ? with its meaning: What's your name? / How are you?\nAnswer: How are you?"
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Listening and speaking practice",
+                  "body": "Listen without reading, listen again for meaning, repeat the phrases, answer short questions, then review spelling."
+                }
+              ],
+              "assessment": [
+                {
+                  "title": "Success criteria",
+                  "body": "- Recognize Ça va ? as a question about well-being.\n- Give a short positive or neutral response.\n- Recognize Comment allez-vous ? as the polite form."
+                }
+              ],
+              "aiContext": [
+                {
+                  "title": "Provider-independent AI tutor instructions",
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l03\",\n  \"topic\": \"Asking How Someone Is: aller\",\n  \"objectives\": [\n    \"Recognize aller in the common expression Ça va ?\",\n    \"Ask how someone is and give a short response.\",\n    \"Continue a first-meeting conversation with a polite follow-up.\"\n  ],\n  \"grammarScope\": [\n    \"Ça va ? is one of the most common ways to ask how someone is. The expression comes from aller, but learn it first as a complete everyday phrase. Comment allez-vous ? is a more formal question. A short Ça va bien, merci is a natural answer; learners do not need the full conjugation of aller yet.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Ça va ?\",\n    \"Ça va bien, merci.\",\n    \"Très bien, merci.\",\n    \"Comme ci, comme ça.\",\n    \"Ça ne va pas très bien.\",\n    \"Et toi ?\",\n    \"Et vous ?\",\n    \"Comment allez-vous ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask two people Ça va ? and answer with two different short responses.\"\n}"
+                }
+              ]
+            }
           ]
         },
         {
@@ -505,6 +748,87 @@
             "Ask and answer Ça va ?",
             "Give one simple origin or residence detail.",
             "Complete a short first-meeting conversation using at least three Core verbs."
+          ],
+          "supplemental": [
+            {
+              "id": "a1-u01-l04",
+              "sectionId": "a1-u01-l04-s",
+              "title": "Where Are You From? First-Meeting Conversation",
+              "sourceFile": "a1-u01-l04.md",
+              "provenance": "NeoAmuz original A1 content; editorial review pending",
+              "objectives": [
+                {
+                  "title": "Learning objectives",
+                  "body": "Say where you come from using venir de as a memorised expression.\nSay where you live using habiter à as a memorised expression.\nCombine greetings, names, well-being and one personal detail in a short conversation."
+                }
+              ],
+              "slides": [
+                {
+                  "title": "Listen and recognize",
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Tu viens d'où ? — Where are you from? (informal)\n- Je viens de France. — I come from France.\n- Je viens d'Iran. — I come from Iran.\n- Vous venez d'où ? — Where are you from? (polite)\n- J'habite à Paris. — I live in Paris.\n- J'habite ici. — I live here.\n- Je te dis d'où je viens. — I'll tell you where I come from.\n- Ravi(e) de vous rencontrer. — Pleased to meet you. (polite)"
+                },
+                {
+                  "title": "Speak and use it",
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour ! Comment vous appelez-vous ?\nB: Je m'appelle Sara. Et vous ?\nA: Je suis Marc. Enchanté. Vous venez d'où ?\nB: Je viens de France, mais j'habite à Lyon.\nA: Très bien. Ça va ?\nB: Ça va bien, merci !\n\nTask: Have a short first-meeting conversation. Greet someone, exchange names, ask Ça va ?, and ask where they come from or live."
+                },
+                {
+                  "title": "Notice the grammar",
+                  "body": "venir de + place gives a simple origin and habiter à + city gives a place of residence. Treat these as useful expressions for a first conversation; detailed conjugation of venir and habiter belongs to later learning. The purpose here is to understand and use the phrases in context, not to memorise every verb form."
+                },
+                {
+                  "title": "Read and write",
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Je viens ______ France.\nAnswer: de\n\n2. Choose the sentence that tells where someone lives: J'habite à Lyon / Je m'appelle Lyon.\nAnswer: J'habite à Lyon\n\n3. Complete: Vous ______ d'où ?\nAnswer: venez"
+                }
+              ],
+              "grammar": [
+                {
+                  "title": "Grammar focus",
+                  "body": "venir de + place gives a simple origin and habiter à + city gives a place of residence. Treat these as useful expressions for a first conversation; detailed conjugation of venir and habiter belongs to later learning. The purpose here is to understand and use the phrases in context, not to memorise every verb form."
+                }
+              ],
+              "vocabulary": [
+                {
+                  "title": "Core vocabulary",
+                  "body": "bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here"
+                }
+              ],
+              "expressions": [
+                {
+                  "title": "Useful expressions",
+                  "body": "- Tu viens d'où ? — Where are you from? (informal)\n- Je viens de France. — I come from France.\n- Je viens d'Iran. — I come from Iran.\n- Vous venez d'où ? — Where are you from? (polite)\n- J'habite à Paris. — I live in Paris.\n- J'habite ici. — I live here.\n- Je te dis d'où je viens. — I'll tell you where I come from.\n- Ravi(e) de vous rencontrer. — Pleased to meet you. (polite)"
+                }
+              ],
+              "dialogues": [
+                {
+                  "title": "Guided dialogue",
+                  "body": "A: Bonjour ! Comment vous appelez-vous ?\nB: Je m'appelle Sara. Et vous ?\nA: Je suis Marc. Enchanté. Vous venez d'où ?\nB: Je viens de France, mais j'habite à Lyon.\nA: Très bien. Ça va ?\nB: Ça va bien, merci !"
+                }
+              ],
+              "writing": [
+                {
+                  "title": "Short written practice",
+                  "body": "1. Complete: Je viens ______ France.\nAnswer: de\n\n2. Choose the sentence that tells where someone lives: J'habite à Lyon / Je m'appelle Lyon.\nAnswer: J'habite à Lyon\n\n3. Complete: Vous ______ d'où ?\nAnswer: venez"
+                }
+              ],
+              "speaking": [
+                {
+                  "title": "Listening and speaking practice",
+                  "body": "Listen without reading, listen again for meaning, repeat the phrases, answer short questions, then review spelling."
+                }
+              ],
+              "assessment": [
+                {
+                  "title": "Success criteria",
+                  "body": "- Exchange greetings and names.\n- Ask and answer Ça va ?\n- Give one simple origin or residence detail.\n- Complete a short first-meeting conversation using at least three Core verbs."
+                }
+              ],
+              "aiContext": [
+                {
+                  "title": "Provider-independent AI tutor instructions",
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l04\",\n  \"topic\": \"Where Are You From? First-Meeting Conversation\",\n  \"objectives\": [\n    \"Say where you come from using venir de as a memorised expression.\",\n    \"Say where you live using habiter à as a memorised expression.\",\n    \"Combine greetings, names, well-being and one personal detail in a short conversation.\"\n  ],\n  \"grammarScope\": [\n    \"venir de + place gives a simple origin and habiter à + city gives a place of residence. Treat these as useful expressions for a first conversation; detailed conjugation of venir and habiter belongs to later learning. The purpose here is to understand and use the phrases in context, not to memorise every verb form.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Tu viens d'où ?\",\n    \"Je viens de France.\",\n    \"Je viens d'Iran.\",\n    \"Vous venez d'où ?\",\n    \"J'habite à Paris.\",\n    \"J'habite ici.\",\n    \"Je te dis d'où je viens.\",\n    \"Ravi(e) de vous rencontrer.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Have a short first-meeting conversation. Greet someone, exchange names, ask Ça va ?, and ask where they come from or live.\"\n}"
+                }
+              ]
+            }
           ]
         }
       ],
