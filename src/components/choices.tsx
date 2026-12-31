@@ -25,11 +25,11 @@ export function ChoiceList({
             disabled={revealed}
             onClick={() => onPick(index)}
             className={cn(
-              "min-h-12 rounded-lg border px-4 py-3 text-start text-base transition-[background-color,border-color,transform] duration-[var(--motion-quick)] ease-[var(--ease-out)] active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-default",
-              !revealed && "border-line bg-card hover:bg-paper-deep",
-              revealed && isAnswer && "pop border-ok bg-ok-soft text-ok",
-              revealed && isPick && !isAnswer && "shake border-danger bg-danger-soft text-danger",
-              revealed && !isAnswer && !isPick && "border-line bg-card text-muted",
+              "flex min-h-[4.25rem] items-center rounded-2xl border-2 border-b-4 px-5 py-4 text-start text-[1.05rem] font-semibold leading-snug transition-[background-color,border-color,transform,opacity] duration-[var(--motion-quick)] ease-[var(--ease-out)] active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-default",
+              !revealed && "border-[#e8e4da] border-b-[#ded9ce] bg-white text-ink hover:border-accent/40 hover:bg-[#fffdf8]",
+              revealed && isAnswer && "pop border-ok bg-ok-soft text-ink",
+              revealed && isPick && !isAnswer && "shake border-danger bg-danger-soft text-ink",
+              revealed && !isAnswer && !isPick && "border-[#eeeae2] bg-[#fbfaf7] text-muted opacity-65",
             )}
           >
             {choice}
