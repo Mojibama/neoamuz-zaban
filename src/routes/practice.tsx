@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { BookOpen, ChevronRight, Layers, Quote, Search, Sparkles } from "lucide-react";
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { t } from "@/lib/i18n";
 import { useHydrated, useLearner } from "@/lib/progress";
@@ -9,7 +9,7 @@ export const Route = createFileRoute("/practice")({ component: PracticePage });
 
 function DictionaryLookup() {
   const [query, setQuery] = useState("");
-  const submit = (event: React.FormEvent<HTMLFormElement>) => {
+  const submit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const word = query.trim();
     if (word) window.location.assign(`/dictionary/${encodeURIComponent(word)}`);
