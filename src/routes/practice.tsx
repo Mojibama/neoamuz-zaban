@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { BookOpen, ChevronRight, Layers, Quote, Search, Sparkles } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
@@ -9,10 +9,11 @@ export const Route = createFileRoute("/practice")({ component: PracticePage });
 
 function DictionaryLookup() {
   const [query, setQuery] = useState("");
+  const navigate = useNavigate();
   const submit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const word = query.trim();
-    if (word) window.location.assign(`/dictionary/${encodeURIComponent(word)}`);
+    if (word) void navigate({ to: "/dictionary/$word", params: { word } });
   };
   return (
     <section className="rounded-2xl border border-line bg-card p-4 shadow-card sm:p-5">
