@@ -65,6 +65,487 @@ The 12 units contain 48 core lessons. The course targets practical A1 functions:
 
 ---
 
+## Unit curriculum map (Units 1–5)
+
+The following structured map is part of the canonical authored course content. The build script overlays it onto the generated unit records.
+
+```json
+{
+  "a1-u01": {
+    "title": "First Contact — Premier contact",
+    "outcome": "Greet someone, introduce yourself and another person, exchange names, and give a simple place-of-origin or residence detail.",
+    "review": "Hold a short first-meeting conversation: greet someone, exchange names, say where you come from or live, and ask one simple follow-up question.",
+    "curriculum": {
+      "coreVerbs": [
+        {
+          "verb": "être",
+          "focus": "identify yourself and others; say how someone is"
+        },
+        {
+          "verb": "aller",
+          "focus": "ask and answer Ça va ?"
+        },
+        {
+          "verb": "s'appeler",
+          "focus": "ask and say someone's name"
+        }
+      ],
+      "supportingLinks": [
+        {
+          "core": "être",
+          "verb": "saluer",
+          "focus": "open and close a first encounter"
+        },
+        {
+          "core": "aller",
+          "verb": "venir",
+          "focus": "say where someone comes from"
+        },
+        {
+          "core": "s'appeler",
+          "verb": "dire",
+          "focus": "give a name or a short piece of information"
+        }
+      ],
+      "mainLearningSequence": [
+        "Greeting and responding: Bonjour, Salut, Ça va ?",
+        "Introducing yourself with être and s'appeler",
+        "Asking another person's name and identifying them",
+        "Adding venir de / habiter à as optional supporting information; closing politely"
+      ],
+      "grammar": {
+        "basic": [
+          "Subject pronouns and the present forms of être: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.",
+          "s'appeler in the present: je m'appelle, tu t'appelles, il/elle s'appelle; introduce reflexive pronouns as fixed patterns.",
+          "Short questions with intonation and question words qui / comment; distinguish tu and vous."
+        ],
+        "advanced": [
+          "saluer and dire in common fixed expressions: Bonjour, je m'appelle…; Comment tu t'appelles ?; Je m'appelle…",
+          "venir de + place for origin and habiter à + city for residence; keep these as short chunks before full conjugation practice."
+        ]
+      },
+      "newWords": {
+        "basic": [
+          {
+            "fr": "bonjour",
+            "en": "hello / good morning"
+          },
+          {
+            "fr": "salut",
+            "en": "hi / bye"
+          },
+          {
+            "fr": "enchanté(e)",
+            "en": "pleased to meet you"
+          },
+          {
+            "fr": "ami(e)",
+            "en": "friend"
+          }
+        ],
+        "advanced": [
+          {
+            "fr": "ici",
+            "en": "here"
+          },
+          {
+            "fr": "France",
+            "en": "France"
+          },
+          {
+            "fr": "ville",
+            "en": "city"
+          },
+          {
+            "fr": "nom",
+            "en": "name"
+          }
+        ]
+      },
+      "aiPracticeScope": "Practise first meetings using only greetings, être, s'appeler, aller (Ça va ?), and the listed supporting expressions. Ask one short question at a time; do not introduce future-unit grammar."
+    }
+  },
+  "a1-u02": {
+    "title": "Personal Information — Informations personnelles",
+    "outcome": "Exchange basic personal information: age, languages, spelling of a name, and place of residence.",
+    "review": "Give a short personal profile and ask another person for their age, languages, name spelling, and city.",
+    "curriculum": {
+      "coreVerbs": [
+        {
+          "verb": "avoir",
+          "focus": "give age and talk about simple possessions"
+        },
+        {
+          "verb": "parler",
+          "focus": "say which languages someone speaks"
+        },
+        {
+          "verb": "habiter",
+          "focus": "say where someone lives"
+        }
+      ],
+      "supportingLinks": [
+        {
+          "core": "avoir",
+          "verb": "donner",
+          "focus": "give a phone number or a simple detail"
+        },
+        {
+          "core": "parler",
+          "verb": "épeler",
+          "focus": "spell a name"
+        },
+        {
+          "core": "habiter",
+          "verb": "venir",
+          "focus": "say where someone comes from"
+        }
+      ],
+      "mainLearningSequence": [
+        "Ask and answer age with avoir + number + ans",
+        "Ask which languages someone speaks and answer with parler",
+        "Ask and answer where someone lives with habiter à",
+        "Spell a name and exchange a simple number or origin detail"
+      ],
+      "grammar": {
+        "basic": [
+          "avoir in the present, including j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+          "Age in French uses avoir: J'ai vingt ans; ask Quel âge as-tu ? / Vous avez quel âge ?",
+          "parler and habiter as regular -ER patterns in useful first- and second-person forms; parler + language without an article; habiter à + city."
+        ],
+        "advanced": [
+          "Giving numbers and contact details with donner; simple number sequences and phone-number rhythm.",
+          "épeler: ask Comment ça s'écrit ? / Vous pouvez épeler ? and spell names letter by letter; venir de + place for origin."
+        ]
+      },
+      "newWords": {
+        "basic": [
+          {
+            "fr": "âge",
+            "en": "age"
+          },
+          {
+            "fr": "langue",
+            "en": "language"
+          },
+          {
+            "fr": "français",
+            "en": "French"
+          },
+          {
+            "fr": "adresse",
+            "en": "address"
+          }
+        ],
+        "advanced": [
+          {
+            "fr": "numéro",
+            "en": "number"
+          },
+          {
+            "fr": "téléphone",
+            "en": "telephone"
+          },
+          {
+            "fr": "lettre",
+            "en": "letter"
+          },
+          {
+            "fr": "pays",
+            "en": "country"
+          }
+        ]
+      },
+      "aiPracticeScope": "Conduct a personal-information exchange using age, languages, spelling, residence and origin. Keep questions and answers short and recycle only grammar introduced in Units 1–2."
+    }
+  },
+  "a1-u03": {
+    "title": "Family & People — La famille et les personnes",
+    "outcome": "Talk simply about family members and people, identify them, and describe a few basic characteristics.",
+    "review": "Introduce two family members and describe who they are, what they are like, and one simple fact about their lives.",
+    "curriculum": {
+      "coreVerbs": [
+        {
+          "verb": "avoir",
+          "focus": "talk about family relationships and age"
+        },
+        {
+          "verb": "être",
+          "focus": "identify and give a basic description"
+        },
+        {
+          "verb": "s'appeler",
+          "focus": "say and ask family members' names"
+        }
+      ],
+      "supportingLinks": [
+        {
+          "core": "avoir",
+          "verb": "ressembler",
+          "focus": "say who someone looks like"
+        },
+        {
+          "core": "être",
+          "verb": "décrire",
+          "focus": "give a short description"
+        },
+        {
+          "core": "s'appeler",
+          "verb": "vivre",
+          "focus": "say with whom or where someone lives"
+        }
+      ],
+      "mainLearningSequence": [
+        "Name close family members and say who they are using c'est / il est / elle est",
+        "Give names and ages with s'appeler and avoir",
+        "Describe one simple characteristic using être and décrire",
+        "Add a familiar resemblance or living detail with ressembler à / vivre"
+      ],
+      "grammar": {
+        "basic": [
+          "Recycle avoir for age and family relationships: J'ai une sœur; mon frère a vingt ans.",
+          "Recycle être for identity and simple adjectives; adjective agreement in a small set of familiar examples.",
+          "s'appeler for names; c'est / il est / elle est to identify and describe people."
+        ],
+        "advanced": [
+          "décrire with a limited set of high-frequency adjectives and simple adjective agreement.",
+          "ressembler à + person and vivre avec / à as memorised useful patterns; avoid introducing complex pronoun objects."
+        ]
+      },
+      "newWords": {
+        "basic": [
+          {
+            "fr": "famille",
+            "en": "family"
+          },
+          {
+            "fr": "mère",
+            "en": "mother"
+          },
+          {
+            "fr": "père",
+            "en": "father"
+          },
+          {
+            "fr": "frère",
+            "en": "brother"
+          }
+        ],
+        "advanced": [
+          {
+            "fr": "sœur",
+            "en": "sister"
+          },
+          {
+            "fr": "enfant",
+            "en": "child"
+          },
+          {
+            "fr": "grand(e)",
+            "en": "tall / big"
+          },
+          {
+            "fr": "sympa",
+            "en": "nice / friendly"
+          }
+        ]
+      },
+      "aiPracticeScope": "Ask about a small fictional family, names, ages and simple descriptions. Use only the unit's family words and previously learned être, avoir and s'appeler patterns."
+    }
+  },
+  "a1-u04": {
+    "title": "Daily Life & Time — La vie quotidienne et l'heure",
+    "outcome": "Describe a simple daily routine, ask about times, and talk about waking up, getting up, eating and sleeping.",
+    "review": "Describe a simple day in sequence using at least three core routine verbs and one supporting verb, with a few time expressions.",
+    "curriculum": {
+      "coreVerbs": [
+        {
+          "verb": "se lever",
+          "focus": "say when someone gets up"
+        },
+        {
+          "verb": "se réveiller",
+          "focus": "say when someone wakes up"
+        },
+        {
+          "verb": "prendre",
+          "focus": "talk about breakfast and common daily choices"
+        }
+      ],
+      "supportingLinks": [
+        {
+          "core": "se lever",
+          "verb": "commencer",
+          "focus": "say when an activity or day starts"
+        },
+        {
+          "core": "se réveiller",
+          "verb": "dormir",
+          "focus": "say how much or when someone sleeps"
+        },
+        {
+          "core": "prendre",
+          "verb": "manger",
+          "focus": "talk about meals and food"
+        }
+      ],
+      "mainLearningSequence": [
+        "Recognise routine verbs in short spoken statements",
+        "Say when you wake up and get up using se réveiller and se lever",
+        "Use prendre for breakfast and common daily actions",
+        "Add commencer, dormir and manger to build a short routine in time order"
+      ],
+      "grammar": {
+        "basic": [
+          "Reflexive verbs in the present: je me réveille / je me lève; place the reflexive pronoun before the conjugated verb.",
+          "Present forms of se lever and se réveiller in familiar persons; notice spelling changes in je me lève / nous nous levons.",
+          "prendre in common forms: je prends, tu prends, il/elle prend, nous prenons, vous prenez, ils/elles prennent; time expressions à sept heures, le matin."
+        ],
+        "advanced": [
+          "commencer à + infinitive or commencer + noun for a start time; note the c → ç spelling in nous commençons.",
+          "dormir and manger in short routine chunks; distinguish dormir (sleep) from se coucher (go to bed), without expanding to a full reflexive-verb paradigm."
+        ]
+      },
+      "newWords": {
+        "basic": [
+          {
+            "fr": "matin",
+            "en": "morning"
+          },
+          {
+            "fr": "heure",
+            "en": "time / hour"
+          },
+          {
+            "fr": "petit-déjeuner",
+            "en": "breakfast"
+          },
+          {
+            "fr": "routine",
+            "en": "routine"
+          }
+        ],
+        "advanced": [
+          {
+            "fr": "déjeuner",
+            "en": "lunch"
+          },
+          {
+            "fr": "dîner",
+            "en": "dinner"
+          },
+          {
+            "fr": "tard",
+            "en": "late"
+          },
+          {
+            "fr": "tôt",
+            "en": "early"
+          }
+        ]
+      },
+      "aiPracticeScope": "Guide the learner through a simple morning-to-evening routine. Ask about wake-up time, getting up, meals and sleep. Use present tense only; avoid adding future-unit vocabulary."
+    }
+  },
+  "a1-u05": {
+    "title": "Likes, Dislikes & Hobbies — Les goûts et les loisirs",
+    "outcome": "Express likes, dislikes and preferences, and talk about a few hobbies and leisure activities.",
+    "review": "Have a short conversation about two likes, one dislike, a preference and a leisure activity.",
+    "curriculum": {
+      "coreVerbs": [
+        {
+          "verb": "aimer",
+          "focus": "say what someone likes"
+        },
+        {
+          "verb": "préférer",
+          "focus": "compare preferences and say what someone prefers"
+        },
+        {
+          "verb": "faire",
+          "focus": "talk about common activities and hobbies"
+        }
+      ],
+      "supportingLinks": [
+        {
+          "core": "aimer",
+          "verb": "adorer",
+          "focus": "express a strong like"
+        },
+        {
+          "core": "préférer",
+          "verb": "détester",
+          "focus": "express a strong dislike"
+        },
+        {
+          "core": "faire",
+          "verb": "jouer",
+          "focus": "talk about playing a sport or game"
+        }
+      ],
+      "mainLearningSequence": [
+        "Recognise and express likes with aimer + noun / infinitive",
+        "Compare two options with préférer",
+        "Talk about activities with faire and common leisure expressions",
+        "Strengthen opinions with adorer / détester and add jouer à / jouer de patterns"
+      ],
+      "grammar": {
+        "basic": [
+          "aimer + noun or infinitive: J'aime la musique; J'aime lire; use the article with a noun.",
+          "préférer in the present: je préfère, tu préfères, il/elle préfère, nous préférons, vous préférez, ils/elles préfèrent.",
+          "faire in common activity expressions: faire du sport, faire de la musique; ask Qu'est-ce que tu fais ?"
+        ],
+        "advanced": [
+          "adorer and détester follow the same basic pattern as aimer; place ne…pas around the conjugated verb when reviewing negation from Unit 5 only if already introduced in sequence.",
+          "jouer à + sport/game and jouer de + instrument as fixed patterns; contrast jouer au football / jouer du piano."
+        ]
+      },
+      "newWords": {
+        "basic": [
+          {
+            "fr": "musique",
+            "en": "music"
+          },
+          {
+            "fr": "sport",
+            "en": "sport"
+          },
+          {
+            "fr": "cinéma",
+            "en": "cinema"
+          },
+          {
+            "fr": "loisir",
+            "en": "hobby / leisure activity"
+          }
+        ],
+        "advanced": [
+          {
+            "fr": "football",
+            "en": "football"
+          },
+          {
+            "fr": "piano",
+            "en": "piano"
+          },
+          {
+            "fr": "livre",
+            "en": "book"
+          },
+          {
+            "fr": "week-end",
+            "en": "weekend"
+          }
+        ]
+      },
+      "aiPracticeScope": "Have a friendly conversation about hobbies and preferences. Ask what the learner likes, prefers, adores or dislikes, then ask one follow-up about an activity. Keep jouer à / jouer de examples simple."
+    }
+  }
+}
+```
+
+---
+
 # Unit 01 — First Contact — Premier contact
 **Unit ID:** `a1-u01`
 **Communicative outcome:** Introduce yourself and other people using subject pronouns and the present tense of être.
