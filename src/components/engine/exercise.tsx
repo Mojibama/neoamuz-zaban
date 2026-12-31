@@ -183,7 +183,7 @@ function Typed({ shown, shownCode, code, locked, onAnswer }: { shown: string; sh
         spellCheck={false}
         className="h-14 w-full rounded-2xl border-2 border-[#e5e1d7] bg-white px-5 text-lg shadow-sm placeholder:text-muted/60 focus:border-accent focus-visible:outline-2 focus-visible:outline-accent"
       />
-      {!locked ? <Button type="submit" size="lg" className="mt-3 w-full" disabled={!value.trim()}>{t("Check")}</Button> : null}
+      {!locked ? <Button type="submit" size="lg" className="mt-3 w-full rounded-2xl border-0 bg-[#ed6a1a] text-white hover:bg-[#d85b12]" disabled={!value.trim()}>{t("Check")}</Button> : null}
     </form>
   );
 }
@@ -206,7 +206,7 @@ function Build({ exercise, path, locked, onAnswer }: { exercise: Extract<Exercis
         ))}
       </div>
       {!locked ? (
-        <Button size="lg" className="mt-4 w-full" disabled={!used.length} onClick={() => onAnswer(joinTiles(used.map((i) => words[i]!), path.target))}>{t("Check")}</Button>
+        <Button size="lg" className="mt-4 w-full rounded-2xl border-0 bg-[#ed6a1a] text-white hover:bg-[#d85b12]" disabled={!used.length} onClick={() => onAnswer(joinTiles(used.map((i) => words[i]!), path.target))}>{t("Check")}</Button>
       ) : null}
     </>
   );
