@@ -31,7 +31,7 @@ The legacy Mon Vocab dataset is excluded from this repository. Material carrying
 
 ## Course design
 
-The course uses communicative, situation-based learning. Grammar is introduced through meaning and use, not as isolated terminology. English/French comparisons focus on differences in how speakers express an intention. A structure in one language should not automatically be treated as an exact equivalent in the other.
+The course uses communicative, situation-based learning. Grammar is introduced through meaning and use, not as isolated terminology. In each lesson, keep the learner sequence consistent: listen to and recognize French first, use it in a guided dialogue and short spoken response second, notice the written grammar pattern third, and complete reading or writing practice last. English/French comparisons focus on differences in how speakers express an intention. A structure in one language should not automatically be treated as an exact equivalent in the other.
 
 The 12 units contain 48 core lessons. The course targets practical A1 functions: greetings, personal information, everyday routines, preferences, food, home, places, shopping, requests, and simple plans. Short review checkpoints are embedded at the end of each unit.
 
@@ -84,14 +84,14 @@ The 12 units contain 48 core lessons. The course targets practical A1 functions:
 - **[PLAY]** C'est mon ami. — This is my friend.
 - **[PLAY]** C'est une amie. — This is a female friend.
 
-**Meaning and use**
-Être means 'to be'. Learn the subject and verb together: je suis, tu es, il/elle est. C'est is a common way to identify a person.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Bonjour ! Je suis Alex.
 - B: Salut, je suis Emma.
 - A: Tu es étudiante ?
 - B: Oui, je suis étudiante.
+
+**Meaning and use**
+Être means 'to be'. Learn the subject and verb together: je suis, tu es, il/elle est. C'est is a common way to identify a person.
 
 **Practice**
 1. Choose: Je `suis` / `es` Alex.
@@ -123,14 +123,14 @@ The 12 units contain 48 core lessons. The course targets practical A1 functions:
 - **[PLAY]** Ils sont étudiants. — They are students.
 - **[PLAY]** Elles sont étudiantes. — They are students (all female).
 
-**Meaning and use**
-Être is irregular: je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. Vous can be polite singular or plural.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Vous êtes professeur ?
 - B: Non, je suis étudiant.
 - A: Et Marie ?
 - B: Elle est étudiante. Nous sommes dans la même classe.
+
+**Meaning and use**
+Être is irregular: je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. Vous can be polite singular or plural.
 
 **Practice**
 1. Complete: Nous ______ amis.
@@ -162,14 +162,14 @@ The 12 units contain 48 core lessons. The course targets practical A1 functions:
 - **[PLAY]** Elle est ma professeure. — She is my teacher.
 - **[PLAY]** Il est mon ami. — He is my friend.
 
-**Meaning and use**
-Use c'est to introduce or identify someone. Use il est/elle est to say something about a person already identified. Some nouns and adjectives change spelling for masculine and feminine forms.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Qui est-ce ?
 - B: C'est mon ami, Paul.
 - A: Il est étudiant ?
 - B: Oui, il est étudiant. Voici ma sœur. Elle est étudiante aussi.
+
+**Meaning and use**
+Use c'est to introduce or identify someone. Use il est/elle est to say something about a person already identified. Some nouns and adjectives change spelling for masculine and feminine forms.
 
 **Practice**
 1. Translate: “This is my brother.”
@@ -201,14 +201,14 @@ Use c'est to introduce or identify someone. Use il est/elle est to say something
 - **[PLAY]** Et toi ? — And you? (informal)
 - **[PLAY]** Et vous ? — And you? (polite/plural).
 
-**Meaning and use**
-A simple spoken question can keep statement word order and use rising intonation: Tu es étudiant ? A negative answer uses ne ... pas around the conjugated verb; full negation is developed in Unit 5. Keep tu and vous consistent.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu es étudiant ?
 - B: Oui, je suis étudiant. Et toi ?
 - A: Non, je suis professeur.
 - B: Ah, d'accord !
+
+**Meaning and use**
+A simple spoken question can keep statement word order and use rising intonation: Tu es étudiant ? A negative answer uses ne ... pas around the conjugated verb; full negation is developed in Unit 5. Keep tu and vous consistent.
 
 **Practice**
 1. Complete: Tu ______ français ?
@@ -246,14 +246,14 @@ A simple spoken question can keep statement word order and use rising intonation
 - **[PLAY]** Vous avez un stylo. — You have a pen.
 - **[PLAY]** Ils ont des amis. — They have friends.
 
-**Meaning and use**
-Avoir is irregular: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Je becomes j' before the vowel in ai.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu as un stylo ?
 - B: Oui, j'ai un stylo.
 - A: Et ta sœur, elle a un stylo ?
 - B: Non, elle a un crayon.
+
+**Meaning and use**
+Avoir is irregular: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Je becomes j' before the vowel in ai.
 
 **Practice**
 1. Complete: J'______ un livre.
@@ -285,13 +285,13 @@ Avoir is irregular: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont
 - **[PLAY]** six, sept, huit, neuf, dix — six, seven, eight, nine, ten
 - **[PLAY]** onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt — eleven to twenty
 
-**Meaning and use**
-French uses avoir for age: J'ai vingt ans. Do not use être to give your age. Learn numbers by sound first, then connect them to their written forms.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Quel âge as-tu ?
 - B: J'ai dix-neuf ans. Et toi ?
 - A: J'ai vingt ans.
+
+**Meaning and use**
+French uses avoir for age: J'ai vingt ans. Do not use être to give your age. Learn numbers by sound first, then connect them to their written forms.
 
 **Practice**
 1. Complete: J'______ vingt ans.
@@ -324,14 +324,14 @@ French uses avoir for age: J'ai vingt ans. Do not use être to give your age. Le
 - **[PLAY]** une amie — a female friend
 - **[PLAY]** C'est une maison. — It is a house.
 
-**Meaning and use**
-French nouns are masculine or feminine. Use un with masculine singular nouns and une with feminine singular nouns. Gender is grammatical; memorize the article with the noun: un livre, une table.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Qu'est-ce que c'est ?
 - B: C'est un livre.
 - A: Et ça ?
 - B: C'est une chaise.
+
+**Meaning and use**
+French nouns are masculine or feminine. Use un with masculine singular nouns and une with feminine singular nouns. Gender is grammatical; memorize the article with the noun: un livre, une table.
 
 **Practice**
 1. Choose: `un` / `une` table.
@@ -364,14 +364,14 @@ French nouns are masculine or feminine. Use un with masculine singular nouns and
 - **[PLAY]** J'ai un téléphone et une clé. — I have a phone and a key.
 - **[PLAY]** Il a vingt ans. — He is twenty years old.
 
-**Meaning and use**
-Use avoir for possessions, family relationships and age. In an affirmative sentence, keep the article: J'ai un livre. Combine known patterns without adding more complex possessive forms yet.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu as des frères et sœurs ?
 - B: Oui, j'ai un frère et une sœur.
 - A: Ton frère a quel âge ?
 - B: Il a vingt-deux ans.
+
+**Meaning and use**
+Use avoir for possessions, family relationships and age. In an affirmative sentence, keep the article: J'ai un livre. Combine known patterns without adding more complex possessive forms yet.
 
 **Practice**
 1. Complete: Elle ______ une sœur.
@@ -409,14 +409,14 @@ Use avoir for possessions, family relationships and age. In an affirmative sente
 - **[PLAY]** Qu'est-ce que c'est ? — What is it?
 - **[PLAY]** C'est un téléphone. — It is a phone.
 
-**Meaning and use**
-Use un/une to introduce a non-specific singular noun. Qu'est-ce que c'est ? asks what something is. C'est is followed by a singular noun phrase in these examples.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Qu'est-ce que c'est ?
 - B: C'est un sac.
 - A: Et ça ?
 - B: C'est une porte.
+
+**Meaning and use**
+Use un/une to introduce a non-specific singular noun. Qu'est-ce que c'est ? asks what something is. C'est is followed by a singular noun phrase in these examples.
 
 **Practice**
 1. Choose: C'est `un` / `une` téléphone.
@@ -449,14 +449,14 @@ Use un/une to introduce a non-specific singular noun. Qu'est-ce que c'est ? asks
 - **[PLAY]** les tables — the tables
 - **[PLAY]** Le livre est ici. — The book is here.
 
-**Meaning and use**
-Use le with masculine singular nouns, la with feminine singular nouns, l' before a vowel sound, and les with plural nouns. Learn article + noun together.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Où est le livre ?
 - B: Le livre est ici.
 - A: Et la clé ?
 - B: La clé est sur la table.
+
+**Meaning and use**
+Use le with masculine singular nouns, la with feminine singular nouns, l' before a vowel sound, and les with plural nouns. Learn article + noun together.
 
 **Practice**
 1. Complete: ______ école.
@@ -488,14 +488,14 @@ Use le with masculine singular nouns, la with feminine singular nouns, l' before
 - **[PLAY]** un ami — des amis — a friend — some friends
 - **[PLAY]** Les livres sont ici. — The books are here.
 
-**Meaning and use**
-Most French nouns form the plural by adding -s in writing; this final -s is usually silent. The plural indefinite article is des. Article and context often signal number.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu as un livre ?
 - B: Oui, j'ai un livre et deux cahiers.
 - A: Où sont les cahiers ?
 - B: Les cahiers sont ici.
+
+**Meaning and use**
+Most French nouns form the plural by adding -s in writing; this final -s is usually silent. The plural indefinite article is des. Article and context often signal number.
 
 **Practice**
 1. Choose the correct plural: `des chaise` / `des chaises`.
@@ -527,14 +527,14 @@ Most French nouns form the plural by adding -s in writing; this final -s is usua
 - **[PLAY]** Les cahiers sont dans le sac. — The notebooks are in the bag.
 - **[PLAY]** Où est le téléphone ? — Where is the phone?
 
-**Meaning and use**
-Use c'est to identify one item and ce sont for plural items. Use est with a singular subject and sont with a plural subject. Recycle être from Unit 1.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Où est le téléphone ?
 - B: Il est sur la table.
 - A: Et les clés ?
 - B: Elles sont dans le sac.
+
+**Meaning and use**
+Use c'est to identify one item and ce sont for plural items. Use est with a singular subject and sont with a plural subject. Recycle être from Unit 1.
 
 **Practice**
 1. Choose: `C'est` / `Ce sont` les livres.
@@ -574,14 +574,14 @@ Use c'est to identify one item and ce sont for plural items. Use est with a sing
 - **[PLAY]** aimer — to like
 - **[PLAY]** Je parle français. — I speak French.
 
-**Meaning and use**
-Many common French verbs end in -er. Remove -er to find the stem, then add an ending that matches the subject. Start with high-frequency verbs and meaningful sentences.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu parles français ?
 - B: Oui, je parle un peu français.
 - A: Tu étudies ici ?
 - B: Oui, j'étudie le français.
+
+**Meaning and use**
+Many common French verbs end in -er. Remove -er to find the stem, then add an ending that matches the subject. Start with high-frequency verbs and meaningful sentences.
 
 **Practice**
 1. Remove -er from parler. What is the stem?
@@ -615,14 +615,14 @@ Many common French verbs end in -er. Remove -er to find the stem, then add an en
 - **[PLAY]** Elle travaille. — She works.
 - **[PLAY]** Nous étudions. — We study.
 
-**Meaning and use**
-Regular -ER endings are -e, -es, -e, -ons, -ez, -ent. Je parle, tu parles, il parle and ils parlent sound the same in standard pronunciation. The final -ent is silent; the subject pronoun matters.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Vous travaillez ici ?
 - B: Oui, nous travaillons ici.
 - A: Et Paul ?
 - B: Il travaille à Paris.
+
+**Meaning and use**
+Regular -ER endings are -e, -es, -e, -ons, -ez, -ent. Je parle, tu parles, il parle and ils parlent sound the same in standard pronunciation. The final -ent is silent; the subject pronoun matters.
 
 **Practice**
 1. Complete: Nous parl______ français.
@@ -654,14 +654,14 @@ Regular -ER endings are -e, -es, -e, -ons, -ez, -ent. Je parle, tu parles, il pa
 - **[PLAY]** Vous habitez ici ? — Do you live here?
 - **[PLAY]** Ils jouent au football. — They play football.
 
-**Meaning and use**
-Build a basic sentence with subject + conjugated verb + complement. The verb ending changes with the subject. Begin with regular patterns such as parler, travailler, écouter and regarder.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Qu'est-ce que tu fais le soir ?
 - B: J'écoute de la musique et je regarde un film.
 - A: Tu étudies aussi ?
 - B: Oui, j'étudie le français.
+
+**Meaning and use**
+Build a basic sentence with subject + conjugated verb + complement. The verb ending changes with the subject. Begin with regular patterns such as parler, travailler, écouter and regarder.
 
 **Practice**
 1. Complete: Elle ______ de la musique. (écouter)
@@ -693,14 +693,14 @@ Build a basic sentence with subject + conjugated verb + complement. The verb end
 - **[PLAY]** Je regarde la télévision. — I watch television.
 - **[PLAY]** Nous parlons français. — We speak French.
 
-**Meaning and use**
-Use short spoken patterns such as Tu travailles ? and Qu'est-ce que tu étudies ? Focus on understanding and responding with a complete short sentence. More complex question forms come later.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu travailles ou tu étudies ?
 - B: J'étudie le français et je travaille le soir.
 - A: Tu parles français au travail ?
 - B: Un peu !
+
+**Meaning and use**
+Use short spoken patterns such as Tu travailles ? and Qu'est-ce que tu étudies ? Focus on understanding and responding with a complete short sentence. More complex question forms come later.
 
 **Practice**
 1. Answer: Qu'est-ce que tu étudies ?
@@ -738,14 +738,14 @@ Use short spoken patterns such as Tu travailles ? and Qu'est-ce que tu étudies 
 - **[PLAY]** Elle n'est pas ici. — She is not here.
 - **[PLAY]** Nous ne sommes pas en classe. — We are not in class.
 
-**Meaning and use**
-In standard written French, put ne before the conjugated verb and pas after it: subject + ne + être + pas. Before a vowel sound, ne becomes n': elle n'est pas. Informal speech often drops ne, but learn the complete form first.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu es professeur ?
 - B: Non, je ne suis pas professeur.
 - A: Tu es étudiant ?
 - B: Oui, je suis étudiant.
+
+**Meaning and use**
+In standard written French, put ne before the conjugated verb and pas after it: subject + ne + être + pas. Before a vowel sound, ne becomes n': elle n'est pas. Informal speech often drops ne, but learn the complete form first.
 
 **Practice**
 1. Make negative: Je suis français.
@@ -777,14 +777,14 @@ In standard written French, put ne before the conjugated verb and pas after it: 
 - **[PLAY]** Elle n'a pas d'enfant. — She does not have a child.
 - **[PLAY]** Nous n'avons pas de cours. — We do not have a class.
 
-**Meaning and use**
-Use ne ... pas around the conjugated form of avoir. Because ai begins with a vowel sound, write je n'ai pas. In basic negative possession, un/une/des usually changes to de/d' after pas: J'ai un livre → Je n'ai pas de livre.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu as un stylo ?
 - B: Non, je n'ai pas de stylo.
 - A: Tu as une clé ?
 - B: Oui, j'ai une clé.
+
+**Meaning and use**
+Use ne ... pas around the conjugated form of avoir. Because ai begins with a vowel sound, write je n'ai pas. In basic negative possession, un/une/des usually changes to de/d' after pas: J'ai un livre → Je n'ai pas de livre.
 
 **Practice**
 1. Make negative: J'ai un livre.
@@ -816,14 +816,14 @@ Use ne ... pas around the conjugated form of avoir. Because ai begins with a vow
 - **[PLAY]** Elle n'écoute pas la radio. — She does not listen to the radio.
 - **[PLAY]** Nous ne regardons pas la télévision. — We do not watch television.
 
-**Meaning and use**
-Keep the conjugated verb inside the negative frame: subject + ne/n' + verb + pas + complement. Use n' before a vowel sound or mute h: n'écoute pas. The verb ending still agrees with the subject.
-
 **Mini-dialogue [PLAY ALL]**
 - A: Tu parles anglais ?
 - B: Oui, je parle anglais, mais je ne parle pas allemand.
 - A: Elle travaille le samedi ?
 - B: Non, elle ne travaille pas le samedi.
+
+**Meaning and use**
+Keep the conjugated verb inside the negative frame: subject + ne/n' + verb + pas + complement. Use n' before a vowel sound or mute h: n'écoute pas. The verb ending still agrees with the subject.
 
 **Practice**
 1. Make negative: Je travaille le soir.
