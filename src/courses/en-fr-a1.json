@@ -4,7 +4,7 @@
   "level": "A1",
   "source": "en",
   "target": "fr",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "origin": {
     "origin": "original",
     "createdBy": "Frenchie",
@@ -771,7 +771,74 @@
             }
           ]
         }
-      ]
+      ],
+      "learningDesign": {
+        "coreVerbs": [
+          {
+            "verb": "être",
+            "meaning": "to be",
+            "forms": "je suis · tu es · il/elle est · nous sommes · vous êtes · ils/elles sont"
+          },
+          {
+            "verb": "aller",
+            "meaning": "to go",
+            "forms": "je vais · tu vas · il/elle va · nous allons · vous allez · ils/elles vont"
+          },
+          {
+            "verb": "s'appeler",
+            "meaning": "to be called",
+            "forms": "je m'appelle · tu t'appelles · il/elle s'appelle · nous nous appelons · vous vous appelez · ils/elles s'appellent"
+          }
+        ],
+        "supportingVerbs": [
+          {
+            "verb": "saluer",
+            "meaning": "to greet",
+            "forms": "je salue · tu salues · il/elle salue · nous saluons · vous saluez · ils/elles saluent"
+          },
+          {
+            "verb": "dire",
+            "meaning": "to say",
+            "forms": "je dis · tu dis · il/elle dit · nous disons · vous dites · ils/elles disent"
+          },
+          {
+            "verb": "venir",
+            "meaning": "to come",
+            "forms": "je viens · tu viens · il/elle vient · nous venons · vous venez · ils/elles viennent"
+          },
+          {
+            "verb": "habiter",
+            "meaning": "to live",
+            "forms": "j'habite · tu habites · il/elle habite · nous habitons · vous habitez · ils/elles habitent"
+          }
+        ],
+        "grammar": {
+          "basic": "Core verbs: être (to be): je suis · tu es · il/elle est · nous sommes · vous êtes · ils/elles sont; aller (to go): je vais · tu vas · il/elle va · nous allons · vous allez · ils/elles vont; s'appeler (to be called): je m'appelle · tu t'appelles · il/elle s'appelle · nous nous appelons · vous vous appelez · ils/elles s'appellent. Learn the spoken subject–verb combinations first, then connect them to the written forms.",
+          "advanced": "Supporting verbs: saluer (to greet): je salue · tu salues · il/elle salue · nous saluons · vous saluez · ils/elles saluent; dire (to say): je dis · tu dis · il/elle dit · nous disons · vous dites · ils/elles disent; venir (to come): je viens · tu viens · il/elle vient · nous venons · vous venez · ils/elles viennent; habiter (to live): j'habite · tu habites · il/elle habite · nous habitons · vous habitez · ils/elles habitent. Notice the conjugation pattern and practise these verbs in short unit-related sentences."
+        },
+        "words": {
+          "basic": [
+            "bonjour — hello",
+            "salut — hi",
+            "au revoir — goodbye",
+            "merci — thank you"
+          ],
+          "advanced": [
+            "à bientôt — see you soon",
+            "enchanté(e) — nice to meet you",
+            "comment ça va ? — how are you?",
+            "bienvenue — welcome"
+          ]
+        },
+        "practiceOrder": [
+          "Listen and identify the Core verb.",
+          "Listen and identify what the Core verb expresses in context.",
+          "Listen and recognize the unit expressions.",
+          "Listen and recognize the four Basic words.",
+          "Repeat the same sequence with Supporting verbs and Advanced words.",
+          "Complete a mixed Core + Supporting listening and conversation task."
+        ]
+      }
     },
     {
       "id": "a1-u02",
@@ -1493,7 +1560,74 @@
             }
           ]
         }
-      ]
+      ],
+      "learningDesign": {
+        "coreVerbs": [
+          {
+            "verb": "avoir",
+            "meaning": "to have",
+            "forms": "j'ai · tu as · il/elle a · nous avons · vous avez · ils/elles ont"
+          },
+          {
+            "verb": "parler",
+            "meaning": "to speak",
+            "forms": "je parle · tu parles · il/elle parle · nous parlons · vous parlez · ils/elles parlent"
+          },
+          {
+            "verb": "habiter",
+            "meaning": "to live",
+            "forms": "j'habite · tu habites · il/elle habite · nous habitons · vous habitez · ils/elles habitent"
+          }
+        ],
+        "supportingVerbs": [
+          {
+            "verb": "venir",
+            "meaning": "to come",
+            "forms": "je viens · tu viens · il/elle vient · nous venons · vous venez · ils/elles viennent"
+          },
+          {
+            "verb": "donner",
+            "meaning": "to give",
+            "forms": "je donne · tu donnes · il/elle donne · nous donnons · vous donnez · ils/elles donnent"
+          },
+          {
+            "verb": "appeler",
+            "meaning": "to call",
+            "forms": "j'appelle · tu appelles · il/elle appelle · nous appelons · vous appelez · ils/elles appellent"
+          },
+          {
+            "verb": "épeler",
+            "meaning": "to spell",
+            "forms": "j'épelle · tu épelles · il/elle épelle · nous épelons · vous épelez · ils/elles épellent"
+          }
+        ],
+        "grammar": {
+          "basic": "Core verbs: avoir (to have): j'ai · tu as · il/elle a · nous avons · vous avez · ils/elles ont; parler (to speak): je parle · tu parles · il/elle parle · nous parlons · vous parlez · ils/elles parlent; habiter (to live): j'habite · tu habites · il/elle habite · nous habitons · vous habitez · ils/elles habitent. Learn the spoken subject–verb combinations first, then connect them to the written forms.",
+          "advanced": "Supporting verbs: venir (to come): je viens · tu viens · il/elle vient · nous venons · vous venez · ils/elles viennent; donner (to give): je donne · tu donnes · il/elle donne · nous donnons · vous donnez · ils/elles donnent; appeler (to call): j'appelle · tu appelles · il/elle appelle · nous appelons · vous appelez · ils/elles appellent; épeler (to spell): j'épelle · tu épelles · il/elle épelle · nous épelons · vous épelez · ils/elles épellent. Notice the conjugation pattern and practise these verbs in short unit-related sentences."
+        },
+        "words": {
+          "basic": [
+            "un nom — a name",
+            "un âge — an age",
+            "une adresse — an address",
+            "un numéro — a number"
+          ],
+          "advanced": [
+            "une nationalité — a nationality",
+            "une langue — a language",
+            "une ville — a city",
+            "une date de naissance — date of birth"
+          ]
+        },
+        "practiceOrder": [
+          "Listen and identify the Core verb.",
+          "Listen and identify what the Core verb expresses in context.",
+          "Listen and recognize the unit expressions.",
+          "Listen and recognize the four Basic words.",
+          "Repeat the same sequence with Supporting verbs and Advanced words.",
+          "Complete a mixed Core + Supporting listening and conversation task."
+        ]
+      }
     },
     {
       "id": "a1-u03",
@@ -2207,7 +2341,74 @@
             }
           ]
         }
-      ]
+      ],
+      "learningDesign": {
+        "coreVerbs": [
+          {
+            "verb": "avoir",
+            "meaning": "to have",
+            "forms": "j'ai · tu as · il/elle a · nous avons · vous avez · ils/elles ont"
+          },
+          {
+            "verb": "être",
+            "meaning": "to be",
+            "forms": "je suis · tu es · il/elle est · nous sommes · vous êtes · ils/elles sont"
+          },
+          {
+            "verb": "s'appeler",
+            "meaning": "to be called",
+            "forms": "je m'appelle · tu t'appelles · il/elle s'appelle · nous nous appelons · vous vous appelez · ils/elles s'appellent"
+          }
+        ],
+        "supportingVerbs": [
+          {
+            "verb": "vivre",
+            "meaning": "to live",
+            "forms": "je vis · tu vis · il/elle vit · nous vivons · vous vivez · ils/elles vivent"
+          },
+          {
+            "verb": "décrire",
+            "meaning": "to describe",
+            "forms": "je décris · tu décris · il/elle décrit · nous décrivons · vous décrivez · ils/elles décrivent"
+          },
+          {
+            "verb": "ressembler",
+            "meaning": "to look like",
+            "forms": "je ressemble · tu ressembles · il/elle ressemble · nous ressemblons · vous ressemblez · ils/elles ressemblent"
+          },
+          {
+            "verb": "travailler",
+            "meaning": "to work",
+            "forms": "je travaille · tu travailles · il/elle travaille · nous travaillons · vous travaillez · ils/elles travaillent"
+          }
+        ],
+        "grammar": {
+          "basic": "Core verbs: avoir (to have): j'ai · tu as · il/elle a · nous avons · vous avez · ils/elles ont; être (to be): je suis · tu es · il/elle est · nous sommes · vous êtes · ils/elles sont; s'appeler (to be called): je m'appelle · tu t'appelles · il/elle s'appelle · nous nous appelons · vous vous appelez · ils/elles s'appellent. Learn the spoken subject–verb combinations first, then connect them to the written forms.",
+          "advanced": "Supporting verbs: vivre (to live): je vis · tu vis · il/elle vit · nous vivons · vous vivez · ils/elles vivent; décrire (to describe): je décris · tu décris · il/elle décrit · nous décrivons · vous décrivez · ils/elles décrivent; ressembler (to look like): je ressemble · tu ressembles · il/elle ressemble · nous ressemblons · vous ressemblez · ils/elles ressemblent; travailler (to work): je travaille · tu travailles · il/elle travaille · nous travaillons · vous travaillez · ils/elles travaillent. Notice the conjugation pattern and practise these verbs in short unit-related sentences."
+        },
+        "words": {
+          "basic": [
+            "la famille — family",
+            "le père — father",
+            "la mère — mother",
+            "un frère — a brother"
+          ],
+          "advanced": [
+            "une sœur — a sister",
+            "un enfant — a child",
+            "les parents — parents",
+            "un cousin — a cousin"
+          ]
+        },
+        "practiceOrder": [
+          "Listen and identify the Core verb.",
+          "Listen and identify what the Core verb expresses in context.",
+          "Listen and recognize the unit expressions.",
+          "Listen and recognize the four Basic words.",
+          "Repeat the same sequence with Supporting verbs and Advanced words.",
+          "Complete a mixed Core + Supporting listening and conversation task."
+        ]
+      }
     },
     {
       "id": "a1-u04",
@@ -2929,7 +3130,79 @@
             }
           ]
         }
-      ]
+      ],
+      "learningDesign": {
+        "coreVerbs": [
+          {
+            "verb": "se lever",
+            "meaning": "to get up",
+            "forms": "je me lève · tu te lèves · il/elle se lève · nous nous levons · vous vous levez · ils/elles se lèvent"
+          },
+          {
+            "verb": "se réveiller",
+            "meaning": "to wake up",
+            "forms": "je me réveille · tu te réveilles · il/elle se réveille · nous nous réveillons · vous vous réveillez · ils/elles se réveillent"
+          },
+          {
+            "verb": "prendre",
+            "meaning": "to take",
+            "forms": "je prends · tu prends · il/elle prend · nous prenons · vous prenez · ils/elles prennent"
+          }
+        ],
+        "supportingVerbs": [
+          {
+            "verb": "manger",
+            "meaning": "to eat",
+            "forms": "je mange · tu manges · il/elle mange · nous mangeons · vous mangez · ils/elles mangent"
+          },
+          {
+            "verb": "travailler",
+            "meaning": "to work",
+            "forms": "je travaille · tu travailles · il/elle travaille · nous travaillons · vous travaillez · ils/elles travaillent"
+          },
+          {
+            "verb": "commencer",
+            "meaning": "to start",
+            "forms": "je commence · tu commences · il/elle commence · nous commençons · vous commencez · ils/elles commencent"
+          },
+          {
+            "verb": "finir",
+            "meaning": "to finish",
+            "forms": "je finis · tu finis · il/elle finit · nous finissons · vous finissez · ils/elles finissent"
+          },
+          {
+            "verb": "dormir",
+            "meaning": "to sleep",
+            "forms": "je dors · tu dors · il/elle dort · nous dormons · vous dormez · ils/elles dorment"
+          }
+        ],
+        "grammar": {
+          "basic": "Core verbs: se lever (to get up): je me lève · tu te lèves · il/elle se lève · nous nous levons · vous vous levez · ils/elles se lèvent; se réveiller (to wake up): je me réveille · tu te réveilles · il/elle se réveille · nous nous réveillons · vous vous réveillez · ils/elles se réveillent; prendre (to take): je prends · tu prends · il/elle prend · nous prenons · vous prenez · ils/elles prennent. Learn the spoken subject–verb combinations first, then connect them to the written forms.",
+          "advanced": "Supporting verbs: manger (to eat): je mange · tu manges · il/elle mange · nous mangeons · vous mangez · ils/elles mangent; travailler (to work): je travaille · tu travailles · il/elle travaille · nous travaillons · vous travaillez · ils/elles travaillent; commencer (to start): je commence · tu commences · il/elle commence · nous commençons · vous commencez · ils/elles commencent; finir (to finish): je finis · tu finis · il/elle finit · nous finissons · vous finissez · ils/elles finissent; dormir (to sleep): je dors · tu dors · il/elle dort · nous dormons · vous dormez · ils/elles dorment. Notice the conjugation pattern and practise these verbs in short unit-related sentences."
+        },
+        "words": {
+          "basic": [
+            "le matin — morning",
+            "le soir — evening",
+            "le petit-déjeuner — breakfast",
+            "le déjeuner — lunch"
+          ],
+          "advanced": [
+            "le dîner — dinner",
+            "une heure — an hour",
+            "tôt — early",
+            "tard — late"
+          ]
+        },
+        "practiceOrder": [
+          "Listen and identify the Core verb.",
+          "Listen and identify what the Core verb expresses in context.",
+          "Listen and recognize the unit expressions.",
+          "Listen and recognize the four Basic words.",
+          "Repeat the same sequence with Supporting verbs and Advanced words.",
+          "Complete a mixed Core + Supporting listening and conversation task."
+        ]
+      }
     },
     {
       "id": "a1-u05",
@@ -3653,7 +3926,84 @@
             }
           ]
         }
-      ]
+      ],
+      "learningDesign": {
+        "coreVerbs": [
+          {
+            "verb": "aimer",
+            "meaning": "to like/love",
+            "forms": "j'aime · tu aimes · il/elle aime · nous aimons · vous aimez · ils/elles aiment"
+          },
+          {
+            "verb": "préférer",
+            "meaning": "to prefer",
+            "forms": "je préfère · tu préfères · il/elle préfère · nous préférons · vous préférez · ils/elles préfèrent"
+          },
+          {
+            "verb": "faire",
+            "meaning": "to do/make",
+            "forms": "je fais · tu fais · il/elle fait · nous faisons · vous faites · ils/elles font"
+          }
+        ],
+        "supportingVerbs": [
+          {
+            "verb": "adorer",
+            "meaning": "to love",
+            "forms": "j'adore · tu adores · il/elle adore · nous adorons · vous adorez · ils/elles adorent"
+          },
+          {
+            "verb": "détester",
+            "meaning": "to hate",
+            "forms": "je déteste · tu détestes · il/elle déteste · nous détestons · vous détestez · ils/elles détestent"
+          },
+          {
+            "verb": "jouer",
+            "meaning": "to play",
+            "forms": "je joue · tu joues · il/elle joue · nous jouons · vous jouez · ils/elles jouent"
+          },
+          {
+            "verb": "écouter",
+            "meaning": "to listen",
+            "forms": "j'écoute · tu écoutes · il/elle écoute · nous écoutons · vous écoutez · ils/elles écoutent"
+          },
+          {
+            "verb": "regarder",
+            "meaning": "to watch",
+            "forms": "je regarde · tu regardes · il/elle regarde · nous regardons · vous regardez · ils/elles regardent"
+          },
+          {
+            "verb": "inviter",
+            "meaning": "to invite",
+            "forms": "j'invite · tu invites · il/elle invite · nous invitons · vous invitez · ils/elles invitent"
+          }
+        ],
+        "grammar": {
+          "basic": "Core verbs: aimer (to like/love): j'aime · tu aimes · il/elle aime · nous aimons · vous aimez · ils/elles aiment; préférer (to prefer): je préfère · tu préfères · il/elle préfère · nous préférons · vous préférez · ils/elles préfèrent; faire (to do/make): je fais · tu fais · il/elle fait · nous faisons · vous faites · ils/elles font. Learn the spoken subject–verb combinations first, then connect them to the written forms.",
+          "advanced": "Supporting verbs: adorer (to love): j'adore · tu adores · il/elle adore · nous adorons · vous adorez · ils/elles adorent; détester (to hate): je déteste · tu détestes · il/elle déteste · nous détestons · vous détestez · ils/elles détestent; jouer (to play): je joue · tu joues · il/elle joue · nous jouons · vous jouez · ils/elles jouent; écouter (to listen): j'écoute · tu écoutes · il/elle écoute · nous écoutons · vous écoutez · ils/elles écoutent; regarder (to watch): je regarde · tu regardes · il/elle regarde · nous regardons · vous regardez · ils/elles regardent; inviter (to invite): j'invite · tu invites · il/elle invite · nous invitons · vous invitez · ils/elles invitent. Notice the conjugation pattern and practise these verbs in short unit-related sentences."
+        },
+        "words": {
+          "basic": [
+            "la musique — music",
+            "un film — a film",
+            "le sport — sport",
+            "un livre — a book"
+          ],
+          "advanced": [
+            "la danse — dancing",
+            "un jeu — a game",
+            "le cinéma — cinema",
+            "une sortie — an outing"
+          ]
+        },
+        "practiceOrder": [
+          "Listen and identify the Core verb.",
+          "Listen and identify what the Core verb expresses in context.",
+          "Listen and recognize the unit expressions.",
+          "Listen and recognize the four Basic words.",
+          "Repeat the same sequence with Supporting verbs and Advanced words.",
+          "Complete a mixed Core + Supporting listening and conversation task."
+        ]
+      }
     },
     {
       "id": "a1-u06",
