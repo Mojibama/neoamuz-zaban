@@ -596,7 +596,7 @@ Use bonjour in most daytime first encounters and bonsoir in the evening. Salut i
 2. Complete: Je ______ Alex.
 3. Choose the informal greeting: Bonjour / Salut.
 
-**Answer key:** Bonjour suis Salut
+**Answer key:** 1. Bonjour 2. suis 3. Salut
 
 **Independent task:** Say hello, introduce yourself with Je suis…, say Enchanté(e), and say goodbye.
 
@@ -638,7 +638,7 @@ s'appeler is a pronominal verb. Learn the useful forms as complete sound pattern
 2. Choose the informal question: Comment tu t'appelles ? / Comment vous appelez-vous ?
 3. Complete: Elle s'______ Emma.
 
-**Answer key:** appelle Comment tu t'appelles ? appelle
+**Answer key:** 1. appelle 2. Comment tu t'appelles ? 3. appelle
 
 **Independent task:** Ask a partner's name, answer with Je m'appelle…, and ask Et toi ?
 
@@ -680,7 +680,7 @@ s'appeler is a pronominal verb. Learn the useful forms as complete sound pattern
 2. Complete the expression: Comment ______-vous ?
 3. Match the question Ça va ? with its meaning: What's your name? / How are you?
 
-**Answer key:** Ça va bien, merci allez How are you?
+**Answer key:** 1. Ça va bien, merci 2. allez 3. How are you?
 
 **Independent task:** Ask two people Ça va ? and answer with two different short responses.
 
@@ -723,7 +723,7 @@ venir de + place gives a simple origin and habiter à + city gives a place of re
 2. Choose the sentence that tells where someone lives: J'habite à Lyon / Je m'appelle Lyon.
 3. Complete: Vous ______ d'où ?
 
-**Answer key:** de J'habite à Lyon venez
+**Answer key:** 1. de 2. J'habite à Lyon 3. venez
 
 **Independent task:** Have a short first-meeting conversation. Greet someone, exchange names, ask Ça va ?, and ask where they come from or live.
 
