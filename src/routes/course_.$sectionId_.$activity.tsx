@@ -159,9 +159,9 @@ function LessonPartSlides({
         <p className="mb-5 text-sm text-muted">{section.title}</p>
         <div className="space-y-5">
           {vocabularyBlocks.length ? (
-            <VocabularyCards blocks={vocabularyBlocks} basic={basic} advanced={advanced} />
+            <VocabularyCards blocks={vocabularyBlocks} basic={basic} advanced={advanced} phrases={section.phrases} />
           ) : (
-            <VocabularyCards blocks={[]} basic={basic} advanced={advanced} />
+            <VocabularyCards blocks={[]} basic={basic} advanced={advanced} phrases={section.phrases} />
           )}
         </div>
       </div>
