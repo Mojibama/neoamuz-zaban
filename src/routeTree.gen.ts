@@ -33,6 +33,7 @@ import { Route as TalkDialogueIdRouteImport } from './routes/talk_.$dialogueId'
 import { Route as UnitUnitRouteImport } from './routes/unit_.$unit'
 import { Route as VerbsVerbIdRouteImport } from './routes/verbs_.$verbId'
 import { Route as WordRefRouteImport } from './routes/word_.$ref'
+import { Route as DictionaryWordRouteImport } from './routes/dictionary_.$word'
 import { Route as CourseSectionIdActivityRouteImport } from './routes/course_.$sectionId_.$activity'
 import { Route as LearnPathIdLessonIdRouteImport } from './routes/learn.$pathId_.$lessonId'
 import { Route as LessonsLessonIdPartRouteImport } from './routes/lessons_.$lessonId_.$part'
@@ -157,6 +158,11 @@ const WordRefRoute = WordRefRouteImport.update({
   path: '/word/$ref',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DictionaryWordRoute = DictionaryWordRouteImport.update({
+  id: '/dictionary_/$word',
+  path: '/dictionary/$word',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CourseSectionIdActivityRoute = CourseSectionIdActivityRouteImport.update({
   id: '/course_/$sectionId_/$activity',
   path: '/course/$sectionId/$activity',
@@ -198,6 +204,7 @@ export interface FileRoutesByFullPath {
   '/unit/$unit': typeof UnitUnitRoute
   '/verbs/$verbId': typeof VerbsVerbIdRoute
   '/word/$ref': typeof WordRefRoute
+  '/dictionary/$word': typeof DictionaryWordRoute
   '/course/$sectionId/$activity': typeof CourseSectionIdActivityRoute
   '/learn/$pathId/$lessonId': typeof LearnPathIdLessonIdRoute
   '/lessons/$lessonId/$part': typeof LessonsLessonIdPartRoute
@@ -257,6 +264,7 @@ export interface FileRoutesById {
   '/unit_/$unit': typeof UnitUnitRoute
   '/verbs_/$verbId': typeof VerbsVerbIdRoute
   '/word_/$ref': typeof WordRefRoute
+  '/dictionary_/$word': typeof DictionaryWordRoute
   '/course_/$sectionId_/$activity': typeof CourseSectionIdActivityRoute
   '/learn/$pathId_/$lessonId': typeof LearnPathIdLessonIdRoute
   '/lessons_/$lessonId_/$part': typeof LessonsLessonIdPartRoute
@@ -288,6 +296,7 @@ export interface FileRouteTypes {
     | '/unit/$unit'
     | '/verbs/$verbId'
     | '/word/$ref'
+    | '/dictionary/$word'
     | '/course/$sectionId/$activity'
     | '/learn/$pathId/$lessonId'
     | '/lessons/$lessonId/$part'
@@ -346,6 +355,7 @@ export interface FileRouteTypes {
     | '/unit_/$unit'
     | '/verbs_/$verbId'
     | '/word_/$ref'
+    | '/dictionary_/$word'
     | '/course_/$sectionId_/$activity'
     | '/learn/$pathId_/$lessonId'
     | '/lessons_/$lessonId_/$part'
@@ -376,6 +386,7 @@ export interface RootRouteChildren {
   UnitUnitRoute: typeof UnitUnitRoute
   VerbsVerbIdRoute: typeof VerbsVerbIdRoute
   WordRefRoute: typeof WordRefRoute
+  DictionaryWordRoute: typeof DictionaryWordRoute
   CourseSectionIdActivityRoute: typeof CourseSectionIdActivityRoute
   LearnPathIdLessonIdRoute: typeof LearnPathIdLessonIdRoute
   LessonsLessonIdPartRoute: typeof LessonsLessonIdPartRoute
@@ -551,6 +562,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WordRefRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dictionary_/$word': {
+      id: '/dictionary_/$word'
+      path: '/dictionary/$word'
+      fullPath: '/dictionary/$word'
+      preLoaderRoute: typeof DictionaryWordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/course_/$sectionId_/$activity': {
       id: '/course_/$sectionId_/$activity'
       path: '/course/$sectionId/$activity'
@@ -600,6 +618,7 @@ const rootRouteChildren: RootRouteChildren = {
   UnitUnitRoute: UnitUnitRoute,
   VerbsVerbIdRoute: VerbsVerbIdRoute,
   WordRefRoute: WordRefRoute,
+  DictionaryWordRoute: DictionaryWordRoute,
   CourseSectionIdActivityRoute: CourseSectionIdActivityRoute,
   LearnPathIdLessonIdRoute: LearnPathIdLessonIdRoute,
   LessonsLessonIdPartRoute: LessonsLessonIdPartRoute,
