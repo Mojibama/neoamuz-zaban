@@ -119,6 +119,62 @@ function LessonPartSlides({
   const safeSlides = slides.length ? slides : [{ title: "Lesson content", body: <p>There is no additional content for this section yet.</p> }];
   const current = safeSlides[index]!;
   useEffect(() => { window.scrollTo(0, 0); }, [part]);
+
+  if (part === "grammar") {
+    const hasLessonGrammar = grammarBlocks.length > 0;
+    const basic = unit.curriculum?.grammar.basic ?? [];
+    const advanced = unit.curriculum?.grammar.advanced ?? [];
+    return (
+      <div>
+        <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="text-sm font-semibold text-accent">← {section.title}</Link>
+        <h1 className="mb-1 mt-3 text-2xl">Grammar</h1>
+        <p className="mb-5 text-sm text-muted">{section.title}</p>
+        <div className="space-y-5">
+          {hasLessonGrammar ? grammarBlocks.map((block, i) => (
+            <section key={`grammar-${i}`} className="rounded-2xl border border-line bg-card p-5 shadow-card">
+              <h2 className="mb-3 text-lg font-bold">{block.title}</h2>
+              <div className="text-sm leading-7"><MarkdownContent text={block.body} lang="fr" /></div>
+            </section>
+          )) : (
+            <>
+              {basic.length > 0 ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">Basic Grammar</h2><div className="space-y-3 text-sm leading-7">{basic.map((item, i) => <MarkdownContent key={`basic-${i}`} text={item} lang="fr" />)}</div></section> : null}
+              {advanced.length > 0 ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">Advanced Grammar</h2><div className="space-y-3 text-sm leading-7">{advanced.map((item, i) => <MarkdownContent key={`advanced-${i}`} text={item} lang="fr" />)}</div></section> : null}
+              {section.note ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">In this lesson</h2><div className="text-sm leading-7"><MarkdownContent text={section.note} lang="fr" /></div></section> : null}
+            </>
+          )}
+          {!hasLessonGrammar && basic.length === 0 && advanced.length === 0 && !section.note ? <p className="text-sm text-muted">There is no grammar content for this lesson yet.</p> : null}
+        </div>
+      </div>
+    );
+  }
+
+  if (part === "new-words") {
+    const hasLessonVocabulary = vocabularyBlocks.length > 0;
+    const basic = unit.curriculum?.newWords.basic ?? [];
+    const advanced = unit.curriculum?.newWords.advanced ?? [];
+    return (
+      <div>
+        <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="text-sm font-semibold text-accent">← {section.title}</Link>
+        <h1 className="mb-1 mt-3 text-2xl">New Words</h1>
+        <p className="mb-5 text-sm text-muted">{section.title}</p>
+        <div className="space-y-5">
+          {hasLessonVocabulary ? vocabularyBlocks.map((block, i) => (
+            <section key={`vocabulary-${i}`} className="rounded-2xl border border-line bg-card p-5 shadow-card">
+              <h2 className="mb-3 text-lg font-bold">{block.title}</h2>
+              <div className="text-sm leading-7"><MarkdownContent text={block.body} lang="fr" /></div>
+            </section>
+          )) : (
+            <>
+              {basic.length > 0 ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">Basic New Words</h2><div className="grid gap-2 sm:grid-cols-2">{basic.map((word, i) => <div key={`basic-word-${i}`} className="rounded-lg bg-paper p-3"><strong lang="fr">{word.fr}</strong><span className="ms-2 text-muted">{word.en}</span></div>)}</div></section> : null}
+              {advanced.length > 0 ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">Advanced New Words</h2><div className="grid gap-2 sm:grid-cols-2">{advanced.map((word, i) => <div key={`advanced-word-${i}`} className="rounded-lg bg-paper p-3"><strong lang="fr">{word.fr}</strong><span className="ms-2 text-muted">{word.en}</span></div>)}</div></section> : null}
+            </>
+          )}
+          {!hasLessonVocabulary && basic.length === 0 && advanced.length === 0 ? <p className="text-sm text-muted">There is no vocabulary content for this lesson yet.</p> : null}
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div>
       <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="text-sm font-semibold text-accent">← {section.title}</Link>
