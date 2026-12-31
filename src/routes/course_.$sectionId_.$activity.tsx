@@ -3,6 +3,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { ActivityView } from "@/components/course/activities";
 import { MarkdownContent } from "@/components/course/markdown-content";
 import { PracticeWithAI } from "@/components/practice-with-ai";
+import { VocabularyCards } from "@/components/course/vocabulary-cards";
 import type { AiContext } from "@/lib/ai/prompt";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
@@ -149,7 +150,6 @@ function LessonPartSlides({
   }
 
   if (part === "new-words") {
-    const hasLessonVocabulary = vocabularyBlocks.length > 0;
     const basic = unit.curriculum?.newWords.basic ?? [];
     const advanced = unit.curriculum?.newWords.advanced ?? [];
     return (
@@ -158,18 +158,11 @@ function LessonPartSlides({
         <h1 className="mb-1 mt-3 text-2xl">New Words</h1>
         <p className="mb-5 text-sm text-muted">{section.title}</p>
         <div className="space-y-5">
-          {hasLessonVocabulary ? vocabularyBlocks.map((block, i) => (
-            <section key={`vocabulary-${i}`} className="rounded-2xl border border-line bg-card p-5 shadow-card">
-              <h2 className="mb-3 text-lg font-bold">{block.title}</h2>
-              <div className="text-sm leading-7"><MarkdownContent text={block.body} lang="fr" /></div>
-            </section>
-          )) : (
-            <>
-              {basic.length > 0 ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">Basic New Words</h2><div className="grid gap-2 sm:grid-cols-2">{basic.map((word, i) => <div key={`basic-word-${i}`} className="rounded-lg bg-paper p-3"><strong lang="fr">{word.fr}</strong><span className="ms-2 text-muted">{word.en}</span></div>)}</div></section> : null}
-              {advanced.length > 0 ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">Advanced New Words</h2><div className="grid gap-2 sm:grid-cols-2">{advanced.map((word, i) => <div key={`advanced-word-${i}`} className="rounded-lg bg-paper p-3"><strong lang="fr">{word.fr}</strong><span className="ms-2 text-muted">{word.en}</span></div>)}</div></section> : null}
-            </>
+          {vocabularyBlocks.length ? (
+            <VocabularyCards blocks={vocabularyBlocks} basic={[]} advanced={[]} />
+          ) : (
+            <VocabularyCards blocks={[]} basic={basic} advanced={advanced} />
           )}
-          {!hasLessonVocabulary && basic.length === 0 && advanced.length === 0 ? <p className="text-sm text-muted">There is no vocabulary content for this lesson yet.</p> : null}
         </div>
       </div>
     );
