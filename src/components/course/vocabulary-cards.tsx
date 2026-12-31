@@ -15,6 +15,7 @@ type VocabularyItem = {
 };
 
 const clean = (value: string) => value.replace(/^\\*+|\\*+$/g, "").replace(/<[^>]*>/g, "").trim();
+const cellsOf = (line: string) => line.trim().replace(/^\\|/, "").replace(/\\|$/, "").split("|").map(clean);
 
 function parseVocabulary(blocks: SupplementalBlock[]): VocabularyItem[] {
   const found: VocabularyItem[] = [];
@@ -22,10 +23,10 @@ function parseVocabulary(blocks: SupplementalBlock[]): VocabularyItem[] {
     const lines = block.body.split(/\\r?\\n/);
     const headerIndex = lines.findIndex((line) => /\\|\\s*french\\s*\\|/i.test(line));
     if (headerIndex >= 0) {
-      const headers = lines[headerIndex]!.split("|").map((cell) => clean(cell).toLowerCase());
+      const headers = cellsOf(lines[headerIndex]!).map((cell) => cell.toLowerCase());
       for (const line of lines.slice(headerIndex + 2)) {
         if (!line.includes("|")) break;
-        const cells = line.split("|").slice(1, -1).map((cell) => clean(cell));
+        const cells = cellsOf(line);
         const get = (...names: string[]) => {
           const index = headers.findIndex((header) => names.some((name) => header.includes(name)));
           return index >= 0 ? cells[index] ?? "" : "";
@@ -42,9 +43,11 @@ function parseVocabulary(blocks: SupplementalBlock[]): VocabularyItem[] {
       }
       continue;
     }
-    for (const line of lines) {
-      const match = line.match(/^\\s*[-*]\\s+\\*?([^*—–]+?)\\*?\\s*[—–:]\\s*(.+)$/);
-      if (match) found.push({ fr: clean(match[1]!), en: clean(match[2]!) });
+    const pattern = /\\*([^*]+)\\*(?:\\s*\\([^)]*\\))?\\s*[—–-]\\s*([^;\\n]+)/g;
+    for (const match of block.body.matchAll(pattern)) {
+      const fr = clean(match[1]!);
+      const en = clean(match[2]!);
+      if (fr && en) found.push({ fr, en });
     }
   }
   return found.filter((item, index, all) => all.findIndex((other) => other.fr.toLowerCase() === item.fr.toLowerCase()) === index);
