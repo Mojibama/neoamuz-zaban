@@ -70,6 +70,8 @@ function exercise(id, prompt, answer) {
 
 export function buildCourse(markdown) {
   playStrings.length = 0;
+  const curriculumMatch = markdown.match(/^## Unit curriculum map \(Units 1–5\)\s*\n\s*The following structured map is part of the canonical authored course content\. The build script overlays it onto the generated unit records\.\s*\n\s*```json\s*\n([\s\S]*?)\n```/m);
+  const curriculumMap = curriculumMatch ? JSON.parse(curriculumMatch[1]) : {};
   const units = [];
   const unitParts = markdown.split(/^# Unit (\d+) — (.+)$/m);
   for (let u = 1; u < unitParts.length; u += 3) {
@@ -120,6 +122,15 @@ export function buildCourse(markdown) {
       });
     }
     units.push(unit);
+  }
+  for (const unit of units) {
+    const authored = curriculumMap[unit.id];
+    if (authored) {
+      unit.title = authored.title;
+      unit.outcome = authored.outcome;
+      unit.review = authored.review;
+      unit.curriculum = authored.curriculum;
+    }
   }
   return {
     id: "en-fr-a1",
