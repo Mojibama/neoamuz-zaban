@@ -1,10 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { ArrowLeft, ExternalLink, Volume2 } from "lucide-react";
+import { ArrowLeft, ExternalLink } from "lucide-react";
 import { ListenButton } from "@/components/listen";
 import { Button } from "@/components/ui/button";
 import { config } from "@/config/language-pair";
-import { t } from "@/lib/i18n";
 
 export const Route = createFileRoute("/dictionary/$word")({ component: DictionaryPage });
 
@@ -31,6 +30,7 @@ type ApiResponse = { word?: string; entries?: Entry[]; source?: { url?: string }
 function DictionaryPage() {
   const { word } = Route.useParams();
   const [entries, setEntries] = useState<Entry[] | null>(null);
+  const [sourceUrl, setSourceUrl] = useState("");
   const [status, setStatus] = useState<"loading" | "ready" | "missing" | "offline" | "error" | "limited">("loading");
   const [retry, setRetry] = useState(0);
 
@@ -59,7 +59,6 @@ function DictionaryPage() {
   }, [word, retry]);
 
   const audioWord = word.trim();
-  const [sourceUrl, setSourceUrl] = useState("");
 
   return (
     <main className="mx-auto grid max-w-3xl gap-5">
