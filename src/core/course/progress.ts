@@ -8,7 +8,7 @@ export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", com
 export type State = "completed" | "in_progress" | "available";
 
 export const activityName = (section: Section, activity: Activity): string =>
-  activity === "learn" && /^a1-u0[1-5]-l\\d{2}-s$/.test(section.id) ? "Main Learning" : ACTIVITY_NAMES[activity];
+  activity === "learn" && /^a1-u0[1-5]-l\d{2}-s$/.test(section.id) ? "Main Learning" : ACTIVITY_NAMES[activity];
 
 /** Only activities the section has material for. */
 export function activitiesOf(section: Section): Activity[] {
