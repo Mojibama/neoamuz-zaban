@@ -36,9 +36,9 @@ export function SlideDeck({ title, slides, storageKey, onBack }: { title: string
           aria-valuemin={0}
           aria-valuemax={total}
           aria-valuenow={index + 1}
-          className="h-2.5 flex-1 overflow-hidden rounded-full bg-accent/15"
+          className="h-3 flex-1 overflow-hidden rounded-full bg-[#e8e1d5]"
         >
-          <div className="h-full rounded-full bg-accent transition-[width]" style={{ width: `${((index + 1) / total) * 100}%` }} />
+          <div className="h-full rounded-full bg-[#ed6a1a] transition-[width]" style={{ width: `${((index + 1) / total) * 100}%` }} />
         </div>
         <span className="shrink-0 text-xs font-semibold tabular-nums text-muted">{index + 1}/{total}</span>
       </div>
@@ -51,7 +51,7 @@ export function SlideDeck({ title, slides, storageKey, onBack }: { title: string
             <ArrowLeft className="size-4 rtl:rotate-180" />
             {t("Back")}
           </Button>
-          <Button type="button" className="flex-1" onClick={() => setIndex((n) => Math.min(total - 1, n + 1))}>
+          <Button type="button" variant="success" className="flex-1 rounded-2xl" onClick={() => setIndex((n) => Math.min(total - 1, n + 1))}>
             {t("Continue")}
             <ArrowRight className="size-4 rtl:rotate-180" />
           </Button>
