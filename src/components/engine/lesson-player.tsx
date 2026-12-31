@@ -33,6 +33,7 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
   const graded = lessonExercises(lesson).filter(isGraded).length;
   const [index, setIndex] = useState(0);
   const [answered, setAnswered] = useState(false);
+  const [answerCorrect, setAnswerCorrect] = useState<boolean | null>(null);
   const [right, setRight] = useState(0);
   const finished = useRef(false);
   const finishLesson = useProgress((s) => s.finishLesson);
@@ -67,10 +68,12 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
     setIndex(0);
     setRight(0);
     setAnswered(false);
+    setAnswerCorrect(null);
   };
   const forward = () => {
     setIndex(index + 1);
     setAnswered(false);
+    setAnswerCorrect(null);
     window.scrollTo(0, 0);
   };
 
@@ -80,8 +83,8 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
         <Link to="/learn/$pathId" params={{ pathId: path.id }} aria-label={t("Close")} className="text-muted">
           <X className="size-6" />
         </Link>
-        <div role="progressbar" aria-valuenow={Math.min(index + 1, screens.length)} aria-valuemin={0} aria-valuemax={screens.length} className="h-3 flex-1 overflow-hidden rounded-full bg-accent/15">
-          <div className="bar h-full rounded-full bg-ok" style={{ width: `${(Math.min(index + 1, screens.length) / screens.length) * 100}%` }} />
+        <div role="progressbar" aria-valuenow={Math.min(index + 1, screens.length)} aria-valuemin={0} aria-valuemax={screens.length} className="h-3 flex-1 overflow-hidden rounded-full bg-[#e8e1d5]">
+          <div className="h-full rounded-full bg-[#ed6a1a]" style={{ width: `${(Math.min(index + 1, screens.length) / screens.length) * 100}%` }} />
         </div>
       </div>
       {path.status === "demo" || lesson.placeholder || lesson.status === "draft" ? (
@@ -104,6 +107,7 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
                 onConversation={talk}
                 onDone={(result) => {
                   setAnswered(true);
+                  setAnswerCorrect(result.correct);
                   if (result.correct === null) return;
                   if (result.correct) setRight((n) => n + 1);
                   recordExercise(screen.exercise!.id, lesson.id, screen.exercise!.concept, result.correct, path.id);
@@ -121,7 +125,7 @@ export function LessonPlayer({ path, lesson }: { path: LearningPath; lesson: Les
                 <ArrowLeft className="size-4 rtl:rotate-180" />
                 {t("Back")}
               </Button>
-              <Button size="lg" className="flex-1" onClick={forward}>{t("Continue")}</Button>
+              <Button size="lg" variant={answerCorrect === false ? "danger" : "success"} className="flex-1 rounded-2xl" onClick={forward}>{t("Continue")}</Button>
             </div>
           ) : (
             <Button variant="secondary" className="mt-5 w-full" disabled={index === 0} onClick={() => setIndex((n) => Math.max(0, n - 1))}>
