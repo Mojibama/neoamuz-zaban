@@ -11,7 +11,7 @@ export type State = "completed" | "in_progress" | "available";
 export function activitiesOf(section: Section): Activity[] {
   // The redesigned A1 Units 1–5 teach each lesson as one four-stage Main Learning flow.
   // Keep the legacy Listen / Speaking / Write destinations out of these lesson pages.
-  if (/^a1-u0[1-5]-l\\d{2}-s$/.test(section.id)) return ["learn"];
+  if (/^a1-u0[1-5]-l\d{2}-s$/.test(section.id)) return ["learn"];
 
   const has: Record<Activity, boolean> = {
     learn: true,
