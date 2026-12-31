@@ -145,6 +145,15 @@ function Question({ course, unit, section, item, n }: Props & { item: Exercise; 
           {!shown ? <Button type="submit" variant="primary" className={cn("min-h-12 rounded-2xl border-0 bg-[#ed6a1a] text-white hover:bg-[#d85b12]", item.type === "open" && "w-full")}>{item.type === "typed" ? t("Check") : t("Show a suggested answer")}</Button> : null}
         </form>
       )}
+      {item.type === "choice" && picked !== null ? (
+        <div role="status" className={cn("mt-4 rounded-3xl border p-5", picked === item.correct ? "border-[#b8e4d0] bg-ok-soft text-ok" : "border-[#f1c8c3] bg-danger-soft text-danger")}>
+          <div className="flex items-center gap-3">
+            <span className={cn("flex size-11 shrink-0 items-center justify-center rounded-full text-2xl font-bold text-white", picked === item.correct ? "bg-ok" : "bg-danger")}>{picked === item.correct ? "✓" : "×"}</span>
+            <p className="text-xl font-bold">{picked === item.correct ? t("Good work") : t("Not quite")}</p>
+          </div>
+          <p className="mt-3 text-sm">{t("Answer")}: <span dir="auto" className="font-semibold">{item.choices[item.correct]}</span></p>
+        </div>
+      ) : null}
       {shown ? (
         <div role="status" className={cn("mt-4 rounded-3xl border p-5 text-sm", right === true ? "border-[#b8e4d0] bg-ok-soft text-ok" : right === false ? "border-[#f1c8c3] bg-danger-soft text-danger" : "border-[#e8e2d5] bg-[#fbf8ef] text-ink")}>
           {item.type === "typed" ? <p className="text-lg font-bold">{right ? t("Good work") : t("Not quite")}</p> : <p className="text-lg font-bold">{t("Answer")}</p>}
