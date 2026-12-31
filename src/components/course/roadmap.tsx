@@ -1,4 +1,7 @@
 import { Link } from "@tanstack/react-router";
+import { useState } from "react";
+import { BookOpen, Ear, Languages, MessagesSquare } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { ChevronRight } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { Hexagon, Pictogram, Scenery, unitColor } from "@/components/course/unit-art";
@@ -10,6 +13,58 @@ import type { Course, Section, Unit } from "@/core/course/types";
 import { progressRepository } from "@/data/repositories/progress";
 import { t } from "@/lib/i18n";
 import { useLearner, type CourseRecord } from "@/lib/progress";
+
+
+function UnitLearningResources({ unit }: { unit: Unit }) {
+  const design = unit.learningDesign!;
+  const [grammarLevel, setGrammarLevel] = useState<"basic" | "advanced">("basic");
+  const [wordLevel, setWordLevel] = useState<"basic" | "advanced">("basic");
+  const first = unit.sections[0];
+  const levelTabs = (value: "basic" | "advanced", set: (v: "basic" | "advanced") => void) => (
+    <div className="mt-3 flex rounded-lg bg-paper p-1" role="group" aria-label={t("Learning level")}>
+      {(["basic", "advanced"] as const).map((level) => (
+        <button key={level} type="button" onClick={() => set(level)} aria-pressed={value === level}
+          className={`min-h-9 flex-1 rounded-md px-3 text-sm font-semibold capitalize ${value === level ? "bg-card text-accent shadow-sm" : "text-muted"}`}>
+          {t(level === "basic" ? "Basic" : "Advanced")}
+        </button>
+      ))}
+    </div>
+  );
+  return (
+    <div className="mt-5 grid gap-3 sm:grid-cols-2">
+      <Card>
+        <div className="flex items-center gap-2"><BookOpen className="size-5 text-accent" /><h2 className="text-lg">{t("Grammar")}</h2></div>
+        {levelTabs(grammarLevel, setGrammarLevel)}
+        <p className="mt-3 text-sm leading-6">{design.grammar[grammarLevel]}</p>
+        <div className="mt-3 grid gap-2">
+          {(grammarLevel === "basic" ? design.coreVerbs : design.supportingVerbs).map((verb) => (
+            <div key={verb.verb} className="rounded-lg bg-paper p-3">
+              <p className="font-semibold" lang="fr">{verb.verb} <span className="text-xs font-normal text-muted">— {verb.meaning}</span></p>
+              <p className="mt-1 text-xs leading-5 text-muted" lang="fr">{verb.forms}</p>
+            </div>
+          ))}
+        </div>
+      </Card>
+      <Card>
+        <div className="flex items-center gap-2"><Languages className="size-5 text-accent" /><h2 className="text-lg">{t("New Words")}</h2></div>
+        {levelTabs(wordLevel, setWordLevel)}
+        <ol className="mt-3 grid gap-2">
+          {design.words[wordLevel].map((word, i) => <li key={word} className="flex items-center gap-3 rounded-lg bg-paper p-3 text-sm"><span className="text-xs font-semibold text-muted">{i + 1}</span><span lang="fr" className="font-semibold">{word.split(" — ")[0]}</span><span className="ms-auto text-muted">{word.split(" — ")[1]}</span></li>)}
+        </ol>
+      </Card>
+      <Card>
+        <div className="flex items-center gap-2"><Ear className="size-5 text-accent" /><h2 className="text-lg">{t("Main Learning")}</h2></div>
+        <p className="mt-2 text-sm text-muted">{t("Listen first, identify the verb and its use, then recognize expressions and new words. Continue with Supporting verbs and a mixed task.")}</p>
+        {first ? <Button asChild className="mt-3 w-full"><Link to="/course/$sectionId" params={{ sectionId: first.id }}>{t("Start Main Learning")}</Link></Button> : null}
+      </Card>
+      <Card>
+        <div className="flex items-center gap-2"><MessagesSquare className="size-5 text-accent" /><h2 className="text-lg">{t("Practice with AI")}</h2></div>
+        <p className="mt-2 text-sm text-muted">{t("Practise with the current unit's Core and Supporting verbs and vocabulary already introduced.")}</p>
+        {first ? <Button asChild variant="secondary" className="mt-3 w-full"><Link to="/course/$sectionId/$activity" params={{ sectionId: first.id, activity: "learn" }}>{t("Open AI practice")}</Link></Button> : null}
+      </Card>
+    </div>
+  );
+}
 
 const LATER = ["B1", "B2", "C1", "C2"];
 
@@ -154,6 +209,7 @@ function UnitView({ unit, record }: { unit: Unit; record: CourseRecord }) {
       <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })}</p>
       <h1 className="text-2xl">{unit.title}</h1>
       <p className="mt-1 text-sm text-muted">{unit.outcome}</p>
+      {unit.learningDesign ? <UnitLearningResources unit={unit} /> : null}
       <div className="mt-3 flex items-center gap-3 text-xs font-semibold">
         <Progress className="h-2 flex-1" value={sum.done} max={sum.total} label={unit.title} />
         {t("{done} of {total} sections", { done: sum.sections, total: unit.sections.length })}
