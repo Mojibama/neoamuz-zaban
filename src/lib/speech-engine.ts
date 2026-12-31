@@ -43,6 +43,21 @@ export async function engineInstallVoice(): Promise<boolean> {
 
 export async function voiceAvailable(lang: string): Promise<boolean | null> {
   if (!supported()) return false;
-  if (!window.speechSynthesis.getVoices().length) return null;
+  let voices = window.speechSynthesis.getVoices();
+  // Some browsers populate their voice list asynchronously after the page loads.
+  if (!voices.length) {
+    voices = await new Promise<SpeechSynthesisVoice[]>((resolve) => {
+      let settled = false;
+      const finish = () => {
+        if (settled) return;
+        settled = true;
+        window.speechSynthesis.removeEventListener("voiceschanged", finish);
+        resolve(window.speechSynthesis.getVoices());
+      };
+      window.speechSynthesis.addEventListener("voiceschanged", finish, { once: true });
+      window.setTimeout(finish, 1500);
+    });
+  }
+  if (!voices.length) return null;
   return Boolean(findVoice(lang));
 }
