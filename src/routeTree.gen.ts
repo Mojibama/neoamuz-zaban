@@ -234,6 +234,7 @@ export interface FileRoutesByTo {
   '/unit/$unit': typeof UnitUnitRoute
   '/verbs/$verbId': typeof VerbsVerbIdRoute
   '/word/$ref': typeof WordRefRoute
+  '/dictionary/$word': typeof DictionaryWordRoute
   '/course/$sectionId/$activity': typeof CourseSectionIdActivityRoute
   '/learn/$pathId/$lessonId': typeof LearnPathIdLessonIdRoute
   '/lessons/$lessonId/$part': typeof LessonsLessonIdPartRoute
@@ -326,6 +327,7 @@ export interface FileRouteTypes {
     | '/unit/$unit'
     | '/verbs/$verbId'
     | '/word/$ref'
+    | '/dictionary/$word'
     | '/course/$sectionId/$activity'
     | '/learn/$pathId/$lessonId'
     | '/lessons/$lessonId/$part'
