@@ -1,5 +1,5 @@
 # Frenchie A1 — Original Course Content
-**Version:** 1.0  
+**Version:** 1.1.0  
 **Learning path:** English → French (`en-fr`)  
 **CEFR target:** A1  
 **Course language:** English explanations; French target-language content  
@@ -65,254 +65,228 @@ The 12 units contain 48 core lessons. The course targets practical A1 functions:
 
 ---
 
-# Unit 01 — Greetings & First Encounters
-**Unit ID:** `a1-u01`  
-**Communicative outcome:** The learner can greet someone, ask how they are, exchange names, and manage a short first encounter.
+# Unit 01 — First Contact — Premier contact
+**Unit ID:** `a1-u01`
+**Communicative outcome:** Introduce yourself and other people using subject pronouns and the present tense of être.
 
-## Lesson 01 — Saying Hello and Goodbye
+## Lesson 01 — Subject Pronouns and Être: Je suis, tu es
 **ID:** `a1-u01-l01`
 
 **Can-do goals**
-- Greet someone at different times of day.
-- Choose a suitable greeting or farewell in a simple social situation.
+- Recognize je, tu, il and elle in short spoken sentences.
+- Use suis, es and est to identify yourself and another person.
 
 **Core language**
-- **[PLAY]** Bonjour. — Hello / Good morning / Good afternoon.
-- **[PLAY]** Salut ! — Hi! / Bye! (informal)
-- **[PLAY]** Bonsoir. — Good evening.
-- **[PLAY]** Au revoir. — Goodbye.
-- **[PLAY]** À bientôt. — See you soon.
-- **[PLAY]** Bonne journée ! — Have a nice day!
-- **[PLAY]** Bonne soirée ! — Have a nice evening!
-- **[PLAY]** Bonne nuit. — Good night (when someone is going to bed).
+- **[PLAY]** Je suis Alex. — I am Alex.
+- **[PLAY]** Tu es Emma. — You are Emma.
+- **[PLAY]** Il est Paul. — He is Paul.
+- **[PLAY]** Elle est Léa. — She is Léa.
+- **[PLAY]** C'est mon ami. — This is my friend.
+- **[PLAY]** C'est une amie. — This is a female friend.
 
 **Meaning and use**
-English often distinguishes “Good morning” and “Good afternoon.” French commonly uses **Bonjour** for both. **Bonsoir** is used when greeting someone in the evening. **Bonne nuit** is not the normal way to greet someone at night; it is a bedtime farewell. **Salut** is informal and can mean either “hi” or “bye.”
+Être means 'to be'. Learn the subject and verb together: je suis, tu es, il/elle est. C'est is a common way to identify a person.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Bonjour !
-- B: Bonjour ! Comment ça va ?
-- A: Très bien, merci. Au revoir !
-- B: À bientôt !
+- A: Bonjour ! Je suis Alex.
+- B: Salut, je suis Emma.
+- A: Tu es étudiante ?
+- B: Oui, je suis étudiante.
 
 **Practice**
-1. You enter a small shop during the day. Choose: `Bonjour` / `Bonne nuit`.
-2. You say goodbye to a friend informally. Choose: `Salut` / `Bonsoir`.
-3. Complete: “Have a nice day!” → `__________ !`
+1. Choose: Je `suis` / `es` Alex.
+2. Complete: Tu ______ Emma.
+3. Complete: Elle ______ mon amie.
 
-**Answer key:** 1. Bonjour. 2. Salut. 3. Bonne journée.
+**Answer key:** suis es est
 
-**Independent task:** Write a two-line greeting and farewell for (a) a shopkeeper and (b) a friend.
+**Independent task:** Say your name and identify one person using je suis, il est or elle est.
 
-**Completion criteria:** Correctly distinguishes daytime greeting, evening greeting, informal greeting, and bedtime farewell.
+**Completion criteria**
+- Recognize je, tu, il and elle in short spoken sentences.
+- Use suis, es and est to identify yourself and another person.
 
-## Lesson 02 — Asking How Someone Is
+## Lesson 02 — Être: All Six Present Forms
 **ID:** `a1-u01-l02`
 
 **Can-do goals**
-- Ask how someone is.
-- Give a short positive, neutral, or negative answer.
-- Ask the question back.
+- Recognize all six subject pronouns in speech.
+- Use the six present-tense forms of être in short statements.
 
 **Core language**
-- **[PLAY]** Comment allez-vous ? — How are you? (polite / plural)
-- **[PLAY]** Comment vas-tu ? — How are you? (informal singular)
-- **[PLAY]** Comment ça va ? — How are things? / How are you?
-- **[PLAY]** Ça va ? — You okay? / How's it going?
-- **[PLAY]** Ça va bien, merci. — I'm fine, thank you.
-- **[PLAY]** Très bien, merci. — Very well, thank you.
-- **[PLAY]** Ça va. — I'm okay.
-- **[PLAY]** Pas très bien. — Not very well.
-- **[PLAY]** Et vous ? — And you? (polite / plural)
-- **[PLAY]** Et toi ? — And you? (informal singular)
+- **[PLAY]** Je suis étudiant. — I am a student.
+- **[PLAY]** Tu es ici. — You are here.
+- **[PLAY]** Il est français. — He is French.
+- **[PLAY]** Elle est française. — She is French.
+- **[PLAY]** Nous sommes amis. — We are friends.
+- **[PLAY]** Vous êtes professeur. — You are a teacher.
+- **[PLAY]** Ils sont étudiants. — They are students.
+- **[PLAY]** Elles sont étudiantes. — They are students (all female).
 
 **Meaning and use**
-French uses different verb forms with **tu** and **vous**. Use **Comment vas-tu ? / Et toi ?** together in an informal exchange, and **Comment allez-vous ? / Et vous ?** in a polite or plural exchange. **Comment ça va ?** and **Ça va ?** are common conversational options and do not contain tu/vous.
+Être is irregular: je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. Vous can be polite singular or plural.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Bonjour, Léa ! Comment ça va ?
-- B: Ça va très bien, merci. Et toi ?
-- A: Ça va bien, merci !
+- A: Vous êtes professeur ?
+- B: Non, je suis étudiant.
+- A: Et Marie ?
+- B: Elle est étudiante. Nous sommes dans la même classe.
 
 **Practice**
-1. Complete the polite pair: `Comment allez-vous ? — Et ______ ?`
-2. Complete the informal pair: `Comment vas-tu ? — Et ______ ?`
-3. Choose a natural short answer to “Ça va ?”: `Ça va, merci.` / `Je m'appelle Paul.`
+1. Complete: Nous ______ amis.
+2. Choose: Vous `êtes` / sommes professeur.
+3. Complete: Ils ______ étudiants.
 
-**Answer key:** 1. vous 2. toi 3. Ça va, merci.
+**Answer key:** sommes êtes sont
 
-**Independent task:** Create a three-turn exchange with a classmate. Ask, answer, and return the question.
+**Independent task:** Repeat all six forms of être, then make one sentence with each subject pronoun.
 
-**Completion criteria:** Uses matching tu/vous forms and gives an appropriate short response.
+**Completion criteria**
+- Recognize all six subject pronouns in speech.
+- Use the six present-tense forms of être in short statements.
 
-## Lesson 03 — Introducing Yourself
+## Lesson 03 — Introducing Yourself and Others
 **ID:** `a1-u01-l03`
 
 **Can-do goals**
-- Say your name.
-- Give a simple introduction.
-- Ask someone’s name.
+- Give a short personal introduction.
+- Ask and answer a basic identity question.
+- Use c'est and il/elle est in a simple exchange.
 
 **Core language**
-- **[PLAY]** Je m'appelle Emma. — My name is Emma.
-- **[PLAY]** Moi, c'est Lucas. — I'm Lucas. / Me, I'm Lucas.
-- **[PLAY]** Et toi ? — And you?
-- **[PLAY]** Enchanté. — Nice to meet you. (masculine speaker)
-- **[PLAY]** Enchantée. — Nice to meet you. (feminine speaker)
-- **[PLAY]** Ravi de te rencontrer. — Pleased to meet you. (masculine speaker)
-- **[PLAY]** Ravie de te rencontrer. — Pleased to meet you. (feminine speaker)
+- **[PLAY]** Je suis Lina. — I am Lina.
+- **[PLAY]** Je suis étudiant. — I am a student (masculine).
+- **[PLAY]** Je suis étudiante. — I am a student (feminine).
+- **[PLAY]** Qui est-ce ? — Who is it?
+- **[PLAY]** C'est mon frère. — This is my brother.
+- **[PLAY]** Elle est ma professeure. — She is my teacher.
+- **[PLAY]** Il est mon ami. — He is my friend.
 
 **Meaning and use**
-English “My name is…” maps naturally to **Je m'appelle…**. In casual conversation, **Moi, c'est…** is also very common. The final written `-e` in **enchantée/ravie** reflects agreement in writing; the final consonant is not pronounced in these forms.
+Use c'est to introduce or identify someone. Use il est/elle est to say something about a person already identified. Some nouns and adjectives change spelling for masculine and feminine forms.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Salut ! Je m'appelle Emma. Et toi ?
-- B: Moi, c'est Noah.
-- A: Enchantée !
-- B: Enchanté !
+- A: Qui est-ce ?
+- B: C'est mon ami, Paul.
+- A: Il est étudiant ?
+- B: Oui, il est étudiant. Voici ma sœur. Elle est étudiante aussi.
 
 **Practice**
-1. Put the words in order: `m'appelle / Je / Sofia`.
-2. Complete: `Moi, c'______ Adam.`
-3. A female speaker writes: `Enchanté` or `Enchantée`?
+1. Translate: “This is my brother.”
+2. Complete: Elle ______ étudiante.
+3. Choose the feminine form: `étudiant` / `étudiante`.
 
-**Answer key:** 1. Je m'appelle Sofia. 2. est 3. Enchantée.
+**Answer key:** C'est mon frère. est étudiante
 
-**Independent task:** Introduce yourself in two or three sentences. Use your real name or an invented name.
+**Independent task:** Introduce yourself and two other people using je suis, il est, elle est and c'est.
 
-**Completion criteria:** Produces a clear self-introduction and responds naturally to another person's introduction.
+**Completion criteria**
+- Give a short personal introduction.
+- Ask and answer a basic identity question.
+- Use c'est and il/elle est in a simple exchange.
 
-## Lesson 04 — Formal or Informal?
+## Lesson 04 — Questions and Short Conversations with Être
 **ID:** `a1-u01-l04`
 
 **Can-do goals**
-- Recognize when to use tu and vous.
-- Choose a consistent form of address in a short exchange.
+- Ask simple questions about identity and status.
+- Answer with oui/non and a short sentence.
+- Combine être forms in a short conversation.
 
 **Core language**
-- **[PLAY]** Tu t'appelles comment ? — What's your name? (informal)
-- **[PLAY]** Comment vous appelez-vous ? — What is your name? (polite)
-- **[PLAY]** Tu vas bien ? — Are you well? (informal)
-- **[PLAY]** Vous allez bien ? — Are you well? (polite / plural)
-- **[PLAY]** S'il vous plaît. — Please (polite).
-- **[PLAY]** S'il te plaît. — Please (informal).
+- **[PLAY]** Tu es étudiant ? — Are you a student?
+- **[PLAY]** Vous êtes française ? — Are you French? (polite)
+- **[PLAY]** Oui, je suis étudiant. — Yes, I am a student.
+- **[PLAY]** Non, je ne suis pas professeur. — No, I am not a teacher.
+- **[PLAY]** Et toi ? — And you? (informal)
+- **[PLAY]** Et vous ? — And you? (polite/plural).
 
 **Meaning and use**
-**Tu** addresses one person informally. **Vous** addresses more than one person, or one person in a polite/formal interaction. English “you” does not show this distinction in the pronoun itself, so the social context matters. Avoid mixing forms in the same exchange unless there is a clear reason.
+A simple spoken question can keep statement word order and use rising intonation: Tu es étudiant ? A negative answer uses ne ... pas around the conjugated verb; full negation is developed in Unit 5. Keep tu and vous consistent.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Bonjour Madame. Comment vous appelez-vous ?
-- B: Je m'appelle Claire Martin. Et vous ?
-- A: Je m'appelle David. Enchanté.
-- B: Enchantée.
+- A: Tu es étudiant ?
+- B: Oui, je suis étudiant. Et toi ?
+- A: Non, je suis professeur.
+- B: Ah, d'accord !
 
 **Practice**
-1. Talking to a close friend: `tu` or `vous`?
-2. Talking politely to an adult you do not know: `tu` or `vous` is the safer starting point?
-3. Complete the polite request: `S'il ______ plaît.`
+1. Complete: Tu ______ français ?
+2. Make negative: Je suis professeur.
+3. Choose the polite question: `Tu es étudiant ?` / `Vous êtes étudiant ?`.
 
-**Answer key:** 1. tu 2. vous 3. vous.
+**Answer key:** es Je ne suis pas professeur. Vous êtes étudiant ?
 
-**Independent task:** Write one informal and one polite greeting exchange. Keep the pronouns and verb forms consistent.
+**Independent task:** Record or say a short introduction. Ask one question with tu es and one with vous êtes.
 
-**Unit review:** Greet a person, ask how they are, introduce yourself, and choose tu or vous appropriately.
+**Completion criteria**
+- Ask simple questions about identity and status.
+- Answer with oui/non and a short sentence.
+- Combine être forms in a short conversation.
 
----
+**Unit review:** Introduce yourself and another person in five or six short sentences. Use at least four subject pronouns and the correct forms of être.
 
-# Unit 02 — Personal Information
-**Unit ID:** `a1-u02`  
-**Communicative outcome:** The learner can exchange basic information about identity, age, nationality, languages, and contact details.
+# Unit 02 — Me and My Things — Moi et mes affaires
+**Unit ID:** `a1-u02`
+**Communicative outcome:** Talk about age, family and familiar possessions using avoir, numbers and basic noun gender.
 
-## Lesson 01 — Saying Where You Are From
+## Lesson 01 — Avoir: The Verb 'To Have'
 **ID:** `a1-u02-l01`
 
 **Can-do goals**
-- Say where you are from.
-- Ask another person where they are from.
+- Recognize avoir in common spoken sentences.
+- Use the six present-tense forms of avoir with familiar nouns.
 
 **Core language**
-- **[PLAY]** Tu viens d'où ? — Where are you from? (informal)
-- **[PLAY]** Vous venez d'où ? — Where are you from? (polite)
-- **[PLAY]** Je viens du Canada. — I'm from Canada.
-- **[PLAY]** Je viens de France. — I'm from France.
-- **[PLAY]** Je viens des États-Unis. — I'm from the United States.
-- **[PLAY]** Je viens d'Iran. — I'm from Iran.
-- **[PLAY]** J'habite à Toronto. — I live in Toronto.
+- **[PLAY]** J'ai un livre. — I have a book.
+- **[PLAY]** Tu as un frère. — You have a brother.
+- **[PLAY]** Il a un téléphone. — He has a phone.
+- **[PLAY]** Elle a une sœur. — She has a sister.
+- **[PLAY]** Nous avons une maison. — We have a house.
+- **[PLAY]** Vous avez un stylo. — You have a pen.
+- **[PLAY]** Ils ont des amis. — They have friends.
 
 **Meaning and use**
-French place names are often introduced by **de**, **du**, **de la**, **des**, or **d'**. The form depends on the name and its grammatical gender/number. Learn the preposition together with each country rather than translating English “from” mechanically.
+Avoir is irregular: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Je becomes j' before the vowel in ai.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu viens d'où, Maya ?
-- B: Je viens du Canada. Et toi ?
-- A: Je viens de France, mais j'habite à Boston.
+- A: Tu as un stylo ?
+- B: Oui, j'ai un stylo.
+- A: Et ta sœur, elle a un stylo ?
+- B: Non, elle a un crayon.
 
 **Practice**
-1. Complete: `Je viens ______ France.`
-2. Complete: `Je viens ______ Canada.`
-3. Translate into French: “I live in Boston.” Use `J'habite à…`.
+1. Complete: J'______ un livre.
+2. Complete: Vous ______ une voiture.
+3. Complete: Ils ______ deux amis.
 
-**Answer key:** 1. de 2. du 3. J'habite à Boston.
+**Answer key:** ai avez ont
 
-**Independent task:** Say where you are from and where you live. These can be different places.
+**Independent task:** Say three things you have and ask another person Tu as ... ?
 
-**Completion criteria:** Uses a suitable place preposition in familiar examples and distinguishes origin from current residence.
+**Completion criteria**
+- Recognize avoir in common spoken sentences.
+- Use the six present-tense forms of avoir with familiar nouns.
 
-## Lesson 02 — Nationalities
+## Lesson 02 — Age and Numbers
 **ID:** `a1-u02-l02`
 
 **Can-do goals**
-- State a nationality.
-- Ask about nationality.
-- Recognize basic masculine and feminine forms.
+- Understand numbers from 0 to 20 by listening.
+- Ask and give age using avoir.
+- Say a simple number or age clearly.
 
 **Core language**
-- **[PLAY]** Tu es de quelle nationalité ? — What's your nationality?
-- **[PLAY]** Je suis canadien. — I'm Canadian. (masculine)
-- **[PLAY]** Je suis canadienne. — I'm Canadian. (feminine)
-- **[PLAY]** Je suis français. — I'm French. (masculine)
-- **[PLAY]** Je suis française. — I'm French. (feminine)
-- **[PLAY]** Je suis américain. — I'm American. (masculine)
-- **[PLAY]** Je suis américaine. — I'm American. (feminine)
+- **[PLAY]** Quel âge as-tu ? — How old are you? (informal)
+- **[PLAY]** Vous avez quel âge ? — How old are you? (polite)
+- **[PLAY]** J'ai vingt ans. — I am twenty years old.
+- **[PLAY]** J'ai dix-huit ans. — I am eighteen years old.
+- **[PLAY]** zéro, un, deux, trois, quatre, cinq — zero, one, two, three, four, five
+- **[PLAY]** six, sept, huit, neuf, dix — six, seven, eight, nine, ten
+- **[PLAY]** onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt — eleven to twenty
 
 **Meaning and use**
-Many nationality adjectives change form to agree with the person described. In French, nationality adjectives are normally lowercase when used as adjectives: **un étudiant français**. Country names are capitalized. Some nationality forms are irregular; learn common forms as pairs.
-
-**Mini-dialogue [PLAY ALL]**
-- A: Tu es de quelle nationalité ?
-- B: Je suis canadienne. Et toi ?
-- A: Je suis français.
-
-**Practice**
-1. Choose the feminine form: `canadien` / `canadienne`.
-2. Complete: `Je ______ américaine.` 
-3. Correct the capitalization: `Je suis Français.` when describing nationality as an adjective.
-
-**Answer key:** 1. canadienne 2. suis 3. Je suis français.
-
-**Independent task:** Write two sentences: one about your nationality and one about a person from another country.
-
-**Completion criteria:** Uses être with a nationality adjective and recognizes common gender agreement.
-
-## Lesson 03 — Age and Numbers
-**ID:** `a1-u02-l03`
-
-**Can-do goals**
-- Ask and give age.
-- Understand and use numbers from 0 to 20.
-- Give a simple phone number digit by digit.
-
-**Core language**
-- **[PLAY]** Quel âge as-tu ? — How old are you?
-- **[PLAY]** J'ai vingt ans. — I'm twenty years old.
-- **[PLAY]** zéro, un, deux, trois, quatre, cinq
-- **[PLAY]** six, sept, huit, neuf, dix
-- **[PLAY]** onze, douze, treize, quatorze, quinze
-- **[PLAY]** seize, dix-sept, dix-huit, dix-neuf, vingt
-- **[PLAY]** Quel est ton numéro ? — What's your number?
-
-**Meaning and use**
-French uses **avoir** (“to have”) for age: literally, “I have twenty years.” Do not use **être** for age. Phone numbers are commonly read as separate number groups or digits depending on context; at beginner level, practice saying each digit clearly.
+French uses avoir for age: J'ai vingt ans. Do not use être to give your age. Learn numbers by sound first, then connect them to their written forms.
 
 **Mini-dialogue [PLAY ALL]**
 - A: Quel âge as-tu ?
@@ -320,511 +294,594 @@ French uses **avoir** (“to have”) for age: literally, “I have twenty years
 - A: J'ai vingt ans.
 
 **Practice**
-1. Complete: `J'______ dix-huit ans.`
+1. Complete: J'______ vingt ans.
 2. Translate: “How old are you?” (informal)
 3. Write 14 in French.
 
-**Answer key:** 1. ai 2. Quel âge as-tu ? 3. quatorze.
+**Answer key:** ai Quel âge as-tu ? quatorze
 
-**Independent task:** Say your age (real or fictional) and spell out a fictional four-digit code one digit at a time.
+**Independent task:** Ask and answer about age using real or fictional ages. Say five numbers in random order.
 
-**Completion criteria:** Uses avoir for age and recognizes numbers 0–20.
+**Completion criteria**
+- Understand numbers from 0 to 20 by listening.
+- Ask and give age using avoir.
+- Say a simple number or age clearly.
 
-## Lesson 04 — Languages and Contact Details
+## Lesson 03 — Noun Gender and Un / Une
+**ID:** `a1-u02-l03`
+
+**Can-do goals**
+- Recognize that French nouns have grammatical gender.
+- Choose un or une with familiar singular nouns.
+- Learn each new noun together with its article.
+
+**Core language**
+- **[PLAY]** un livre — a book (masculine)
+- **[PLAY]** une table — a table (feminine)
+- **[PLAY]** un stylo — a pen (masculine)
+- **[PLAY]** une chaise — a chair (feminine)
+- **[PLAY]** un ami — a male friend
+- **[PLAY]** une amie — a female friend
+- **[PLAY]** C'est une maison. — It is a house.
+
+**Meaning and use**
+French nouns are masculine or feminine. Use un with masculine singular nouns and une with feminine singular nouns. Gender is grammatical; memorize the article with the noun: un livre, une table.
+
+**Mini-dialogue [PLAY ALL]**
+- A: Qu'est-ce que c'est ?
+- B: C'est un livre.
+- A: Et ça ?
+- B: C'est une chaise.
+
+**Practice**
+1. Choose: `un` / `une` table.
+2. Choose: `un` / `une` livre.
+3. Complete: C'est ______ chaise.
+
+**Answer key:** une un une
+
+**Independent task:** Listen to six noun-and-article pairs. Repeat each pair as one unit, then identify the correct article.
+
+**Completion criteria**
+- Recognize that French nouns have grammatical gender.
+- Choose un or une with familiar singular nouns.
+- Learn each new noun together with its article.
+
+## Lesson 04 — Family and Things I Have
 **ID:** `a1-u02-l04`
 
 **Can-do goals**
-- Say which languages you speak.
-- Ask for a phone number or email address.
-- Spell a name or simple email address slowly.
+- Name close family members and common personal objects.
+- Use avoir to say what someone has.
+- Combine age, family and possessions in short statements.
 
 **Core language**
-- **[PLAY]** Tu parles quelles langues ? — What languages do you speak?
-- **[PLAY]** Je parle anglais et français. — I speak English and French.
-- **[PLAY]** Je parle un peu français. — I speak a little French.
-- **[PLAY]** Je ne parle pas espagnol. — I don't speak Spanish.
-- **[PLAY]** Quelle est ton adresse e-mail ? — What's your email address?
-- **[PLAY]** Mon numéro de téléphone, c'est… — My phone number is…
-- **[PLAY]** Ça s'écrit comment ? — How do you spell that?
+- **[PLAY]** J'ai un frère. — I have a brother.
+- **[PLAY]** J'ai une sœur. — I have a sister.
+- **[PLAY]** Elle a deux enfants. — She has two children.
+- **[PLAY]** Nous avons un appartement. — We have an apartment.
+- **[PLAY]** Tu as un sac ? — Do you have a bag?
+- **[PLAY]** J'ai un téléphone et une clé. — I have a phone and a key.
+- **[PLAY]** Il a vingt ans. — He is twenty years old.
 
 **Meaning and use**
-Use **parler** for languages. In French, language names are lowercase: **le français**, **l'anglais**. To say you do not speak a language, use **ne… pas** around the conjugated verb: **Je ne parle pas…** In everyday speech, the first **ne** is often dropped, but learners should first master the complete form.
+Use avoir for possessions, family relationships and age. In an affirmative sentence, keep the article: J'ai un livre. Combine known patterns without adding more complex possessive forms yet.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu parles quelles langues ?
-- B: Je parle anglais et un peu français.
-- A: Quelle est ton adresse e-mail ?
-- B: C'est lea.martin@example.com.
+- A: Tu as des frères et sœurs ?
+- B: Oui, j'ai un frère et une sœur.
+- A: Ton frère a quel âge ?
+- B: Il a vingt-deux ans.
 
 **Practice**
-1. Complete: `Je ______ anglais.`
-2. Make the sentence negative: `Je parle allemand.`
-3. Translate: “I speak a little French.”
+1. Complete: Elle ______ une sœur.
+2. Translate: “I have a book.”
+3. Complete: Nous ______ deux enfants.
 
-**Answer key:** 1. parle 2. Je ne parle pas allemand. 3. Je parle un peu français.
+**Answer key:** a J'ai un livre. avons
 
-**Independent task:** Create a short personal profile with your name, age, city, nationality, languages, and a fictional contact detail.
+**Independent task:** Give a four-sentence profile about a fictional person: age, family and two possessions.
 
-**Unit review:** Give a 5–6 sentence personal introduction using information from all four lessons.
+**Completion criteria**
+- Name close family members and common personal objects.
+- Use avoir to say what someone has.
+- Combine age, family and possessions in short statements.
 
----
+**Unit review:** Give a short profile with age, one family detail and two things you have.
 
-# Unit 03 — Family & People
-**Unit ID:** `a1-u03`  
-**Communicative outcome:** The learner can name close family members and give simple descriptions of people.
+# Unit 03 — Things Around Me — Autour de moi
+**Unit ID:** `a1-u03`
+**Communicative outcome:** Identify familiar objects and distinguish indefinite and definite articles and singular/plural forms.
 
-## Lesson 01 — Family Members
+## Lesson 01 — Naming Objects: Un and Une
 **ID:** `a1-u03-l01`
 
 **Can-do goals**
-- Name close family members.
-- Say who someone is in your family.
+- Identify familiar classroom and home objects by sound.
+- Use un and une to introduce a singular object.
+- Ask and answer what something is.
 
 **Core language**
-- **[PLAY]** la famille — family
-- **[PLAY]** la mère — mother
-- **[PLAY]** le père — father
-- **[PLAY]** les parents — parents
-- **[PLAY]** le frère — brother
-- **[PLAY]** la sœur — sister
-- **[PLAY]** le fils — son
-- **[PLAY]** la fille — daughter
-- **[PLAY]** C'est ma sœur. — This is my sister.
+- **[PLAY]** C'est un livre. — It is a book.
+- **[PLAY]** C'est une table. — It is a table.
+- **[PLAY]** C'est un sac. — It is a bag.
+- **[PLAY]** C'est une porte. — It is a door.
+- **[PLAY]** Qu'est-ce que c'est ? — What is it?
+- **[PLAY]** C'est un téléphone. — It is a phone.
 
 **Meaning and use**
-French possessives agree with the noun that follows, not with the owner's gender: **mon frère**, **ma sœur**, **mes parents**. Use **c'est** to identify a person or thing.
+Use un/une to introduce a non-specific singular noun. Qu'est-ce que c'est ? asks what something is. C'est is followed by a singular noun phrase in these examples.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Qui est-ce ?
-- B: C'est mon frère, Hugo.
-- A: Et elle ?
-- B: C'est ma sœur, Nina.
+- A: Qu'est-ce que c'est ?
+- B: C'est un sac.
+- A: Et ça ?
+- B: C'est une porte.
 
 **Practice**
-1. Complete: `C'est ______ mère.` (my)
-2. Complete: `Ce sont ______ parents.` (my)
-3. Choose: `mon sœur` / `ma sœur`.
+1. Choose: C'est `un` / `une` téléphone.
+2. Complete: C'est ______ table.
+3. Ask “What is it?”
 
-**Answer key:** 1. ma 2. mes 3. ma sœur.
+**Answer key:** un une Qu'est-ce que c'est ?
 
-**Independent task:** Introduce three fictional family members using `C'est…` or `Ce sont…`.
+**Independent task:** Look around and name five objects aloud with un or une.
 
-**Completion criteria:** Names close relatives and selects mon/ma/mes correctly in familiar examples.
+**Completion criteria**
+- Identify familiar classroom and home objects by sound.
+- Use un and une to introduce a singular object.
+- Ask and answer what something is.
 
-## Lesson 02 — Describing People
+## Lesson 02 — Definite Articles: Le, La, L', Les
 **ID:** `a1-u03-l02`
 
 **Can-do goals**
-- Describe someone's basic appearance.
-- Use common adjectives with simple agreement.
+- Recognize le, la, l' and les in spoken phrases.
+- Choose the definite article according to noun gender and number.
+- Distinguish a known object from a newly introduced one.
 
 **Core language**
-- **[PLAY]** grand / grande — tall
-- **[PLAY]** petit / petite — short / small
-- **[PLAY]** jeune — young
-- **[PLAY]** âgé / âgée — elderly
-- **[PLAY]** sympa — nice / friendly
-- **[PLAY]** drôle — funny
-- **[PLAY]** Il est grand. — He is tall.
-- **[PLAY]** Elle est petite. — She is short.
+- **[PLAY]** le livre — the book (masculine)
+- **[PLAY]** la table — the table (feminine)
+- **[PLAY]** l'école — the school
+- **[PLAY]** l'ami — the friend
+- **[PLAY]** les livres — the books
+- **[PLAY]** les tables — the tables
+- **[PLAY]** Le livre est ici. — The book is here.
 
 **Meaning and use**
-Many French adjectives change spelling to agree with the person or thing described. A common pattern adds **-e** for the feminine form, but not every adjective follows the same pattern. **Sympa** and **drôle** have the same spoken form for masculine and feminine.
+Use le with masculine singular nouns, la with feminine singular nouns, l' before a vowel sound, and les with plural nouns. Learn article + noun together.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Comment est ta sœur ?
-- B: Elle est jeune et très sympa.
-- A: Et ton frère ?
-- B: Il est grand et drôle.
+- A: Où est le livre ?
+- B: Le livre est ici.
+- A: Et la clé ?
+- B: La clé est sur la table.
 
 **Practice**
-1. Feminine form of `grand`: ______.
-2. Complete: `Elle ______ petite.`
-3. Does `sympa` change pronunciation between masculine and feminine?
+1. Complete: ______ école.
+2. Choose: `le` / `la` chaise.
+3. Choose: `les` / `la` livres.
 
-**Answer key:** 1. grande 2. est 3. No.
+**Answer key:** L' la les
 
-**Independent task:** Describe two people using two adjectives each. Avoid sensitive or judgmental descriptions.
+**Independent task:** Listen to noun phrases and identify the article before viewing the text. Make one sentence with each article form.
 
-**Completion criteria:** Uses être plus adjective and makes basic agreement in common forms.
+**Completion criteria**
+- Recognize le, la, l' and les in spoken phrases.
+- Choose the definite article according to noun gender and number.
+- Distinguish a known object from a newly introduced one.
 
-## Lesson 03 — Possession and Personal Objects
+## Lesson 03 — Singular and Plural Nouns
 **ID:** `a1-u03-l03`
 
 **Can-do goals**
-- Say who owns a familiar object.
-- Use mon, ma, mes, ton, ta, tes.
+- Recognize singular and plural noun phrases.
+- Use les and des with plural nouns.
+- Understand common plural spelling and silent final -s.
 
 **Core language**
-- **[PLAY]** mon téléphone — my phone
-- **[PLAY]** ma clé — my key
-- **[PLAY]** mes livres — my books
-- **[PLAY]** ton sac — your bag (informal)
-- **[PLAY]** ta voiture — your car (informal)
-- **[PLAY]** tes lunettes — your glasses (informal)
-- **[PLAY]** C'est à moi. — It's mine.
-- **[PLAY]** C'est à toi ? — Is it yours?
+- **[PLAY]** un livre — des livres — a book — some books
+- **[PLAY]** une chaise — des chaises — a chair — some chairs
+- **[PLAY]** le livre — les livres — the book — the books
+- **[PLAY]** la table — les tables — the table — the tables
+- **[PLAY]** un ami — des amis — a friend — some friends
+- **[PLAY]** Les livres sont ici. — The books are here.
 
 **Meaning and use**
-Choose the possessive according to the noun: masculine singular, feminine singular, or plural. Before a feminine singular noun beginning with a vowel sound, French uses **mon** for easier pronunciation: **mon amie**.
+Most French nouns form the plural by adding -s in writing; this final -s is usually silent. The plural indefinite article is des. Article and context often signal number.
 
 **Mini-dialogue [PLAY ALL]**
-- A: C'est ton téléphone ?
-- B: Non, c'est mon téléphone.
-- A: Et ces clés ?
-- B: Ce sont mes clés.
+- A: Tu as un livre ?
+- B: Oui, j'ai un livre et deux cahiers.
+- A: Où sont les cahiers ?
+- B: Les cahiers sont ici.
 
 **Practice**
-1. `______ voiture` (my)
-2. `______ livres` (your, informal)
-3. Choose the correct form: `mon amie` / `ma amie`.
+1. Choose the correct plural: `des chaise` / `des chaises`.
+2. Complete: ______ livres sont ici. (the)
+3. Choose singular: `le livre` / `les livres`.
 
-**Answer key:** 1. ma 2. tes 3. mon amie.
+**Answer key:** des chaises Les le livre
 
-**Independent task:** List five objects you own and describe them with mon, ma, or mes.
+**Independent task:** Sort six spoken noun phrases into singular and plural groups. Say two plural objects you can see.
 
-**Completion criteria:** Selects possessives by noun gender and number.
+**Completion criteria**
+- Recognize singular and plural noun phrases.
+- Use les and des with plural nouns.
+- Understand common plural spelling and silent final -s.
 
-## Lesson 04 — Who Is This? Introducing Other People
+## Lesson 04 — Identifying and Describing Objects
 **ID:** `a1-u03-l04`
 
 **Can-do goals**
-- Introduce another person.
-- Ask who someone is.
-- Distinguish `il`, `elle`, and `ils/elles` in simple contexts.
+- Identify an object and say where it is.
+- Combine articles, nouns and être in short descriptions.
+- Use c'est and ce sont with familiar noun phrases.
 
 **Core language**
-- **[PLAY]** Qui est-ce ? — Who is it?
-- **[PLAY]** C'est mon ami. — This is my friend. (male)
-- **[PLAY]** C'est mon amie. — This is my friend. (female)
-- **[PLAY]** Il s'appelle Karim. — His name is Karim.
-- **[PLAY]** Elle s'appelle Zoé. — Her name is Zoé.
-- **[PLAY]** Ils sont étudiants. — They are students. (masculine/mixed group)
-- **[PLAY]** Elles sont étudiantes. — They are students. (all-female group)
+- **[PLAY]** C'est la table. — It is the table.
+- **[PLAY]** Ce sont les livres. — These are the books.
+- **[PLAY]** Le sac est ici. — The bag is here.
+- **[PLAY]** La clé est sur la table. — The key is on the table.
+- **[PLAY]** Les cahiers sont dans le sac. — The notebooks are in the bag.
+- **[PLAY]** Où est le téléphone ? — Where is the phone?
 
 **Meaning and use**
-**C'est** is commonly used to identify a person: **C'est mon ami.** Use **il/elle** to continue talking about that person. In the plural, **ils** is used for an all-male or mixed group; **elles** is used for an all-female group.
+Use c'est to identify one item and ce sont for plural items. Use est with a singular subject and sont with a plural subject. Recycle être from Unit 1.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Qui est-ce ?
-- B: C'est mon amie, Zoé.
-- A: Elle habite ici ?
-- B: Oui, elle habite à Lyon.
+- A: Où est le téléphone ?
+- B: Il est sur la table.
+- A: Et les clés ?
+- B: Elles sont dans le sac.
 
 **Practice**
-1. “Her name is Zoé.” → `______ s'appelle Zoé.`
-2. A group of two women: `ils` or `elles`?
-3. Complete: `C'______ mon ami.`
+1. Choose: `C'est` / `Ce sont` les livres.
+2. Complete: Les cahiers ______ ici.
+3. Translate: “The key is on the table.”
 
-**Answer key:** 1. Elle 2. elles 3. est.
+**Answer key:** Ce sont sont La clé est sur la table.
 
-**Independent task:** Introduce two friends and say where they live.
+**Independent task:** Describe the location of three objects. Include one singular and one plural sentence.
 
-**Unit review:** Present a fictional family or friend group using family words, possessives, adjectives, and `il/elle`.
+**Completion criteria**
+- Identify an object and say where it is.
+- Combine articles, nouns and être in short descriptions.
+- Use c'est and ce sont with familiar noun phrases.
 
----
+**Unit review:** Describe four objects using un/une and le/la/l'/les, including at least one plural noun.
 
-# Unit 04 — Daily Life & Time
-**Unit ID:** `a1-u04`  
-**Communicative outcome:** The learner can describe a simple daily routine, say the time, and talk about days and frequency.
+# Unit 04 — Daily Actions — Les activités
+**Unit ID:** `a1-u04`
+**Communicative outcome:** Use common regular -ER verbs in the present tense to talk about everyday activities and interests.
 
-## Lesson 01 — Everyday Actions
+## Lesson 01 — Regular -ER Verbs: Infinitive and Stem
 **ID:** `a1-u04-l01`
 
 **Can-do goals**
-- Name common daily activities.
-- Describe a simple routine in the present tense.
+- Recognize common -ER infinitives by sound.
+- Separate -er from the verb stem.
+- Use common -ER verbs in short meaningful sentences.
 
 **Core language**
-- **[PLAY]** se réveiller — to wake up
-- **[PLAY]** se lever — to get up
-- **[PLAY]** prendre le petit-déjeuner — to have breakfast
+- **[PLAY]** parler — to speak
+- **[PLAY]** habiter — to live
 - **[PLAY]** travailler — to work
 - **[PLAY]** étudier — to study
-- **[PLAY]** rentrer à la maison — to go home
-- **[PLAY]** dîner — to have dinner
-- **[PLAY]** Je travaille le matin. — I work in the morning.
+- **[PLAY]** écouter — to listen
+- **[PLAY]** regarder — to watch
+- **[PLAY]** aimer — to like
+- **[PLAY]** Je parle français. — I speak French.
 
 **Meaning and use**
-French present-tense verbs change according to the subject. For regular **-er** verbs, the endings are commonly **-e, -es, -e, -ons, -ez, -ent**. The final **-ent** in the third-person plural is silent. Reflexive verbs such as **se lever** use a reflexive pronoun: **je me lève**.
+Many common French verbs end in -er. Remove -er to find the stem, then add an ending that matches the subject. Start with high-frequency verbs and meaningful sentences.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu travailles le matin ?
-- B: Oui, je travaille le matin et j'étudie le soir.
-- A: Tu rentres à quelle heure ?
-- B: Je rentre à six heures.
+- A: Tu parles français ?
+- B: Oui, je parle un peu français.
+- A: Tu étudies ici ?
+- B: Oui, j'étudie le français.
 
 **Practice**
-1. Complete: `Je ______ (travailler) le soir.`
-2. Complete: `Nous ______ (étudier) le français.`
-3. Choose: `Je me lève` / `Je me lever`.
+1. Remove -er from parler. What is the stem?
+2. Complete: Je ______ français. (parler)
+3. Choose the infinitive: `travaille` / `travailler`.
 
-**Answer key:** 1. travaille 2. étudions 3. Je me lève.
+**Answer key:** parl parle travailler
 
-**Independent task:** Write four sentences about a typical weekday.
+**Independent task:** Listen to the infinitives, then say one simple sentence with each of three verbs.
 
-**Completion criteria:** Uses common present-tense forms and at least one reflexive routine verb.
+**Completion criteria**
+- Recognize common -ER infinitives by sound.
+- Separate -er from the verb stem.
+- Use common -ER verbs in short meaningful sentences.
 
-## Lesson 02 — Telling the Time
+## Lesson 02 — Present Tense Endings of Regular -ER Verbs
 **ID:** `a1-u04-l02`
 
 **Can-do goals**
-- Ask and tell the time.
-- Say when an activity happens.
+- Use the six regular -ER endings with familiar verbs.
+- Recognize the silent -ent ending in ils/elles forms.
+- Conjugate parler and travailler in short sentences.
 
 **Core language**
-- **[PLAY]** Quelle heure est-il ? — What time is it?
-- **[PLAY]** Il est huit heures. — It's eight o'clock.
-- **[PLAY]** Il est huit heures et demie. — It's half past eight.
-- **[PLAY]** Il est neuf heures quinze. — It's 9:15.
-- **[PLAY]** à sept heures — at seven o'clock
-- **[PLAY]** vers midi — around noon
-- **[PLAY]** à minuit — at midnight
+- **[PLAY]** Je parle. — I speak.
+- **[PLAY]** Tu parles. — You speak.
+- **[PLAY]** Il parle. — He speaks.
+- **[PLAY]** Nous parlons. — We speak.
+- **[PLAY]** Vous parlez. — You speak (polite/plural).
+- **[PLAY]** Ils parlent. — They speak.
+- **[PLAY]** Elle travaille. — She works.
+- **[PLAY]** Nous étudions. — We study.
 
 **Meaning and use**
-French tells clock time with **Il est…**. For scheduled activities, use **à** before the time: **Je commence à neuf heures.** In everyday conversation, both the 24-hour clock and familiar 12-hour expressions may be heard; learn the basic hour structure first.
+Regular -ER endings are -e, -es, -e, -ons, -ez, -ent. Je parle, tu parles, il parle and ils parlent sound the same in standard pronunciation. The final -ent is silent; the subject pronoun matters.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Quelle heure est-il ?
-- B: Il est sept heures et demie.
-- A: Le cours commence à quelle heure ?
-- B: À huit heures.
+- A: Vous travaillez ici ?
+- B: Oui, nous travaillons ici.
+- A: Et Paul ?
+- B: Il travaille à Paris.
 
 **Practice**
-1. Translate: “It's six o'clock.”
-2. Complete: `Le film commence ______ neuf heures.`
-3. What does `midi` mean?
+1. Complete: Nous parl______ français.
+2. Complete: Vous travaill______ ici.
+3. Complete: Ils parl______ français.
 
-**Answer key:** 1. Il est six heures. 2. à 3. noon.
+**Answer key:** parlons travaillez parlent
 
-**Independent task:** Write your morning schedule with three times.
+**Independent task:** Conjugate parler aloud with all six pronouns, then repeat with travailler.
 
-**Completion criteria:** Asks and gives the time and uses `à` for a scheduled event.
+**Completion criteria**
+- Use the six regular -ER endings with familiar verbs.
+- Recognize the silent -ent ending in ils/elles forms.
+- Conjugate parler and travailler in short sentences.
 
-## Lesson 03 — Days and Weekly Schedules
+## Lesson 03 — Talking About Daily Activities
 **ID:** `a1-u04-l03`
 
 **Can-do goals**
-- Name the days of the week.
-- Talk about a weekly activity.
+- Talk about common work, study and leisure activities.
+- Use regular -ER verbs with a subject pronoun.
+- Understand simple activity statements by listening.
 
 **Core language**
-- **[PLAY]** lundi, mardi, mercredi, jeudi
-- **[PLAY]** vendredi, samedi, dimanche
-- **[PLAY]** aujourd'hui — today
-- **[PLAY]** demain — tomorrow
-- **[PLAY]** le lundi — on Mondays
-- **[PLAY]** lundi prochain — next Monday
-- **[PLAY]** Je travaille le samedi. — I work on Saturdays.
+- **[PLAY]** Je travaille le matin. — I work in the morning.
+- **[PLAY]** Tu étudies le français. — You study French.
+- **[PLAY]** Elle écoute de la musique. — She listens to music.
+- **[PLAY]** Nous regardons un film. — We watch a film.
+- **[PLAY]** Vous habitez ici ? — Do you live here?
+- **[PLAY]** Ils jouent au football. — They play football.
 
 **Meaning and use**
-Days of the week are not capitalized in French. Use **le** before a day to express a regular activity: **le lundi** means every Monday / on Mondays. Without **le**, a day can refer to a particular day depending on context.
+Build a basic sentence with subject + conjugated verb + complement. The verb ending changes with the subject. Begin with regular patterns such as parler, travailler, écouter and regarder.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu étudies le samedi ?
-- B: Non, j'étudie le lundi et le mercredi.
-- A: Et dimanche ?
-- B: Je me repose.
+- A: Qu'est-ce que tu fais le soir ?
+- B: J'écoute de la musique et je regarde un film.
+- A: Tu étudies aussi ?
+- B: Oui, j'étudie le français.
 
 **Practice**
-1. Which day comes after mercredi?
-2. Complete: `Je travaille ______ vendredi.` (every Friday)
-3. Translate: “tomorrow”.
+1. Complete: Elle ______ de la musique. (écouter)
+2. Translate: “We watch a film.”
+3. Complete: Tu ______ le français. (étudier)
 
-**Answer key:** 1. jeudi 2. le 3. demain.
+**Answer key:** écoute Nous regardons un film. étudies
 
-**Independent task:** Describe your weekly schedule using at least four days.
+**Independent task:** Describe three activities you do during the day using regular -ER verbs.
 
-**Completion criteria:** Names all seven days and distinguishes a regular weekly activity.
+**Completion criteria**
+- Talk about common work, study and leisure activities.
+- Use regular -ER verbs with a subject pronoun.
+- Understand simple activity statements by listening.
 
-## Lesson 04 — Frequency and Free Time
+## Lesson 04 — Questions and Conversation with -ER Verbs
 **ID:** `a1-u04-l04`
 
 **Can-do goals**
-- Say how often you do an activity.
-- Describe simple free-time habits.
+- Ask and answer simple questions about activities.
+- Use short spoken question patterns.
+- Combine several -ER verbs in a short conversation.
 
 **Core language**
-- **[PLAY]** toujours — always
-- **[PLAY]** souvent — often
-- **[PLAY]** parfois — sometimes
-- **[PLAY]** rarement — rarely
-- **[PLAY]** jamais — never
-- **[PLAY]** le week-end — at the weekend
-- **[PLAY]** Je lis souvent. — I often read.
-- **[PLAY]** Je ne travaille jamais le dimanche. — I never work on Sundays.
+- **[PLAY]** Tu travailles ? — Do you work?
+- **[PLAY]** Qu'est-ce que tu étudies ? — What do you study?
+- **[PLAY]** Vous habitez où ? — Where do you live? (polite)
+- **[PLAY]** J'écoute de la musique. — I listen to music.
+- **[PLAY]** Je regarde la télévision. — I watch television.
+- **[PLAY]** Nous parlons français. — We speak French.
 
 **Meaning and use**
-Frequency adverbs usually appear after the conjugated verb: **Je travaille souvent.** In a basic negative sentence, **ne… jamais** surrounds the verb: **Je ne travaille jamais.** English word order is not always identical, so learn the French position as a phrase pattern.
+Use short spoken patterns such as Tu travailles ? and Qu'est-ce que tu étudies ? Focus on understanding and responding with a complete short sentence. More complex question forms come later.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu fais du sport le week-end ?
-- B: Oui, je joue souvent au tennis.
-- A: Tu regardes la télévision ?
-- B: Rarement.
+- A: Tu travailles ou tu étudies ?
+- B: J'étudie le français et je travaille le soir.
+- A: Tu parles français au travail ?
+- B: Un peu !
 
 **Practice**
-1. Put in order: `souvent / Je / lis`.
-2. Complete: `Je ne travaille ______ le dimanche.` (never)
-3. Which means “sometimes”: `parfois` / `toujours`?
+1. Answer: Qu'est-ce que tu étudies ?
+2. Complete: Nous ______ français. (parler)
+3. Choose: `Vous habitez` / `Vous habite` ici ?
 
-**Answer key:** 1. Je lis souvent. 2. jamais 3. parfois.
+**Answer key:** J'étudie le français. parlons Vous habitez
 
-**Independent task:** Write five sentences about how often you do different activities.
+**Independent task:** Have a short conversation about work, study and free time. Use at least four regular -ER verbs.
 
-**Unit review:** Describe a weekday and a weekend day, including times and frequency words.
+**Completion criteria**
+- Ask and answer simple questions about activities.
+- Use short spoken question patterns.
+- Combine several -ER verbs in a short conversation.
 
----
+**Unit review:** Describe a simple day with at least five -ER verbs and ask two questions about another person's activities.
 
-# Unit 05 — Likes, Dislikes & Hobbies
-**Unit ID:** `a1-u05`  
-**Communicative outcome:** The learner can express preferences and talk about simple leisure activities.
+# Unit 05 — Yes or No — Oui ou non
+**Unit ID:** `a1-u05`
+**Communicative outcome:** Make simple affirmative and negative statements and respond to basic questions using être, avoir and regular -ER verbs.
 
-## Lesson 01 — Saying What You Like
+## Lesson 01 — Negation with Être
 **ID:** `a1-u05-l01`
 
 **Can-do goals**
-- Express likes and dislikes.
-- Name familiar activities and interests.
+- Recognize ne ... pas in simple spoken and written sentences.
+- Make être statements negative.
+- Answer a basic identity question with oui or non.
 
 **Core language**
-- **[PLAY]** J'aime la musique. — I like music.
-- **[PLAY]** J'adore le cinéma. — I love the cinema.
-- **[PLAY]** Je n'aime pas le sport. — I don't like sports.
-- **[PLAY]** Je déteste attendre. — I hate waiting.
-- **[PLAY]** aimer — to like
-- **[PLAY]** adorer — to love
-- **[PLAY]** préférer — to prefer
-- **[PLAY]** les jeux vidéo — video games
+- **[PLAY]** Je suis étudiant. — I am a student.
+- **[PLAY]** Je ne suis pas étudiant. — I am not a student.
+- **[PLAY]** Tu es français ? — Are you French?
+- **[PLAY]** Non, je ne suis pas français. — No, I am not French.
+- **[PLAY]** Elle n'est pas ici. — She is not here.
+- **[PLAY]** Nous ne sommes pas en classe. — We are not in class.
 
 **Meaning and use**
-When **aimer** expresses a general preference, it is commonly followed by a definite article: **J'aime la musique**, not a bare noun. Before another verb, use the infinitive: **J'aime danser.** The negative **ne… pas** surrounds the conjugated verb.
+In standard written French, put ne before the conjugated verb and pas after it: subject + ne + être + pas. Before a vowel sound, ne becomes n': elle n'est pas. Informal speech often drops ne, but learn the complete form first.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu aimes la musique ?
-- B: Oui, j'adore la musique. Et toi ?
-- A: J'aime le cinéma, mais je n'aime pas les jeux vidéo.
+- A: Tu es professeur ?
+- B: Non, je ne suis pas professeur.
+- A: Tu es étudiant ?
+- B: Oui, je suis étudiant.
 
 **Practice**
-1. Complete: `J'aime ______ musique.` 
-2. Make negative: `J'adore le sport.`
-3. Choose: `J'aime danser` / `J'aime danse`.
+1. Make negative: Je suis français.
+2. Complete: Elle ______ est pas ici.
+3. Complete: Nous ne ______ pas en classe.
 
-**Answer key:** 1. la 2. Je n'adore pas le sport. 3. J'aime danser.
+**Answer key:** Je ne suis pas français. n' sommes
 
-**Independent task:** Write three things you like and two things you do not like.
+**Independent task:** Say three positive facts about yourself, then make each one negative.
 
-**Completion criteria:** Uses aimer/adorer and a basic negative accurately.
+**Completion criteria**
+- Recognize ne ... pas in simple spoken and written sentences.
+- Make être statements negative.
+- Answer a basic identity question with oui or non.
 
-## Lesson 02 — Hobbies and Activities
+## Lesson 02 — Negation with Avoir
 **ID:** `a1-u05-l02`
 
 **Can-do goals**
-- Talk about common hobbies.
-- Ask someone what they do in their free time.
+- Make avoir statements negative.
+- Use n' before ai and other vowel-starting forms.
+- Use de/d' after pas with an indefinite article in basic possession sentences.
 
 **Core language**
-- **[PLAY]** Qu'est-ce que tu aimes faire ? — What do you like doing?
-- **[PLAY]** J'aime lire. — I like reading.
-- **[PLAY]** Je joue au football. — I play football.
-- **[PLAY]** Je fais du vélo. — I ride a bike.
-- **[PLAY]** Je regarde des films. — I watch films.
-- **[PLAY]** Je cuisine. — I cook.
-- **[PLAY]** Je danse. — I dance.
-- **[PLAY]** pendant mon temps libre — in my free time
+- **[PLAY]** J'ai un livre. — I have a book.
+- **[PLAY]** Je n'ai pas de livre. — I do not have a book.
+- **[PLAY]** Tu as une voiture ? — Do you have a car?
+- **[PLAY]** Je n'ai pas de voiture. — I do not have a car.
+- **[PLAY]** Elle n'a pas d'enfant. — She does not have a child.
+- **[PLAY]** Nous n'avons pas de cours. — We do not have a class.
 
 **Meaning and use**
-French commonly uses **jouer à** for many games and sports, and **faire de** for many activities: **jouer au tennis**, **faire du vélo**. The article contracts with **à** and **de** in common forms: **à + le = au**, **de + le = du**.
+Use ne ... pas around the conjugated form of avoir. Because ai begins with a vowel sound, write je n'ai pas. In basic negative possession, un/une/des usually changes to de/d' after pas: J'ai un livre → Je n'ai pas de livre.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Qu'est-ce que tu aimes faire pendant ton temps libre ?
-- B: J'aime cuisiner et regarder des films.
-- A: Tu fais du sport ?
-- B: Oui, je fais du vélo.
+- A: Tu as un stylo ?
+- B: Non, je n'ai pas de stylo.
+- A: Tu as une clé ?
+- B: Oui, j'ai une clé.
 
 **Practice**
-1. Complete: `Je joue ______ tennis.` 
-2. Complete: `Je fais ______ vélo.`
-3. Translate: “I like reading.”
+1. Make negative: J'ai un livre.
+2. Complete: Je n'ai pas ______ voiture.
+3. Complete: Elle n'______ pas d'enfant.
 
-**Answer key:** 1. au 2. du 3. J'aime lire.
+**Answer key:** Je n'ai pas de livre. de a
 
-**Independent task:** Ask and answer about three hobbies in a short exchange.
+**Independent task:** Make two positive and two negative sentences about things a fictional person has.
 
-**Completion criteria:** Uses an infinitive after aimer and chooses common jouer à / faire de patterns.
+**Completion criteria**
+- Make avoir statements negative.
+- Use n' before ai and other vowel-starting forms.
+- Use de/d' after pas with an indefinite article in basic possession sentences.
 
-## Lesson 03 — Preferences and Choices
+## Lesson 03 — Negation with Regular -ER Verbs
 **ID:** `a1-u05-l03`
 
 **Can-do goals**
-- Compare two simple options.
-- Say what you prefer and ask another person's preference.
+- Make regular -ER verb statements negative.
+- Place ne ... pas around the conjugated verb.
+- Understand the difference between positive and negative activity statements.
 
 **Core language**
-- **[PLAY]** Tu préfères le thé ou le café ? — Do you prefer tea or coffee?
-- **[PLAY]** Je préfère le thé. — I prefer tea.
-- **[PLAY]** Je préfère rester à la maison. — I prefer staying at home.
-- **[PLAY]** plutôt — rather
-- **[PLAY]** les deux — both
-- **[PLAY]** aucun / aucune — neither / none
-- **[PLAY]** Ça dépend. — It depends.
+- **[PLAY]** Je parle français. — I speak French.
+- **[PLAY]** Je ne parle pas français. — I do not speak French.
+- **[PLAY]** Tu travailles le dimanche. — You work on Sunday.
+- **[PLAY]** Tu ne travailles pas le dimanche. — You do not work on Sunday.
+- **[PLAY]** Elle n'écoute pas la radio. — She does not listen to the radio.
+- **[PLAY]** Nous ne regardons pas la télévision. — We do not watch television.
 
 **Meaning and use**
-Use **préférer** to express a choice. To present two options, French commonly uses **ou** (“or”). **Les deux** means both. At this level, focus on short preference statements rather than complex comparisons.
+Keep the conjugated verb inside the negative frame: subject + ne/n' + verb + pas + complement. Use n' before a vowel sound or mute h: n'écoute pas. The verb ending still agrees with the subject.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu préfères le thé ou le café ?
-- B: Je préfère le café. Et toi ?
-- A: Les deux ! Ça dépend du jour.
+- A: Tu parles anglais ?
+- B: Oui, je parle anglais, mais je ne parle pas allemand.
+- A: Elle travaille le samedi ?
+- B: Non, elle ne travaille pas le samedi.
 
 **Practice**
-1. Complete: `Tu préfères le thé ______ le café ?`
-2. Translate: “I prefer staying at home.”
-3. What does `les deux` mean?
+1. Make negative: Je travaille le soir.
+2. Complete: Il n'______ pas la radio. (écouter)
+3. Complete: Nous ne ______ pas la télévision. (regarder)
 
-**Answer key:** 1. ou 2. Je préfère rester à la maison. 3. both.
+**Answer key:** Je ne travaille pas le soir. écoute regardons
 
-**Independent task:** Make three “A or B?” questions and answer each with a preference.
+**Independent task:** Describe three activities you do and three you do not do, using regular -ER verbs.
 
-**Completion criteria:** Asks a choice question and gives a clear preference.
+**Completion criteria**
+- Make regular -ER verb statements negative.
+- Place ne ... pas around the conjugated verb.
+- Understand the difference between positive and negative activity statements.
 
-## Lesson 04 — Inviting Someone to an Activity
+## Lesson 04 — Positive and Negative Conversations
 **ID:** `a1-u05-l04`
 
 **Can-do goals**
-- Make a simple invitation.
-- Accept or decline politely.
+- Combine affirmative and negative forms of être, avoir and regular -ER verbs.
+- Ask and answer simple yes/no questions.
+- Understand short exchanges with positive and negative information.
 
 **Core language**
-- **[PLAY]** Tu veux aller au cinéma ? — Do you want to go to the cinema?
-- **[PLAY]** On va au café ? — Shall we go to the café?
-- **[PLAY]** Oui, avec plaisir ! — Yes, gladly!
-- **[PLAY]** Bonne idée ! — Good idea!
-- **[PLAY]** Désolé, je ne peux pas. — Sorry, I can't. (masculine speaker)
-- **[PLAY]** Désolée, je ne peux pas. — Sorry, I can't. (feminine speaker)
-- **[PLAY]** Une autre fois. — Another time.
+- **[PLAY]** Tu es étudiant ? — Are you a student?
+- **[PLAY]** Oui, je suis étudiant. — Yes, I am a student.
+- **[PLAY]** Tu as une voiture ? — Do you have a car?
+- **[PLAY]** Non, je n'ai pas de voiture. — No, I do not have a car.
+- **[PLAY]** Tu travailles le soir ? — Do you work in the evening?
+- **[PLAY]** Non, je ne travaille pas le soir. — No, I do not work in the evening.
+- **[PLAY]** Elle n'est pas ici. — She is not here.
 
 **Meaning and use**
-**On** is widely used in everyday French to mean “we” in conversational speech. **Tu veux… ?** is a direct but common informal invitation. A short polite refusal can include an apology and an alternative.
+Choose the correct verb first, then place ne/n' ... pas around that conjugated verb. Reuse familiar affirmative and negative patterns. Listen for pas and the verb form to identify a negative answer. Do not introduce advanced negative forms such as ne ... jamais yet.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu veux aller au cinéma samedi ?
-- B: Bonne idée ! À quelle heure ?
-- A: À dix-huit heures.
-- B: Avec plaisir !
+- A: Tu es étudiant ?
+- B: Oui, je suis étudiant.
+- A: Tu as un ordinateur ?
+- B: Non, je n'ai pas d'ordinateur.
+- A: Tu travailles le week-end ?
+- B: Non, je ne travaille pas le week-end.
 
 **Practice**
-1. Choose an acceptance: `Avec plaisir !` / `Je ne peux pas.`
-2. Complete: `On ______ au café ?`
-3. Write a polite refusal using `Désolé(e)`.
+1. Make negative: Elle est ici.
+2. Make negative: Il a un téléphone.
+3. Make negative: Nous parlons français.
 
-**Answer key:** 1. Avec plaisir ! 2. va 3. Example: Désolé, je ne peux pas. Une autre fois ?
+**Answer key:** Elle n'est pas ici. Il n'a pas de téléphone. Nous ne parlons pas français.
 
-**Independent task:** Write a short invitation, an acceptance, and a polite refusal.
+**Independent task:** Hold a short interview about identity, possessions and activities. Use both positive and negative sentences.
 
-**Unit review:** Talk about hobbies, preferences, and invite someone to do one activity.
+**Completion criteria**
+- Combine affirmative and negative forms of être, avoir and regular -ER verbs.
+- Ask and answer simple yes/no questions.
+- Understand short exchanges with positive and negative information.
 
----
+**Unit review:** Create a short conversation with at least three affirmative and three negative sentences using être, avoir and regular -ER verbs.
 
 # Unit 06 — Food & Drinks
 **Unit ID:** `a1-u06`  
