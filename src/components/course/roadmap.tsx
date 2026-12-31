@@ -160,62 +160,64 @@ function UnitView({ unit, record }: { unit: Unit; record: CourseRecord }) {
         {t("{done} of {total} sections", { done: sum.sections, total: unit.sections.length })}
       </div>
       {curriculum ? (
-        <div className="mt-5 grid gap-4">
-          <Card>
-            <h2 className="text-lg font-bold">Main Learning</h2>
-            <p className="mt-1 text-sm text-muted">Follow the sequence from listening and recognition to guided use.</p>
-            <ol className="mt-3 grid list-decimal gap-2 ps-5 text-sm">
-              {curriculum.mainLearningSequence.map((step) => <li key={step}>{step}</li>)}
-            </ol>
-            <h3 className="mt-4 text-sm font-semibold">Lessons and exercises</h3>
-            <ul className="mt-2 grid gap-3">
-              {unit.sections.map((section) => (
-                <li key={section.id}><SectionCard unit={unit} section={section} record={record} /></li>
-              ))}
-            </ul>
-          </Card>
-          <Card>
-            <h2 className="text-lg font-bold">Grammar</h2>
-            <h3 className="mt-3 text-sm font-semibold">Basic</h3>
-            <ul className="mt-2 grid list-disc gap-2 ps-5 text-sm">
-              {curriculum.grammar.basic.map((item) => <li key={item}>{item}</li>)}
-            </ul>
-            <h3 className="mt-4 text-sm font-semibold">Advanced</h3>
-            <ul className="mt-2 grid list-disc gap-2 ps-5 text-sm">
-              {curriculum.grammar.advanced.map((item) => <li key={item}>{item}</li>)}
-            </ul>
-            <div className="mt-4 border-t border-line pt-3">
-              <p className="text-xs font-semibold uppercase tracking-wide text-muted">Core verbs</p>
-              <ul className="mt-2 grid gap-2 text-sm">
-                {curriculum.coreVerbs.map((item) => <li key={item.verb}><strong>{item.verb}</strong> — {item.focus}</li>)}
-              </ul>
-              <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-muted">Supporting links</p>
-              <ul className="mt-2 grid gap-2 text-sm">
-                {curriculum.supportingLinks.map((item) => <li key={item.verb}><strong>{item.verb}</strong> ↔ {item.core} — {item.focus}</li>)}
-              </ul>
-            </div>
-          </Card>
-          <Card>
-            <h2 className="text-lg font-bold">New Words</h2>
-            <h3 className="mt-3 text-sm font-semibold">Basic</h3>
-            <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
-              {curriculum.newWords.basic.map((word) => <li key={word.fr} className="rounded-md bg-paper p-2"><strong lang="fr">{word.fr}</strong><span className="block text-muted">{word.en}</span></li>)}
-            </ul>
-            <h3 className="mt-4 text-sm font-semibold">Advanced</h3>
-            <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
-              {curriculum.newWords.advanced.map((word) => <li key={word.fr} className="rounded-md bg-paper p-2"><strong lang="fr">{word.fr}</strong><span className="block text-muted">{word.en}</span></li>)}
-            </ul>
-          </Card>
-          <Card>
-            <h2 className="text-lg font-bold">Practice with AI</h2>
-            <p className="mt-2 text-sm leading-6">{curriculum.aiPracticeScope}</p>
-            {unit.sections[0] ? (
-              <Link to="/course/$sectionId" params={{ sectionId: unit.sections[0].id }} className="mt-3 inline-flex rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white">
-                Start AI-supported practice
-              </Link>
-            ) : null}
-            <p className="mt-2 text-xs text-muted">AI practice is available from the lesson learning screen and uses the lesson context.</p>
-          </Card>
+        <div className="mt-5 grid gap-5">
+          {unit.sections.map((section) => (
+            <section key={section.id} aria-labelledby={`topic-${section.id}`} className="grid gap-3 rounded-2xl border border-line bg-paper/50 p-3 sm:p-4">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wide text-muted">{t("Topic {n}", { n: section.number })}</p>
+                <h2 id={`topic-${section.id}`} className="mt-1 text-lg font-bold">{section.title}</h2>
+                <p className="mt-1 text-sm text-muted">{section.goals[0]}</p>
+              </div>
+              <Card>
+                <h3 className="text-base font-bold">Main Learning</h3>
+                <p className="mt-1 text-sm text-muted">Follow the sequence from listening and recognition to guided use.</p>
+                <ol className="mt-3 grid list-decimal gap-2 ps-5 text-sm">
+                  {curriculum.mainLearningSequence.map((step) => <li key={step}>{step}</li>)}
+                </ol>
+                <div className="mt-3"><SectionCard unit={unit} section={section} record={record} /></div>
+              </Card>
+              <Card>
+                <h3 className="text-base font-bold">Grammar</h3>
+                <h4 className="mt-3 text-sm font-semibold">Basic</h4>
+                <ul className="mt-2 grid list-disc gap-2 ps-5 text-sm">
+                  {curriculum.grammar.basic.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+                <h4 className="mt-4 text-sm font-semibold">Advanced</h4>
+                <ul className="mt-2 grid list-disc gap-2 ps-5 text-sm">
+                  {curriculum.grammar.advanced.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+                <div className="mt-4 border-t border-line pt-3">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-muted">Core verbs</p>
+                  <ul className="mt-2 grid gap-2 text-sm">
+                    {curriculum.coreVerbs.map((item) => <li key={item.verb}><strong>{item.verb}</strong> — {item.focus}</li>)}
+                  </ul>
+                  <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-muted">Supporting links</p>
+                  <ul className="mt-2 grid gap-2 text-sm">
+                    {curriculum.supportingLinks.map((item) => <li key={item.verb}><strong>{item.verb}</strong> ↔ {item.core} — {item.focus}</li>)}
+                  </ul>
+                </div>
+              </Card>
+              <Card>
+                <h3 className="text-base font-bold">New Words</h3>
+                <h4 className="mt-3 text-sm font-semibold">Basic</h4>
+                <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
+                  {curriculum.newWords.basic.map((word) => <li key={word.fr} className="rounded-md bg-paper p-2"><strong lang="fr">{word.fr}</strong><span className="block text-muted">{word.en}</span></li>)}
+                </ul>
+                <h4 className="mt-4 text-sm font-semibold">Advanced</h4>
+                <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
+                  {curriculum.newWords.advanced.map((word) => <li key={word.fr} className="rounded-md bg-paper p-2"><strong lang="fr">{word.fr}</strong><span className="block text-muted">{word.en}</span></li>)}
+                </ul>
+              </Card>
+              <Card>
+                <h3 className="text-base font-bold">Practice with AI</h3>
+                <p className="mt-2 text-sm leading-6">{curriculum.aiPracticeScope}</p>
+                <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="mt-3 inline-flex rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white">
+                  Start AI-supported practice
+                </Link>
+                <p className="mt-2 text-xs text-muted">AI practice is available from the lesson learning screen and uses the lesson context.</p>
+              </Card>
+            </section>
+          ))}
         </div>
       ) : (
         <ul className="mt-5 grid gap-4">
