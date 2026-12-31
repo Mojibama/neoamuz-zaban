@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
 import { StateBadge } from "@/components/ui/state-badge";
-import { ACTIVITY_NAMES, activitiesOf, activityState, allSections } from "@/core/course/progress";
+import { activityName, activitiesOf, activityState, allSections } from "@/core/course/progress";
 import { progressRepository } from "@/data/repositories/progress";
 import { t } from "@/lib/i18n";
 import { useHydrated } from "@/lib/progress";
@@ -41,7 +41,7 @@ function SectionPage({ sectionId }: { sectionId: string }) {
             <li key={activity}>
               <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity }} className="flex min-h-16 items-center gap-3 rounded-lg border border-line bg-card p-3 shadow-card hover:bg-paper">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
-                <span className="min-w-0 flex-1 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
+                <span className="min-w-0 flex-1 font-semibold">{t(activityName(section, activity))}</span>
                 <StateBadge state={activityState(record, section.id, activity)} />
               </Link>
             </li>
