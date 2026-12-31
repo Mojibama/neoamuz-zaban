@@ -558,165 +558,180 @@ The following structured map is part of the canonical authored course content. T
 
 # Unit 01 — First Contact — Premier contact
 **Unit ID:** `a1-u01`
-**Communicative outcome:** Introduce yourself and other people using subject pronouns and the present tense of être.
+**Communicative outcome:** Greet someone, introduce yourself and another person, exchange names, ask how someone is, and give a simple detail about where you come from or live.
 
-## Lesson 01 — Subject Pronouns and Être: Je suis, tu es
+## Lesson 01 — Greetings and First Introductions
 **ID:** `a1-u01-l01`
 
 **Can-do goals**
-- Recognize je, tu, il and elle in short spoken sentences.
-- Use suis, es and est to identify yourself and another person.
+- Recognize common greetings and choose an appropriate greeting.
+- Greet someone and introduce yourself with a simple être sentence.
+- Recognize saluer in common greeting expressions.
 
 **Core language**
+- **[PLAY]** Bonjour ! — Hello / Good morning!
+- **[PLAY]** Salut ! — Hi / Bye!
+- **[PLAY]** Bonsoir ! — Good evening!
+- **[PLAY]** Au revoir ! — Goodbye!
 - **[PLAY]** Je suis Alex. — I am Alex.
-- **[PLAY]** Tu es Emma. — You are Emma.
-- **[PLAY]** Il est Paul. — He is Paul.
-- **[PLAY]** Elle est Léa. — She is Léa.
-- **[PLAY]** C'est mon ami. — This is my friend.
-- **[PLAY]** C'est une amie. — This is a female friend.
+- **[PLAY]** Je suis Emma. — I am Emma.
+- **[PLAY]** Enchanté ! — Pleased to meet you! (masculine speaker)
+- **[PLAY]** Enchantée ! — Pleased to meet you! (feminine speaker)
 
 **Mini-dialogue [PLAY ALL]**
-- A: Bonjour ! Je suis Alex.
-- B: Salut, je suis Emma.
-- A: Tu es étudiante ?
-- B: Oui, je suis étudiante.
+- A: Bonjour !
+- B: Bonjour !
+- A: Je suis Alex. Enchanté !
+- B: Je suis Emma. Enchantée !
+- A: Au revoir, Emma !
+- B: Au revoir, Alex !
 
 **Meaning and use**
-Être means 'to be'. Learn the subject and verb together: je suis, tu es, il/elle est. C'est is a common way to identify a person.
+Use bonjour in most daytime first encounters and bonsoir in the evening. Salut is informal and can mean either hi or bye. Je suis gives a simple introduction with être. Enchanté(e) is a conventional response when meeting someone. The verb saluer is useful for describing the act of greeting, while the expressions above are the forms learners should use first.
 
 **Practice**
-1. Choose: Je `suis` / `es` Alex.
-2. Complete: Tu ______ Emma.
-3. Complete: Elle ______ mon amie.
+1. Choose the appropriate daytime greeting: Bonjour / Bonsoir.
+2. Complete: Je ______ Alex.
+3. Choose the informal greeting: Bonjour / Salut.
 
-**Answer key:** suis es est
+**Answer key:** Bonjour suis Salut
 
-**Independent task:** Say your name and identify one person using je suis, il est or elle est.
+**Independent task:** Say hello, introduce yourself with Je suis…, say Enchanté(e), and say goodbye.
 
 **Completion criteria**
-- Recognize je, tu, il and elle in short spoken sentences.
-- Use suis, es and est to identify yourself and another person.
+- Recognize and use at least three common greetings.
+- Introduce yourself with Je suis…
+- Choose between a familiar and a more neutral greeting.
 
-## Lesson 02 — Être: All Six Present Forms
+## Lesson 02 — Names: s'appeler and dire
 **ID:** `a1-u01-l02`
 
 **Can-do goals**
-- Recognize all six subject pronouns in speech.
-- Use the six present-tense forms of être in short statements.
+- Ask someone their name and give your own name.
+- Recognize and use je m'appelle and tu t'appelles.
+- Understand dire in the expression Je vous dis… / Je te dis… at a basic recognition level.
 
 **Core language**
-- **[PLAY]** Je suis étudiant. — I am a student.
-- **[PLAY]** Tu es ici. — You are here.
-- **[PLAY]** Il est français. — He is French.
-- **[PLAY]** Elle est française. — She is French.
-- **[PLAY]** Nous sommes amis. — We are friends.
-- **[PLAY]** Vous êtes professeur. — You are a teacher.
-- **[PLAY]** Ils sont étudiants. — They are students.
-- **[PLAY]** Elles sont étudiantes. — They are students (all female).
+- **[PLAY]** Comment tu t'appelles ? — What's your name? (informal)
+- **[PLAY]** Comment vous appelez-vous ? — What's your name? (polite)
+- **[PLAY]** Je m'appelle Lina. — My name is Lina.
+- **[PLAY]** Il s'appelle Paul. — His name is Paul.
+- **[PLAY]** Elle s'appelle Emma. — Her name is Emma.
+- **[PLAY]** Et toi ? — And you? (informal)
+- **[PLAY]** Et vous ? — And you? (polite)
+- **[PLAY]** Je te dis mon prénom. — I'll tell you my first name.
 
 **Mini-dialogue [PLAY ALL]**
-- A: Vous êtes professeur ?
-- B: Non, je suis étudiant.
-- A: Et Marie ?
-- B: Elle est étudiante. Nous sommes dans la même classe.
+- A: Bonjour ! Comment tu t'appelles ?
+- B: Je m'appelle Lina. Et toi ?
+- A: Je m'appelle Paul.
+- B: Enchantée, Paul !
+- A: Enchanté, Lina !
 
 **Meaning and use**
-Être is irregular: je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. Vous can be polite singular or plural.
+s'appeler is a pronominal verb. Learn the useful forms as complete sound patterns first: je m'appelle, tu t'appelles, il s'appelle and elle s'appelle. Dire means to say or tell; at this stage, recognise it in short expressions rather than learning its full conjugation. Use tu with friends and people you know; use vous for polite or plural address.
 
 **Practice**
-1. Complete: Nous ______ amis.
-2. Choose: Vous `êtes` / sommes professeur.
-3. Complete: Ils ______ étudiants.
+1. Complete: Je m'______ Lina.
+2. Choose the informal question: Comment tu t'appelles ? / Comment vous appelez-vous ?
+3. Complete: Elle s'______ Emma.
 
-**Answer key:** sommes êtes sont
+**Answer key:** appelle Comment tu t'appelles ? appelle
 
-**Independent task:** Repeat all six forms of être, then make one sentence with each subject pronoun.
+**Independent task:** Ask a partner's name, answer with Je m'appelle…, and ask Et toi ?
 
 **Completion criteria**
-- Recognize all six subject pronouns in speech.
-- Use the six present-tense forms of être in short statements.
+- Ask and answer a name question.
+- Use je m'appelle and recognise il/elle s'appelle.
+- Distinguish tu and vous in the model questions.
 
-## Lesson 03 — Introducing Yourself and Others
+## Lesson 03 — Asking How Someone Is: aller
 **ID:** `a1-u01-l03`
 
 **Can-do goals**
-- Give a short personal introduction.
-- Ask and answer a basic identity question.
-- Use c'est and il/elle est in a simple exchange.
+- Recognize aller in the common expression Ça va ?
+- Ask how someone is and give a short response.
+- Continue a first-meeting conversation with a polite follow-up.
 
 **Core language**
-- **[PLAY]** Je suis Lina. — I am Lina.
-- **[PLAY]** Je suis étudiant. — I am a student (masculine).
-- **[PLAY]** Je suis étudiante. — I am a student (feminine).
-- **[PLAY]** Qui est-ce ? — Who is it?
-- **[PLAY]** C'est mon frère. — This is my brother.
-- **[PLAY]** Elle est ma professeure. — She is my teacher.
-- **[PLAY]** Il est mon ami. — He is my friend.
+- **[PLAY]** Ça va ? — How are you? / Is it going well?
+- **[PLAY]** Ça va bien, merci. — I'm well, thank you.
+- **[PLAY]** Très bien, merci. — Very well, thank you.
+- **[PLAY]** Comme ci, comme ça. — So-so.
+- **[PLAY]** Ça ne va pas très bien. — I'm not doing very well.
+- **[PLAY]** Et toi ? — And you?
+- **[PLAY]** Et vous ? — And you? (polite)
+- **[PLAY]** Comment allez-vous ? — How are you? (polite)
 
 **Mini-dialogue [PLAY ALL]**
-- A: Qui est-ce ?
-- B: C'est mon ami, Paul.
-- A: Il est étudiant ?
-- B: Oui, il est étudiant. Voici ma sœur. Elle est étudiante aussi.
+- A: Bonjour, Emma ! Ça va ?
+- B: Ça va bien, merci. Et toi ?
+- A: Très bien, merci !
+- B: Enchantée de te rencontrer.
+- A: Moi aussi !
 
 **Meaning and use**
-Use c'est to introduce or identify someone. Use il est/elle est to say something about a person already identified. Some nouns and adjectives change spelling for masculine and feminine forms.
+Ça va ? is one of the most common ways to ask how someone is. The expression comes from aller, but learn it first as a complete everyday phrase. Comment allez-vous ? is a more formal question. A short Ça va bien, merci is a natural answer; learners do not need the full conjugation of aller yet.
 
 **Practice**
-1. Translate: “This is my brother.”
-2. Complete: Elle ______ étudiante.
-3. Choose the feminine form: `étudiant` / `étudiante`.
+1. Choose a natural answer to Ça va ?: Ça va bien, merci / Je m'appelle Paul.
+2. Complete the expression: Comment ______-vous ?
+3. Match the question Ça va ? with its meaning: What's your name? / How are you?
 
-**Answer key:** C'est mon frère. est étudiante
+**Answer key:** Ça va bien, merci allez How are you?
 
-**Independent task:** Introduce yourself and two other people using je suis, il est, elle est and c'est.
+**Independent task:** Ask two people Ça va ? and answer with two different short responses.
 
 **Completion criteria**
-- Give a short personal introduction.
-- Ask and answer a basic identity question.
-- Use c'est and il/elle est in a simple exchange.
+- Recognize Ça va ? as a question about well-being.
+- Give a short positive or neutral response.
+- Recognize Comment allez-vous ? as the polite form.
 
-## Lesson 04 — Questions and Short Conversations with Être
+## Lesson 04 — Where Are You From? First-Meeting Conversation
 **ID:** `a1-u01-l04`
 
 **Can-do goals**
-- Ask simple questions about identity and status.
-- Answer with oui/non and a short sentence.
-- Combine être forms in a short conversation.
+- Say where you come from using venir de as a memorised expression.
+- Say where you live using habiter à as a memorised expression.
+- Combine greetings, names, well-being and one personal detail in a short conversation.
 
 **Core language**
-- **[PLAY]** Tu es étudiant ? — Are you a student?
-- **[PLAY]** Vous êtes française ? — Are you French? (polite)
-- **[PLAY]** Oui, je suis étudiant. — Yes, I am a student.
-- **[PLAY]** Non, je ne suis pas professeur. — No, I am not a teacher.
-- **[PLAY]** Et toi ? — And you? (informal)
-- **[PLAY]** Et vous ? — And you? (polite/plural).
+- **[PLAY]** Tu viens d'où ? — Where are you from? (informal)
+- **[PLAY]** Je viens de France. — I come from France.
+- **[PLAY]** Je viens d'Iran. — I come from Iran.
+- **[PLAY]** Vous venez d'où ? — Where are you from? (polite)
+- **[PLAY]** J'habite à Paris. — I live in Paris.
+- **[PLAY]** J'habite ici. — I live here.
+- **[PLAY]** Je te dis d'où je viens. — I'll tell you where I come from.
+- **[PLAY]** Ravi(e) de vous rencontrer. — Pleased to meet you. (polite)
 
 **Mini-dialogue [PLAY ALL]**
-- A: Tu es étudiant ?
-- B: Oui, je suis étudiant. Et toi ?
-- A: Non, je suis professeur.
-- B: Ah, d'accord !
+- A: Bonjour ! Comment vous appelez-vous ?
+- B: Je m'appelle Sara. Et vous ?
+- A: Je suis Marc. Enchanté. Vous venez d'où ?
+- B: Je viens de France, mais j'habite à Lyon.
+- A: Très bien. Ça va ?
+- B: Ça va bien, merci !
 
 **Meaning and use**
-A simple spoken question can keep statement word order and use rising intonation: Tu es étudiant ? A negative answer uses ne ... pas around the conjugated verb; full negation is developed in Unit 5. Keep tu and vous consistent.
+venir de + place gives a simple origin and habiter à + city gives a place of residence. Treat these as useful expressions for a first conversation; detailed conjugation of venir and habiter belongs to later learning. The purpose here is to understand and use the phrases in context, not to memorise every verb form.
 
 **Practice**
-1. Complete: Tu ______ français ?
-2. Make negative: Je suis professeur.
-3. Choose the polite question: `Tu es étudiant ?` / `Vous êtes étudiant ?`.
+1. Complete: Je viens ______ France.
+2. Choose the sentence that tells where someone lives: J'habite à Lyon / Je m'appelle Lyon.
+3. Complete: Vous ______ d'où ?
 
-**Answer key:** es Je ne suis pas professeur. Vous êtes étudiant ?
+**Answer key:** de J'habite à Lyon venez
 
-**Independent task:** Record or say a short introduction. Ask one question with tu es and one with vous êtes.
+**Independent task:** Have a short first-meeting conversation. Greet someone, exchange names, ask Ça va ?, and ask where they come from or live.
 
 **Completion criteria**
-- Ask simple questions about identity and status.
-- Answer with oui/non and a short sentence.
-- Combine être forms in a short conversation.
+- Exchange greetings and names.
+- Ask and answer Ça va ?
+- Give one simple origin or residence detail.
+- Complete a short first-meeting conversation using at least three Core verbs.
 
-**Unit review:** Introduce yourself and another person in five or six short sentences. Use at least four subject pronouns and the correct forms of être.
-
+**Unit review:** Have a six-to-eight-line first-meeting conversation. Include a greeting, your name, the other person's name, a Ça va ? exchange, and one detail about origin or residence.
 # Unit 02 — Me and My Things — Moi et mes affaires
 **Unit ID:** `a1-u02`
 **Communicative outcome:** Talk about age, family and familiar possessions using avoir, numbers and basic noun gender.
