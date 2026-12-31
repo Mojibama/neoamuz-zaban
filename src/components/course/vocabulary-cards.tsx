@@ -12,6 +12,7 @@ type VocabularyItem = {
   partOfSpeech?: string;
   ipa?: string;
   example?: string;
+  exampleEn?: string;
 };
 
 const clean = (value: string) => value.replace(/^\\*+|\\*+$/g, "").replace(/<[^>]*>/g, "").trim();
@@ -54,17 +55,27 @@ function parseVocabulary(blocks: SupplementalBlock[]): VocabularyItem[] {
 }
 
 export function VocabularyCards({
-  blocks, basic, advanced,
+  blocks, basic, advanced, phrases,
 }: {
   blocks: SupplementalBlock[];
   basic: { fr: string; en: string }[];
   advanced: { fr: string; en: string }[];
+  phrases: { target: string; source?: string }[];
 }) {
   const hydrated = useHydrated();
   const savedCards = useLearner((state) => state.leitnerCards);
   const addLeitnerCard = useProgress((state) => state.addLeitnerCard);
   const parsed = parseVocabulary(blocks);
-  const items = parsed.length ? parsed : [...basic, ...advanced].map((word) => ({ ...word }));
+  const rawItems = parsed.length ? parsed : [...basic, ...advanced].map((word) => ({ ...word }));
+  const items = rawItems.map((item) => {
+    if (item.example) return item;
+    const term = item.fr.toLocaleLowerCase();
+    const withoutArticle = term.replace(/^(un|une|le|la|les|l['’])\\s*/i, "");
+    const phrase = phrases
+      .filter((candidate) => candidate.target.toLocaleLowerCase().includes(term) || candidate.target.toLocaleLowerCase().includes(withoutArticle))
+      .sort((left, right) => left.target.length - right.target.length)[0];
+    return phrase ? { ...item, example: phrase.target, exampleEn: phrase.source } : item;
+  });
   if (!items.length) return <p className="text-sm text-muted">There is no vocabulary content for this lesson yet.</p>;
 
   return (
@@ -87,7 +98,7 @@ export function VocabularyCards({
               {item.partOfSpeech ? <span className="shrink-0 rounded-full bg-paper px-2 py-1 text-xs text-muted">{item.partOfSpeech}</span> : null}
             </div>
             {item.ipa ? <p className="mt-2 text-xs text-muted">{item.ipa}</p> : null}
-            {item.example ? <div className="mt-3 rounded-xl bg-paper p-3"><p lang="fr" className="text-sm font-medium">{item.example}</p></div> : null}
+            {item.example ? <div className="mt-3 rounded-xl bg-paper p-3"><p lang="fr" className="text-sm font-medium">{item.example}</p>{item.exampleEn ? <p className="mt-1 text-xs text-muted">{item.exampleEn}</p> : null}</div> : <p className="mt-3 text-xs text-muted">Example sentences are available in the word details when provided by the dictionary.</p>}
             <div className="mt-3 flex flex-wrap items-center gap-2">
               <ListenButton text={item.fr} code={config.target.code} label="Listen" className="h-9 px-3" />
               <Button
