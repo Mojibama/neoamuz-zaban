@@ -33,6 +33,14 @@ export function engineStop() {
 }
 
 /** null when the device has not said which voices it has. */
+/** Whether this platform can open the operating system TTS voice installer. */
+export const engineCanInstallVoice = () => false;
+
+/** Web browsers cannot launch the operating system voice installer. */
+export async function engineInstallVoice(): Promise<boolean> {
+  return false;
+}
+
 export async function voiceAvailable(lang: string): Promise<boolean | null> {
   if (!supported()) return false;
   if (!window.speechSynthesis.getVoices().length) return null;
