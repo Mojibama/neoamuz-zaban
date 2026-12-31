@@ -11,7 +11,7 @@ import { CEFR, type Proficiency } from "@/core/levels";
 import { t } from "@/lib/i18n";
 import { useHydrated, useProgress } from "@/lib/progress";
 import { speak } from "@/lib/speech";
-import { voiceAvailable } from "@/lib/speech-engine";
+import { engineCanInstallVoice, engineInstallVoice, voiceAvailable } from "@/lib/speech-engine";
 
 export const Route = createFileRoute("/setup")({ component: SetupRoute });
 
@@ -82,7 +82,18 @@ function Setup() {
         {path?.samples ? (
           <Button variant="secondary" onClick={() => speak(path.samples!.sentence, target)}>{t("Play a sample")}</Button>
         ) : null}
-        {voice === false ? <p className="text-sm text-danger">{t("No {language} voice was found on this device.", { language: language(target).englishName })}</p> : null}
+        {voice === false ? (
+          <div className="rounded-2xl border border-[#f1c8c3] bg-danger-soft p-4 text-sm text-danger">
+            <p>{t("No {language} voice was found on this device.", { language: language(target).englishName })}</p>
+            <p className="mt-1">{t("You can install or download this voice in your device's text-to-speech settings. Lessons remain available with text.")}</p>
+            {engineCanInstallVoice() ? (
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Button variant="secondary" onClick={() => void engineInstallVoice()}>{t("Install {language} voice", { language: language(target).englishName })}</Button>
+                <Button variant="secondary" onClick={() => void voiceAvailable(language(target).ttsLang).then(setVoice)}>{t("Check again")}</Button>
+              </div>
+            ) : null}
+          </div>
+        ) : null}
         {!ready ? <p className="rounded-xl bg-accent-soft p-3 text-sm text-accent">{t("This path is not available yet. Your current path and progress stay as they are.")}</p> : null}
         <Button
           size="lg"
