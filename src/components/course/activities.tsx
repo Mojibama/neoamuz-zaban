@@ -119,19 +119,19 @@ function Question({ course, unit, section, item, n }: Props & { item: Exercise; 
   };
   const touched = picked !== null || shown;
   return (
-    <Card className="mt-3">
-      <p className="text-sm font-semibold text-muted">
-        {n}
-        {!touched && saved ? <span className={cn("ms-2", saved.correct ? "text-ok" : "text-danger")}>{saved.correct ? t("Answered correctly before") : t("To practise again")}</span> : null}
-      </p>
-      <p className="mt-1 font-medium"><RichText text={item.prompt} lang={course.target} /></p>
+    <Card className="mt-3 rounded-3xl border border-[#eee8dc] bg-[#fffefa] p-4 shadow-[0_3px_0_#eee8dc,0_10px_28px_rgba(20,33,61,0.05)] sm:p-6">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <span className="inline-flex rounded-full bg-[#fff0e5] px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-[#d96520]">{t("Question")} {n}</span>
+        {!touched && saved ? <span className={cn("text-xs font-semibold", saved.correct ? "text-ok" : "text-danger")}>{saved.correct ? t("Answered correctly before") : t("To practise again")}</span> : null}
+      </div>
+      <p className="text-xl font-bold leading-snug text-ink"><RichText text={item.prompt} lang={course.target} /></p>
       {item.type === "choice" ? (
         <div className="mt-3">
           <ChoiceList choices={item.choices} answer={item.correct} picked={picked} onPick={(i) => { setPicked(i); answer(i === item.correct); }} />
         </div>
       ) : (
         <form
-          className="mt-3 flex gap-2"
+          className="mt-4 grid gap-3"
           onSubmit={(e: FormEvent) => {
             e.preventDefault();
             if (shown || (item.type === "typed" && !given.trim())) return;
@@ -140,14 +140,14 @@ function Question({ course, unit, section, item, n }: Props & { item: Exercise; 
           }}
         >
           {item.type === "typed" ? (
-            <input value={given} onChange={(e) => setGiven(e.target.value)} readOnly={shown} dir="auto" autoCapitalize="off" autoCorrect="off" spellCheck={false} aria-label={t("Your answer")} placeholder={t("Your answer")} className="h-11 min-w-0 flex-1 rounded-md border border-line bg-paper px-3" />
+            <input value={given} onChange={(e) => setGiven(e.target.value)} readOnly={shown} dir="auto" autoCapitalize="off" autoCorrect="off" spellCheck={false} aria-label={t("Your answer")} placeholder={t("Your answer")} className="h-14 w-full min-w-0 rounded-2xl border-2 border-[#e5e1d7] bg-white px-5 text-lg shadow-sm placeholder:text-muted/60 focus:border-accent focus-visible:outline-2 focus-visible:outline-accent" />
           ) : null}
           {!shown ? <Button type="submit" variant="secondary" className={cn(item.type === "open" && "w-full")}>{item.type === "typed" ? t("Check") : t("Show a suggested answer")}</Button> : null}
         </form>
       )}
       {shown ? (
-        <div role="status" className={cn("mt-3 rounded-md p-3 text-sm", right === true ? "bg-ok-soft" : right === false ? "bg-danger-soft" : "bg-paper")}>
-          {item.type === "typed" ? <p className="font-semibold">{right ? t("Correct!") : t("Not the same as the answer key.")}</p> : null}
+        <div role="status" className={cn("mt-4 rounded-3xl border p-5 text-sm", right === true ? "border-[#b8e4d0] bg-ok-soft text-ok" : right === false ? "border-[#f1c8c3] bg-danger-soft text-danger" : "border-[#e8e2d5] bg-[#fbf8ef] text-ink")}>
+          {item.type === "typed" ? <p className="text-lg font-bold">{right ? t("Good work") : t("Not quite")}</p> : <p className="text-lg font-bold">{t("Answer")}</p>}
           <p>{item.type === "open" ? t("Suggested answer") : t("Answer")}: <span dir="auto" className="font-semibold">{item.answer}</span></p>
           {item.type === "open" && right === null ? (
             <div className="mt-2 flex flex-wrap gap-2">
