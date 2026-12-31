@@ -13,6 +13,9 @@ type Sense = {
   tags?: string[];
   examples?: string[];
   translations?: { word?: string; language?: { code?: string; name?: string } }[];
+  synonyms?: string[];
+  antonyms?: string[];
+  subsenses?: Sense[];
 };
 type Entry = {
   language?: { code?: string; name?: string };
@@ -20,9 +23,10 @@ type Entry = {
   pronunciations?: { type?: string; text?: string; tags?: string[] }[];
   forms?: { word?: string; tags?: string[] }[];
   senses?: Sense[];
-  etymology?: string;
+  synonyms?: string[];
+  antonyms?: string[];
 };
-type ApiResponse = { word?: string; entries?: Entry[]; source?: string };
+type ApiResponse = { word?: string; entries?: Entry[]; source?: { url?: string } };
 
 function DictionaryPage() {
   const { word } = Route.useParams();
@@ -44,6 +48,7 @@ function DictionaryPage() {
       .then((data) => {
         if (!data || controller.signal.aborted) return;
         const frenchEntries = (data.entries ?? []).filter((entry) => entry.language?.code === "fr");
+        setSourceUrl(data.source?.url ?? `https://en.wiktionary.org/wiki/${encodeURIComponent(word)}`);
         setEntries(frenchEntries);
         setStatus(frenchEntries.length ? "ready" : "missing");
       })
@@ -54,7 +59,7 @@ function DictionaryPage() {
   }, [word, retry]);
 
   const audioWord = word.trim();
-  const sourceUrl = `https://en.wiktionary.org/wiki/${encodeURIComponent(word)}`;
+  const [sourceUrl, setSourceUrl] = useState("");
 
   return (
     <main className="mx-auto grid max-w-3xl gap-5">
@@ -91,11 +96,15 @@ function DictionaryPage() {
                 <p className="text-sm leading-6">{sense.definition}</p>
                 {sense.tags?.length ? <p className="mt-1 text-xs text-muted">{sense.tags.join(" · ")}</p> : null}
                 {sense.examples?.length ? <div className="mt-2 space-y-2">{sense.examples.map((example, j) => <p key={j} className="rounded-lg bg-paper p-3 text-sm italic">{example}</p>)}</div> : null}
-                {sense.translations?.filter((item) => item.language?.code === "en" && item.word).length ? <p className="mt-2 text-sm"><span className="font-semibold">English equivalents: </span>{sense.translations.filter((item) => item.language?.code === "en" && item.word).map((item) => item.word).join(", ")}</p> : null}
+                      {sense.translations?.filter((item) => item.language?.code === "en" && item.word).length ? <p className="mt-2 text-sm"><span className="font-semibold">English equivalents: </span>{sense.translations.filter((item) => item.language?.code === "en" && item.word).map((item) => item.word).join(", ")}</p> : null}
+                {sense.synonyms?.length ? <p className="mt-2 text-sm"><span className="font-semibold">Synonyms: </span>{sense.synonyms.join(", ")}</p> : null}
+                {sense.antonyms?.length ? <p className="mt-1 text-sm"><span className="font-semibold">Antonyms: </span>{sense.antonyms.join(", ")}</p> : null}
+                  {sense.subsenses?.length ? <ul className="mt-2 list-disc space-y-2 ps-5">{sense.subsenses.map((sub, j) => <li key={j} className="text-sm">{sub.definition}{sub.examples?.map((example, k) => <p key={k} className="mt-1 rounded-lg bg-paper p-2 italic">{example}</p>)}</li>)}</ul> : null}
               </li>
             ))}
           </ol>
-          {entry.etymology ? <div className="mt-4 border-t border-line pt-3"><h3 className="text-sm font-semibold">Etymology</h3><p className="mt-1 text-sm leading-6 text-muted">{entry.etymology}</p></div> : null}
+          {entry.synonyms?.length ? <div className="mt-4 border-t border-line pt-3"><h3 className="text-sm font-semibold">Synonyms</h3><p className="mt-1 text-sm text-muted">{entry.synonyms.join(", ")}</p></div> : null}
+          {entry.antonyms?.length ? <div className="mt-2"><h3 className="text-sm font-semibold">Antonyms</h3><p className="mt-1 text-sm text-muted">{entry.antonyms.join(", ")}</p></div> : null}
         </section>
       ))}
 
