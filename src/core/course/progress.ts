@@ -4,8 +4,11 @@ import type { Course, Exercise, Section, Unit } from "./types.ts";
 
 export const ACTIVITIES = ["learn", "compare", "listen", "speak", "practice", "review", "reallife"] as const;
 export type Activity = (typeof ACTIVITIES)[number];
-export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Main Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", review: "Review", reallife: "Real-life Use" };
+export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", review: "Review", reallife: "Real-life Use" };
 export type State = "completed" | "in_progress" | "available";
+
+export const activityName = (section: Section, activity: Activity): string =>
+  activity === "learn" && /^a1-u0[1-5]-l\\d{2}-s$/.test(section.id) ? "Main Learning" : ACTIVITY_NAMES[activity];
 
 /** Only activities the section has material for. */
 export function activitiesOf(section: Section): Activity[] {
