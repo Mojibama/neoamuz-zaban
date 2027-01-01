@@ -26,6 +26,8 @@ export type Section = {
   exercises: Exercise[];
   task: string;
   criteria: string[];
+  /** Lesson-scoped grammar topics, split into progressive Basic and Advanced tiers. */
+  grammar?: { basic: string[]; advanced: string[] };
   supplemental?: SupplementalLesson[];
 };
 export type UnitCurriculum = {
