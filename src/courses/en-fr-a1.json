@@ -193,22 +193,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour !\nB: Bonjour !\nA: Je suis Alex. Enchanté !\nB: Je suis Emma. Enchantée !\nA: Au revoir, Emma !\nB: Au revoir, Alex !\n\nTask: Recognize and use common greetings in an appropriate situation."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour !\nB: Bonjour !\nA: Je suis Alex. Enchanté !\nB: Je suis Emma. Enchantée !\nA: Au revoir, Emma !\nB: Au revoir, Alex !\n\nTask: Say hello, introduce yourself with Je suis…, say Enchanté(e), and say goodbye."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Subject pronouns je and tu; matching subject and être forms.\nBasic: Être present: je suis and tu es.\nBasic: Affirmative order: subject + verb + complement."
+                  "body": "Use bonjour in most daytime first encounters and bonsoir in the evening. Salut is informal and can mean either hi or bye. Je suis gives a simple introduction with être. Enchanté(e) is a conventional response when meeting someone. The verb saluer is useful for describing the act of greeting, while the expressions above are the forms learners should use first."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Choose the appropriate daytime greeting: Bonjour / Bonsoir.\nAnswer: Bonjour\n\n2. Complete: Je ______ Alex.\nAnswer: suis\n\n3. Choose the informal greeting: Bonjour / Salut.\nAnswer: Salut"
+                  "body": "Review spelling after oral practice.\n\n1. Choose the appropriate daytime greeting: Bonjour / Bonsoir.\nAnswer: Bonjour\n\n2. Complete: Je ______ Alex.\nAnswer: suis\n\n3. Choose the informal greeting: Bonjour / Salut.\nAnswer: Salut"
                 }
               ],
-              "grammar": [
-                "Subject pronouns je and tu; matching subject and être forms.",
-                "Être present: je suis and tu es.",
-                "Affirmative order: subject + verb + complement."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -243,7 +239,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l01\",\n  \"topic\": \"Greetings and First Introductions\",\n  \"objectives\": [\n    \"Recognize and use common greetings in an appropriate situation.\",\n    \"Introduce yourself with a simple être sentence.\",\n    \"Choose an appropriate greeting and closing for a first encounter.\"\n  ],\n  \"grammarScope\": [\n    \"Subject pronouns je and tu; matching subject and être forms.\",\n    \"Être present: je suis and tu es.\",\n    \"Affirmative order: subject + verb + complement.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Bonjour !\",\n    \"Salut !\",\n    \"Bonsoir !\",\n    \"Au revoir !\",\n    \"Je suis Alex.\",\n    \"Je suis Emma.\",\n    \"Enchanté !\",\n    \"Enchantée !\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Recognize and use common greetings in an appropriate situation.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l01\",\n  \"topic\": \"Greetings and First Introductions\",\n  \"objectives\": [\n    \"Recognize common greetings and choose an appropriate greeting.\",\n    \"Greet someone and introduce yourself with a simple être sentence.\",\n    \"Recognize saluer in common greeting expressions.\"\n  ],\n  \"grammarScope\": [\n    \"Use bonjour in most daytime first encounters and bonsoir in the evening. Salut is informal and can mean either hi or bye. Je suis gives a simple introduction with être. Enchanté(e) is a conventional response when meeting someone. The verb saluer is useful for describing the act of greeting, while the expressions above are the forms learners should use first.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Bonjour !\",\n    \"Salut !\",\n    \"Bonsoir !\",\n    \"Au revoir !\",\n    \"Je suis Alex.\",\n    \"Je suis Emma.\",\n    \"Enchanté !\",\n    \"Enchantée !\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Say hello, introduce yourself with Je suis…, say Enchanté(e), and say goodbye.\"\n}"
                 }
               ]
             }
@@ -579,21 +575,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour, Emma ! Ça va ?\nB: Ça va bien, merci. Et toi ?\nA: Très bien, merci !\nB: Enchantée de te rencontrer.\nA: Moi aussi !\n\nTask: Recognize aller in Ça va ? and Comment allez-vous ?"
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour, Emma ! Ça va ?\nB: Ça va bien, merci. Et toi ?\nA: Très bien, merci !\nB: Enchantée de te rencontrer.\nA: Moi aussi !\n\nTask: Ask two people Ça va ? and answer with two different short responses."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Recognise aller in the fixed expressions Ça va ? and Comment allez-vous ?; no full conjugation yet.\nAdvanced: Ask short questions through intonation and with comment."
+                  "body": "Ça va ? is one of the most common ways to ask how someone is. The expression comes from aller, but learn it first as a complete everyday phrase. Comment allez-vous ? is a more formal question. A short Ça va bien, merci is a natural answer; learners do not need the full conjugation of aller yet."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Choose a natural answer to Ça va ?: Ça va bien, merci / Je m'appelle Paul.\nAnswer: Ça va bien, merci\n\n2. Complete the expression: Comment ______-vous ?\nAnswer: allez\n\n3. Match the question Ça va ? with its meaning: What's your name? / How are you?\nAnswer: How are you?"
+                  "body": "Review spelling after oral practice.\n\n1. Choose a natural answer to Ça va ?: Ça va bien, merci / Je m'appelle Paul.\nAnswer: Ça va bien, merci\n\n2. Complete the expression: Comment ______-vous ?\nAnswer: allez\n\n3. Match the question Ça va ? with its meaning: What's your name? / How are you?\nAnswer: How are you?"
                 }
               ],
-              "grammar": [
-                "Recognise aller in the fixed expressions Ça va ? and Comment allez-vous ?; no full conjugation yet.",
-                "Ask short questions through intonation and with comment."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -628,7 +621,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l03\",\n  \"topic\": \"Asking How Someone Is: aller\",\n  \"objectives\": [\n    \"Recognize aller in Ça va ? and Comment allez-vous ?\",\n    \"Ask how someone is and give a short response.\",\n    \"Continue a first-meeting exchange politely.\"\n  ],\n  \"grammarScope\": [\n    \"Recognise aller in the fixed expressions Ça va ? and Comment allez-vous ?; no full conjugation yet.\",\n    \"Ask short questions through intonation and with comment.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Ça va ?\",\n    \"Ça va bien, merci.\",\n    \"Très bien, merci.\",\n    \"Comme ci, comme ça.\",\n    \"Ça ne va pas très bien.\",\n    \"Et toi ?\",\n    \"Et vous ?\",\n    \"Comment allez-vous ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Recognize aller in Ça va ? and Comment allez-vous ?\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l03\",\n  \"topic\": \"Asking How Someone Is: aller\",\n  \"objectives\": [\n    \"Recognize aller in the common expression Ça va ?\",\n    \"Ask how someone is and give a short response.\",\n    \"Continue a first-meeting conversation with a polite follow-up.\"\n  ],\n  \"grammarScope\": [\n    \"Ça va ? is one of the most common ways to ask how someone is. The expression comes from aller, but learn it first as a complete everyday phrase. Comment allez-vous ? is a more formal question. A short Ça va bien, merci is a natural answer; learners do not need the full conjugation of aller yet.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Ça va ?\",\n    \"Ça va bien, merci.\",\n    \"Très bien, merci.\",\n    \"Comme ci, comme ça.\",\n    \"Ça ne va pas très bien.\",\n    \"Et toi ?\",\n    \"Et vous ?\",\n    \"Comment allez-vous ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask two people Ça va ? and answer with two different short responses.\"\n}"
                 }
               ]
             }
@@ -2113,21 +2106,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Qui est-ce ?\nB: C'est ma sœur.\nA: Elle est comment ?\nB: Elle est grande et sympa.\n\nTask: Identify people with c'est, il est and elle est."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Qui est-ce ?\nB: C'est ma sœur.\nA: Elle est comment ?\nB: Elle est grande et sympa.\n\nTask: Describe two family members using être and familiar adjectives."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Use être + familiar adjective to describe a person; basic masculine/feminine agreement.\nAdvanced: Use décrire with familiar adjectives for a short description."
+                  "body": "Use c'est + noun to identify a person and il/elle est + adjective to describe them. Notice simple agreement: grand/grande, petit/petite, gentil/gentille."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: Elle ______ grande.\nAnswer: est\n\n2. Choose feminine: grand / grande.\nAnswer: grande\n\n3. Translate: He is nice.\nAnswer: Il est sympa."
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Elle ______ grande.\nAnswer: est\n\n2. Choose feminine: grand / grande.\nAnswer: grande\n\n3. Translate: He is nice.\nAnswer: Il est sympa."
                 }
               ],
-              "grammar": [
-                "Use être + familiar adjective to describe a person; basic masculine/feminine agreement.",
-                "Use décrire with familiar adjectives for a short description."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -2162,7 +2152,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l02\",\n  \"topic\": \"Describing People with Être\",\n  \"objectives\": [\n    \"Identify people with c'est, il est and elle est.\",\n    \"Use être with familiar descriptive adjectives.\",\n    \"Recognize basic adjective agreement.\"\n  ],\n  \"grammarScope\": [\n    \"Use être + familiar adjective to describe a person; basic masculine/feminine agreement.\",\n    \"Use décrire with familiar adjectives for a short description.\"\n  ],\n  \"vocabulary\": \"grand/grande — tall/big; petit/petite — short/small; sympa — nice; gentil/gentille — kind; personne — person\",\n  \"expressions\": [\n    \"C'est ma mère.\",\n    \"Il est grand.\",\n    \"Elle est grande.\",\n    \"Mon frère est sympa.\",\n    \"Ma sœur est petite.\",\n    \"Ils sont gentils.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Identify people with c'est, il est and elle est.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l02\",\n  \"topic\": \"Describing People with Être\",\n  \"objectives\": [\n    \"Identify people with c'est, il est or elle est.\",\n    \"Use être with common descriptive adjectives.\",\n    \"Recognize simple adjective agreement.\"\n  ],\n  \"grammarScope\": [\n    \"Use c'est + noun to identify a person and il/elle est + adjective to describe them. Notice simple agreement: grand/grande, petit/petite, gentil/gentille.\"\n  ],\n  \"vocabulary\": \"grand/grande — tall/big; petit/petite — short/small; sympa — nice; gentil/gentille — kind; personne — person\",\n  \"expressions\": [\n    \"C'est ma mère.\",\n    \"Il est grand.\",\n    \"Elle est grande.\",\n    \"Mon frère est sympa.\",\n    \"Ma sœur est petite.\",\n    \"Ils sont gentils.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Describe two family members using être and familiar adjectives.\"\n}"
                 }
               ]
             }
@@ -2289,21 +2279,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment s'appelle ta sœur ?\nB: Elle s'appelle Emma.\nA: Et ton frère ?\nB: Il s'appelle Lucas.\n\nTask: Ask and say family members' names."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment s'appelle ta sœur ?\nB: Elle s'appelle Emma.\nA: Et ton frère ?\nB: Il s'appelle Lucas.\n\nTask: Introduce two family members, say their names and identify who they are."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Use c'est, il est and elle est to identify and describe people.\nAdvanced: Use être and s'appeler to identify family members: C'est ma sœur; elle s'appelle…"
+                  "body": "Recycle s'appeler: je m'appelle, tu t'appelles, il s'appelle, elle s'appelle. Use c'est + noun phrase to identify someone and il/elle s'appelle + name."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: Il s'______ Paul.\nAnswer: appelle\n\n2. Ask: What's your mother's name?\nAnswer: Comment s'appelle ta mère ?\n\n3. Complete: C'est ______ frère.\nAnswer: mon"
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Il s'______ Paul.\nAnswer: appelle\n\n2. Ask: What's your mother's name?\nAnswer: Comment s'appelle ta mère ?\n\n3. Complete: C'est ______ frère.\nAnswer: mon"
                 }
               ],
-              "grammar": [
-                "Use c'est, il est and elle est to identify and describe people.",
-                "Use être and s'appeler to identify family members: C'est ma sœur; elle s'appelle…"
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -2338,7 +2325,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l03\",\n  \"topic\": \"Names and Identifying People\",\n  \"objectives\": [\n    \"Ask and say family members' names.\",\n    \"Recycle s'appeler in familiar forms.\",\n    \"Identify people using c'est and il/elle s'appelle.\"\n  ],\n  \"grammarScope\": [\n    \"Use c'est, il est and elle est to identify and describe people.\",\n    \"Use être and s'appeler to identify family members: C'est ma sœur; elle s'appelle…\"\n  ],\n  \"vocabulary\": \"nom — name; mère — mother; père — father; frère — brother; sœur — sister\",\n  \"expressions\": [\n    \"Comment s'appelle ta mère ?\",\n    \"Elle s'appelle Nadia.\",\n    \"Mon frère s'appelle Paul.\",\n    \"Et ton père ?\",\n    \"C'est mon frère.\",\n    \"Il s'appelle Marc.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask and say family members' names.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l03\",\n  \"topic\": \"Names and Identifying People\",\n  \"objectives\": [\n    \"Ask and say family members' names.\",\n    \"Recycle s'appeler in familiar forms.\",\n    \"Use c'est and il/elle s'appelle to identify people.\"\n  ],\n  \"grammarScope\": [\n    \"Recycle s'appeler: je m'appelle, tu t'appelles, il s'appelle, elle s'appelle. Use c'est + noun phrase to identify someone and il/elle s'appelle + name.\"\n  ],\n  \"vocabulary\": \"nom — name; mère — mother; père — father; frère — brother; sœur — sister\",\n  \"expressions\": [\n    \"Comment s'appelle ta mère ?\",\n    \"Elle s'appelle Nadia.\",\n    \"Mon frère s'appelle Paul.\",\n    \"Et ton père ?\",\n    \"C'est mon frère.\",\n    \"Il s'appelle Marc.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Introduce two family members, say their names and identify who they are.\"\n}"
                 }
               ]
             }
@@ -2465,22 +2452,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu peux décrire ton frère ?\nB: Il est grand et sympa.\nA: Il ressemble à qui ?\nB: Il ressemble à mon père.\n\nTask: Describe a family member in simple sentences."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu peux décrire ton frère ?\nB: Il est grand et sympa.\nA: Il ressemble à qui ?\nB: Il ressemble à mon père.\n\nTask: Describe one person: name, relationship, age and two characteristics."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Use un, une and des with family nouns.\nBasic: Possessives mon, ma and mes with family members.\nAdvanced: Use ressembler à + person and vivre avec + person as fixed patterns."
+                  "body": "Use décrire in a simple sentence; learn ressembler à + person and vivre avec / à as useful A1 patterns. Recycle être + adjective, avoir + age and s'appeler."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: Elle ressemble ______ sa mère.\nAnswer: à\n\n2. Translate: I live with my family.\nAnswer: Je vis avec ma famille.\n\n3. Complete: Il ______ grand.\nAnswer: est"
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Elle ressemble ______ sa mère.\nAnswer: à\n\n2. Translate: I live with my family.\nAnswer: Je vis avec ma famille.\n\n3. Complete: Il ______ grand.\nAnswer: est"
                 }
               ],
-              "grammar": [
-                "Use un, une and des with family nouns.",
-                "Possessives mon, ma and mes with family members.",
-                "Use ressembler à + person and vivre avec + person as fixed patterns."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -2515,7 +2498,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l04\",\n  \"topic\": \"Family Descriptions and Resemblance\",\n  \"objectives\": [\n    \"Describe a family member in simple sentences.\",\n    \"Use décrire, ressembler à and vivre with familiar expressions.\",\n    \"Combine names, ages and descriptions in a short exchange.\"\n  ],\n  \"grammarScope\": [\n    \"Use un, une and des with family nouns.\",\n    \"Possessives mon, ma and mes with family members.\",\n    \"Use ressembler à + person and vivre avec + person as fixed patterns.\"\n  ],\n  \"vocabulary\": \"décrire — to describe; ressembler — to look like; vivre — to live; avec — with; très — very\",\n  \"expressions\": [\n    \"Je décris ma famille.\",\n    \"Elle ressemble à sa mère.\",\n    \"Il ressemble à son père.\",\n    \"Je vis avec ma famille.\",\n    \"Nous vivons à Paris.\",\n    \"Elle est très sympa.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Describe a family member in simple sentences.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l04\",\n  \"topic\": \"Family Descriptions and Resemblance\",\n  \"objectives\": [\n    \"Describe a family member in simple sentences.\",\n    \"Use ressembler à and vivre avec as useful expressions.\",\n    \"Combine names, ages and descriptions.\"\n  ],\n  \"grammarScope\": [\n    \"Use décrire in a simple sentence; learn ressembler à + person and vivre avec / à as useful A1 patterns. Recycle être + adjective, avoir + age and s'appeler.\"\n  ],\n  \"vocabulary\": \"décrire — to describe; ressembler — to look like; vivre — to live; avec — with; très — very\",\n  \"expressions\": [\n    \"Je décris ma famille.\",\n    \"Elle ressemble à sa mère.\",\n    \"Il ressemble à son père.\",\n    \"Je vis avec ma famille.\",\n    \"Nous vivons à Paris.\",\n    \"Elle est très sympa.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Describe one person: name, relationship, age and two characteristics.\"\n}"
                 }
               ]
             }
@@ -2750,21 +2733,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu te réveilles à quelle heure ?\nB: Je me réveille à sept heures.\nA: Tu te réveilles tôt ?\nB: Oui, en semaine.\n\nTask: Recognize and use se réveiller in a daily routine."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu te réveilles à quelle heure ?\nB: Je me réveille à sept heures.\nA: Tu te réveilles tôt ?\nB: Oui, en semaine.\n\nTask: Say when you wake up on a weekday and at the weekend."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Recognise reflexive verbs; place the reflexive pronoun before the conjugated verb.\nBasic: Se réveiller: je me réveille, tu te réveilles, il/elle se réveille."
+                  "body": "Se réveiller is reflexive. The pronoun comes before the verb: je me réveille, tu te réveilles, il se réveille, nous nous réveillons."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: Je ______ réveille à sept heures.\nAnswer: me\n\n2. Complete: Tu te ______ tôt.\nAnswer: réveilles\n\n3. Translate: We wake up in the morning.\nAnswer: Nous nous réveillons le matin."
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Je ______ réveille à sept heures.\nAnswer: me\n\n2. Complete: Tu te ______ tôt.\nAnswer: réveilles\n\n3. Translate: We wake up in the morning.\nAnswer: Nous nous réveillons le matin."
                 }
               ],
-              "grammar": [
-                "Recognise reflexive verbs; place the reflexive pronoun before the conjugated verb.",
-                "Se réveiller: je me réveille, tu te réveilles, il/elle se réveille."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -2799,7 +2779,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l01\",\n  \"topic\": \"Waking Up: Se réveiller\",\n  \"objectives\": [\n    \"Recognize and use se réveiller in a daily routine.\",\n    \"Say when you wake up.\",\n    \"Place the reflexive pronoun before the conjugated verb.\"\n  ],\n  \"grammarScope\": [\n    \"Recognise reflexive verbs; place the reflexive pronoun before the conjugated verb.\",\n    \"Se réveiller: je me réveille, tu te réveilles, il/elle se réveille.\"\n  ],\n  \"vocabulary\": \"se réveiller — to wake up; matin — morning; tôt — early; tard — late; heure — hour/time\",\n  \"expressions\": [\n    \"Je me réveille à sept heures.\",\n    \"Tu te réveilles tôt ?\",\n    \"Il se réveille à huit heures.\",\n    \"Nous nous réveillons le matin.\",\n    \"Je me réveille tard le dimanche.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Recognize and use se réveiller in a daily routine.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l01\",\n  \"topic\": \"Waking Up: Se réveiller\",\n  \"objectives\": [\n    \"Recognize se réveiller in a routine.\",\n    \"Say when you wake up.\",\n    \"Use the reflexive pronoun before the verb.\"\n  ],\n  \"grammarScope\": [\n    \"Se réveiller is reflexive. The pronoun comes before the verb: je me réveille, tu te réveilles, il se réveille, nous nous réveillons.\"\n  ],\n  \"vocabulary\": \"se réveiller — to wake up; matin — morning; tôt — early; tard — late; heure — hour/time\",\n  \"expressions\": [\n    \"Je me réveille à sept heures.\",\n    \"Tu te réveilles tôt ?\",\n    \"Il se réveille à huit heures.\",\n    \"Nous nous réveillons le matin.\",\n    \"Je me réveille tard le dimanche.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Say when you wake up on a weekday and at the weekend.\"\n}"
                 }
               ]
             }
@@ -2920,21 +2900,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Et le dimanche ?\nB: Je me lève à neuf heures.\n\nTask: Say when you get up."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Et le dimanche ?\nB: Je me lève à neuf heures.\n\nTask: Describe your morning using se réveiller and se lever."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Se lever: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils/elles se lèvent.\nBasic: Notice the e → è spelling change."
+                  "body": "Se lever means get up; se réveiller means wake up. Notice je me lève / tu te lèves / il se lève but nous nous levons."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: Je me ______ à sept heures.\nAnswer: lève\n\n2. Complete: Nous nous ______ à huit heures.\nAnswer: levons\n\n3. Which means wake up: se lever / se réveiller?\nAnswer: se réveiller"
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Je me ______ à sept heures.\nAnswer: lève\n\n2. Complete: Nous nous ______ à huit heures.\nAnswer: levons\n\n3. Which means wake up: se lever / se réveiller?\nAnswer: se réveiller"
                 }
               ],
-              "grammar": [
-                "Se lever: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils/elles se lèvent.",
-                "Notice the e → è spelling change."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -2969,7 +2946,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l02\",\n  \"topic\": \"Getting Up: Se lever\",\n  \"objectives\": [\n    \"Say when you get up.\",\n    \"Use familiar present forms of se lever.\",\n    \"Distinguish waking up from getting up.\"\n  ],\n  \"grammarScope\": [\n    \"Se lever: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils/elles se lèvent.\",\n    \"Notice the e → è spelling change.\"\n  ],\n  \"vocabulary\": \"se lever — to get up; se réveiller — to wake up; à sept heures — at seven; puis — then\",\n  \"expressions\": [\n    \"Je me lève à sept heures.\",\n    \"Tu te lèves à quelle heure ?\",\n    \"Elle se lève tôt.\",\n    \"Nous nous levons à huit heures.\",\n    \"Je me réveille puis je me lève.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Say when you get up.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l02\",\n  \"topic\": \"Getting Up: Se lever\",\n  \"objectives\": [\n    \"Say when you get up.\",\n    \"Use se lever with common subject forms.\",\n    \"Distinguish waking up from getting up.\"\n  ],\n  \"grammarScope\": [\n    \"Se lever means get up; se réveiller means wake up. Notice je me lève / tu te lèves / il se lève but nous nous levons.\"\n  ],\n  \"vocabulary\": \"se lever — to get up; se réveiller — to wake up; à sept heures — at seven; puis — then\",\n  \"expressions\": [\n    \"Je me lève à sept heures.\",\n    \"Tu te lèves à quelle heure ?\",\n    \"Elle se lève tôt.\",\n    \"Nous nous levons à huit heures.\",\n    \"Je me réveille puis je me lève.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Describe your morning using se réveiller and se lever.\"\n}"
                 }
               ]
             }
@@ -3586,20 +3563,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Qu'est-ce que tu aimes ?\nB: J'aime la musique et le cinéma.\nA: Tu aimes lire ?\nB: Oui, j'aime beaucoup lire.\n\nTask: Ask and say what you like."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Qu'est-ce que tu aimes ?\nB: J'aime la musique et le cinéma.\nA: Tu aimes lire ?\nB: Oui, j'aime beaucoup lire.\n\nTask: Tell someone three things you like, including one activity."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Aimer + noun: J'aime la musique; keep the appropriate article."
+                  "body": "Use aimer + noun with its article (J'aime la musique) or aimer + infinitive (J'aime lire). Ask Qu'est-ce que tu aimes ?"
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: J'______ la musique.\nAnswer: aime\n\n2. Translate: I like reading.\nAnswer: J'aime lire.\n\n3. Choose: J'aime musique / J'aime la musique.\nAnswer: J'aime la musique."
+                  "body": "Review spelling after oral practice.\n\n1. Complete: J'______ la musique.\nAnswer: aime\n\n2. Translate: I like reading.\nAnswer: J'aime lire.\n\n3. Choose: J'aime musique / J'aime la musique.\nAnswer: J'aime la musique."
                 }
               ],
-              "grammar": [
-                "Aimer + noun: J'aime la musique; keep the appropriate article."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -3634,7 +3609,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l01\",\n  \"topic\": \"Saying What You Like: Aimer\",\n  \"objectives\": [\n    \"Ask and say what you like.\",\n    \"Use aimer with a familiar noun or infinitive.\",\n    \"Include the appropriate article after aimer + noun.\"\n  ],\n  \"grammarScope\": [\n    \"Aimer + noun: J'aime la musique; keep the appropriate article.\"\n  ],\n  \"vocabulary\": \"aimer — to like/love; musique — music; cinéma — cinema; livre — book; lire — to read\",\n  \"expressions\": [\n    \"J'aime la musique.\",\n    \"Tu aimes le cinéma ?\",\n    \"J'aime lire.\",\n    \"Elle aime le sport.\",\n    \"Nous aimons écouter de la musique.\",\n    \"Qu'est-ce que tu aimes ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask and say what you like.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l01\",\n  \"topic\": \"Saying What You Like: Aimer\",\n  \"objectives\": [\n    \"Ask and say what you like.\",\n    \"Use aimer with a noun or infinitive.\",\n    \"Include the article after aimer + noun.\"\n  ],\n  \"grammarScope\": [\n    \"Use aimer + noun with its article (J'aime la musique) or aimer + infinitive (J'aime lire). Ask Qu'est-ce que tu aimes ?\"\n  ],\n  \"vocabulary\": \"aimer — to like/love; musique — music; cinéma — cinema; livre — book; lire — to read\",\n  \"expressions\": [\n    \"J'aime la musique.\",\n    \"Tu aimes le cinéma ?\",\n    \"J'aime lire.\",\n    \"Elle aime le sport.\",\n    \"Nous aimons écouter de la musique.\",\n    \"Qu'est-ce que tu aimes ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Tell someone three things you like, including one activity.\"\n}"
                 }
               ]
             }
@@ -3754,22 +3729,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu préfères le cinéma ou le sport ?\nB: Je préfère le cinéma.\nA: Et tu préfères regarder ou lire ?\nB: Je préfère lire.\n\nTask: Ask which activity someone prefers."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu préfères le cinéma ou le sport ?\nB: Je préfère le cinéma.\nA: Et tu préfères regarder ou lire ?\nB: Je préfère lire.\n\nTask: Compare two hobbies and explain which you prefer."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Aimer + infinitive: J'aime lire; the second verb stays infinitive.\nBasic: Préférer present; notice the accent change.\nAdvanced: Ask preferences with Tu préfères… ? and compare options with ou."
+                  "body": "Préférer means prefer. Forms: je préfère, tu préfères, il préfère, nous préférons, vous préférez, ils préfèrent. Compare options with ou."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: Je ______ la musique.\nAnswer: préfère\n\n2. Complete: Nous ______ le sport.\nAnswer: préférons\n\n3. Ask: Do you prefer cinema or music?\nAnswer: Tu préfères le cinéma ou la musique ?"
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Je ______ la musique.\nAnswer: préfère\n\n2. Complete: Nous ______ le sport.\nAnswer: préférons\n\n3. Ask: Do you prefer cinema or music?\nAnswer: Tu préfères le cinéma ou la musique ?"
                 }
               ],
-              "grammar": [
-                "Aimer + infinitive: J'aime lire; the second verb stays infinitive.",
-                "Préférer present; notice the accent change.",
-                "Ask preferences with Tu préfères… ? and compare options with ou."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -3804,7 +3775,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l02\",\n  \"topic\": \"Preferences: Préférer\",\n  \"objectives\": [\n    \"Ask which activity someone prefers.\",\n    \"Express preferences with préférer.\",\n    \"Compare two familiar activities.\"\n  ],\n  \"grammarScope\": [\n    \"Aimer + infinitive: J'aime lire; the second verb stays infinitive.\",\n    \"Préférer present; notice the accent change.\",\n    \"Ask preferences with Tu préfères… ? and compare options with ou.\"\n  ],\n  \"vocabulary\": \"préférer — to prefer; ou — or; musique — music; sport — sport; cinéma — cinema\",\n  \"expressions\": [\n    \"Je préfère le cinéma.\",\n    \"Tu préfères le sport ou la musique ?\",\n    \"Je préfère la musique.\",\n    \"Elle préfère lire.\",\n    \"Nous préférons le football.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask which activity someone prefers.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l02\",\n  \"topic\": \"Preferences: Préférer\",\n  \"objectives\": [\n    \"Ask which activity someone prefers.\",\n    \"Express preferences with préférer.\",\n    \"Compare two familiar activities.\"\n  ],\n  \"grammarScope\": [\n    \"Préférer means prefer. Forms: je préfère, tu préfères, il préfère, nous préférons, vous préférez, ils préfèrent. Compare options with ou.\"\n  ],\n  \"vocabulary\": \"préférer — to prefer; ou — or; musique — music; sport — sport; cinéma — cinema\",\n  \"expressions\": [\n    \"Je préfère le cinéma.\",\n    \"Tu préfères le sport ou la musique ?\",\n    \"Je préfère la musique.\",\n    \"Elle préfère lire.\",\n    \"Nous préférons le football.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Compare two hobbies and explain which you prefer.\"\n}"
                 }
               ]
             }
@@ -3932,20 +3903,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Qu'est-ce que tu fais le week-end ?\nB: Je fais du sport et du vélo.\nA: Tu fais de la musique ?\nB: Oui, je fais de la musique.\n\nTask: Talk about common hobbies using faire as a supporting verb."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Qu'est-ce que tu fais le week-end ?\nB: Je fais du sport et du vélo.\nA: Tu fais de la musique ?\nB: Oui, je fais de la musique.\n\nTask: Describe two activities you do in your free time using faire."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse."
+                  "body": "Forms of faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font. Learn faire du sport, faire de la musique, faire du vélo as chunks."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: Je ______ du sport.\nAnswer: fais\n\n2. Complete: Elle ______ de la musique.\nAnswer: fait\n\n3. Translate: We ride bikes.\nAnswer: Nous faisons du vélo."
+                  "body": "Review spelling after oral practice.\n\n1. Complete: Je ______ du sport.\nAnswer: fais\n\n2. Complete: Elle ______ de la musique.\nAnswer: fait\n\n3. Translate: We ride bikes.\nAnswer: Nous faisons du vélo."
                 }
               ],
-              "grammar": [
-                "Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -3980,7 +3949,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l03\",\n  \"topic\": \"Activities with Faire\",\n  \"objectives\": [\n    \"Talk about common hobbies using faire as a supporting verb.\",\n    \"Use familiar faire du / de la expressions.\",\n    \"Ask and answer a simple question about free-time activities.\"\n  ],\n  \"grammarScope\": [\n    \"Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse.\"\n  ],\n  \"vocabulary\": \"faire — to do/make; sport — sport; vélo — cycling; natation — swimming; week-end — weekend\",\n  \"expressions\": [\n    \"Je fais du sport.\",\n    \"Tu fais de la musique ?\",\n    \"Elle fait du yoga.\",\n    \"Nous faisons du vélo.\",\n    \"Qu'est-ce que tu fais le week-end ?\",\n    \"Je fais de la natation.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Talk about common hobbies using faire as a supporting verb.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l03\",\n  \"topic\": \"Activities with Faire\",\n  \"objectives\": [\n    \"Talk about hobbies using faire.\",\n    \"Use faire du / de la with activities.\",\n    \"Ask and answer Qu'est-ce que tu fais ?\"\n  ],\n  \"grammarScope\": [\n    \"Forms of faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font. Learn faire du sport, faire de la musique, faire du vélo as chunks.\"\n  ],\n  \"vocabulary\": \"faire — to do/make; sport — sport; vélo — cycling; natation — swimming; week-end — weekend\",\n  \"expressions\": [\n    \"Je fais du sport.\",\n    \"Tu fais de la musique ?\",\n    \"Elle fait du yoga.\",\n    \"Nous faisons du vélo.\",\n    \"Qu'est-ce que tu fais le week-end ?\",\n    \"Je fais de la natation.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Describe two activities you do in your free time using faire.\"\n}"
                 }
               ]
             }
@@ -4105,21 +4074,18 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu aimes le sport ?\nB: Oui, j'adore le tennis.\nA: Tu joues au tennis ?\nB: Oui, mais je préfère la musique. Je joue du piano.\n\nTask: Express strong likes and dislikes with adorer and détester."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu aimes le sport ?\nB: Oui, j'adore le tennis.\nA: Tu joues au tennis ?\nB: Oui, mais je préfère la musique. Je joue du piano.\n\nTask: Have a conversation about what you like, dislike, prefer and play."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Use adorer and détester with the same patterns as aimer.\nAdvanced: Use jouer à + sport/game and jouer de + instrument: jouer au football, jouer du piano."
+                  "body": "Adorer and détester follow the aimer pattern. Use jouer à for sports/games (jouer au football) and jouer de for instruments (jouer du piano). Learn these as fixed A1 patterns."
                 },
                 {
                   "title": "Read and write",
-                  "body": "1. Complete: J'______ la musique. (love)\nAnswer: adore\n\n2. Choose: jouer au piano / jouer du piano\nAnswer: jouer du piano\n\n3. Complete: Elle joue ______ football.\nAnswer: au"
+                  "body": "Review spelling after oral practice.\n\n1. Complete: J'______ la musique. (love)\nAnswer: adore\n\n2. Choose: jouer au piano / jouer du piano\nAnswer: jouer du piano\n\n3. Complete: Elle joue ______ football.\nAnswer: au"
                 }
               ],
-              "grammar": [
-                "Use adorer and détester with the same patterns as aimer.",
-                "Use jouer à + sport/game and jouer de + instrument: jouer au football, jouer du piano."
-              ],
+              "grammar": [],
               "vocabulary": [],
               "expressions": [
                 {
@@ -4154,7 +4120,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l04\",\n  \"topic\": \"Strong Likes, Dislikes and Playing\",\n  \"objectives\": [\n    \"Express strong likes and dislikes with adorer and détester.\",\n    \"Use jouer à for sports or games and jouer de for instruments.\",\n    \"Combine preferences and hobbies in a short conversation.\"\n  ],\n  \"grammarScope\": [\n    \"Use adorer and détester with the same patterns as aimer.\",\n    \"Use jouer à + sport/game and jouer de + instrument: jouer au football, jouer du piano.\"\n  ],\n  \"vocabulary\": \"adorer — to love; détester — to hate; jouer — to play; football — football; piano — piano; guitare — guitar\",\n  \"expressions\": [\n    \"J'adore la musique.\",\n    \"Je déteste le football.\",\n    \"Tu joues au football ?\",\n    \"Je joue au tennis.\",\n    \"Elle joue du piano.\",\n    \"Il joue de la guitare.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Express strong likes and dislikes with adorer and détester.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l04\",\n  \"topic\": \"Strong Likes, Dislikes and Playing\",\n  \"objectives\": [\n    \"Express strong likes and dislikes with adorer and détester.\",\n    \"Use jouer à for sports/games and jouer de for instruments.\",\n    \"Combine preferences and hobbies in a conversation.\"\n  ],\n  \"grammarScope\": [\n    \"Adorer and détester follow the aimer pattern. Use jouer à for sports/games (jouer au football) and jouer de for instruments (jouer du piano). Learn these as fixed A1 patterns.\"\n  ],\n  \"vocabulary\": \"adorer — to love; détester — to hate; jouer — to play; football — football; piano — piano; guitare — guitar\",\n  \"expressions\": [\n    \"J'adore la musique.\",\n    \"Je déteste le football.\",\n    \"Tu joues au football ?\",\n    \"Je joue au tennis.\",\n    \"Elle joue du piano.\",\n    \"Il joue de la guitare.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Have a conversation about what you like, dislike, prefer and play.\"\n}"
                 }
               ]
             }
