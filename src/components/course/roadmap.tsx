@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { BookOpen, Check, Play, Sparkles } from "lucide-react";
 import { useEffect, useRef } from "react";
-import { Hexagon, Scenery } from "@/components/course/unit-art";
+import { Scenery } from "@/components/course/unit-art";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { StateBadge } from "@/components/ui/state-badge";
@@ -48,26 +48,36 @@ function LessonStop({ unit, section, record, active, index }: {
     ? integrated === "completed" ? "Review Lesson" : integrated === "in_progress" ? "Continue Integrated Practice" : "Start Integrated Practice"
     : sum.state === "in_progress" ? "Continue Learning" : "Start";
   const percent = sum.total ? Math.round((sum.done / sum.total) * 100) : 0;
+  const lessonLabel = `LESSON ${String(section.number).padStart(2, "0")}`;
+  const checkpointStyle = sum.state === "completed"
+    ? "bg-white text-[#2860c9]"
+    : active
+      ? "bg-[#2454d9] text-white ring-2 ring-white shadow-lg"
+      : "bg-white/25 text-white backdrop-blur-sm hover:bg-white/40";
 
   return (
-    <li className="absolute w-48 -translate-x-1/2" style={{ left: `${(x / WIDTH) * 100}%`, top: y - 42 }}>
+    <li
+      className="absolute w-48 -translate-x-1/2"
+      style={{ left: `${(x / WIDTH) * 100}%`, top: y - 25, scrollMarginTop: "9rem" }}
+      ref={active ? undefined : undefined}
+    >
       <Link
         to="/course/$sectionId"
         params={{ sectionId: section.id }}
         aria-label={`${section.title}. ${sum.state === "completed" ? t("Completed") : sum.state === "in_progress" ? t("In progress") : t("Not started")}. ${t("Open lesson content")}`}
-        className={`group flex flex-col items-center rounded-2xl p-2 text-center transition-transform active:scale-[0.98] ${active ? "ring-2 ring-white/90 bg-white/10" : "hover:bg-white/10"}`}
+        aria-current={active ? "step" : undefined}
+        className={`mx-auto inline-flex min-h-10 items-center justify-center gap-2 rounded-full px-4 py-2 text-xs font-extrabold tracking-wide transition-all active:scale-[0.97] ${checkpointStyle} ${active ? "scale-105" : ""}`}
       >
-        <span className="relative flex h-20 w-24 items-center justify-center">
-          {active ? <span className="absolute inset-2 rounded-full bg-white motion-safe:animate-ping [animation-duration:2.4s] opacity-30" /> : null}
-          <Hexagon unit={unit.number} />
-          <span className="relative flex size-11 items-center justify-center text-2xl font-extrabold leading-none text-white drop-shadow [text-shadow:0_2px_4px_rgb(20_50_120/0.55)]">{section.number}</span>
-          {sum.state === "completed" ? <span className="absolute end-0 top-1 flex size-7 items-center justify-center rounded-full border-2 border-white bg-ok text-sm font-bold"><Check className="size-4"/></span> : null}
-        </span>
-        <span className="mt-1 text-sm leading-tight font-bold text-white [text-shadow:0_2px_4px_rgb(20_50_120/0.55)]">{section.title}</span>
+        <span>{t(lessonLabel)}</span>
+        {sum.state === "completed" ? <Check className="size-4 text-ok" /> : null}
+        {active && sum.state !== "completed" ? <span className="size-2 rounded-full bg-white motion-safe:animate-pulse" /> : null}
       </Link>
+      <p className="mt-2 text-center text-sm font-bold leading-tight text-white [text-shadow:0_2px_4px_rgb(20_50_120/0.55)]">
+        {section.title}
+      </p>
 
       {active ? (
-        <Card className={`absolute top-10 -translate-y-1/2 mt-0 w-[min(19rem,calc(100vw-2.5rem))] border-white/80 p-3 text-start shadow-xl ${x < WIDTH / 2 ? "left-0" : "left-full -translate-x-full"}`}>
+        <Card className={`absolute top-12 z-10 mt-0 w-[min(19rem,calc(100vw-2.5rem))] border-white/80 p-3 text-start shadow-xl ${x < WIDTH / 2 ? "left-0" : "left-full -translate-x-full"}`}>
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
               <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
@@ -113,40 +123,52 @@ function RoadMap({ course, record, unitId }: { course: Course; record: CourseRec
   const unitFallback = unitId ? course.units.find((unit) => unit.id === unitId)?.sections[0] : null;
   const current = firstIncomplete ?? last ?? unitFallback ?? sections[0];
   const currentIndex = current ? sections.findIndex((section) => section.id === current.id) : 0;
+  const currentUnit = current ? course.units.find((unit) => unit.sections.some((section) => section.id === current.id)) : course.units[0];
   const height = TOP + Math.max(0, sections.length - 1) * STEP + 210;
   const d = road(sections.length);
   const here = useRef<HTMLLIElement>(null);
 
   useEffect(() => {
-    if (currentIndex > 0) here.current?.scrollIntoView({ block: "center" });
+    if (currentIndex > 0) here.current?.scrollIntoView({ block: "center", behavior: "smooth" });
   }, [currentIndex]);
 
   return (
-    <div className="relative -mx-4 -mt-6 -mb-[calc(8rem+env(safe-area-inset-bottom))] overflow-hidden bg-linear-to-b from-[#66a6f8] to-[#4f83ee] px-2 pt-5 pb-[calc(9rem+env(safe-area-inset-bottom))] text-white md:-mx-8 md:-my-10 md:pb-16">
+    <div className="relative -mx-4 -mt-6 -mb-[calc(8rem+env(safe-area-inset-bottom))] overflow-x-clip bg-linear-to-b from-[#66a6f8] to-[#4f83ee] px-2 pt-5 pb-[calc(9rem+env(safe-area-inset-bottom))] text-white md:-mx-8 md:-my-10 md:pb-16">
       <Scenery width={WIDTH} height={720} />
       <div className="relative mx-auto max-w-[360px]">
-        <h1 className="px-2 text-2xl text-white drop-shadow">{t("{level} roadmap", { level: course.level })}</h1>
-        <p className="mt-1 px-2 text-sm text-white/85">{t("Follow your lessons along the learning path.")}</p>
-        <ul className="mt-3 flex flex-wrap gap-1.5 px-2 text-xs font-semibold" aria-label={t("Levels")}>
-          <li className="rounded-full bg-white px-3 py-1.5 text-accent" aria-current="true">A1</li>
-          <li><span className="block rounded-full bg-white/15 px-3 py-1.5" aria-label="A2: coming soon">A2 · Soon</span></li>
-          {LATER.map((level) => <li key={level} className="rounded-full bg-white/15 px-2.5 py-1.5" aria-label={`${level}: ${t("Locked")}`}>🔒 {level}</li>)}
-        </ul>
-        <div dir="ltr" className="relative mt-5" style={{ height }}>
+        <header className="sticky top-0 z-30 -mx-2 px-2 pb-3 pt-2 bg-linear-to-b from-[#66a6f8] via-[#66a6f8]/95 to-[#66a6f8]/80 backdrop-blur-sm">
+          <h1 className="px-2 text-2xl text-white drop-shadow">{t("{level} roadmap", { level: course.level })}</h1>
+          <p className="mt-1 px-2 text-sm text-white/85">{t("Follow your lessons along the learning path.")}</p>
+          <ul className="mt-3 flex flex-wrap gap-1.5 px-2 text-xs font-semibold" aria-label={t("Levels")}>
+            <li className="rounded-full bg-white px-3 py-1.5 text-accent" aria-current="true">A1</li>
+            <li><span className="block rounded-full bg-white/15 px-3 py-1.5" aria-label="A2: coming soon">A2 · Soon</span></li>
+            {LATER.map((level) => <li key={level} className="rounded-full bg-white/15 px-2.5 py-1.5" aria-label={`${level}: ${t("Locked")}`}>🔒 {level}</li>)}
+          </ul>
+          {currentUnit ? (
+            <div className="mt-3 rounded-2xl border border-white/35 bg-white/95 px-4 py-3 text-[#2454a8] shadow-lg">
+              <p className="text-[0.65rem] font-extrabold uppercase tracking-[0.14em] text-[#52739d]">{t("CURRENT UNIT")} · {String(currentUnit.number).padStart(2, "0")} / {String(course.units.length).padStart(2, "0")}</p>
+              <p className="mt-1 text-sm font-extrabold leading-snug">{t("Unit {n}", { n: currentUnit.number })} · {currentUnit.title}</p>
+            </div>
+          ) : null}
+        </header>
+        <div dir="ltr" className="relative mt-2" style={{ height }}>
           <svg viewBox={`0 0 ${WIDTH} ${height}`} className="absolute inset-0 size-full" fill="none" aria-hidden="true">
             <path d={d} stroke="#2f62c4" strokeOpacity="0.25" strokeWidth="30" strokeLinecap="round" />
             <path d={d} stroke="#eaf2ff" strokeWidth="24" strokeLinecap="round" strokeDasharray="1 0" />
           </svg>
-          {course.units.map((unit) => {
-            const first = sections.findIndex((section) => unit.sections.some((own) => own.id === section.id));
-            if (first < 0) return null;
-            const { y } = stop(first);
-            return <h2 key={unit.id} className="absolute left-1/2 -translate-x-1/2 rounded-full bg-[#2f62c4]/85 px-3 py-1 text-[0.6875rem] font-semibold tracking-wide text-white uppercase" style={{ top: y - 96 }}>{t("Unit {n}", { n: unit.number })} · {unit.title}</h2>;
-          })}
           <ol className="absolute inset-0">
             {sections.map((section, index) => {
               const unit = course.units.find((item) => item.sections.some((own) => own.id === section.id))!;
-              return <LessonStop key={section.id} unit={unit} section={section} record={record} active={section.id === current?.id} index={index} />;
+              return (
+                <LessonStop
+                  key={section.id}
+                  unit={unit}
+                  section={section}
+                  record={record}
+                  active={section.id === current?.id}
+                  index={index}
+                />
+              );
             })}
           </ol>
           <div className="absolute bottom-3 left-1/2 -translate-x-1/2 rounded-full bg-[#2f62c4]/85 px-4 py-2 text-xs font-semibold text-white">{t("End of this level")}</div>
