@@ -637,7 +637,8 @@
      "phrases": [
       {
        "id": "a1-u13-l01-p1",
-       "target": "Je m’appelle Paul."
+       "target": "Je m’appelle Paul.",
+       "source": "My name is Paul."
       },
       {
        "id": "a1-u13-l01-p2",
@@ -738,7 +739,8 @@
      "phrases": [
       {
        "id": "a1-u13-l02-p1",
-       "target": "Je suis dans la classe A1."
+       "target": "Je suis dans la classe A1.",
+       "source": "I am in class A1."
       },
       {
        "id": "a1-u13-l02-p2",
@@ -839,7 +841,8 @@
      "phrases": [
       {
        "id": "a1-u13-l03-p1",
-       "target": "Au bureau, je commence à huit heures."
+       "target": "Au bureau, je commence à huit heures.",
+       "source": "At the office, I start at eight o’clock."
       },
       {
        "id": "a1-u13-l03-p2",
@@ -940,7 +943,8 @@
      "phrases": [
       {
        "id": "a1-u13-l04-p1",
-       "target": "Bonjour, je voudrais un renseignement sur les horaires."
+       "target": "Bonjour, je voudrais un renseignement sur les horaires.",
+       "source": "Hello, I would like some information about the timetable."
       },
       {
        "id": "a1-u13-l04-p2",
@@ -1157,7 +1161,8 @@
      "phrases": [
       {
        "id": "a1-u14-l01-p1",
-       "target": "J’ai mal à la tête et aux yeux."
+       "target": "J’ai mal à la tête et aux yeux.",
+       "source": "I have a headache and sore eyes."
       },
       {
        "id": "a1-u14-l01-p2",
@@ -1258,7 +1263,8 @@
      "phrases": [
       {
        "id": "a1-u14-l02-p1",
-       "target": "Depuis ce matin, j’ai mal au ventre."
+       "target": "Depuis ce matin, j’ai mal au ventre.",
+       "source": "I have had a stomach ache since this morning."
       },
       {
        "id": "a1-u14-l02-p2",
@@ -1359,7 +1365,8 @@
      "phrases": [
       {
        "id": "a1-u14-l03-p1",
-       "target": "Bonjour docteur."
+       "target": "Bonjour docteur.",
+       "source": "Hello, doctor."
       },
       {
        "id": "a1-u14-l03-p2",
@@ -1460,7 +1467,8 @@
      "phrases": [
       {
        "id": "a1-u14-l04-p1",
-       "target": "— Vous avez mal où."
+       "target": "— Vous avez mal où.",
+       "source": "Where does it hurt?"
       },
       {
        "id": "a1-u14-l04-p2",
@@ -1677,7 +1685,8 @@
      "phrases": [
       {
        "id": "a1-u15-l01-p1",
-       "target": "Le train pour Paris part de la voie 3."
+       "target": "Le train pour Paris part de la voie 3.",
+       "source": "The train to Paris leaves from platform 3."
       },
       {
        "id": "a1-u15-l01-p2",
@@ -1778,7 +1787,8 @@
      "phrases": [
       {
        "id": "a1-u15-l02-p1",
-       "target": "Bonjour, un billet pour Lyon, s’il vous plaît."
+       "target": "Bonjour, un billet pour Lyon, s’il vous plaît.",
+       "source": "Hello, a ticket to Lyon, please."
       },
       {
        "id": "a1-u15-l02-p2",
@@ -1879,7 +1889,8 @@
      "phrases": [
       {
        "id": "a1-u15-l03-p1",
-       "target": "Bonjour, j’ai une réservation au nom de Martin."
+       "target": "Bonjour, j’ai une réservation au nom de Martin.",
+       "source": "Hello, I have a reservation under the name Martin."
       },
       {
        "id": "a1-u15-l03-p2",
@@ -1980,7 +1991,8 @@
      "phrases": [
       {
        "id": "a1-u15-l04-p1",
-       "target": "Information voyageurs : le train 824 est retardé de quinze minutes."
+       "target": "Information voyageurs : le train 824 est retardé de quinze minutes.",
+       "source": "Passenger information: train 824 is delayed by fifteen minutes."
       },
       {
        "id": "a1-u15-l04-p2",
