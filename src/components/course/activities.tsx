@@ -98,7 +98,7 @@ function ListeningPracticeCard({ course, section }: { course: Course; section: S
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState(0);
   if (!items.length) return null;
-  const current = items[index]!;
+  const current = items[index] ?? items[0]!;
   const { choices, answer } = quizOptions(items, current, index, "meaning");
   const next = () => { setIndex((value) => value + 1); setPicked(null); };
   return (
@@ -142,7 +142,7 @@ function RecognitionPracticeCard({ section }: { section: Section }) {
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState(0);
   if (!items.length) return null;
-  const current = items[index]!;
+  const current = items[index] ?? items[0]!;
   const { choices, answer } = quizOptions(items, current, index, "target");
   const next = () => { setIndex((value) => value + 1); setPicked(null); };
   return (
