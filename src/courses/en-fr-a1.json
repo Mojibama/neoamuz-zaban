@@ -4,7 +4,7 @@
  "level": "A1",
  "source": "en",
  "target": "fr",
- "version": "1.6.6",
+ "version": "1.6.7",
  "origin": {
   "origin": "original",
   "createdBy": "Frenchie",
@@ -9528,10 +9528,11 @@
     ],
     "supportingLinks": [],
     "mainLearningSequence": [
-     "Read a short practical text and identify its key information.",
-     "Listen to and repeat the useful expressions.",
-     "Practise a short exchange in the situation.",
-     "Use the new language in a simple independent response."
+     "Listen to the useful expressions and identify the key information without reading the full text first.",
+     "Repeat and shadow the key phrases; practise a short spoken exchange using the new language.",
+     "Read the related practical text and connect its written forms with the language already heard.",
+     "Notice the essential vocabulary and Basic grammar in context; use the English Connection where it clarifies a useful similarity or difference.",
+     "Write a short practical response, then complete an integrated task that combines listening, speaking, reading and writing."
     ],
     "grammar": {
      "basic": [
@@ -9701,6 +9702,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "watch-out",
+      "title": "French professions and English articles",
+      "explanation": "When stating a profession after être, French commonly uses the profession without an indefinite article. English normally includes a/an.",
+      "examples": [
+       {
+        "french": "Je suis médecin.",
+        "english": "I am a doctor."
+       }
+      ],
+      "takeaway": "Do not automatically add un or une after être when stating a profession."
      }
     },
     {
@@ -9790,6 +9803,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "recognize",
+      "title": "Study and classroom language",
+      "explanation": "Several everyday study words and classroom expressions have familiar English equivalents, but the French form and pronunciation still need to be learned as French.",
+      "examples": [
+       {
+        "french": "J'étudie le français.",
+        "english": "I study French."
+       }
+      ],
+      "takeaway": "Use the shared meaning to recognise the situation, then practise the French expression as a whole."
      }
     },
     {
@@ -9879,6 +9904,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "compare",
+      "title": "Simple sentence order at work",
+      "explanation": "A simple French statement about work often follows the familiar English subject + verb + complement order, even though the verb forms and prepositions may differ.",
+      "examples": [
+       {
+        "french": "Je travaille au bureau.",
+        "english": "I work in the office."
+       }
+      ],
+      "takeaway": "The basic word order is familiar; learn the French verb form and the natural French preposition."
      }
     },
     {
@@ -9968,6 +10005,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "recognize",
+      "title": "Polite requests",
+      "explanation": "S'il vous plaît serves the same polite function as “please”. In French it can appear at the beginning or end of a request, so learn it as part of the complete expression.",
+      "examples": [
+       {
+        "french": "Un renseignement, s'il vous plaît.",
+        "english": "Some information, please."
+       }
+      ],
+      "takeaway": "Learn polite requests as complete expressions rather than translating each word mechanically."
      }
     }
    ]
@@ -9999,10 +10048,11 @@
     ],
     "supportingLinks": [],
     "mainLearningSequence": [
-     "Read a short practical text and identify its key information.",
-     "Listen to and repeat the useful expressions.",
-     "Practise a short exchange in the situation.",
-     "Use the new language in a simple independent response."
+     "Listen to the useful expressions and identify the key information without reading the full text first.",
+     "Repeat and shadow the key phrases; practise a short spoken exchange using the new language.",
+     "Read the related practical text and connect its written forms with the language already heard.",
+     "Notice the essential vocabulary and Basic grammar in context; use the English Connection where it clarifies a useful similarity or difference.",
+     "Write a short practical response, then complete an integrated task that combines listening, speaking, reading and writing."
     ],
     "grammar": {
      "basic": [
@@ -10172,6 +10222,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "compare",
+      "title": "Talking about pain",
+      "explanation": "French commonly uses avoir mal à + body part. English often expresses the same idea with “my … hurts”, so the sentence structure is different.",
+      "examples": [
+       {
+        "french": "J'ai mal à la tête.",
+        "english": "My head hurts."
+       }
+      ],
+      "takeaway": "Use the French pattern avoir mal à; do not translate the English possessive structure word for word."
      }
     },
     {
@@ -10261,6 +10323,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "watch-out",
+      "title": "Symptoms with avoir",
+      "explanation": "Some common symptoms are expressed with avoir in French, for example avoir de la fièvre. English also uses “have” in “have a fever”, but other symptom expressions may use different structures.",
+      "examples": [
+       {
+        "french": "J'ai de la fièvre.",
+        "english": "I have a fever."
+       }
+      ],
+      "takeaway": "Learn each symptom expression in its natural French pattern instead of assuming every English structure transfers."
      }
     },
     {
@@ -10350,6 +10424,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "compare",
+      "title": "Saying you do not feel well",
+      "explanation": "Je ne me sens pas bien means “I don't feel well”. French places ne and pas around the conjugated verb phrase; English uses do not before the base verb.",
+      "examples": [
+       {
+        "french": "Je ne me sens pas bien.",
+        "english": "I don't feel well."
+       }
+      ],
+      "takeaway": "Recognise ne … pas as the common French negative frame and keep the reflexive pronoun with the verb."
      }
     },
     {
@@ -10439,6 +10525,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "compare",
+      "title": "Asking for help politely",
+      "explanation": "Vous pouvez m'aider ? has the same basic communicative purpose as “Can you help me?”. French vous can address one person politely or more than one person.",
+      "examples": [
+       {
+        "french": "Vous pouvez m'aider, s'il vous plaît ?",
+        "english": "Can you help me, please?"
+       }
+      ],
+      "takeaway": "Use vous in a polite request and learn the whole question as a practical expression."
      }
     }
    ]
@@ -10470,10 +10568,11 @@
     ],
     "supportingLinks": [],
     "mainLearningSequence": [
-     "Read a short practical text and identify its key information.",
-     "Listen to and repeat the useful expressions.",
-     "Practise a short exchange in the situation.",
-     "Use the new language in a simple independent response."
+     "Listen to the useful expressions and identify the key information without reading the full text first.",
+     "Repeat and shadow the key phrases; practise a short spoken exchange using the new language.",
+     "Read the related practical text and connect its written forms with the language already heard.",
+     "Notice the essential vocabulary and Basic grammar in context; use the English Connection where it clarifies a useful similarity or difference.",
+     "Write a short practical response, then complete an integrated task that combines listening, speaking, reading and writing."
     ],
     "grammar": {
      "basic": [
@@ -10643,6 +10742,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "watch-out",
+      "title": "Gare and station",
+      "explanation": "Gare is the usual French word for a railway station. English “station” can refer to several kinds of stations, so choose the French word that fits the transport context.",
+      "examples": [
+       {
+        "french": "La gare est au centre-ville.",
+        "english": "The train station is in the town centre."
+       }
+      ],
+      "takeaway": "For a railway station, use gare rather than assuming station is always the right French word."
      }
     },
     {
@@ -10732,6 +10843,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "compare",
+      "title": "Tickets and destinations",
+      "explanation": "In un billet pour Lyon, pour introduces the destination. English naturally says “a ticket to Lyon”, so the preposition is not translated word for word.",
+      "examples": [
+       {
+        "french": "Un billet pour Lyon, s'il vous plaît.",
+        "english": "A ticket to Lyon, please."
+       }
+      ],
+      "takeaway": "Learn pour as part of the destination expression un billet pour + place."
      }
     },
     {
@@ -10821,6 +10944,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "compare",
+      "title": "Reservations and avoir",
+      "explanation": "French uses avoir to say that someone has a reservation, just as English uses “have”. This is a useful familiar pattern in a hotel check-in.",
+      "examples": [
+       {
+        "french": "J'ai une réservation.",
+        "english": "I have a reservation."
+       }
+      ],
+      "takeaway": "Use the present form j'ai to state that you have a booking."
      }
     },
     {
@@ -10910,6 +11045,18 @@
       "advanced": [
        "Add one simple detail with et, mais or parce que."
       ]
+     },
+     "englishConnection": {
+      "type": "watch-out",
+      "title": "The meaning of sortie",
+      "explanation": "On French signs, sortie means “exit”. The English word “sortie” has a different, specialised meaning, so this is a useful false-friend warning.",
+      "examples": [
+       {
+        "french": "Sortie à droite.",
+        "english": "Exit on the right."
+       }
+      ],
+      "takeaway": "When reading public signs, recognise sortie as the way out or exit."
      }
     }
    ]
