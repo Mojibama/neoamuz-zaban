@@ -28,7 +28,7 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: Ac
   const { path } = usePath();
   const profile = useProgress((s) => s.profile);
   const aiContext = () => course && unit && section && path
-    ? sectionContext(course, unit, section, record, levels(path, profile), activity)
+    ? sectionContext(course, unit, section, record, levels(path, profile), activity as Activity)
     : null;
   const lessonPart = activity === "grammar" || activity === "new-words" || activity === "practice-with-ai";
   const exists = Boolean(section && (lessonPart || activitiesOf(section).includes(activity)));
