@@ -56,7 +56,22 @@ This is a pedagogical sequence, not a requirement that every screen or lesson co
 
 The lesson UI implements the first part of this sequence with an audio-first card: target-language phrases and dialogue can be played while their written forms remain hidden until the learner reveals the transcript. A short spoken warm-up follows, prompting repetition and personalisation. The standard flow then presents the independent Reading passage. The dedicated Listen activity uses the same hidden-first pattern.
 
-The speaking warm-up is learner-directed and self-reported. It does not record, recognise or score speech. Device speech playback is not a substitute for native-speaker recordings or a structured listening-comprehension assessment. The optional AI handoff is available from Main Learning with speaking as its default activity and conversation/role-play choices.
+The speaking warm-up is learner-directed and self-reported. It does not record, recognise or score speech. Device speech playback is not a substitute for native-speaker recordings or a structured listening-comprehension assessment. Integrated Practice is a separate second layer in the lesson UI, with three optional AI handoff stages: Guided Practice, Independent Challenge and Final Assessment. Each stage has its own provider-independent prompt mode. Skill-specific AI handoffs may remain available from dedicated activity screens, but they do not replace the integrated sequence.
+
+
+### Current two-layer lesson UI
+
+Each lesson exposes two distinct learning layers:
+
+1. **Section-based Learning** — the existing lesson pathway: audio-first exposure where applicable, speaking warm-up, reading, lesson explanations, grammar/vocabulary and focused exercises. The existing content and activity screens remain the source of the core curriculum.
+2. **Integrated Practice** — a separate lesson destination with three stages:
+   - **Guided Practice:** multi-skill practice with hints and corrective feedback.
+   - **Independent Challenge:** a new real-life situation that requires the learner to use lesson language without pre-supplied hints or model answers.
+   - **Final Assessment:** a structured, evidence-based check with separate skill outcomes and next steps.
+
+The three AI stages are optional external handoffs. The app cannot observe the external ChatGPT conversation or verify that a stage was completed. Completion is therefore a learner self-confirmation, not an automatically validated result. AI access must not gate the core learning pathway or unlock later lessons.
+
+Prompt modes are provider-independent entries in the shared AI activity registry. They receive the current lesson context and follow the existing scope rules. The prompt must not claim to measure a skill without observable evidence; in particular, text-only answers are not pronunciation evidence. The final assessment should report evidence and qualitative outcomes rather than inventing precise scores.
 
 ## 5. Practice and assessment model
 
