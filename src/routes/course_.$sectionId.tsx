@@ -30,7 +30,10 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
   }
 
   const lessons = allSections(course);
-  const next = lessons[lessons.indexOf(section) + 1];
+  const lessonIndex = lessons.findIndex((lesson) => lesson.id === section.id);
+  const previous = lessonIndex > 0 ? lessons[lessonIndex - 1] : null;
+  const next = lessons[lessonIndex + 1];
+  const lessonUnlocked = !previous || sectionSummary(record, previous).state === "completed";
   const core = sectionSummary(record, section);
   const learnState = activityState(record, section.id, "learn");
   const integratedState = activityState(record, section.id, "integrated");
@@ -56,9 +59,11 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
           <StateBadge state={learnState} />
         </div>
         <p className="mt-2 text-sm leading-6 text-muted">{t("Learn step by step through listening, speaking, language discovery and reading.")}</p>
-        <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "learn" }} className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-4 py-2 text-sm font-bold text-white">
-          <Play className="size-4" />{learnState === "in_progress" ? t("Continue Learning") : learnState === "completed" ? t("Review Learning") : t("Start Learning")}
-        </Link>
+        {lessonUnlocked ? (
+          <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "learn" }} className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-4 py-2 text-sm font-bold text-white">
+            <Play className="size-4" />{learnState === "in_progress" ? t("Continue Learning") : learnState === "completed" ? t("Review Learning") : t("Start Learning")}
+          </Link>
+        ) : <p className="mt-3 text-xs font-medium text-muted">{t("Complete the previous lesson to unlock this learning path. Lesson content remains available for preview.")}</p>}
       </section>
 
       <section className="grid gap-3 sm:grid-cols-2" aria-label={t("Lesson Content")}>
@@ -72,7 +77,7 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
         </Link>
       </section>
 
-      {additionalActivities.length ? (
+      {additionalActivities.length && lessonUnlocked ? (
         <section className="grid gap-2">
           <h2 className="text-sm font-bold text-muted">{t("Additional Learning Activities")}</h2>
           {additionalActivities.map((activity) => {
@@ -110,7 +115,7 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
           <StateBadge state={integratedState} />
         </div>
         <p className="mt-2 text-sm leading-6 text-muted">{t("Apply what you learned through guided practice, an independent challenge and a final assessment.")}</p>
-        {core.state === "completed" ? (
+        {core.state === "completed" && lessonUnlocked ? (
           <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "integrated" }} className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-xl border border-accent bg-accent-soft px-4 py-2 text-sm font-bold text-accent">
             <Sparkles className="size-4" />{integratedState === "in_progress" ? t("Continue Integrated Practice") : integratedState === "completed" ? t("Review Integrated Practice") : t("Start Integrated Practice")}
           </Link>
@@ -119,7 +124,7 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
         )}
       </section>
 
-      {next ? <Link to="/course/$sectionId" params={{ sectionId: next.id }} className="inline-flex min-h-11 items-center justify-center rounded-full border border-line bg-card px-5 text-sm font-semibold shadow-sm hover:bg-paper">{t("Next Lesson")}</Link> : null}
+      {next && core.state === "completed" ? <Link to="/course/$sectionId" params={{ sectionId: next.id }} className="inline-flex min-h-11 items-center justify-center rounded-full border border-line bg-card px-5 text-sm font-semibold shadow-sm hover:bg-paper">{t("Next Lesson")}</Link> : null}
     </div>
   );
 }
