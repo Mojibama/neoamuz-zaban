@@ -52,6 +52,12 @@ The standard sequence is:
 
 This is a pedagogical sequence, not a requirement that every screen or lesson contain eight separate cards. Activities may combine adjacent steps when doing so improves flow. Do not force a reading-first order into an audio-first lesson merely because a text is easier to render.
 
+### Current Main Learning UI behavior
+
+The lesson UI implements the first part of this sequence with an audio-first card: target-language phrases and dialogue can be played while their written forms remain hidden until the learner reveals the transcript. A short spoken warm-up follows, prompting repetition and personalisation. The standard flow then presents the independent Reading passage. The dedicated Listen activity uses the same hidden-first pattern.
+
+The speaking warm-up is learner-directed and self-reported. It does not record, recognise or score speech. Device speech playback is not a substitute for native-speaker recordings or a structured listening-comprehension assessment. The optional AI handoff is available from Main Learning with speaking as its default activity and conversation/role-play choices.
+
 ## 5. Practice and assessment model
 
 ### Section practice
