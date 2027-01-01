@@ -386,7 +386,7 @@ function LearnSlides({ course, unit, section, done, onBack }: Props & { done: bo
     ...(section.note ? [<Note key="note" course={course} section={section} />] : []),
     <Comparison key="comparison" course={course} section={section} />,
     ...(section.criteria.length ? [<Card key="criteria"><h2 className="text-lg">{t("Check yourself")}</h2><ul className="mt-2 list-disc ps-5 text-sm">{section.criteria.map((c) => <li key={c}><RichText text={c} lang={course.target} /></li>)}</ul></Card>] : []),
-    ...(section.task ? [<Card key="task"><h2 className="text-lg">{t("Try it")}</h2><p className="mt-2"><RichText text={section.task} lang={course.target} /></p><p className="mt-2 text-sm text-muted">{t("Try saying or writing your own response before moving on.")}</p></Card>] : []),
+    ...(section.task ? [<Card key="task"><h2 className="text-lg">{t("Try it")}</h2><p className="mt-2"><RichText text={section.task} lang={course.target} /></p><p className="mt-2 text-sm text-muted">{t("Try writing your own response before moving on.")}</p></Card>] : []),
     <div key="finish" className="grid gap-3">
       <DoneButton unit={unit} section={section} activity="learn" done={done} />
     </div>,
