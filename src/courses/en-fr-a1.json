@@ -269,12 +269,12 @@
             {
               "id": "a1-u01-l02-p1",
               "target": "Je suis Lina.",
-              "source": "Je suis Lina."
+              "source": "I am Lina."
             },
             {
               "id": "a1-u01-l02-p2",
               "target": "Tu es Paul ?",
-              "source": "Tu es Paul ?"
+              "source": "Are you Paul?"
             },
             {
               "id": "a1-u01-l02-p3",
@@ -312,32 +312,27 @@
             {
               "id": "a1-u01-l02-s-d1",
               "speaker": "A",
-              "text": "Je suis Lina."
+              "text": "Bonjour, je suis Lina."
             },
             {
               "id": "a1-u01-l02-s-d2",
               "speaker": "B",
-              "text": "Tu es Paul ?"
+              "text": "Bonjour Lina, je suis Paul."
             },
             {
               "id": "a1-u01-l02-s-d3",
               "speaker": "A",
-              "text": "Il est Paul."
+              "text": "Tu es étudiant ?"
             },
             {
               "id": "a1-u01-l02-s-d4",
               "speaker": "B",
-              "text": "Elle est Emma."
+              "text": "Oui, je suis étudiant. Et toi ?"
             },
             {
               "id": "a1-u01-l02-s-d5",
               "speaker": "A",
-              "text": "Nous sommes amis."
-            },
-            {
-              "id": "a1-u01-l02-s-d6",
-              "speaker": "B",
-              "text": "Vous êtes madame Martin ?"
+              "text": "Je suis étudiante."
             }
           ],
           "exercises": [
@@ -364,7 +359,7 @@
             {
               "id": "a1-u01-l02",
               "sectionId": "a1-u01-l02-s",
-              "title": "Names: s'appeler and dire",
+              "title": "Introducing Yourself and Others",
               "sourceFile": "a1-u01-l02.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
@@ -376,11 +371,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Je suis Lina. — Je suis Lina.\n- Tu es Paul ? — Tu es Paul ?\n- Il est Paul. — He is Paul.\n- Elle est Emma. — She is Emma.\n- Nous sommes amis. — We are friends.\n- Vous êtes madame Martin ? — Are you Mrs Martin?\n- Ils sont français. — They are French.\n- Elles sont étudiantes. — They are students."
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Je suis Lina. — I am Lina.\n- Tu es Paul ? — Are you Paul?\n- Il est Paul. — He is Paul.\n- Elle est Emma. — She is Emma.\n- Nous sommes amis. — We are friends.\n- Vous êtes madame Martin ? — Are you Mrs Martin?\n- Ils sont français. — They are French.\n- Elles sont étudiantes. — They are students."
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Je suis Lina.\nB: Tu es Paul ?\nA: Il est Paul.\nB: Elle est Emma.\nA: Nous sommes amis.\nB: Vous êtes madame Martin ?\n\nTask: Identify yourself and other people using être."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour, je suis Lina.\nB: Bonjour Lina, je suis Paul.\nA: Tu es étudiant ?\nB: Oui, je suis étudiant. Et toi ?\nA: Je suis étudiante.\n\nTask: Identify yourself and other people using être."
                 },
                 {
                   "title": "Notice the grammar",
@@ -401,13 +396,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Je suis Lina. — Je suis Lina.\n- Tu es Paul ? — Tu es Paul ?\n- Il est Paul. — He is Paul.\n- Elle est Emma. — She is Emma.\n- Nous sommes amis. — We are friends.\n- Vous êtes madame Martin ? — Are you Mrs Martin?\n- Ils sont français. — They are French.\n- Elles sont étudiantes. — They are students."
+                  "body": "- Je suis Lina. — I am Lina.\n- Tu es Paul ? — Are you Paul?\n- Il est Paul. — He is Paul.\n- Elle est Emma. — She is Emma.\n- Nous sommes amis. — We are friends.\n- Vous êtes madame Martin ? — Are you Mrs Martin?\n- Ils sont français. — They are French.\n- Elles sont étudiantes. — They are students."
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Je suis Lina.\nB: Tu es Paul ?\nA: Il est Paul.\nB: Elle est Emma.\nA: Nous sommes amis.\nB: Vous êtes madame Martin ?"
+                  "body": "A: Bonjour, je suis Lina.\nB: Bonjour Lina, je suis Paul.\nA: Tu es étudiant ?\nB: Oui, je suis étudiant. Et toi ?\nA: Je suis étudiante."
                 }
               ],
               "writing": [
@@ -425,15 +420,16 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Ask and answer a name question.\n- Use je m'appelle and recognise il/elle s'appelle.\n- Distinguish tu and vous in the model questions."
+                  "body": "- Identify yourself and other people using être.\n- Use je, tu, il and elle in short identity statements.\n- Recognize the full set of subject pronouns and match them with the correct être form."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l02\",\n  \"topic\": \"Names: s'appeler and dire\",\n  \"objectives\": [\n    \"Identify yourself and other people using être.\",\n    \"Use je, tu, il and elle in short identity statements.\",\n    \"Recognize the full set of subject pronouns and match them with the correct être form.\"\n  ],\n  \"grammarScope\": [\n    \"Subject pronouns je, tu, il, elle, nous, vous, ils and elles; match each subject with être.\",\n    \"Être present: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.\",\n    \"Affirmative order: subject + être + complement.\",\n    \"Choose tu for an informal singular interaction and vous for a polite interaction or more than one person.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Je suis Lina.\",\n    \"Tu es Paul ?\",\n    \"Il est Paul.\",\n    \"Elle est Emma.\",\n    \"Nous sommes amis.\",\n    \"Vous êtes madame Martin ?\",\n    \"Ils sont français.\",\n    \"Elles sont étudiantes.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Identify yourself and other people using être.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l02\",\n  \"topic\": \"Introducing Yourself and Others\",\n  \"objectives\": [\n    \"Identify yourself and other people using être.\",\n    \"Use je, tu, il and elle in short identity statements.\",\n    \"Recognize the full set of subject pronouns and match them with the correct être form.\"\n  ],\n  \"grammarScope\": [\n    \"Subject pronouns je, tu, il, elle, nous, vous, ils and elles; match each subject with être.\",\n    \"Être present: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.\",\n    \"Affirmative order: subject + être + complement.\",\n    \"Choose tu for an informal singular interaction and vous for a polite interaction or more than one person.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Je suis Lina.\",\n    \"Tu es Paul ?\",\n    \"Il est Paul.\",\n    \"Elle est Emma.\",\n    \"Nous sommes amis.\",\n    \"Vous êtes madame Martin ?\",\n    \"Ils sont français.\",\n    \"Elles sont étudiantes.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Identify yourself and other people using être.\"\n}"
                 }
-              ]
+              ],
+              "topic": "Introducing Yourself and Others"
             }
           ],
           "grammar": {
@@ -661,12 +657,12 @@
             {
               "id": "a1-u01-l04-p3",
               "target": "Et toi, tu es Emma ?",
-              "source": "Et toi, tu es Emma ?"
+              "source": "And you, are you Emma?"
             },
             {
               "id": "a1-u01-l04-p4",
               "target": "Oui, je suis Emma.",
-              "source": "Oui, je suis Emma."
+              "source": "Yes, I am Emma."
             },
             {
               "id": "a1-u01-l04-p5",
@@ -676,7 +672,7 @@
             {
               "id": "a1-u01-l04-p6",
               "target": "Ça va bien, merci. Et vous ?",
-              "source": "Ça va bien, merci. Et vous ?"
+              "source": "I'm fine, thank you. And you?"
             },
             {
               "id": "a1-u01-l04-p7",
@@ -694,32 +690,27 @@
             {
               "id": "a1-u01-l04-s-d1",
               "speaker": "A",
-              "text": "Bonjour !"
+              "text": "Bonjour ! Je suis Alex."
             },
             {
               "id": "a1-u01-l04-s-d2",
               "speaker": "B",
-              "text": "Je suis Alex."
+              "text": "Bonjour Alex, je suis Emma."
             },
             {
               "id": "a1-u01-l04-s-d3",
               "speaker": "A",
-              "text": "Et toi, tu es Emma ?"
+              "text": "Ça va ?"
             },
             {
               "id": "a1-u01-l04-s-d4",
               "speaker": "B",
-              "text": "Oui, je suis Emma."
+              "text": "Ça va bien, merci. Et vous ?"
             },
             {
               "id": "a1-u01-l04-s-d5",
               "speaker": "A",
-              "text": "Ça va ?"
-            },
-            {
-              "id": "a1-u01-l04-s-d6",
-              "speaker": "B",
-              "text": "Ça va bien, merci. Et vous ?"
+              "text": "Très bien, merci. Au revoir !"
             }
           ],
           "exercises": [
@@ -746,7 +737,7 @@
             {
               "id": "a1-u01-l04",
               "sectionId": "a1-u01-l04-s",
-              "title": "Where Are You From? First-Meeting Conversation",
+              "title": "A Complete First-Meeting Conversation",
               "sourceFile": "a1-u01-l04.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
@@ -758,11 +749,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Bonjour ! — Hello! / Good morning!\n- Je suis Alex. — I am Alex.\n- Et toi, tu es Emma ? — Et toi, tu es Emma ?\n- Oui, je suis Emma. — Oui, je suis Emma.\n- Ça va ? — How are you?\n- Ça va bien, merci. Et vous ? — Ça va bien, merci. Et vous ?\n- Très bien, merci. — Very well, thank you.\n- Au revoir ! — Goodbye!"
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Bonjour ! — Hello! / Good morning!\n- Je suis Alex. — I am Alex.\n- Et toi, tu es Emma ? — And you, are you Emma?\n- Oui, je suis Emma. — Yes, I am Emma.\n- Ça va ? — How are you?\n- Ça va bien, merci. Et vous ? — I'm fine, thank you. And you?\n- Très bien, merci. — Very well, thank you.\n- Au revoir ! — Goodbye!"
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour !\nB: Je suis Alex.\nA: Et toi, tu es Emma ?\nB: Oui, je suis Emma.\nA: Ça va ?\nB: Ça va bien, merci. Et vous ?\n\nTask: Combine greetings, identity statements and a short Ça va? exchange."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour ! Je suis Alex.\nB: Bonjour Alex, je suis Emma.\nA: Ça va ?\nB: Ça va bien, merci. Et vous ?\nA: Très bien, merci. Au revoir !\n\nTask: Combine greetings, identity statements and a short Ça va? exchange."
                 },
                 {
                   "title": "Notice the grammar",
@@ -783,13 +774,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Bonjour ! — Hello! / Good morning!\n- Je suis Alex. — I am Alex.\n- Et toi, tu es Emma ? — Et toi, tu es Emma ?\n- Oui, je suis Emma. — Oui, je suis Emma.\n- Ça va ? — How are you?\n- Ça va bien, merci. Et vous ? — Ça va bien, merci. Et vous ?\n- Très bien, merci. — Very well, thank you.\n- Au revoir ! — Goodbye!"
+                  "body": "- Bonjour ! — Hello! / Good morning!\n- Je suis Alex. — I am Alex.\n- Et toi, tu es Emma ? — And you, are you Emma?\n- Oui, je suis Emma. — Yes, I am Emma.\n- Ça va ? — How are you?\n- Ça va bien, merci. Et vous ? — I'm fine, thank you. And you?\n- Très bien, merci. — Very well, thank you.\n- Au revoir ! — Goodbye!"
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Bonjour !\nB: Je suis Alex.\nA: Et toi, tu es Emma ?\nB: Oui, je suis Emma.\nA: Ça va ?\nB: Ça va bien, merci. Et vous ?"
+                  "body": "A: Bonjour ! Je suis Alex.\nB: Bonjour Alex, je suis Emma.\nA: Ça va ?\nB: Ça va bien, merci. Et vous ?\nA: Très bien, merci. Au revoir !"
                 }
               ],
               "writing": [
@@ -807,15 +798,16 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Exchange greetings and names.\n- Ask and answer Ça va ?\n- Give one simple origin or residence detail.\n- Complete a short first-meeting conversation using at least three Core verbs."
+                  "body": "- Combine greetings, identity statements and a short Ça va? exchange.\n- Use familiar and polite forms in a first-meeting conversation.\n- Complete the exchange using only grammar introduced in Unit 1."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l04\",\n  \"topic\": \"Where Are You From? First-Meeting Conversation\",\n  \"objectives\": [\n    \"Combine greetings, identity statements and a short Ça va? exchange.\",\n    \"Use familiar and polite forms in a first-meeting conversation.\",\n    \"Complete the exchange using only grammar introduced in Unit 1.\"\n  ],\n  \"grammarScope\": [\n    \"Review subject pronouns and être in short affirmative identity statements.\",\n    \"Recognize aller in Ça va ? and Comment allez-vous ? as fixed conversational patterns; do not learn the full conjugation yet.\",\n    \"Choose tu or vous according to the relationship and number of people.\",\n    \"Combine intonation questions and familiar question patterns with greetings and closings.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Bonjour !\",\n    \"Je suis Alex.\",\n    \"Et toi, tu es Emma ?\",\n    \"Oui, je suis Emma.\",\n    \"Ça va ?\",\n    \"Ça va bien, merci. Et vous ?\",\n    \"Très bien, merci.\",\n    \"Au revoir !\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Combine greetings, identity statements and a short Ça va? exchange.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u01\",\n  \"lessonId\": \"a1-u01-l04\",\n  \"topic\": \"A Complete First-Meeting Conversation\",\n  \"objectives\": [\n    \"Combine greetings, identity statements and a short Ça va? exchange.\",\n    \"Use familiar and polite forms in a first-meeting conversation.\",\n    \"Complete the exchange using only grammar introduced in Unit 1.\"\n  ],\n  \"grammarScope\": [\n    \"Review subject pronouns and être in short affirmative identity statements.\",\n    \"Recognize aller in Ça va ? and Comment allez-vous ? as fixed conversational patterns; do not learn the full conjugation yet.\",\n    \"Choose tu or vous according to the relationship and number of people.\",\n    \"Combine intonation questions and familiar question patterns with greetings and closings.\"\n  ],\n  \"vocabulary\": \"bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here\",\n  \"expressions\": [\n    \"Bonjour !\",\n    \"Je suis Alex.\",\n    \"Et toi, tu es Emma ?\",\n    \"Oui, je suis Emma.\",\n    \"Ça va ?\",\n    \"Ça va bien, merci. Et vous ?\",\n    \"Très bien, merci.\",\n    \"Au revoir !\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Combine greetings, identity statements and a short Ça va? exchange.\"\n}"
                 }
-              ]
+              ],
+              "topic": "A Complete First-Meeting Conversation"
             }
           ],
           "grammar": {
@@ -955,7 +947,7 @@
             {
               "id": "a1-u02-l01-p3",
               "target": "Et toi, comment tu t'appelles ?",
-              "source": "Et toi, comment tu t'appelles ?"
+              "source": "And you, what's your name?"
             },
             {
               "id": "a1-u02-l01-p4",
@@ -975,12 +967,12 @@
             {
               "id": "a1-u02-l01-p7",
               "target": "Je m'appelle Marc.",
-              "source": "Je m'appelle Marc."
+              "source": "My name is Marc."
             },
             {
               "id": "a1-u02-l01-s-p8",
               "target": "Enchanté(e) !",
-              "source": "Enchanté(e) !"
+              "source": "Pleased to meet you!"
             }
           ],
           "note": "",
@@ -988,32 +980,27 @@
             {
               "id": "a1-u02-l01-s-d1",
               "speaker": "A",
-              "text": "Comment tu t'appelles ?"
+              "text": "Bonjour ! Comment tu t'appelles ?"
             },
             {
               "id": "a1-u02-l01-s-d2",
               "speaker": "B",
-              "text": "Je m'appelle Lina."
+              "text": "Je m'appelle Lina. Et toi ?"
             },
             {
               "id": "a1-u02-l01-s-d3",
               "speaker": "A",
-              "text": "Et toi, comment tu t'appelles ?"
+              "text": "Je m'appelle Marc."
             },
             {
               "id": "a1-u02-l01-s-d4",
               "speaker": "B",
-              "text": "Il s'appelle Paul."
+              "text": "Enchantée !"
             },
             {
               "id": "a1-u02-l01-s-d5",
               "speaker": "A",
-              "text": "Elle s'appelle Emma."
-            },
-            {
-              "id": "a1-u02-l01-s-d6",
-              "speaker": "B",
-              "text": "Comment vous appelez-vous ?"
+              "text": "Enchanté !"
             }
           ],
           "exercises": [
@@ -1040,7 +1027,7 @@
             {
               "id": "a1-u02-l01",
               "sectionId": "a1-u02-l01-s",
-              "title": "Me and My Things — Moi et mes affaires · Avoir: The Verb 'To Have'",
+              "title": "Names: s'appeler",
               "sourceFile": "a1-u02-l01.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
@@ -1052,11 +1039,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Comment tu t'appelles ? — What's your name? (informal)\n- Je m'appelle Lina. — My name is Lina.\n- Et toi, comment tu t'appelles ? — Et toi, comment tu t'appelles ?\n- Il s'appelle Paul. — His name is Paul.\n- Elle s'appelle Emma. — Her name is Emma.\n- Comment vous appelez-vous ? — What's your name? (formal)\n- Je m'appelle Marc. — Je m'appelle Marc.\n- Enchanté(e) ! — Enchanté(e) !"
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Comment tu t'appelles ? — What's your name? (informal)\n- Je m'appelle Lina. — My name is Lina.\n- Et toi, comment tu t'appelles ? — And you, what's your name?\n- Il s'appelle Paul. — His name is Paul.\n- Elle s'appelle Emma. — Her name is Emma.\n- Comment vous appelez-vous ? — What's your name? (formal)\n- Je m'appelle Marc. — My name is Marc.\n- Enchanté(e) ! — Pleased to meet you!"
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment tu t'appelles ?\nB: Je m'appelle Lina.\nA: Et toi, comment tu t'appelles ?\nB: Il s'appelle Paul.\nA: Elle s'appelle Emma.\nB: Comment vous appelez-vous ?\n\nTask: Ask someone their name and give your own using s'appeler."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Bonjour ! Comment tu t'appelles ?\nB: Je m'appelle Lina. Et toi ?\nA: Je m'appelle Marc.\nB: Enchantée !\nA: Enchanté !\n\nTask: Ask someone their name and give your own using s'appeler."
                 },
                 {
                   "title": "Notice the grammar",
@@ -1076,13 +1063,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Comment tu t'appelles ? — What's your name? (informal)\n- Je m'appelle Lina. — My name is Lina.\n- Et toi, comment tu t'appelles ? — Et toi, comment tu t'appelles ?\n- Il s'appelle Paul. — His name is Paul.\n- Elle s'appelle Emma. — Her name is Emma.\n- Comment vous appelez-vous ? — What's your name? (formal)\n- Je m'appelle Marc. — Je m'appelle Marc.\n- Enchanté(e) ! — Enchanté(e) !"
+                  "body": "- Comment tu t'appelles ? — What's your name? (informal)\n- Je m'appelle Lina. — My name is Lina.\n- Et toi, comment tu t'appelles ? — And you, what's your name?\n- Il s'appelle Paul. — His name is Paul.\n- Elle s'appelle Emma. — Her name is Emma.\n- Comment vous appelez-vous ? — What's your name? (formal)\n- Je m'appelle Marc. — My name is Marc.\n- Enchanté(e) ! — Pleased to meet you!"
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Comment tu t'appelles ?\nB: Je m'appelle Lina.\nA: Et toi, comment tu t'appelles ?\nB: Il s'appelle Paul.\nA: Elle s'appelle Emma.\nB: Comment vous appelez-vous ?"
+                  "body": "A: Bonjour ! Comment tu t'appelles ?\nB: Je m'appelle Lina. Et toi ?\nA: Je m'appelle Marc.\nB: Enchantée !\nA: Enchanté !"
                 }
               ],
               "writing": [
@@ -1100,15 +1087,16 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Recognize avoir in common spoken sentences.\n- Use the six present-tense forms of avoir with familiar nouns."
+                  "body": "- Ask someone their name and give your own using s'appeler.\n- Use the reflexive pronouns me, te, se and the matching verb forms.\n- Choose between familiar and polite name questions."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l01\",\n  \"topic\": \"Avoir: The Verb 'To Have'\",\n  \"objectives\": [\n    \"Ask someone their name and give your own using s'appeler.\",\n    \"Use the reflexive pronouns me, te, se and the matching verb forms.\",\n    \"Choose between familiar and polite name questions.\"\n  ],\n  \"grammarScope\": [\n    \"s'appeler in the present: je m'appelle, tu t'appelles, il/elle s'appelle.\",\n    \"Reflexive pronouns me, te and se before the conjugated verb; me becomes m' before a vowel.\",\n    \"Ask for a name with Comment tu t'appelles ? and the polite inversion pattern Comment vous appelez-vous ?; answer with Je m'appelle…\"\n  ],\n  \"vocabulary\": \"un livre — a book; un téléphone — a phone; un frère — a brother; une sœur — a sister; un stylo — a pen.\",\n  \"expressions\": [\n    \"Comment tu t'appelles ?\",\n    \"Je m'appelle Lina.\",\n    \"Et toi, comment tu t'appelles ?\",\n    \"Il s'appelle Paul.\",\n    \"Elle s'appelle Emma.\",\n    \"Comment vous appelez-vous ?\",\n    \"Je m'appelle Marc.\",\n    \"Enchanté(e) !\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only the grammar and vocabulary in scope.\",\n    \"Do not introduce future-unit grammar or vocabulary unless clearly labelled as optional exposure.\",\n    \"Correct errors gently and explain the relevant pattern.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask someone their name and give your own using s'appeler.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l01\",\n  \"topic\": \"Names: s'appeler\",\n  \"objectives\": [\n    \"Ask someone their name and give your own using s'appeler.\",\n    \"Use the reflexive pronouns me, te, se and the matching verb forms.\",\n    \"Choose between familiar and polite name questions.\"\n  ],\n  \"grammarScope\": [\n    \"s'appeler in the present: je m'appelle, tu t'appelles, il/elle s'appelle.\",\n    \"Reflexive pronouns me, te and se before the conjugated verb; me becomes m' before a vowel.\",\n    \"Ask for a name with Comment tu t'appelles ? and the polite inversion pattern Comment vous appelez-vous ?; answer with Je m'appelle…\"\n  ],\n  \"vocabulary\": \"un livre — a book; un téléphone — a phone; un frère — a brother; une sœur — a sister; un stylo — a pen.\",\n  \"expressions\": [\n    \"Comment tu t'appelles ?\",\n    \"Je m'appelle Lina.\",\n    \"Et toi, comment tu t'appelles ?\",\n    \"Il s'appelle Paul.\",\n    \"Elle s'appelle Emma.\",\n    \"Comment vous appelez-vous ?\",\n    \"Je m'appelle Marc.\",\n    \"Enchanté(e) !\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only the grammar and vocabulary in scope.\",\n    \"Do not introduce future-unit grammar or vocabulary unless clearly labelled as optional exposure.\",\n    \"Correct errors gently and explain the relevant pattern.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask someone their name and give your own using s'appeler.\"\n}"
                 }
-              ]
+              ],
+              "topic": "Names: s'appeler"
             }
           ],
           "grammar": {
@@ -1142,37 +1130,37 @@
             {
               "id": "a1-u02-l02-p2",
               "target": "Tu parles anglais ?",
-              "source": "Tu parles anglais ?"
+              "source": "Do you speak English?"
             },
             {
               "id": "a1-u02-l02-p3",
               "target": "Il parle allemand.",
-              "source": "Il parle allemand."
+              "source": "He speaks German."
             },
             {
               "id": "a1-u02-l02-p4",
               "target": "Elle parle français et anglais.",
-              "source": "Elle parle français et anglais."
+              "source": "She speaks French and English."
             },
             {
               "id": "a1-u02-l02-p5",
               "target": "Nous parlons français.",
-              "source": "Nous parlons français."
+              "source": "We speak French."
             },
             {
               "id": "a1-u02-l02-p6",
               "target": "Vous parlez quelles langues ?",
-              "source": "Vous parlez quelles langues ?"
+              "source": "Which languages do you speak?"
             },
             {
               "id": "a1-u02-l02-p7",
               "target": "Ils parlent espagnol.",
-              "source": "Ils parlent espagnol."
+              "source": "They speak Spanish."
             },
             {
               "id": "a1-u02-l02-s-p8",
               "target": "Je parle un peu français.",
-              "source": "Je parle un peu français."
+              "source": "I speak a little French."
             }
           ],
           "note": "",
@@ -1180,32 +1168,22 @@
             {
               "id": "a1-u02-l02-s-d1",
               "speaker": "A",
-              "text": "Je parle français."
+              "text": "Tu parles quelles langues ?"
             },
             {
               "id": "a1-u02-l02-s-d2",
               "speaker": "B",
-              "text": "Tu parles anglais ?"
+              "text": "Je parle français et anglais."
             },
             {
               "id": "a1-u02-l02-s-d3",
               "speaker": "A",
-              "text": "Il parle allemand."
+              "text": "Tu parles allemand ?"
             },
             {
               "id": "a1-u02-l02-s-d4",
               "speaker": "B",
-              "text": "Elle parle français et anglais."
-            },
-            {
-              "id": "a1-u02-l02-s-d5",
-              "speaker": "A",
-              "text": "Nous parlons français."
-            },
-            {
-              "id": "a1-u02-l02-s-d6",
-              "speaker": "B",
-              "text": "Vous parlez quelles langues ?"
+              "text": "Non, je parle un peu français."
             }
           ],
           "exercises": [
@@ -1232,7 +1210,7 @@
             {
               "id": "a1-u02-l02",
               "sectionId": "a1-u02-l02-s",
-              "title": "Me and My Things — Moi et mes affaires · Age and Numbers",
+              "title": "Languages: parler",
               "sourceFile": "a1-u02-l02.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
@@ -1244,11 +1222,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Je parle français. — I speak French.\n- Tu parles anglais ? — Tu parles anglais ?\n- Il parle allemand. — Il parle allemand.\n- Elle parle français et anglais. — Elle parle français et anglais.\n- Nous parlons français. — Nous parlons français.\n- Vous parlez quelles langues ? — Vous parlez quelles langues ?\n- Ils parlent espagnol. — Ils parlent espagnol.\n- Je parle un peu français. — Je parle un peu français."
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Je parle français. — I speak French.\n- Tu parles anglais ? — Do you speak English?\n- Il parle allemand. — He speaks German.\n- Elle parle français et anglais. — She speaks French and English.\n- Nous parlons français. — We speak French.\n- Vous parlez quelles langues ? — Which languages do you speak?\n- Ils parlent espagnol. — They speak Spanish.\n- Je parle un peu français. — I speak a little French."
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Je parle français.\nB: Tu parles anglais ?\nA: Il parle allemand.\nB: Elle parle français et anglais.\nA: Nous parlons français.\nB: Vous parlez quelles langues ?\n\nTask: Say which language or languages you speak."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu parles quelles langues ?\nB: Je parle français et anglais.\nA: Tu parles allemand ?\nB: Non, je parle un peu français.\n\nTask: Say which language or languages you speak."
                 },
                 {
                   "title": "Notice the grammar",
@@ -1268,13 +1246,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Je parle français. — I speak French.\n- Tu parles anglais ? — Tu parles anglais ?\n- Il parle allemand. — Il parle allemand.\n- Elle parle français et anglais. — Elle parle français et anglais.\n- Nous parlons français. — Nous parlons français.\n- Vous parlez quelles langues ? — Vous parlez quelles langues ?\n- Ils parlent espagnol. — Ils parlent espagnol.\n- Je parle un peu français. — Je parle un peu français."
+                  "body": "- Je parle français. — I speak French.\n- Tu parles anglais ? — Do you speak English?\n- Il parle allemand. — He speaks German.\n- Elle parle français et anglais. — She speaks French and English.\n- Nous parlons français. — We speak French.\n- Vous parlez quelles langues ? — Which languages do you speak?\n- Ils parlent espagnol. — They speak Spanish.\n- Je parle un peu français. — I speak a little French."
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Je parle français.\nB: Tu parles anglais ?\nA: Il parle allemand.\nB: Elle parle français et anglais.\nA: Nous parlons français.\nB: Vous parlez quelles langues ?"
+                  "body": "A: Tu parles quelles langues ?\nB: Je parle français et anglais.\nA: Tu parles allemand ?\nB: Non, je parle un peu français."
                 }
               ],
               "writing": [
@@ -1292,15 +1270,16 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Understand numbers from 0 to 20 by listening.\n- Ask and give age using avoir.\n- Say a simple number or age clearly."
+                  "body": "- Say which language or languages you speak.\n- Use parler with familiar subject pronouns in the present tense.\n- Ask another person which languages they speak."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l02\",\n  \"topic\": \"Age and Numbers\",\n  \"objectives\": [\n    \"Say which language or languages you speak.\",\n    \"Use parler with familiar subject pronouns in the present tense.\",\n    \"Ask another person which languages they speak.\"\n  ],\n  \"grammarScope\": [\n    \"Regular -ER verb parler in the present: je parle, tu parles, il/elle parle; notice the spoken similarity of singular forms.\",\n    \"Use parler + language without an article: Je parle français.\",\n    \"Extend parler to nous, vous and ils/elles in short exchanges; ask about languages with Quelles langues parles-tu ?\"\n  ],\n  \"vocabulary\": \"un an — one year; deux ans — two years; quel âge — how old; vingt — twenty; dix-huit — eighteen.\",\n  \"expressions\": [\n    \"Je parle français.\",\n    \"Tu parles anglais ?\",\n    \"Il parle allemand.\",\n    \"Elle parle français et anglais.\",\n    \"Nous parlons français.\",\n    \"Vous parlez quelles langues ?\",\n    \"Ils parlent espagnol.\",\n    \"Je parle un peu français.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only the grammar and vocabulary in scope.\",\n    \"Do not introduce future-unit grammar or vocabulary unless clearly labelled as optional exposure.\",\n    \"Correct errors gently and explain the relevant pattern.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Say which language or languages you speak.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l02\",\n  \"topic\": \"Languages: parler\",\n  \"objectives\": [\n    \"Say which language or languages you speak.\",\n    \"Use parler with familiar subject pronouns in the present tense.\",\n    \"Ask another person which languages they speak.\"\n  ],\n  \"grammarScope\": [\n    \"Regular -ER verb parler in the present: je parle, tu parles, il/elle parle; notice the spoken similarity of singular forms.\",\n    \"Use parler + language without an article: Je parle français.\",\n    \"Extend parler to nous, vous and ils/elles in short exchanges; ask about languages with Quelles langues parles-tu ?\"\n  ],\n  \"vocabulary\": \"un an — one year; deux ans — two years; quel âge — how old; vingt — twenty; dix-huit — eighteen.\",\n  \"expressions\": [\n    \"Je parle français.\",\n    \"Tu parles anglais ?\",\n    \"Il parle allemand.\",\n    \"Elle parle français et anglais.\",\n    \"Nous parlons français.\",\n    \"Vous parlez quelles langues ?\",\n    \"Ils parlent espagnol.\",\n    \"Je parle un peu français.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only the grammar and vocabulary in scope.\",\n    \"Do not introduce future-unit grammar or vocabulary unless clearly labelled as optional exposure.\",\n    \"Correct errors gently and explain the relevant pattern.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Say which language or languages you speak.\"\n}"
                 }
-              ]
+              ],
+              "topic": "Languages: parler"
             }
           ],
           "grammar": {
@@ -1344,12 +1323,12 @@
             {
               "id": "a1-u02-l03-p4",
               "target": "Il vient du Canada.",
-              "source": "Il vient du Canada."
+              "source": "He comes from Canada."
             },
             {
               "id": "a1-u02-l03-p5",
               "target": "Elle vient de Belgique.",
-              "source": "Elle vient de Belgique."
+              "source": "She comes from Belgium."
             },
             {
               "id": "a1-u02-l03-p6",
@@ -1359,7 +1338,7 @@
             {
               "id": "a1-u02-l03-p7",
               "target": "Nous venons d'Allemagne.",
-              "source": "Nous venons d'Allemagne."
+              "source": "We come from Germany."
             },
             {
               "id": "a1-u02-l03-s-p8",
@@ -1377,27 +1356,22 @@
             {
               "id": "a1-u02-l03-s-d2",
               "speaker": "B",
-              "text": "Je viens de France."
+              "text": "Je viens d'Iran. Et toi ?"
             },
             {
               "id": "a1-u02-l03-s-d3",
               "speaker": "A",
-              "text": "Je viens d'Iran."
+              "text": "Je viens de France."
             },
             {
               "id": "a1-u02-l03-s-d4",
               "speaker": "B",
-              "text": "Il vient du Canada."
+              "text": "Vous venez d'où, madame ?"
             },
             {
               "id": "a1-u02-l03-s-d5",
               "speaker": "A",
-              "text": "Elle vient de Belgique."
-            },
-            {
-              "id": "a1-u02-l03-s-d6",
-              "speaker": "B",
-              "text": "Vous venez d'où ?"
+              "text": "Je viens de Belgique."
             }
           ],
           "exercises": [
@@ -1424,7 +1398,7 @@
             {
               "id": "a1-u02-l03",
               "sectionId": "a1-u02-l03-s",
-              "title": "Me and My Things — Moi et mes affaires · Noun Gender and Un / Une",
+              "title": "Where You Come From: venir",
               "sourceFile": "a1-u02-l03.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
@@ -1436,11 +1410,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Tu viens d'où ? — Where do you come from?\n- Je viens de France. — I come from France.\n- Je viens d'Iran. — I come from Iran.\n- Il vient du Canada. — Il vient du Canada.\n- Elle vient de Belgique. — Elle vient de Belgique.\n- Vous venez d'où ? — Where do you come from? (formal)\n- Nous venons d'Allemagne. — Nous venons d'Allemagne.\n- D'où venez-vous ? — Where do you come from? (formal)"
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Tu viens d'où ? — Where do you come from?\n- Je viens de France. — I come from France.\n- Je viens d'Iran. — I come from Iran.\n- Il vient du Canada. — He comes from Canada.\n- Elle vient de Belgique. — She comes from Belgium.\n- Vous venez d'où ? — Where do you come from? (formal)\n- Nous venons d'Allemagne. — We come from Germany.\n- D'où venez-vous ? — Where do you come from? (formal)"
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu viens d'où ?\nB: Je viens de France.\nA: Je viens d'Iran.\nB: Il vient du Canada.\nA: Elle vient de Belgique.\nB: Vous venez d'où ?\n\nTask: Ask where someone comes from."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu viens d'où ?\nB: Je viens d'Iran. Et toi ?\nA: Je viens de France.\nB: Vous venez d'où, madame ?\nA: Je viens de Belgique.\n\nTask: Ask where someone comes from."
                 },
                 {
                   "title": "Notice the grammar",
@@ -1460,13 +1434,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Tu viens d'où ? — Where do you come from?\n- Je viens de France. — I come from France.\n- Je viens d'Iran. — I come from Iran.\n- Il vient du Canada. — Il vient du Canada.\n- Elle vient de Belgique. — Elle vient de Belgique.\n- Vous venez d'où ? — Where do you come from? (formal)\n- Nous venons d'Allemagne. — Nous venons d'Allemagne.\n- D'où venez-vous ? — Where do you come from? (formal)"
+                  "body": "- Tu viens d'où ? — Where do you come from?\n- Je viens de France. — I come from France.\n- Je viens d'Iran. — I come from Iran.\n- Il vient du Canada. — He comes from Canada.\n- Elle vient de Belgique. — She comes from Belgium.\n- Vous venez d'où ? — Where do you come from? (formal)\n- Nous venons d'Allemagne. — We come from Germany.\n- D'où venez-vous ? — Where do you come from? (formal)"
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Tu viens d'où ?\nB: Je viens de France.\nA: Je viens d'Iran.\nB: Il vient du Canada.\nA: Elle vient de Belgique.\nB: Vous venez d'où ?"
+                  "body": "A: Tu viens d'où ?\nB: Je viens d'Iran. Et toi ?\nA: Je viens de France.\nB: Vous venez d'où, madame ?\nA: Je viens de Belgique."
                 }
               ],
               "writing": [
@@ -1484,15 +1458,16 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Recognize that French nouns have grammatical gender.\n- Choose un or une with familiar singular nouns.\n- Learn each new noun together with its article."
+                  "body": "- Ask where someone comes from.\n- Use venir in the present tense and venir de + place.\n- Choose de, du, de la, de l' or des with familiar place names."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l03\",\n  \"topic\": \"Noun Gender and Un / Une\",\n  \"objectives\": [\n    \"Ask where someone comes from.\",\n    \"Use venir in the present tense and venir de + place.\",\n    \"Choose de, du, de la, de l' or des with familiar place names.\"\n  ],\n  \"grammarScope\": [\n    \"Venir in the present: je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent.\",\n    \"Use venir de + place to give an origin.\",\n    \"Ask Tu viens d'où ? / D'où venez-vous ? and use de / du / de la / de l' / des with familiar place names.\"\n  ],\n  \"vocabulary\": \"un sac — a bag; une clé — a key; une maison — a house; un crayon — a pencil.\",\n  \"expressions\": [\n    \"Tu viens d'où ?\",\n    \"Je viens de France.\",\n    \"Je viens d'Iran.\",\n    \"Il vient du Canada.\",\n    \"Elle vient de Belgique.\",\n    \"Vous venez d'où ?\",\n    \"Nous venons d'Allemagne.\",\n    \"D'où venez-vous ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only the grammar and vocabulary in scope.\",\n    \"Do not introduce future-unit grammar or vocabulary unless clearly labelled as optional exposure.\",\n    \"Correct errors gently and explain the relevant pattern.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask where someone comes from.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l03\",\n  \"topic\": \"Where You Come From: venir\",\n  \"objectives\": [\n    \"Ask where someone comes from.\",\n    \"Use venir in the present tense and venir de + place.\",\n    \"Choose de, du, de la, de l' or des with familiar place names.\"\n  ],\n  \"grammarScope\": [\n    \"Venir in the present: je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent.\",\n    \"Use venir de + place to give an origin.\",\n    \"Ask Tu viens d'où ? / D'où venez-vous ? and use de / du / de la / de l' / des with familiar place names.\"\n  ],\n  \"vocabulary\": \"un sac — a bag; une clé — a key; une maison — a house; un crayon — a pencil.\",\n  \"expressions\": [\n    \"Tu viens d'où ?\",\n    \"Je viens de France.\",\n    \"Je viens d'Iran.\",\n    \"Il vient du Canada.\",\n    \"Elle vient de Belgique.\",\n    \"Vous venez d'où ?\",\n    \"Nous venons d'Allemagne.\",\n    \"D'où venez-vous ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only the grammar and vocabulary in scope.\",\n    \"Do not introduce future-unit grammar or vocabulary unless clearly labelled as optional exposure.\",\n    \"Correct errors gently and explain the relevant pattern.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask where someone comes from.\"\n}"
                 }
-              ]
+              ],
+              "topic": "Where You Come From: venir"
             }
           ],
           "grammar": {
@@ -1551,7 +1526,7 @@
             {
               "id": "a1-u02-l04-s-p7",
               "target": "Merci beaucoup.",
-              "source": "Merci beaucoup."
+              "source": "Thank you very much."
             },
             {
               "id": "a1-u02-l04-s-p8",
@@ -1579,17 +1554,7 @@
             {
               "id": "a1-u02-l04-s-d4",
               "speaker": "B",
-              "text": "J'épelle mon prénom."
-            },
-            {
-              "id": "a1-u02-l04-s-d5",
-              "speaker": "A",
-              "text": "Je m'appelle Lina."
-            },
-            {
-              "id": "a1-u02-l04-s-d6",
-              "speaker": "B",
-              "text": "Je donne mon numéro."
+              "text": "Oui. Je donne mon numéro aussi."
             }
           ],
           "exercises": [
@@ -1616,7 +1581,7 @@
             {
               "id": "a1-u02-l04",
               "sectionId": "a1-u02-l04-s",
-              "title": "Languages and Where I Live",
+              "title": "Spelling Names and Sharing Details",
               "sourceFile": "a1-u02-l04.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
@@ -1628,11 +1593,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Comment ça s'écrit ? — How is it spelled?\n- Ça s'écrit L-I-N-A. — It's spelled L-I-N-A.\n- Vous pouvez épeler votre nom ? — Can you spell your name? (formal)\n- J'épelle mon prénom. — I spell my first name.\n- Je m'appelle Lina. — My name is Lina.\n- Je donne mon numéro. — I give my number.\n- Merci beaucoup. — Merci beaucoup.\n- Et vous ? — And you? (formal/plural)"
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Comment ça s'écrit ? — How is it spelled?\n- Ça s'écrit L-I-N-A. — It's spelled L-I-N-A.\n- Vous pouvez épeler votre nom ? — Can you spell your name? (formal)\n- J'épelle mon prénom. — I spell my first name.\n- Je m'appelle Lina. — My name is Lina.\n- Je donne mon numéro. — I give my number.\n- Merci beaucoup. — Thank you very much.\n- Et vous ? — And you? (formal/plural)"
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Vous pouvez épeler votre nom ?\nB: J'épelle mon prénom.\nA: Je m'appelle Lina.\nB: Je donne mon numéro.\n\nTask: Ask someone to spell a name and spell it aloud."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Vous pouvez épeler votre nom ?\nB: Oui. Je donne mon numéro aussi.\n\nTask: Ask someone to spell a name and spell it aloud."
                 },
                 {
                   "title": "Notice the grammar",
@@ -1652,13 +1617,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Comment ça s'écrit ? — How is it spelled?\n- Ça s'écrit L-I-N-A. — It's spelled L-I-N-A.\n- Vous pouvez épeler votre nom ? — Can you spell your name? (formal)\n- J'épelle mon prénom. — I spell my first name.\n- Je m'appelle Lina. — My name is Lina.\n- Je donne mon numéro. — I give my number.\n- Merci beaucoup. — Merci beaucoup.\n- Et vous ? — And you? (formal/plural)"
+                  "body": "- Comment ça s'écrit ? — How is it spelled?\n- Ça s'écrit L-I-N-A. — It's spelled L-I-N-A.\n- Vous pouvez épeler votre nom ? — Can you spell your name? (formal)\n- J'épelle mon prénom. — I spell my first name.\n- Je m'appelle Lina. — My name is Lina.\n- Je donne mon numéro. — I give my number.\n- Merci beaucoup. — Thank you very much.\n- Et vous ? — And you? (formal/plural)"
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Vous pouvez épeler votre nom ?\nB: J'épelle mon prénom.\nA: Je m'appelle Lina.\nB: Je donne mon numéro."
+                  "body": "A: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Vous pouvez épeler votre nom ?\nB: Oui. Je donne mon numéro aussi."
                 }
               ],
               "writing": [
@@ -1676,15 +1641,16 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Say which languages you speak using parler.\n- Say where you live using habiter à + city.\n- Combine age, language and residence in a short profile."
+                  "body": "- Ask someone to spell a name and spell it aloud.\n- Use épeler and donner in short practical expressions.\n- Exchange a name and a simple piece of information without introducing a new verb paradigm."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l04\",\n  \"topic\": \"Languages and Where I Live\",\n  \"objectives\": [\n    \"Ask someone to spell a name and spell it aloud.\",\n    \"Use épeler and donner in short practical expressions.\",\n    \"Exchange a name and a simple piece of information without introducing a new verb paradigm.\"\n  ],\n  \"grammarScope\": [\n    \"Use practical spelling questions and letter names to clarify how a name is written.\",\n    \"Use donner in a memorised practical expression; no full verb study is required here.\",\n    \"Ask Comment ça s'écrit ?; use épeler and donner to spell a name and share a simple detail.\"\n  ],\n  \"vocabulary\": \"âge — age; langue — language; français — French; anglais — English; adresse — address; ville — city\",\n  \"expressions\": [\n    \"Comment ça s'écrit ?\",\n    \"Ça s'écrit L-I-N-A.\",\n    \"Vous pouvez épeler votre nom ?\",\n    \"J'épelle mon prénom.\",\n    \"Je m'appelle Lina.\",\n    \"Je donne mon numéro.\",\n    \"Merci beaucoup.\",\n    \"Et vous ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask someone to spell a name and spell it aloud.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l04\",\n  \"topic\": \"Spelling Names and Sharing Details\",\n  \"objectives\": [\n    \"Ask someone to spell a name and spell it aloud.\",\n    \"Use épeler and donner in short practical expressions.\",\n    \"Exchange a name and a simple piece of information without introducing a new verb paradigm.\"\n  ],\n  \"grammarScope\": [\n    \"Use practical spelling questions and letter names to clarify how a name is written.\",\n    \"Use donner in a memorised practical expression; no full verb study is required here.\",\n    \"Ask Comment ça s'écrit ?; use épeler and donner to spell a name and share a simple detail.\"\n  ],\n  \"vocabulary\": \"âge — age; langue — language; français — French; anglais — English; adresse — address; ville — city\",\n  \"expressions\": [\n    \"Comment ça s'écrit ?\",\n    \"Ça s'écrit L-I-N-A.\",\n    \"Vous pouvez épeler votre nom ?\",\n    \"J'épelle mon prénom.\",\n    \"Je m'appelle Lina.\",\n    \"Je donne mon numéro.\",\n    \"Merci beaucoup.\",\n    \"Et vous ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask someone to spell a name and spell it aloud.\"\n}"
                 }
-              ]
+              ],
+              "topic": "Spelling Names and Sharing Details"
             }
           ],
           "grammar": {
@@ -1827,7 +1793,7 @@
             {
               "id": "a1-u03-l01-p3",
               "target": "Elle a deux enfants.",
-              "source": "Elle a deux enfants."
+              "source": "She has two children."
             },
             {
               "id": "a1-u03-l01-p4",
@@ -1852,7 +1818,7 @@
             {
               "id": "a1-u03-l01-s-p8",
               "target": "Mon père a cinquante ans.",
-              "source": "Mon père a cinquante ans."
+              "source": "My father is fifty years old."
             }
           ],
           "note": "",
@@ -1860,32 +1826,27 @@
             {
               "id": "a1-u03-l01-s-d1",
               "speaker": "A",
-              "text": "J'ai un frère."
+              "text": "Tu as des frères et sœurs ?"
             },
             {
               "id": "a1-u03-l01-s-d2",
               "speaker": "B",
-              "text": "J'ai une sœur."
+              "text": "Oui, j'ai un frère et une sœur."
             },
             {
               "id": "a1-u03-l01-s-d3",
               "speaker": "A",
-              "text": "Elle a deux enfants."
+              "text": "Quel âge as-tu ?"
             },
             {
               "id": "a1-u03-l01-s-d4",
               "speaker": "B",
-              "text": "Tu as des frères et sœurs ?"
+              "text": "J'ai vingt ans. Et toi ?"
             },
             {
               "id": "a1-u03-l01-s-d5",
               "speaker": "A",
-              "text": "Quel âge as-tu ?"
-            },
-            {
-              "id": "a1-u03-l01-s-d6",
-              "speaker": "B",
-              "text": "J'ai vingt ans."
+              "text": "J'ai dix-huit ans."
             }
           ],
           "exercises": [
@@ -1924,11 +1885,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- J'ai un frère. — I have a brother.\n- J'ai une sœur. — I have a sister.\n- Elle a deux enfants. — Elle a deux enfants.\n- Tu as des frères et sœurs ? — Do you have brothers and sisters?\n- Quel âge as-tu ? — How old are you?\n- J'ai vingt ans. — I'm twenty years old.\n- Vous avez quel âge ? — How old are you? (formal)\n- Mon père a cinquante ans. — Mon père a cinquante ans."
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- J'ai un frère. — I have a brother.\n- J'ai une sœur. — I have a sister.\n- Elle a deux enfants. — She has two children.\n- Tu as des frères et sœurs ? — Do you have brothers and sisters?\n- Quel âge as-tu ? — How old are you?\n- J'ai vingt ans. — I'm twenty years old.\n- Vous avez quel âge ? — How old are you? (formal)\n- Mon père a cinquante ans. — My father is fifty years old."
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: J'ai un frère.\nB: J'ai une sœur.\nA: Elle a deux enfants.\nB: Tu as des frères et sœurs ?\nA: Quel âge as-tu ?\nB: J'ai vingt ans.\n\nTask: Name close family members."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu as des frères et sœurs ?\nB: Oui, j'ai un frère et une sœur.\nA: Quel âge as-tu ?\nB: J'ai vingt ans. Et toi ?\nA: J'ai dix-huit ans.\n\nTask: Name close family members."
                 },
                 {
                   "title": "Notice the grammar",
@@ -1948,13 +1909,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- J'ai un frère. — I have a brother.\n- J'ai une sœur. — I have a sister.\n- Elle a deux enfants. — Elle a deux enfants.\n- Tu as des frères et sœurs ? — Do you have brothers and sisters?\n- Quel âge as-tu ? — How old are you?\n- J'ai vingt ans. — I'm twenty years old.\n- Vous avez quel âge ? — How old are you? (formal)\n- Mon père a cinquante ans. — Mon père a cinquante ans."
+                  "body": "- J'ai un frère. — I have a brother.\n- J'ai une sœur. — I have a sister.\n- Elle a deux enfants. — She has two children.\n- Tu as des frères et sœurs ? — Do you have brothers and sisters?\n- Quel âge as-tu ? — How old are you?\n- J'ai vingt ans. — I'm twenty years old.\n- Vous avez quel âge ? — How old are you? (formal)\n- Mon père a cinquante ans. — My father is fifty years old."
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: J'ai un frère.\nB: J'ai une sœur.\nA: Elle a deux enfants.\nB: Tu as des frères et sœurs ?\nA: Quel âge as-tu ?\nB: J'ai vingt ans."
+                  "body": "A: Tu as des frères et sœurs ?\nB: Oui, j'ai un frère et une sœur.\nA: Quel âge as-tu ?\nB: J'ai vingt ans. Et toi ?\nA: J'ai dix-huit ans."
                 }
               ],
               "writing": [
@@ -1972,7 +1933,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Name close family members.\n- Use avoir for family relationships and age.\n- Ask and answer a simple family question."
+                  "body": "- Name close family members.\n- Use avoir to talk about family relationships and age.\n- Ask and answer a simple question about age and family."
                 }
               ],
               "aiContext": [
@@ -1980,7 +1941,8 @@
                   "title": "Provider-independent AI tutor instructions",
                   "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l01\",\n  \"topic\": \"Family Members and Avoir\",\n  \"objectives\": [\n    \"Name close family members.\",\n    \"Use avoir to talk about family relationships and age.\",\n    \"Ask and answer a simple question about age and family.\"\n  ],\n  \"grammarScope\": [\n    \"Avoir in the present: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.\",\n    \"Use avoir with family nouns and to express age: J'ai une sœur; J'ai vingt ans.\",\n    \"Ask and answer about family and age in a short exchange, recycling familiar numbers.\"\n  ],\n  \"vocabulary\": \"famille — family; mère — mother; père — father; frère — brother; sœur — sister; enfant — child\",\n  \"expressions\": [\n    \"J'ai un frère.\",\n    \"J'ai une sœur.\",\n    \"Elle a deux enfants.\",\n    \"Tu as des frères et sœurs ?\",\n    \"Quel âge as-tu ?\",\n    \"J'ai vingt ans.\",\n    \"Vous avez quel âge ?\",\n    \"Mon père a cinquante ans.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Name close family members.\"\n}"
                 }
-              ]
+              ],
+              "topic": "Family Members and Avoir"
             }
           ],
           "grammar": {
@@ -2985,32 +2947,32 @@
             {
               "id": "a1-u04-l03-p3",
               "target": "Je prends le petit-déjeuner à huit heures.",
-              "source": "Je prends le petit-déjeuner à huit heures."
+              "source": "I have breakfast at eight."
             },
             {
               "id": "a1-u04-l03-p4",
               "target": "Elle mange à midi.",
-              "source": "Elle mange à midi."
+              "source": "She eats at noon."
             },
             {
               "id": "a1-u04-l03-p5",
               "target": "Nous travaillons le matin.",
-              "source": "Nous travaillons le matin."
+              "source": "We work in the morning."
             },
             {
               "id": "a1-u04-l03-p6",
               "target": "D'abord, je me réveille.",
-              "source": "D'abord, je me réveille."
+              "source": "First, I wake up."
             },
             {
               "id": "a1-u04-l03-s-p7",
               "target": "Ensuite, je me lève.",
-              "source": "Ensuite, je me lève."
+              "source": "Then, I get up."
             },
             {
               "id": "a1-u04-l03-s-p8",
               "target": "Puis, je prends le petit-déjeuner.",
-              "source": "Puis, je prends le petit-déjeuner."
+              "source": "Next, I have breakfast."
             }
           ],
           "note": "",
@@ -3028,22 +2990,12 @@
             {
               "id": "a1-u04-l03-s-d3",
               "speaker": "A",
-              "text": "Je prends le petit-déjeuner à huit heures."
+              "text": "Et après ?"
             },
             {
               "id": "a1-u04-l03-s-d4",
               "speaker": "B",
-              "text": "Elle mange à midi."
-            },
-            {
-              "id": "a1-u04-l03-s-d5",
-              "speaker": "A",
-              "text": "Nous travaillons le matin."
-            },
-            {
-              "id": "a1-u04-l03-s-d6",
-              "speaker": "B",
-              "text": "D'abord, je me réveille."
+              "text": "D'abord, je prends le petit-déjeuner. Ensuite, je travaille."
             }
           ],
           "exercises": [
@@ -3070,7 +3022,7 @@
             {
               "id": "a1-u04-l03",
               "sectionId": "a1-u04-l03-s",
-              "title": "Breakfast and Taking: Prendre",
+              "title": "Times and Daily Routine",
               "sourceFile": "a1-u04-l03.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
@@ -3082,11 +3034,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Tu te lèves à quelle heure ? — What time do you get up?\n- Je me lève à sept heures. — I get up at seven.\n- Je prends le petit-déjeuner à huit heures. — Je prends le petit-déjeuner à huit heures.\n- Elle mange à midi. — Elle mange à midi.\n- Nous travaillons le matin. — Nous travaillons le matin.\n- D'abord, je me réveille. — D'abord, je me réveille.\n- Ensuite, je me lève. — Ensuite, je me lève.\n- Puis, je prends le petit-déjeuner. — Puis, je prends le petit-déjeuner."
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Tu te lèves à quelle heure ? — What time do you get up?\n- Je me lève à sept heures. — I get up at seven.\n- Je prends le petit-déjeuner à huit heures. — I have breakfast at eight.\n- Elle mange à midi. — She eats at noon.\n- Nous travaillons le matin. — We work in the morning.\n- D'abord, je me réveille. — First, I wake up.\n- Ensuite, je me lève. — Then, I get up.\n- Puis, je prends le petit-déjeuner. — Next, I have breakfast."
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Je prends le petit-déjeuner à huit heures.\nB: Elle mange à midi.\nA: Nous travaillons le matin.\nB: D'abord, je me réveille.\n\nTask: Ask and answer what time a routine action happens."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Et après ?\nB: D'abord, je prends le petit-déjeuner. Ensuite, je travaille.\n\nTask: Ask and answer what time a routine action happens."
                 },
                 {
                   "title": "Notice the grammar",
@@ -3107,13 +3059,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Tu te lèves à quelle heure ? — What time do you get up?\n- Je me lève à sept heures. — I get up at seven.\n- Je prends le petit-déjeuner à huit heures. — Je prends le petit-déjeuner à huit heures.\n- Elle mange à midi. — Elle mange à midi.\n- Nous travaillons le matin. — Nous travaillons le matin.\n- D'abord, je me réveille. — D'abord, je me réveille.\n- Ensuite, je me lève. — Ensuite, je me lève.\n- Puis, je prends le petit-déjeuner. — Puis, je prends le petit-déjeuner."
+                  "body": "- Tu te lèves à quelle heure ? — What time do you get up?\n- Je me lève à sept heures. — I get up at seven.\n- Je prends le petit-déjeuner à huit heures. — I have breakfast at eight.\n- Elle mange à midi. — She eats at noon.\n- Nous travaillons le matin. — We work in the morning.\n- D'abord, je me réveille. — First, I wake up.\n- Ensuite, je me lève. — Then, I get up.\n- Puis, je prends le petit-déjeuner. — Next, I have breakfast."
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Je prends le petit-déjeuner à huit heures.\nB: Elle mange à midi.\nA: Nous travaillons le matin.\nB: D'abord, je me réveille."
+                  "body": "A: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Et après ?\nB: D'abord, je prends le petit-déjeuner. Ensuite, je travaille."
                 }
               ],
               "writing": [
@@ -3131,15 +3083,16 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Use prendre for breakfast and common choices.\n- Recognize common present forms of prendre.\n- Use time expressions for meals."
+                  "body": "- Ask and answer what time a routine action happens.\n- Use à + time and common parts of the day.\n- Sequence two familiar routine actions and use prendre le petit-déjeuner as a fixed expression."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l03\",\n  \"topic\": \"Breakfast and Taking: Prendre\",\n  \"objectives\": [\n    \"Ask and answer what time a routine action happens.\",\n    \"Use à + time and common parts of the day.\",\n    \"Sequence two familiar routine actions and use prendre le petit-déjeuner as a fixed expression.\"\n  ],\n  \"grammarScope\": [\n    \"Tell the time with à + time.\",\n    \"Use le matin, l'après-midi and le soir with routine actions.\",\n    \"Recognize prendre le petit-déjeuner as a useful fixed expression; full conjugation is taught later.\",\n    \"Use d'abord, ensuite and puis to order familiar daily activities.\"\n  ],\n  \"vocabulary\": \"prendre — to take/have; petit-déjeuner — breakfast; café — coffee; thé — tea; pain — bread\",\n  \"expressions\": [\n    \"Tu te lèves à quelle heure ?\",\n    \"Je me lève à sept heures.\",\n    \"Je prends le petit-déjeuner à huit heures.\",\n    \"Elle mange à midi.\",\n    \"Nous travaillons le matin.\",\n    \"D'abord, je me réveille.\",\n    \"Ensuite, je me lève.\",\n    \"Puis, je prends le petit-déjeuner.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask and answer what time a routine action happens.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l03\",\n  \"topic\": \"Times and Daily Routine\",\n  \"objectives\": [\n    \"Ask and answer what time a routine action happens.\",\n    \"Use à + time and common parts of the day.\",\n    \"Sequence two familiar routine actions and use prendre le petit-déjeuner as a fixed expression.\"\n  ],\n  \"grammarScope\": [\n    \"Tell the time with à + time.\",\n    \"Use le matin, l'après-midi and le soir with routine actions.\",\n    \"Recognize prendre le petit-déjeuner as a useful fixed expression; full conjugation is taught later.\",\n    \"Use d'abord, ensuite and puis to order familiar daily activities.\"\n  ],\n  \"vocabulary\": \"prendre — to take/have; petit-déjeuner — breakfast; café — coffee; thé — tea; pain — bread\",\n  \"expressions\": [\n    \"Tu te lèves à quelle heure ?\",\n    \"Je me lève à sept heures.\",\n    \"Je prends le petit-déjeuner à huit heures.\",\n    \"Elle mange à midi.\",\n    \"Nous travaillons le matin.\",\n    \"D'abord, je me réveille.\",\n    \"Ensuite, je me lève.\",\n    \"Puis, je prends le petit-déjeuner.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask and answer what time a routine action happens.\"\n}"
                 }
-              ]
+              ],
+              "topic": "Times and Daily Routine"
             }
           ],
           "grammar": {
@@ -3179,7 +3132,7 @@
             {
               "id": "a1-u04-l04-p3",
               "target": "Je dîne à dix-neuf heures.",
-              "source": "Je dîne à dix-neuf heures."
+              "source": "I have dinner at 7 p.m."
             },
             {
               "id": "a1-u04-l04-p4",
@@ -3194,12 +3147,12 @@
             {
               "id": "a1-u04-l04-p6",
               "target": "Je me lève à sept heures dix.",
-              "source": "Je me lève à sept heures dix."
+              "source": "I get up at 7:10."
             },
             {
               "id": "a1-u04-l04-s-p7",
               "target": "Je me couche à vingt-deux heures.",
-              "source": "Je me couche à vingt-deux heures."
+              "source": "I go to bed at 10 p.m."
             }
           ],
           "note": "",
@@ -3207,32 +3160,22 @@
             {
               "id": "a1-u04-l04-s-d1",
               "speaker": "A",
-              "text": "Je prends le petit-déjeuner."
+              "text": "Tu manges à midi ?"
             },
             {
               "id": "a1-u04-l04-s-d2",
               "speaker": "B",
-              "text": "Je mange à midi."
+              "text": "Oui, je mange à midi."
             },
             {
               "id": "a1-u04-l04-s-d3",
               "speaker": "A",
-              "text": "Je dîne à dix-neuf heures."
+              "text": "Tu dors combien d'heures ?"
             },
             {
               "id": "a1-u04-l04-s-d4",
               "speaker": "B",
-              "text": "Je dors huit heures."
-            },
-            {
-              "id": "a1-u04-l04-s-d5",
-              "speaker": "A",
-              "text": "Je me réveille à sept heures."
-            },
-            {
-              "id": "a1-u04-l04-s-d6",
-              "speaker": "B",
-              "text": "Je me lève à sept heures dix."
+              "text": "Je dors huit heures et je me couche à vingt-deux heures."
             }
           ],
           "exercises": [
@@ -3259,7 +3202,7 @@
             {
               "id": "a1-u04-l04",
               "sectionId": "a1-u04-l04-s",
-              "title": "A Complete Daily Routine",
+              "title": "Meals and Sleep",
               "sourceFile": "a1-u04-l04.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
@@ -3271,11 +3214,11 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Je prends le petit-déjeuner. — I have breakfast.\n- Je mange à midi. — I eat at noon.\n- Je dîne à dix-neuf heures. — Je dîne à dix-neuf heures.\n- Je dors huit heures. — I sleep for eight hours.\n- Je me réveille à sept heures. — I wake up at seven.\n- Je me lève à sept heures dix. — Je me lève à sept heures dix.\n- Je me couche à vingt-deux heures. — Je me couche à vingt-deux heures."
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Je prends le petit-déjeuner. — I have breakfast.\n- Je mange à midi. — I eat at noon.\n- Je dîne à dix-neuf heures. — I have dinner at 7 p.m.\n- Je dors huit heures. — I sleep for eight hours.\n- Je me réveille à sept heures. — I wake up at seven.\n- Je me lève à sept heures dix. — I get up at 7:10.\n- Je me couche à vingt-deux heures. — I go to bed at 10 p.m."
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Je prends le petit-déjeuner.\nB: Je mange à midi.\nA: Je dîne à dix-neuf heures.\nB: Je dors huit heures.\nA: Je me réveille à sept heures.\nB: Je me lève à sept heures dix.\n\nTask: Talk about meals and sleep as parts of a daily routine."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu manges à midi ?\nB: Oui, je mange à midi.\nA: Tu dors combien d'heures ?\nB: Je dors huit heures et je me couche à vingt-deux heures.\n\nTask: Talk about meals and sleep as parts of a daily routine."
                 },
                 {
                   "title": "Notice the grammar",
@@ -3295,13 +3238,13 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Je prends le petit-déjeuner. — I have breakfast.\n- Je mange à midi. — I eat at noon.\n- Je dîne à dix-neuf heures. — Je dîne à dix-neuf heures.\n- Je dors huit heures. — I sleep for eight hours.\n- Je me réveille à sept heures. — I wake up at seven.\n- Je me lève à sept heures dix. — Je me lève à sept heures dix.\n- Je me couche à vingt-deux heures. — Je me couche à vingt-deux heures."
+                  "body": "- Je prends le petit-déjeuner. — I have breakfast.\n- Je mange à midi. — I eat at noon.\n- Je dîne à dix-neuf heures. — I have dinner at 7 p.m.\n- Je dors huit heures. — I sleep for eight hours.\n- Je me réveille à sept heures. — I wake up at seven.\n- Je me lève à sept heures dix. — I get up at 7:10.\n- Je me couche à vingt-deux heures. — I go to bed at 10 p.m."
                 }
               ],
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Je prends le petit-déjeuner.\nB: Je mange à midi.\nA: Je dîne à dix-neuf heures.\nB: Je dors huit heures.\nA: Je me réveille à sept heures.\nB: Je me lève à sept heures dix."
+                  "body": "A: Tu manges à midi ?\nB: Oui, je mange à midi.\nA: Tu dors combien d'heures ?\nB: Je dors huit heures et je me couche à vingt-deux heures."
                 }
               ],
               "writing": [
@@ -3319,15 +3262,16 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Combine waking up, getting up and meals.\n- Use commencer, manger and dormir in simple statements.\n- Describe a typical day with time expressions."
+                  "body": "- Talk about meals and sleep as parts of a daily routine.\n- Use familiar expressions with prendre, manger and dormir.\n- Distinguish waking up, getting up, sleeping and going to bed."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l04\",\n  \"topic\": \"A Complete Daily Routine\",\n  \"objectives\": [\n    \"Talk about meals and sleep as parts of a daily routine.\",\n    \"Use familiar expressions with prendre, manger and dormir.\",\n    \"Distinguish waking up, getting up, sleeping and going to bed.\"\n  ],\n  \"grammarScope\": [\n    \"Build short routine statements with prendre, manger and dormir; treat prendre as a familiar expression rather than a full new conjugation lesson.\",\n    \"Distinguish se réveiller, se lever, dormir and se coucher by meaning.\",\n    \"Recognize se coucher as a routine expression; do not teach its full conjugation paradigm.\"\n  ],\n  \"vocabulary\": \"commencer — to start; manger — to eat; dormir — to sleep; puis — then; après — after; midi — noon\",\n  \"expressions\": [\n    \"Je prends le petit-déjeuner.\",\n    \"Je mange à midi.\",\n    \"Je dîne à dix-neuf heures.\",\n    \"Je dors huit heures.\",\n    \"Je me réveille à sept heures.\",\n    \"Je me lève à sept heures dix.\",\n    \"Je me couche à vingt-deux heures.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Talk about meals and sleep as parts of a daily routine.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l04\",\n  \"topic\": \"Meals and Sleep\",\n  \"objectives\": [\n    \"Talk about meals and sleep as parts of a daily routine.\",\n    \"Use familiar expressions with prendre, manger and dormir.\",\n    \"Distinguish waking up, getting up, sleeping and going to bed.\"\n  ],\n  \"grammarScope\": [\n    \"Build short routine statements with prendre, manger and dormir; treat prendre as a familiar expression rather than a full new conjugation lesson.\",\n    \"Distinguish se réveiller, se lever, dormir and se coucher by meaning.\",\n    \"Recognize se coucher as a routine expression; do not teach its full conjugation paradigm.\"\n  ],\n  \"vocabulary\": \"commencer — to start; manger — to eat; dormir — to sleep; puis — then; après — after; midi — noon\",\n  \"expressions\": [\n    \"Je prends le petit-déjeuner.\",\n    \"Je mange à midi.\",\n    \"Je dîne à dix-neuf heures.\",\n    \"Je dors huit heures.\",\n    \"Je me réveille à sept heures.\",\n    \"Je me lève à sept heures dix.\",\n    \"Je me couche à vingt-deux heures.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Talk about meals and sleep as parts of a daily routine.\"\n}"
                 }
-              ]
+              ],
+              "topic": "Meals and Sleep"
             }
           ],
           "grammar": {
@@ -5556,42 +5500,42 @@
             {
               "id": "a1-u08-l03-p1",
               "target": "Allez tout droit.",
-              "source": "Allez tout droit."
+              "source": "Go straight ahead."
             },
             {
               "id": "a1-u08-l03-p2",
               "target": "Tournez à gauche.",
-              "source": "Tournez à gauche."
+              "source": "Turn left."
             },
             {
               "id": "a1-u08-l03-p3",
               "target": "Tournez à droite.",
-              "source": "Tournez à droite."
+              "source": "Turn right."
             },
             {
               "id": "a1-u08-l03-p4",
               "target": "Traversez la rue.",
-              "source": "Traversez la rue."
+              "source": "Cross the street."
             },
             {
               "id": "a1-u08-l03-p5",
               "target": "Continuez jusqu'au feu.",
-              "source": "Continuez jusqu'au feu."
+              "source": "Continue until the traffic light."
             },
             {
               "id": "a1-u08-l03-p6",
               "target": "Prenez la première rue.",
-              "source": "Prenez la première rue."
+              "source": "Take the first street."
             },
             {
               "id": "a1-u08-l03-s-p7",
               "target": "La banque est à droite.",
-              "source": "La banque est à droite."
+              "source": "The bank is on the right."
             },
             {
               "id": "a1-u08-l03-s-p8",
               "target": "La pharmacie est au coin de la rue.",
-              "source": "La pharmacie est au coin de la rue."
+              "source": "The pharmacy is on the corner."
             }
           ],
           "note": "",
@@ -5599,32 +5543,22 @@
             {
               "id": "a1-u08-l03-s-d1",
               "speaker": "A",
-              "text": "Allez tout droit."
+              "text": "Excusez-moi, où est la banque ?"
             },
             {
               "id": "a1-u08-l03-s-d2",
               "speaker": "B",
-              "text": "Tournez à gauche."
+              "text": "Allez tout droit, puis tournez à gauche."
             },
             {
               "id": "a1-u08-l03-s-d3",
               "speaker": "A",
-              "text": "Tournez à droite."
+              "text": "Et après ?"
             },
             {
               "id": "a1-u08-l03-s-d4",
               "speaker": "B",
-              "text": "Traversez la rue."
-            },
-            {
-              "id": "a1-u08-l03-s-d5",
-              "speaker": "A",
-              "text": "Continuez jusqu'au feu."
-            },
-            {
-              "id": "a1-u08-l03-s-d6",
-              "speaker": "B",
-              "text": "Prenez la première rue."
+              "text": "Traversez la rue. La banque est à droite."
             }
           ],
           "exercises": [
@@ -5902,7 +5836,7 @@
             {
               "id": "a1-u09-l01-p3",
               "target": "Il achète un cadeau.",
-              "source": "Il achète un cadeau."
+              "source": "He buys a gift."
             },
             {
               "id": "a1-u09-l01-p4",
@@ -5912,22 +5846,22 @@
             {
               "id": "a1-u09-l01-p5",
               "target": "Nous achetons du pain.",
-              "source": "Nous achetons du pain."
+              "source": "We buy bread."
             },
             {
               "id": "a1-u09-l01-p6",
               "target": "Vous achetez cette veste ?",
-              "source": "Vous achetez cette veste ?"
+              "source": "Are you buying this jacket?"
             },
             {
               "id": "a1-u09-l01-p7",
               "target": "Ils achètent des livres.",
-              "source": "Ils achètent des livres."
+              "source": "They buy books."
             },
             {
               "id": "a1-u09-l01-s-p8",
               "target": "Je cherche un cadeau.",
-              "source": "Je cherche un cadeau."
+              "source": "I'm looking for a gift."
             }
           ],
           "note": "",
@@ -5935,32 +5869,22 @@
             {
               "id": "a1-u09-l01-s-d1",
               "speaker": "A",
-              "text": "J'achète une chemise."
+              "text": "Bonjour, vous cherchez quelque chose ?"
             },
             {
               "id": "a1-u09-l01-s-d2",
               "speaker": "B",
-              "text": "Tu achètes un pantalon ?"
+              "text": "Oui, je cherche un cadeau."
             },
             {
               "id": "a1-u09-l01-s-d3",
               "speaker": "A",
-              "text": "Il achète un cadeau."
+              "text": "Vous achetez cette veste ?"
             },
             {
               "id": "a1-u09-l01-s-d4",
               "speaker": "B",
-              "text": "Elle achète des chaussures."
-            },
-            {
-              "id": "a1-u09-l01-s-d5",
-              "speaker": "A",
-              "text": "Nous achetons du pain."
-            },
-            {
-              "id": "a1-u09-l01-s-d6",
-              "speaker": "B",
-              "text": "Vous achetez cette veste ?"
+              "text": "Non, j'achète une chemise."
             }
           ],
           "exercises": [
@@ -6445,9 +6369,9 @@
             "a1-u10-l01"
           ],
           "number": 1,
-          "title": "What You Can and Cannot Do",
+          "title": "What You Can Do",
           "goals": [
-            "Say what you can do and cannot do using pouvoir.",
+            "Say what you can do using pouvoir.",
             "Ask whether another person can help or do something.",
             "Use pouvoir + infinitive in short statements and questions."
           ],
@@ -6475,17 +6399,17 @@
             {
               "id": "a1-u10-l01-p5",
               "target": "Il peut entrer.",
-              "source": "Il peut entrer."
+              "source": "He can come in."
             },
             {
               "id": "a1-u10-l01-p6",
               "target": "Nous pouvons attendre.",
-              "source": "Nous pouvons attendre."
+              "source": "We can wait."
             },
             {
               "id": "a1-u10-l01-s-p8",
               "target": "Bien sûr !",
-              "source": "Bien sûr !"
+              "source": "Of course!"
             }
           ],
           "note": "",
@@ -6525,9 +6449,9 @@
               "type": "typed"
             }
           ],
-          "task": "Say what you can do and cannot do using pouvoir.",
+          "task": "Say what you can do using pouvoir.",
           "criteria": [
-            "Say what you can do and cannot do using pouvoir.",
+            "Say what you can do using pouvoir.",
             "Ask whether another person can help or do something.",
             "Use pouvoir + infinitive in short statements and questions."
           ],
@@ -7306,37 +7230,37 @@
             {
               "id": "a1-u11-l04-p1",
               "target": "En hiver, il fait froid.",
-              "source": "En hiver, il fait froid."
+              "source": "In winter, it's cold."
             },
             {
               "id": "a1-u11-l04-p2",
               "target": "Je mets un manteau.",
-              "source": "Je mets un manteau."
+              "source": "I put on a coat."
             },
             {
               "id": "a1-u11-l04-p3",
               "target": "En été, il fait chaud.",
-              "source": "En été, il fait chaud."
+              "source": "In summer, it's hot."
             },
             {
               "id": "a1-u11-l04-p4",
               "target": "Je porte un tee-shirt.",
-              "source": "Je porte un tee-shirt."
+              "source": "I'm wearing a T-shirt."
             },
             {
               "id": "a1-u11-l04-p5",
               "target": "Il pleut, je prends mon parapluie.",
-              "source": "Il pleut, je prends mon parapluie."
+              "source": "It's raining; I take my umbrella."
             },
             {
               "id": "a1-u11-l04-p6",
               "target": "Au printemps, il fait beau.",
-              "source": "Au printemps, il fait beau."
+              "source": "In spring, the weather is nice."
             },
             {
               "id": "a1-u11-l04-p7",
               "target": "En automne, je porte une veste.",
-              "source": "En automne, je porte une veste."
+              "source": "In autumn, I wear a jacket."
             }
           ],
           "note": "",
@@ -7344,32 +7268,22 @@
             {
               "id": "a1-u11-l04-s-d1",
               "speaker": "A",
-              "text": "En hiver, il fait froid."
+              "text": "Quel temps fait-il en hiver ?"
             },
             {
               "id": "a1-u11-l04-s-d2",
               "speaker": "B",
-              "text": "Je mets un manteau."
+              "text": "En hiver, il fait froid."
             },
             {
               "id": "a1-u11-l04-s-d3",
               "speaker": "A",
-              "text": "En été, il fait chaud."
+              "text": "Qu'est-ce que tu mets ?"
             },
             {
               "id": "a1-u11-l04-s-d4",
               "speaker": "B",
-              "text": "Je porte un tee-shirt."
-            },
-            {
-              "id": "a1-u11-l04-s-d5",
-              "speaker": "A",
-              "text": "Il pleut, je prends mon parapluie."
-            },
-            {
-              "id": "a1-u11-l04-s-d6",
-              "speaker": "B",
-              "text": "Au printemps, il fait beau."
+              "text": "Je mets un manteau."
             }
           ],
           "exercises": [
@@ -7555,22 +7469,22 @@
             {
               "id": "a1-u12-l01-p5",
               "target": "Je vais visiter Paris.",
-              "source": "Je vais visiter Paris."
+              "source": "I'm going to visit Paris."
             },
             {
               "id": "a1-u12-l01-p6",
               "target": "Je fais du sport.",
-              "source": "Je fais du sport."
+              "source": "I do sports."
             },
             {
               "id": "a1-u12-l01-p7",
               "target": "Tu fais quoi ce soir ?",
-              "source": "Tu fais quoi ce soir ?"
+              "source": "What are you doing tonight?"
             },
             {
               "id": "a1-u12-l01-s-p8",
               "target": "On va manger ensemble.",
-              "source": "On va manger ensemble."
+              "source": "We're going to eat together."
             }
           ],
           "note": "",
@@ -7583,27 +7497,17 @@
             {
               "id": "a1-u12-l01-s-d2",
               "speaker": "B",
-              "text": "Je vais étudier."
+              "text": "Je vais visiter Paris."
             },
             {
               "id": "a1-u12-l01-s-d3",
               "speaker": "A",
-              "text": "Nous allons voyager."
+              "text": "Tu fais du sport ce soir ?"
             },
             {
               "id": "a1-u12-l01-s-d4",
               "speaker": "B",
-              "text": "Elle va travailler."
-            },
-            {
-              "id": "a1-u12-l01-s-d5",
-              "speaker": "A",
-              "text": "Je vais visiter Paris."
-            },
-            {
-              "id": "a1-u12-l01-s-d6",
-              "speaker": "B",
-              "text": "Je fais du sport."
+              "text": "Non, on va manger ensemble."
             }
           ],
           "exercises": [
@@ -7662,12 +7566,12 @@
             {
               "id": "a1-u12-l02-p3",
               "target": "Devant le café.",
-              "source": "Devant le café."
+              "source": "In front of the café."
             },
             {
               "id": "a1-u12-l02-p4",
               "target": "À quinze heures.",
-              "source": "À quinze heures."
+              "source": "At 3 p.m."
             },
             {
               "id": "a1-u12-l02-p5",
@@ -7682,7 +7586,7 @@
             {
               "id": "a1-u12-l02-p7",
               "target": "Je suis en retard.",
-              "source": "Je suis en retard."
+              "source": "I'm late."
             },
             {
               "id": "a1-u12-l02-p8",
@@ -7700,26 +7604,21 @@
             {
               "id": "a1-u12-l02-s-d2",
               "speaker": "B",
-              "text": "On se retrouve à quelle heure ?"
+              "text": "Devant le café."
             },
             {
               "id": "a1-u12-l02-s-d3",
               "speaker": "A",
-              "text": "Devant le café."
+              "text": "À quelle heure ?"
             },
             {
               "id": "a1-u12-l02-s-d4",
               "speaker": "B",
-              "text": "À quinze heures."
+              "text": "À quinze heures. Ça te va ?"
             },
             {
               "id": "a1-u12-l02-s-d5",
               "speaker": "A",
-              "text": "Ça te va ?"
-            },
-            {
-              "id": "a1-u12-l02-s-d6",
-              "speaker": "B",
               "text": "Oui, ça me va."
             }
           ],
