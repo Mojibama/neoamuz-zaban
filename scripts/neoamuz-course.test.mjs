@@ -56,7 +56,7 @@ test("every exercise has a usable answer; activities exist only with material", 
     }
     assert.equal(activitiesOf(s).includes("compare"), false, `${s.id}: compare is part of Learn`);
     assert.equal(activitiesOf(s).includes("reallife"), false, `${s.id}: real-life use is not a separate activity`);
-    if (/^a1-u0[1-5]-l\\d{2}-s$/.test(s.id)) {
+    if (/^a1-u0[1-5]-l[0-9]{2}-s$/.test(s.id)) {
       assert.deepEqual(activitiesOf(s), ["learn"], `${s.id}: Units 1–5 use the four-stage Main Learning flow`);
     } else {
       assert.equal(activitiesOf(s).includes("review"), s.id === "a1-u01-l01-s", `${s.id}: Review is enabled only for the pilot lesson`);
