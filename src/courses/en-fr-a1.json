@@ -4,7 +4,7 @@
   "level": "A1",
   "source": "en",
   "target": "fr",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "origin": {
     "origin": "original",
     "createdBy": "Frenchie",
@@ -250,7 +250,9 @@
               "Être present: je suis and tu es.",
               "Affirmative order: subject + verb + complement."
             ],
-            "advanced": []
+            "advanced": [
+              "Use bonjour, bonsoir and salut according to time and level of formality; recognize enchanté / enchantée as agreement with the speaker."
+            ]
           }
         },
         {
@@ -305,6 +307,21 @@
               "id": "a1-u01-l02-p8",
               "target": "Elles sont étudiantes.",
               "source": "They are students."
+            },
+            {
+              "id": "a1-u01-l02-v-bienvenue",
+              "target": "Bienvenue !",
+              "source": "Welcome!"
+            },
+            {
+              "id": "a1-u01-l02-v-excusez-moi-comment-vous-app",
+              "target": "Excusez-moi, comment vous appelez-vous ?",
+              "source": "Excuse me, what is your name?"
+            },
+            {
+              "id": "a1-u01-l02-v-mon-prenom-est-lina",
+              "target": "Mon prénom est Lina.",
+              "source": "My first name is Lina."
             }
           ],
           "note": "",
@@ -495,6 +512,11 @@
               "id": "a1-u01-l03-p8",
               "target": "Comment allez-vous ?",
               "source": "How are you? (polite)"
+            },
+            {
+              "id": "a1-u01-l03-v-je-suis-ici",
+              "target": "Je suis ici.",
+              "source": "I am here."
             }
           ],
           "note": "",
@@ -857,7 +879,8 @@
             "Subject pronouns je, tu, il, elle, nous, vous, ils and elles; connect each pronoun to the person or people it represents.",
             "Être in the present tense: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Use être to identify yourself and other people.",
             "Simple affirmative sentence order: subject + verb + complement.",
-            "Recognise aller in the everyday expressions Ça va ? and Comment allez-vous ?; learn these as complete conversational patterns before studying the full conjugation."
+            "Recognise aller in the everyday expressions Ça va ? and Comment allez-vous ?; learn these as complete conversational patterns before studying the full conjugation.",
+            "Use c'est to identify a person or thing and il est / elle est to describe or identify a person with a familiar adjective or profession; compare the patterns in context."
           ],
           "advanced": [
             "Ask short questions through intonation and with familiar question words such as comment. Recognise the difference between Ça va ? and Comment allez-vous ?",
@@ -973,6 +996,16 @@
               "id": "a1-u02-l01-s-p8",
               "target": "Enchanté(e) !",
               "source": "Pleased to meet you!"
+            },
+            {
+              "id": "a1-u02-l01-v-mon-adresse-est-a-berlin",
+              "target": "Mon adresse est à Berlin.",
+              "source": "My address is in Berlin."
+            },
+            {
+              "id": "a1-u02-l01-v-mon-nom-de-famille-est-marti",
+              "target": "Mon nom de famille est Martin.",
+              "source": "My surname is Martin."
             }
           ],
           "note": "",
@@ -1522,6 +1555,21 @@
               "id": "a1-u02-l04-p6",
               "target": "Merci beaucoup.",
               "source": "Thank you very much."
+            },
+            {
+              "id": "a1-u02-l04-v-mon-numero-de-telephone-est",
+              "target": "Mon numéro de téléphone est…",
+              "source": "My telephone number is…"
+            },
+            {
+              "id": "a1-u02-l04-v-la-lettre-a",
+              "target": "La lettre A.",
+              "source": "The letter A."
+            },
+            {
+              "id": "a1-u02-l04-v-je-suis-de-nationalite-franc",
+              "target": "Je suis de nationalité française.",
+              "source": "I am French by nationality."
             }
           ],
           "note": "",
@@ -1698,7 +1746,8 @@
             "s'appeler in the present: je m'appelle, tu t'appelles, il/elle s'appelle, nous nous appelons, vous vous appelez, ils/elles s'appellent. Focus first on the forms needed to ask and give names.",
             "Reflexive pronouns me, te, se, nous and vous appear before the conjugated verb in s'appeler.",
             "Regular -ER verb parler in the present: je parle, tu parles, il/elle parle, nous parlons, vous parlez, ils/elles parlent. Use parler + language without an article: Je parle français.",
-            "Venir in the present: je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent. Use venir de + place to say where someone comes from."
+            "Venir in the present: je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent. Use venir de + place to say where someone comes from.",
+            "Use est-ce que and familiar intonation questions to ask for personal information; keep inversion limited to memorised polite patterns already introduced."
           ],
           "advanced": [
             "Ask for a name with Comment tu t'appelles ? and the polite fixed pattern Comment vous appelez-vous ?; answer with Je m'appelle…",
@@ -1814,6 +1863,11 @@
               "id": "a1-u03-l01-s-p8",
               "target": "Mon père a cinquante ans.",
               "source": "My father is fifty years old."
+            },
+            {
+              "id": "a1-u03-l01-v-mes-parents-habitent-ici",
+              "target": "Mes parents habitent ici.",
+              "source": "My parents live here."
             }
           ],
           "note": "",
@@ -2165,6 +2219,11 @@
               "id": "a1-u03-l03-p6",
               "target": "Il s'appelle Marc.",
               "source": "His name is Marc."
+            },
+            {
+              "id": "a1-u03-l03-v-c-est-mon-ami-c-est-mon-amie",
+              "target": "C'est mon ami. / C'est mon amie.",
+              "source": "This is my friend."
             }
           ],
           "note": "",
@@ -2338,6 +2397,16 @@
               "id": "a1-u03-l04-p6",
               "target": "Elle est très sympa.",
               "source": "She is very nice."
+            },
+            {
+              "id": "a1-u03-l04-v-mon-grand-pere-s-appelle-pau",
+              "target": "Mon grand-père s'appelle Paul.",
+              "source": "My grandfather's name is Paul."
+            },
+            {
+              "id": "a1-u03-l04-v-ma-grand-mere-s-appelle-mari",
+              "target": "Ma grand-mère s'appelle Marie.",
+              "source": "My grandmother's name is Marie."
             }
           ],
           "note": "",
@@ -2519,7 +2588,9 @@
             "Express age with avoir: J'ai vingt ans. Ask Quel âge as-tu ? or Vous avez quel âge ?",
             "Use un, une and des with familiar singular and plural family nouns; recognise grammatical gender and simple plural forms.",
             "Use possessive adjectives mon, ma and mes with family members: ma mère, mon frère, mes parents.",
-            "Identify and describe people with c'est, il est and elle est; use familiar adjectives and basic masculine/feminine agreement."
+            "Identify and describe people with c'est, il est and elle est; use familiar adjectives and basic masculine/feminine agreement.",
+            "Recognise grammatical gender in common nouns and use un / une for one countable item and des for plural countable items.",
+            "Form simple negative statements with ne…pas around the conjugated verb: Je n'ai pas de frère; Je ne suis pas…; introduce the change to de after negated avoir as a common pattern."
           ],
           "advanced": [
             "Use être and s'appeler to identify family members and give their names: C'est ma sœur; elle s'appelle…",
@@ -2747,7 +2818,9 @@
               "Recognise reflexive verbs; place the reflexive pronoun before the conjugated verb.",
               "Se réveiller: je me réveille, tu te réveilles, il/elle se réveille, nous nous réveillons."
             ],
-            "advanced": []
+            "advanced": [
+              "Ask and answer À quelle heure tu te réveilles ? using à + time."
+            ]
           }
         },
         {
@@ -2914,7 +2987,9 @@
               "Se lever: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils/elles se lèvent.",
               "Notice the e → è spelling change."
             ],
-            "advanced": []
+            "advanced": [
+              "Ask and answer À quelle heure tu te lèves ? and distinguish the spelling pattern lève / levez."
+            ]
           }
         },
         {
@@ -2969,6 +3044,16 @@
               "id": "a1-u04-l03-s-p8",
               "target": "Puis, je prends le petit-déjeuner.",
               "source": "Next, I have breakfast."
+            },
+            {
+              "id": "a1-u04-l03-v-ma-journee-commence-a-huit-h",
+              "target": "Ma journée commence à huit heures.",
+              "source": "My day starts at eight o'clock."
+            },
+            {
+              "id": "a1-u04-l03-v-je-vais-au-travail-le-matin",
+              "target": "Je vais au travail le matin.",
+              "source": "I go to work in the morning."
             }
           ],
           "note": "",
@@ -3149,6 +3234,16 @@
               "id": "a1-u04-l04-s-p7",
               "target": "Je me couche à vingt-deux heures.",
               "source": "I go to bed at 10 p.m."
+            },
+            {
+              "id": "a1-u04-l04-v-le-diner-est-a-sept-heures",
+              "target": "Le dîner est à sept heures.",
+              "source": "Dinner is at seven o'clock."
+            },
+            {
+              "id": "a1-u04-l04-v-le-week-end-je-me-repose",
+              "target": "Le week-end, je me repose.",
+              "source": "At the weekend, I rest."
             }
           ],
           "note": "",
@@ -3326,7 +3421,8 @@
             "Reflexive verbs describe actions done to oneself. Place the reflexive pronoun before the conjugated verb: je me réveille; tu te réveilles.",
             "Se réveiller in familiar present forms: je me réveille, tu te réveilles, il/elle se réveille, nous nous réveillons, vous vous réveillez, ils/elles se réveillent.",
             "Se lever in familiar present forms: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils/elles se lèvent. Notice the e → è spelling change in some forms.",
-            "Tell the time with à + time and place routine actions with le matin, l'après-midi and le soir."
+            "Tell the time with à + time and place routine actions with le matin, l'après-midi and le soir.",
+            "Ask the time with Quelle heure est-il ? and ask about routines with À quelle heure… ?"
           ],
           "advanced": [
             "Use simple sequence markers such as d'abord, ensuite and puis to put daily activities in order.",
@@ -3432,6 +3528,16 @@
               "id": "a1-u05-l01-p6",
               "target": "Qu'est-ce que tu aimes ?",
               "source": "What do you like?"
+            },
+            {
+              "id": "a1-u05-l01-v-j-aime-lire-un-livre",
+              "target": "J'aime lire un livre.",
+              "source": "I like reading a book."
+            },
+            {
+              "id": "a1-u05-l01-v-j-aime-ce-jeu",
+              "target": "J'aime ce jeu.",
+              "source": "I like this game."
             }
           ],
           "note": "",
@@ -3559,7 +3665,9 @@
               "Aimer + noun: J'aime la musique; keep the appropriate article.",
               "Aimer + infinitive: J'aime lire; the second verb stays in the infinitive."
             ],
-            "advanced": []
+            "advanced": [
+              "Use beaucoup / un peu with familiar likes as simple intensifiers: J'aime beaucoup la musique; do not introduce a new verb pattern."
+            ]
           }
         },
         {
@@ -3773,6 +3881,11 @@
               "id": "a1-u05-l03-p6",
               "target": "Je fais de la natation.",
               "source": "I go swimming."
+            },
+            {
+              "id": "a1-u05-l03-v-quelle-activite-tu-preferes",
+              "target": "Quelle activité tu préfères ?",
+              "source": "Which activity do you prefer?"
             }
           ],
           "note": "",
@@ -3899,7 +4012,9 @@
             "basic": [
               "Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse."
             ],
-            "advanced": []
+            "advanced": [
+              "Ask and answer Qu'est-ce que tu fais comme activité ? using familiar activity expressions with faire."
+            ]
           }
         },
         {
@@ -3944,6 +4059,11 @@
               "id": "a1-u05-l04-p6",
               "target": "Il joue de la guitare.",
               "source": "He plays the guitar."
+            },
+            {
+              "id": "a1-u05-l04-v-j-aime-cette-chanson",
+              "target": "J'aime cette chanson.",
+              "source": "I like this song."
             }
           ],
           "note": "",
@@ -4246,6 +4366,21 @@
               "id": "a1-u06-l01-p10",
               "target": "Je bois de l'eau.",
               "source": "I drink water."
+            },
+            {
+              "id": "a1-u06-l01-v-je-mange-de-la-viande",
+              "target": "Je mange de la viande.",
+              "source": "I eat meat."
+            },
+            {
+              "id": "a1-u06-l01-v-je-mange-un-fruit",
+              "target": "Je mange un fruit.",
+              "source": "I eat a piece of fruit."
+            },
+            {
+              "id": "a1-u06-l01-v-je-bois-du-jus",
+              "target": "Je bois du jus.",
+              "source": "I drink juice."
             }
           ],
           "note": "",
@@ -4299,10 +4434,12 @@
           ],
           "grammar": {
             "basic": [
-              "Use present forms of manger and boire in simple statements.",
+              "Use the full present forms of manger and boire: je mange / bois, tu manges / bois, il/elle mange / boit, nous mangeons / buvons, vous mangez / buvez, ils/elles mangent / boivent.",
               "Use du, de la and de l' with food and drink in affirmative statements; recognize these as partitive articles."
             ],
-            "advanced": []
+            "advanced": [
+              "Distinguish a definite article (le / la / l' / les) for a general preference from a partitive article (du / de la / de l' / des) for an unspecified amount."
+            ]
           }
         },
         {
@@ -4410,7 +4547,9 @@
             "basic": [
               "Use polite café request patterns: Un café, s'il vous plaît; Je voudrais… (memorised expression only)."
             ],
-            "advanced": []
+            "advanced": [
+              "Use short polite follow-up patterns such as Et pour vous ? and Vous désirez autre chose ? as memorised café expressions, without teaching conditional conjugation."
+            ]
           }
         },
         {
@@ -4669,10 +4808,11 @@
         ],
         "grammar": {
           "basic": [
-            "Use the present forms of manger and boire to say what you eat and drink: je mange, tu manges, il/elle mange; je bois, tu bois, il/elle boit.",
+            "Use the full present-tense forms of manger and boire: je mange / bois, tu manges / bois, il/elle mange / boit, nous mangeons / buvons, vous mangez / buvez, ils/elles mangent / boivent.",
             "Use partitive articles du, de la, de l' and des for an unspecified quantity: du pain, de la viande, de l'eau, des légumes.",
             "Use un and une for one countable item and partitive articles for an unspecified amount of food or drink.",
-            "Form simple food and drink statements and questions with Qu'est-ce que tu manges ? and Qu'est-ce que tu bois ?"
+            "Form simple food and drink statements and questions with Qu'est-ce que tu manges ? and Qu'est-ce que tu bois ?",
+            "Use the full present-tense forms of manger and boire: je, tu, il/elle, nous, vous and ils/elles; notice the spelling and pronunciation patterns."
           ],
           "advanced": [
             "After a negative expression, the partitive or indefinite article usually changes to de/d': Je ne bois pas de café; Je ne mange pas de viande.",
@@ -4856,11 +4996,13 @@
           ],
           "grammar": {
             "basic": [
-              "Habiter as a regular -ER verb: j'habite, tu habites, il/elle habite.",
+              "Habiter as a regular -ER verb: j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles habitent.",
               "Use habiter dans + type of home.",
               "Use il y a to say what a home contains; use un, une and des with familiar objects."
             ],
-            "advanced": []
+            "advanced": [
+              "Ask whether a room or object exists with Est-ce qu'il y a… ? and answer with Oui, il y a… / Non, il n'y a pas de…"
+            ]
           }
         },
         {
@@ -4970,7 +5112,9 @@
               "Use il y a to say what furniture and objects are in a room.",
               "Use un, une and des with familiar furniture and household nouns."
             ],
-            "advanced": []
+            "advanced": [
+              "Use singular and plural articles with familiar household objects and answer Combien de… ? with simple numbers."
+            ]
           }
         },
         {
@@ -5085,7 +5229,9 @@
               "Use être with common location prepositions: sur, sous, dans, devant, derrière and à côté de.",
               "Match être with the subject when locating an object."
             ],
-            "advanced": []
+            "advanced": [
+              "Distinguish Où est… ? and Où sont… ? when locating one object or several objects."
+            ]
           }
         },
         {
@@ -5236,7 +5382,9 @@
             "Habiter is a regular -ER verb: j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles habitent.",
             "Use habiter à + city and habiter dans + type of place: J'habite à Berlin; J'habite dans un appartement.",
             "Use il y a to say that something exists or is present: Dans ma maison, il y a une cuisine.",
-            "Use basic location prepositions: dans, sur, sous, devant and derrière."
+            "Use basic location prepositions: dans, sur, sous, devant and derrière.",
+            "Use the full present-tense forms of regular -ER verbs with habiter as the model; identify the silent -ent ending in ils/elles.",
+            "Use il y a / il n'y a pas de to say what is or is not in a room."
           ],
           "advanced": [
             "Use possessive adjectives mon, ma, mes and ton, ta, tes to talk about a home and its rooms.",
@@ -5351,6 +5499,11 @@
               "id": "a1-u08-l01-p8",
               "target": "Je vais à la gare.",
               "source": "I'm going to the station."
+            },
+            {
+              "id": "a1-u08-l01-v-je-vais-au-magasin",
+              "target": "Je vais au magasin.",
+              "source": "I am going to the shop."
             }
           ],
           "note": "",
@@ -5407,7 +5560,9 @@
               "Use familiar place names with the fixed movement pattern aller à + place: Je vais à la gare; Je vais au supermarché.",
               "Recognize je vais and tu vas in short destination statements; no full aller paradigm is introduced here."
             ],
-            "advanced": []
+            "advanced": [
+              "Choose à la, à l', au and aux with familiar place names; recognize au as the contraction of à + le."
+            ]
           }
         },
         {
@@ -5509,7 +5664,9 @@
             "basic": [
               "Ask Où est… ?; understand à côté de, près de and loin de."
             ],
-            "advanced": []
+            "advanced": [
+              "Ask Où sont… ? and give a short plural location answer with sont and familiar location prepositions."
+            ]
           }
         },
         {
@@ -5569,6 +5726,16 @@
               "id": "a1-u08-l03-p9",
               "target": "La première rue est à droite.",
               "source": "The first street is on the right."
+            },
+            {
+              "id": "a1-u08-l03-v-tournez-au-carrefour",
+              "target": "Tournez au carrefour.",
+              "source": "Turn at the crossroads."
+            },
+            {
+              "id": "a1-u08-l03-v-le-pont-est-a-gauche",
+              "target": "Le pont est à gauche.",
+              "source": "The bridge is on the left."
             }
           ],
           "note": "",
@@ -5784,7 +5951,9 @@
             "Prendre in the present: je prends, tu prends, il/elle prend, nous prenons, vous prenez, ils/elles prennent.",
             "Ask where a place is with Où est… ? and understand short answers with à côté de, près de and loin de.",
             "Use common transport patterns: en bus, en train, en métro; use à pied for walking.",
-            "Recognise and use common imperative forms for short directions: Tournez à gauche; Traversez la rue; Prenez la première rue."
+            "Recognise and use common imperative forms for short directions: Tournez à gauche; Traversez la rue; Prenez la première rue.",
+            "Use à + definite article with familiar destinations: à la, à l', au (= à + le) and aux (= à + les).",
+            "Use Où est… ? for a singular place and Où sont… ? for plural places."
           ],
           "advanced": [
             "Combine imperative forms into a short route and use à gauche, à droite, tout droit, au coin de and jusqu'à to make directions clear.",
@@ -6006,6 +6175,16 @@
               "id": "a1-u09-l02-p8",
               "target": "soixante-dix, quatre-vingts, quatre-vingt-dix, cent",
               "source": "seventy, eighty, ninety, one hundred"
+            },
+            {
+              "id": "a1-u09-l02-v-quel-est-le-prix",
+              "target": "Quel est le prix ?",
+              "source": "What is the price?"
+            },
+            {
+              "id": "a1-u09-l02-v-je-n-ai-pas-beaucoup-d-argen",
+              "target": "Je n'ai pas beaucoup d'argent.",
+              "source": "I don't have much money."
             }
           ],
           "note": "",
@@ -6117,6 +6296,16 @@
               "id": "a1-u09-l03-p8",
               "target": "C'est trop petit.",
               "source": "It's too small."
+            },
+            {
+              "id": "a1-u09-l03-v-j-aime-cette-couleur",
+              "target": "J'aime cette couleur.",
+              "source": "I like this colour."
+            },
+            {
+              "id": "a1-u09-l03-v-ce-pantalon-est-bon-marche",
+              "target": "Ce pantalon est bon marché.",
+              "source": "These trousers are inexpensive."
             }
           ],
           "note": "",
@@ -6229,6 +6418,11 @@
               "id": "a1-u09-l04-p7",
               "target": "Merci, bonne journée !",
               "source": "Thank you, have a nice day!"
+            },
+            {
+              "id": "a1-u09-l04-v-il-y-a-une-reduction",
+              "target": "Il y a une réduction ?",
+              "source": "Is there a discount?"
             }
           ],
           "note": "",
@@ -6346,7 +6540,8 @@
             "Use payer in the present: je paie/paye, tu paies/payes, il/elle paie/paye, nous payons, vous payez, ils/elles paient/payent.",
             "Ask and answer about price with Combien ça coûte ? and Ça coûte… euros.",
             "Use numbers and euro amounts to understand and say simple prices.",
-            "Use demonstrative adjectives ce, cet, cette and ces to identify an item: ce pantalon, cette veste, ces chaussures."
+            "Use demonstrative adjectives ce, cet, cette and ces to identify an item: ce pantalon, cette veste, ces chaussures.",
+            "Recognise common adjective agreement for colour and size words, including masculine/feminine and singular/plural forms."
           ],
           "advanced": [
             "Place familiar colour and size adjectives with nouns and make basic agreement where needed.",
@@ -6456,6 +6651,11 @@
               "id": "a1-u10-l01-s-p8",
               "target": "Bien sûr !",
               "source": "Of course!"
+            },
+            {
+              "id": "a1-u10-l01-v-c-est-une-possibilite",
+              "target": "C'est une possibilité.",
+              "source": "It is a possibility."
             }
           ],
           "note": "",
@@ -6506,7 +6706,9 @@
               "Pouvoir in the present: je peux, tu peux, il/elle peut, nous pouvons, vous pouvez, ils/elles peuvent.",
               "Use pouvoir + infinitive for ability or possibility."
             ],
-            "advanced": []
+            "advanced": [
+              "Use pouvoir in a polite question with intonation and answer with a short affirmative or negative response."
+            ]
           }
         },
         {
@@ -6565,6 +6767,11 @@
               "id": "a1-u10-l02-p9",
               "target": "Tu dois étudier ?",
               "source": "Do you have to study?"
+            },
+            {
+              "id": "a1-u10-l02-v-j-ai-un-probleme",
+              "target": "J'ai un problème.",
+              "source": "I have a problem."
             }
           ],
           "note": "",
@@ -6623,10 +6830,12 @@
           ],
           "grammar": {
             "basic": [
-              "Vouloir present and vouloir + infinitive for wants.",
-              "Devoir present and devoir + infinitive for obligation or need."
+              "Vouloir in the present: je veux, tu veux, il/elle veut, nous voulons, vous voulez, ils/elles veulent. Use vouloir + infinitive for wants.",
+              "Devoir in the present: je dois, tu dois, il/elle doit, nous devons, vous devez, ils/elles doivent. Use devoir + infinitive for obligation or need."
             ],
-            "advanced": []
+            "advanced": [
+              "Choose vouloir for a want and devoir for an obligation; use the infinitive after each modal verb."
+            ]
           }
         },
         {
@@ -6675,6 +6884,21 @@
               "id": "a1-u10-l03-p7",
               "target": "Excusez-moi.",
               "source": "Excuse me."
+            },
+            {
+              "id": "a1-u10-l03-v-la-reponse-est-simple",
+              "target": "La réponse est simple.",
+              "source": "The answer is simple."
+            },
+            {
+              "id": "a1-u10-l03-v-je-demande-la-permission",
+              "target": "Je demande la permission.",
+              "source": "I ask for permission."
+            },
+            {
+              "id": "a1-u10-l03-v-j-ai-une-demande",
+              "target": "J'ai une demande.",
+              "source": "I have a request."
             }
           ],
           "note": "",
@@ -6785,6 +7009,16 @@
               "id": "a1-u10-l04-p8",
               "target": "Je ne peux pas venir.",
               "source": "I can't come."
+            },
+            {
+              "id": "a1-u10-l04-v-vous-pouvez-me-rendre-un-ser",
+              "target": "Vous pouvez me rendre un service ?",
+              "source": "Can you do me a favour?"
+            },
+            {
+              "id": "a1-u10-l04-v-j-ai-une-information",
+              "target": "J'ai une information.",
+              "source": "I have some information."
             }
           ],
           "note": "",
@@ -6895,7 +7129,8 @@
             "Pouvoir in the present: je peux, tu peux, il/elle peut, nous pouvons, vous pouvez, ils/elles peuvent. Use pouvoir + infinitive for ability or possibility.",
             "Vouloir in the present: je veux, tu veux, il/elle veut, nous voulons, vous voulez, ils/elles veulent. Use vouloir + infinitive to express a want.",
             "Devoir in the present: je dois, tu dois, il/elle doit, nous devons, vous devez, ils/elles doivent. Use devoir + infinitive for obligation or need.",
-            "After pouvoir, vouloir and devoir, the next verb stays in the infinitive: Je peux venir; Je veux apprendre; Je dois partir."
+            "After pouvoir, vouloir and devoir, the next verb stays in the infinitive: Je peux venir; Je veux apprendre; Je dois partir.",
+            "Recognise the full present-tense forms of pouvoir, vouloir and devoir, including il/elle and ils/elles forms, and use each with an infinitive."
           ],
           "advanced": [
             "Form questions with est-ce que: Est-ce que tu peux m'aider ? and Est-ce que je peux entrer ?",
@@ -7059,7 +7294,9 @@
               "Describe weather with il fait + adjective: il fait chaud, il fait froid.",
               "Use il pleut and il neige as fixed expressions."
             ],
-            "advanced": []
+            "advanced": [
+              "Ask about the weather with Quel temps fait-il ? and answer with familiar il fait / il pleut / il neige expressions."
+            ]
           }
         },
         {
@@ -7167,7 +7404,9 @@
             "basic": [
               "Talk about seasons with en été, en hiver, au printemps and en automne."
             ],
-            "advanced": []
+            "advanced": [
+              "Choose en for été, hiver and automne, and au for printemps in familiar season expressions."
+            ]
           }
         },
         {
@@ -7221,6 +7460,11 @@
               "id": "a1-u11-l03-p8",
               "target": "Je mets une veste.",
               "source": "I'm putting on a jacket."
+            },
+            {
+              "id": "a1-u11-l03-v-je-mets-mes-chaussures",
+              "target": "Je mets mes chaussures.",
+              "source": "I put on my shoes."
             }
           ],
           "note": "",
@@ -7277,7 +7521,7 @@
           ],
           "grammar": {
             "basic": [
-              "Use porter and mettre in the present; distinguish wearing from putting on."
+              "Use the present forms of porter and mettre: je porte / mets, tu portes / mets, il/elle porte / met, nous portons / mettons, vous portez / mettez, ils/elles portent / mettent."
             ],
             "advanced": [
               "Use clothing nouns with articles and familiar adjectives; make basic adjective agreement."
@@ -7424,10 +7668,11 @@
         ],
         "grammar": {
           "basic": [
-            "Porter and mettre in the present: je porte / je mets, tu portes / tu mets, il/elle porte / met, nous portons / mettons.",
+            "Porter and mettre in the present: je porte / mets, tu portes / mets, il/elle porte / met, nous portons / mettons, vous portez / mettez, ils/elles portent / mettent.",
             "Use porter to say what someone wears and mettre to say what someone puts on.",
             "Describe the weather with il fait + adjective: il fait chaud, il fait froid.",
-            "Use il pleut and il neige as fixed weather expressions."
+            "Use il pleut and il neige as fixed weather expressions.",
+            "Recognise the full present-tense forms of porter and mettre, including il/elle, vous and ils/elles forms."
           ],
           "advanced": [
             "Use common clothing nouns with articles and familiar adjectives; make basic adjective agreement where needed.",
@@ -7606,7 +7851,9 @@
               "Futur proche: use a present form of aller + infinitive. Learn the forms needed here: je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont.",
               "Use familiar time expressions such as demain and ce soir with futur proche."
             ],
-            "advanced": []
+            "advanced": [
+              "Make a simple negative near-future statement with ne…pas around aller: Je ne vais pas sortir."
+            ]
           }
         },
         {
@@ -7661,6 +7908,16 @@
               "id": "a1-u12-l02-p8",
               "target": "J'arrive.",
               "source": "I'm coming / I'll be there."
+            },
+            {
+              "id": "a1-u12-l02-v-tu-as-le-temps-demain",
+              "target": "Tu as le temps demain ?",
+              "source": "Do you have time tomorrow?"
+            },
+            {
+              "id": "a1-u12-l02-v-j-ai-rendez-vous-a-dix-heure",
+              "target": "J'ai rendez-vous à dix heures.",
+              "source": "I have an appointment at ten o'clock."
             }
           ],
           "note": "",
@@ -7768,6 +8025,16 @@
               "id": "a1-u12-l03-p7",
               "target": "Ça marche !",
               "source": "That works!"
+            },
+            {
+              "id": "a1-u12-l03-v-tu-es-disponible-samedi",
+              "target": "Tu es disponible samedi ?",
+              "source": "Are you available on Saturday?"
+            },
+            {
+              "id": "a1-u12-l03-v-je-pars-en-vacances-demain",
+              "target": "Je pars en vacances demain.",
+              "source": "I am going on holiday tomorrow."
             }
           ],
           "note": "",
@@ -8054,7 +8321,8 @@
             "Faire in the present: je fais, tu fais, il/elle fait, nous faisons, vous faites, ils/elles font.",
             "Form the futur proche with a present form of aller + infinitive: Je vais sortir; Nous allons manger.",
             "Ask about and describe near-future plans with Qu'est-ce que tu vas faire ? and Je vais…",
-            "Use familiar time expressions such as aujourd'hui, demain and samedi with a simple plan."
+            "Use familiar time expressions such as aujourd'hui, demain and samedi with a simple plan.",
+            "Use on as a common spoken subject meaning we / people in familiar expressions and plans."
           ],
           "advanced": [
             "Make invitations with familiar patterns such as Tu veux venir ? and Est-ce que tu veux sortir ?; recycle vouloir from Unit 10.",
