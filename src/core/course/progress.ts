@@ -2,9 +2,9 @@
 import type { CourseRecord } from "../progress/model.ts";
 import type { Course, Exercise, Section, Unit } from "./types.ts";
 
-export const ACTIVITIES = ["learn", "compare", "listen", "speak", "practice", "review", "reallife"] as const;
+export const ACTIVITIES = ["learn", "compare", "listen", "speak", "practice", "review", "reallife", "integrated"] as const;
 export type Activity = (typeof ACTIVITIES)[number];
-export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", review: "Review", reallife: "Real-life Use" };
+export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", review: "Review", reallife: "Real-life Use", integrated: "Integrated Practice" };
 export type State = "completed" | "in_progress" | "available";
 
 export const activityName = (section: Section, activity: Activity): string =>
@@ -14,7 +14,7 @@ export const activityName = (section: Section, activity: Activity): string =>
 export function activitiesOf(section: Section): Activity[] {
   // The redesigned A1 Units 1–5 teach each lesson as one four-stage Main Learning flow.
   // Keep the legacy Listen / Speaking / Write destinations out of these lesson pages.
-  if (/^a1-u0[1-5]-l\d{2}-s$/.test(section.id)) return ["learn"];
+  if (/^a1-u0[1-5]-l\d{2}-s$/.test(section.id)) return ["learn", "integrated"];
 
   const has: Record<Activity, boolean> = {
     learn: true,
@@ -27,6 +27,7 @@ export function activitiesOf(section: Section): Activity[] {
     review: section.id === "a1-u01-l01-s",
     // Real-life use is woven into Learn and Write, not a separate destination.
     reallife: false,
+    integrated: true,
   };
   return ACTIVITIES.filter((a) => has[a]);
 }
