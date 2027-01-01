@@ -1,100 +1,106 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookOpen, ClipboardCheck, Ear, Languages, MessagesSquare, Mic, PenLine, GraduationCap, Library, Sparkles } from "lucide-react";
+import { BookOpen, GraduationCap, Library, MessagesSquare, Play, Sparkles } from "lucide-react";
 import { useEffect } from "react";
 import { useSection } from "@/components/course/use-course";
+import { MarkdownContent } from "@/components/course/markdown-content";
 import { EmptyState, LoadingState } from "@/components/ui/states";
 import { StateBadge } from "@/components/ui/state-badge";
-import { ACTIVITY_NAMES, activitiesOf, activityState, allSections } from "@/core/course/progress";
+import { activityState, allSections, sectionSummary } from "@/core/course/progress";
 import { progressRepository } from "@/data/repositories/progress";
 import { t } from "@/lib/i18n";
 import { useHydrated } from "@/lib/progress";
 
 export const Route = createFileRoute("/course_/$sectionId")({ component: SectionRoute });
 
-const ICONS = { learn: BookOpen, compare: Languages, listen: Ear, speak: Mic, practice: PenLine, review: ClipboardCheck, reallife: MessagesSquare, integrated: Sparkles };
-
 function SectionRoute() {
   const hydrated = useHydrated();
   const { sectionId } = Route.useParams();
-  return hydrated ? <SectionPage key={sectionId} sectionId={sectionId} /> : <LoadingState />;
+  return hydrated ? <LessonContentPage key={sectionId} sectionId={sectionId} /> : <LoadingState />;
 }
 
-function SectionPage({ sectionId }: { sectionId: string }) {
+function LessonContentPage({ sectionId }: { sectionId: string }) {
   const { course, record, unit, section } = useSection(sectionId);
   useEffect(() => {
     window.scrollTo(0, 0);
     if (unit && section) progressRepository.openSection(unit, section);
   }, [unit, section]);
-  if (!course || !unit || !section)
-    return <EmptyState title={t("This section was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
-  const all = allSections(course);
-  const next = all[all.indexOf(section) + 1];
 
-  if (unit.number > 5) {
-    return (
-      <div>
-        <Link to="/path" search={{ unit: unit.id }} className="text-sm font-semibold text-accent">← {unit.title}</Link>
-        <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
-        <h1 className="text-2xl">{section.title}</h1>
-        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-          {activitiesOf(section).map((activity) => {
-            const Icon = ICONS[activity];
-            return (
-              <li key={activity}>
-                <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity }} className="flex min-h-16 items-center gap-3 rounded-lg border border-line bg-card p-3 shadow-card hover:bg-paper">
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent"><Icon className="size-5" aria-hidden="true" /></span>
-                  <span className="min-w-0 flex-1 font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
-                  <StateBadge state={activityState(record, section.id, activity)} />
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-        <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "integrated" }} className="mt-3 flex min-h-24 items-center gap-3 rounded-xl border border-accent/40 bg-card p-4 shadow-card transition-colors hover:border-accent hover:bg-paper">
-        <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent"><Sparkles className="size-6" aria-hidden="true" /></span>
-        <span className="min-w-0 flex-1">
-          <span className="block font-bold">Integrated Practice</span>
-          <span className="mt-1 block text-sm leading-5 text-muted">Combine what you learned in guided practice, an independent challenge and a final assessment.</span>
-        </span>
-        <StateBadge state={activityState(record, section.id, "integrated")} />
-      </Link>
-      {next ? (
-          <Link to="/course/$sectionId" params={{ sectionId: next.id }} className="mt-4 inline-flex min-h-9 items-center rounded-full border border-line bg-card px-4 py-2 text-sm font-semibold shadow-sm hover:bg-paper">
-            {t("Next Section")}
-          </Link>
-        ) : null}
-      </div>
-    );
+  if (!course || !unit || !section) {
+    return <EmptyState title={t("This lesson was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
   }
 
+  const lessons = allSections(course);
+  const next = lessons[lessons.indexOf(section) + 1];
+  const core = sectionSummary(record, section);
+  const learnState = activityState(record, section.id, "learn");
+  const integratedState = activityState(record, section.id, "integrated");
+  const expressions = section.supplemental?.flatMap((lesson) => lesson.expressions) ?? [];
+
   return (
-    <div>
-      <Link to="/path" search={{ unit: unit.id }} className="text-sm font-semibold text-accent">← {unit.title}</Link>
-      <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
-      <h1 className="text-2xl">{section.title}</h1>
-      <p className="mt-1 text-sm text-muted">{section.goals[0]}</p>
-      <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
-        {([
-          { id: "grammar", title: "Grammar", description: "Understand the grammar used in this lesson.", Icon: GraduationCap },
-          { id: "learn", title: "Main Learning", description: "Learn through listening, recognition and guided practice.", Icon: BookOpen },
-          { id: "new-words", title: "New Words", description: "Explore the vocabulary in this lesson.", Icon: Library },
-          { id: "practice-with-ai", title: "Practice with AI", description: "Use what you learned in a guided conversation.", Icon: Sparkles },
-        ] as const).map(({ id, title, description, Icon }) => (
-          <Link key={id} to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: id }} className="group flex min-h-28 items-center gap-3 rounded-xl border border-line bg-card p-4 shadow-card transition-colors hover:border-accent hover:bg-paper">
-            <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent"><Icon className="size-6" aria-hidden="true" /></span>
-            <span className="min-w-0 flex-1">
-              <span className="block font-bold">{title}</span>
-              <span className="mt-1 block text-sm leading-5 text-muted">{description}</span>
-            </span>
-            <span className="text-muted transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1" aria-hidden="true">→</span>
-          </Link>
-        ))}
+    <div className="mx-auto grid max-w-3xl gap-5">
+      <div>
+        <Link to="/path" className="text-sm font-semibold text-accent">← {t("Roadmap")}</Link>
+        <p className="mt-3 text-sm text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
+        <h1 className="mt-1 text-2xl font-bold">{section.title}</h1>
+        <p className="mt-2 text-sm leading-6 text-muted">{section.goals[0] ?? section.task}</p>
       </div>
-      {next ? (
-        <Link to="/course/$sectionId" params={{ sectionId: next.id }} className="mt-4 inline-flex min-h-9 items-center rounded-full border border-line bg-card px-4 py-2 text-sm font-semibold shadow-sm hover:bg-paper">
-          {t("Next Section")}
+
+      <section className="rounded-2xl border border-line bg-card p-4 shadow-card">
+        <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2 font-semibold"><BookOpen className="size-5 text-accent" />{t("Section-based Learning")}</div>
+          <StateBadge state={learnState} />
+        </div>
+        <p className="mt-2 text-sm leading-6 text-muted">{t("Learn step by step through listening, speaking, language discovery and reading.")}</p>
+        <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "learn" }} className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-4 py-2 text-sm font-bold text-white">
+          <Play className="size-4" />{learnState === "in_progress" ? t("Continue Learning") : learnState === "completed" ? t("Review Learning") : t("Start Learning")}
         </Link>
-      ) : null}
+      </section>
+
+      <section className="grid gap-3 sm:grid-cols-2" aria-label={t("Lesson Content")}>
+        <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "grammar" }} className="flex min-h-24 items-center gap-3 rounded-xl border border-line bg-card p-4 shadow-card transition-colors hover:border-accent hover:bg-paper">
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent"><GraduationCap className="size-6" /></span>
+          <span className="min-w-0 flex-1"><span className="block font-bold">{t("Grammar")}</span><span className="mt-1 block text-xs text-muted">{t("Basic and optional Advanced explanations")}</span></span>
+        </Link>
+        <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "new-words" }} className="flex min-h-24 items-center gap-3 rounded-xl border border-line bg-card p-4 shadow-card transition-colors hover:border-accent hover:bg-paper">
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent"><Library className="size-6" /></span>
+          <span className="min-w-0 flex-1"><span className="block font-bold">{t("New Words")}</span><span className="mt-1 block text-xs text-muted">{t("Basic and optional Advanced vocabulary")}</span></span>
+        </Link>
+      </section>
+
+      <section className="rounded-2xl border border-line bg-card p-4 shadow-card">
+        <div className="flex items-center gap-2 font-semibold"><MessagesSquare className="size-5 text-accent" />{t("Expressions")}</div>
+        {expressions.length ? (
+          <div className="mt-3 grid gap-3">
+            {expressions.map((item, index) => <div key={`${item.title}-${index}`} className="border-s border-line ps-3">
+              <h3 className="font-semibold">{item.title}</h3>
+              <div className="mt-1 text-sm leading-6"><MarkdownContent text={item.body} lang="fr" /></div>
+            </div>)}
+          </div>
+        ) : (
+          <div className="mt-3 grid gap-2">
+            {section.phrases.slice(0, 8).map((phrase) => <div key={phrase.id} className="flex flex-wrap items-baseline justify-between gap-2 rounded-lg bg-paper p-3">
+              <strong lang="fr">{phrase.target}</strong><span className="text-sm text-muted">{phrase.source}</span>
+            </div>)}
+          </div>
+        )}
+      </section>
+
+      <section className={`rounded-2xl border p-4 ${core.state === "completed" ? "border-ok/40 bg-ok/5" : "border-line bg-card"}`}>
+        <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2 font-semibold"><Sparkles className="size-5 text-accent" />{t("Integrated Practice")}</div>
+          <StateBadge state={integratedState} />
+        </div>
+        <p className="mt-2 text-sm leading-6 text-muted">{t("Apply what you learned through guided practice, an independent challenge and a final assessment.")}</p>
+        {core.state === "completed" ? (
+          <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "integrated" }} className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-xl border border-accent bg-accent-soft px-4 py-2 text-sm font-bold text-accent">
+            <Sparkles className="size-4" />{integratedState === "in_progress" ? t("Continue Integrated Practice") : integratedState === "completed" ? t("Review Integrated Practice") : t("Start Integrated Practice")}
+          </Link>
+        ) : (
+          <p className="mt-3 text-xs font-medium text-muted">{t("Complete Section-based Learning to unlock Integrated Practice.")}</p>
+        )}
+      </section>
+
+      {next ? <Link to="/course/$sectionId" params={{ sectionId: next.id }} className="inline-flex min-h-11 items-center justify-center rounded-full border border-line bg-card px-5 text-sm font-semibold shadow-sm hover:bg-paper">{t("Next Lesson")}</Link> : null}
     </div>
   );
 }
