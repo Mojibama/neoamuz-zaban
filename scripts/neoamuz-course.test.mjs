@@ -46,6 +46,13 @@ test("the course file matches the authored document and expansion data", () => {
   }
 });
 
+test("expressions remain lesson-scoped and have English meanings", () => {
+  for (const section of sections) {
+    assert.ok(section.phrases.length, section.id);
+    for (const phrase of section.phrases) assert.ok(phrase.source?.trim(), `${section.id}: ${phrase.target}`);
+  }
+});
+
 test("Basic and Advanced New Words are assigned to individual lessons and stay within the A1 limit", () => {
   const language = JSON.parse(read("../content/source/a1-lesson-language.json"));
   const words = sections.flatMap((section) => [
