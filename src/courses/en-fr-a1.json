@@ -4,7 +4,7 @@
   "level": "A1",
   "source": "en",
   "target": "fr",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "origin": {
     "origin": "original",
     "createdBy": "Frenchie",
@@ -928,7 +928,7 @@
             "Être in the present tense: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Use être to identify yourself and other people.",
             "Simple affirmative sentence order: subject + verb + complement.",
             "Recognise aller in the everyday expressions Ça va ? and Comment allez-vous ?; learn these as complete conversational patterns before studying the full conjugation.",
-            "Use c'est to identify a person or thing and il est / elle est to describe or identify a person with a familiar adjective or profession; compare the patterns in context."
+            "Use être to identify yourself and other people; c'est, il est and elle est are introduced later with descriptions of people."
           ],
           "advanced": [
             "Ask short questions through intonation and with familiar question words such as comment. Recognise the difference between Ça va ? and Comment allez-vous ?",
@@ -1849,7 +1849,7 @@
         ],
         "grammar": {
           "basic": [
-            "s'appeler in the present: je m'appelle, tu t'appelles, il/elle s'appelle, nous nous appelons, vous vous appelez, ils/elles s'appellent. Focus first on the forms needed to ask and give names.",
+            "s'appeler in the present: je m'appelle, tu t'appelles and il/elle s'appelle. Meet other forms in fixed expressions; a full paradigm is not required yet.",
             "Reflexive pronouns me, te, se, nous and vous appear before the conjugated verb in s'appeler.",
             "Regular -ER verb parler in the present: je parle, tu parles, il/elle parle, nous parlons, vous parlez, ils/elles parlent. Use parler + language without an article: Je parle français.",
             "Venir in the present: je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent. Use venir de + place to say where someone comes from.",
@@ -2748,8 +2748,7 @@
             "Use un, une and des with familiar singular and plural family nouns; recognise grammatical gender and simple plural forms.",
             "Use possessive adjectives mon, ma and mes with family members: ma mère, mon frère, mes parents.",
             "Identify and describe people with c'est, il est and elle est; use familiar adjectives and basic masculine/feminine agreement.",
-            "Recognise grammatical gender in common nouns and use un / une for one countable item and des for plural countable items.",
-            "Form simple negative statements with ne…pas around the conjugated verb: Je n'ai pas de frère; Je ne suis pas…; introduce the change to de after negated avoir as a common pattern."
+            "Recognise grammatical gender in common nouns and use un / une for one countable item and des for plural countable items."
           ],
           "advanced": [
             "Use être and s'appeler to identify family members and give their names: C'est ma sœur; elle s'appelle…",
@@ -4705,7 +4704,7 @@
           "grammar": {
             "basic": [
               "Use the full present forms of manger and boire: je mange / bois, tu manges / bois, il/elle mange / boit, nous mangeons / buvons, vous mangez / buvez, ils/elles mangent / boivent.",
-              "Use du, de la and de l' with food and drink in affirmative statements; recognize these as partitive articles."
+              "Use du, de la, de l' and des with food and drink in affirmative statements; recognize these as partitive articles."
             ],
             "advanced": [
               "Distinguish a definite article (le / la / l' / les) for a general preference from a partitive article (du / de la / de l' / des) for an unspecified amount."
@@ -5068,11 +5067,11 @@
           ],
           "grammar": {
             "basic": [
-              "Use partitive articles du, de la, de l' and des.",
-              "Distinguish un/une from partitives for unspecified amounts."
+              "Use partitive articles du, de la, de l' and des; distinguish un/une from partitives for unspecified amounts.",
+              "Form a simple negative with ne…pas around the conjugated verb; after negation, du, de la, de l' and des usually become de/d': Je ne bois pas de café."
             ],
             "advanced": [
-              "After negation, partitive/indefinite articles usually change to de/d'; use beaucoup de, un peu de and assez de."
+              "Express quantity with beaucoup de, un peu de and assez de; use de after these quantity expressions."
             ]
           },
           "englishConnection": {
@@ -5314,12 +5313,13 @@
           ],
           "grammar": {
             "basic": [
-              "Habiter as a regular -ER verb: j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles habitent.",
+              "Habiter as a regular -ER verb: j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles habitent; the -ent ending is silent.",
               "Use habiter dans + type of home.",
               "Use il y a to say what a home contains; use un, une and des with familiar objects."
             ],
             "advanced": [
-              "Ask whether a room or object exists with Est-ce qu'il y a… ? and answer with Oui, il y a… / Non, il n'y a pas de…"
+              "Ask whether a room or object exists with Est-ce qu'il y a… ? and answer with Oui, il y a… / Non, il n'y a pas de…",
+              "Use il n'y a pas de to say that a room or home does not contain something."
             ]
           },
           "englishConnection": {
@@ -5695,7 +5695,8 @@
               "Use dans, sur, sous, devant and derrière for basic location."
             ],
             "advanced": [
-              "Place familiar adjectives with nouns and make basic gender and number agreement."
+              "Place familiar adjectives with nouns and make basic gender and number agreement.",
+              "Use possessives mon, ma, mes and ton, ta, tes with familiar rooms and household objects."
             ]
           },
           "englishConnection": {
@@ -8948,7 +8949,7 @@
             "Form the futur proche with a present form of aller + infinitive: Je vais sortir; Nous allons manger.",
             "Ask about and describe near-future plans with Qu'est-ce que tu vas faire ? and Je vais…",
             "Use familiar time expressions such as aujourd'hui, demain and samedi with a simple plan.",
-            "Use on as a common spoken subject meaning we / people in familiar expressions and plans."
+            "Recognize on se retrouve… as a common spoken meeting expression meaning ‘let's meet’; learn it as a fixed pattern here."
           ],
           "advanced": [
             "Make invitations with familiar patterns such as Tu veux venir ? and Est-ce que tu veux sortir ?; recycle vouloir from Unit 10.",
