@@ -149,6 +149,18 @@ export function buildCourse(markdown) {
       advanced: unit.sections.flatMap((section) => section.newWords?.advanced ?? []),
     };
   }
+  const allNewWords = units.flatMap((unit) => unit.sections.flatMap((section) => [
+    ...(section.newWords?.basic ?? []),
+    ...(section.newWords?.advanced ?? []),
+  ]));
+  if (allNewWords.length > lessonLanguage.wordLimit) {
+    throw new Error(`A1 New Words exceed the ${lessonLanguage.wordLimit}-word limit (${allNewWords.length}).`);
+  }
+  const normalizedWords = allNewWords.map((word) => word.fr.toLocaleLowerCase()
+    .replace(/^(un|une|le|la|les|l['’])\\s*/i, "").replace(/[’']/g, "'").trim());
+  if (new Set(normalizedWords).size !== normalizedWords.length) {
+    throw new Error("A1 New Words contain duplicate French entries.");
+  }
   const supplements = JSON.parse(readFileSync(new URL("../src/courses/ai-generated-a1-supplements.json", import.meta.url), "utf8"));
   const bySection = new Map();
   for (const lesson of supplements.lessons) {
