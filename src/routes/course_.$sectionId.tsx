@@ -11,7 +11,7 @@ import { useHydrated } from "@/lib/progress";
 
 export const Route = createFileRoute("/course_/$sectionId")({ component: SectionRoute });
 
-const ICONS = { learn: BookOpen, compare: Languages, listen: Ear, speak: Mic, practice: PenLine, review: ClipboardCheck, reallife: MessagesSquare };
+const ICONS = { learn: BookOpen, compare: Languages, listen: Ear, speak: Mic, practice: PenLine, review: ClipboardCheck, reallife: MessagesSquare, integrated: Sparkles };
 
 function SectionRoute() {
   const hydrated = useHydrated();
@@ -50,7 +50,15 @@ function SectionPage({ sectionId }: { sectionId: string }) {
             );
           })}
         </ul>
-        {next ? (
+        <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "integrated" }} className="mt-3 flex min-h-24 items-center gap-3 rounded-xl border border-accent/40 bg-card p-4 shadow-card transition-colors hover:border-accent hover:bg-paper">
+        <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent"><Sparkles className="size-6" aria-hidden="true" /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold">Integrated Practice</span>
+          <span className="mt-1 block text-sm leading-5 text-muted">Combine what you learned in guided practice, an independent challenge and a final assessment.</span>
+        </span>
+        <StateBadge state={activityState(record, section.id, "integrated")} />
+      </Link>
+      {next ? (
           <Link to="/course/$sectionId" params={{ sectionId: next.id }} className="mt-4 inline-flex min-h-9 items-center rounded-full border border-line bg-card px-4 py-2 text-sm font-semibold shadow-sm hover:bg-paper">
             {t("Next Section")}
           </Link>
