@@ -73,11 +73,14 @@ function lessonPracticeItems(section: Section): LessonPracticeItem[] {
   const expressions = section.phrases.map((phrase) => ({
     id: phrase.id, target: phrase.target, meaning: phrase.source ?? "",
   }));
-  const seen = new Set<string>();
+  const seenTargets = new Set<string>();
+  const seenMeanings = new Set<string>();
   return [...words, ...expressions].filter((item) => {
-    const key = item.target.toLocaleLowerCase().trim();
-    if (!item.meaning.trim() || seen.has(key)) return false;
-    seen.add(key);
+    const target = item.target.toLocaleLowerCase().trim();
+    const meaning = item.meaning.toLocaleLowerCase().trim();
+    if (!meaning || seenTargets.has(target) || seenMeanings.has(meaning)) return false;
+    seenTargets.add(target);
+    seenMeanings.add(meaning);
     return true;
   });
 }
