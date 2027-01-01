@@ -7,7 +7,7 @@ import { VocabularyCards } from "@/components/course/vocabulary-cards";
 import type { AiContext } from "@/lib/ai/prompt";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
-import { activityName, activitiesOf, activityState, sectionSummary, type Activity } from "@/core/course/progress";
+import { activityName, activitiesOf, activityState, allSections, sectionSummary, type Activity } from "@/core/course/progress";
 import { progressRepository } from "@/data/repositories/progress";
 import { sectionContext } from "@/core/course/context";
 import { levels, usePath } from "@/lib/learning";
@@ -31,8 +31,12 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: Ac
     ? sectionContext(course, unit, section, record, levels(path, profile), activity as Activity)
     : null;
   const lessonPart = activity === "grammar" || activity === "new-words" || activity === "practice-with-ai";
+  const lessons = course ? allSections(course) : [];
+  const lessonIndex = section ? lessons.findIndex((lesson) => lesson.id === section.id) : -1;
+  const previous = lessonIndex > 0 ? lessons[lessonIndex - 1] : null;
+  const lessonLocked = Boolean(section && !lessonPart && previous && sectionSummary(record, previous).state !== "completed");
   const integratedLocked = Boolean(section && activity === "integrated" && sectionSummary(record, section).state !== "completed");
-  const exists = Boolean(section && !integratedLocked && (lessonPart || activitiesOf(section).includes(activity)));
+  const exists = Boolean(section && !lessonLocked && !integratedLocked && (lessonPart || activitiesOf(section).includes(activity)));
   useEffect(() => {
     window.scrollTo(0, 0);
     if (!unit || !section || !exists) return;
@@ -41,6 +45,8 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: Ac
   }, [unit, section, exists, activity, lessonPart]);
   if (!course || !unit || !section)
     return <EmptyState title={t("This activity was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
+  if (lessonLocked)
+    return <EmptyState title={t("Complete the previous lesson to unlock this activity.")}><Link to="/path" className="font-semibold text-accent">{t("Back to Roadmap")}</Link></EmptyState>;
   if (integratedLocked)
     return <EmptyState title={t("Complete Section-based Learning to unlock Integrated Practice.")}><Link to="/course/$sectionId/$activity" params={{ sectionId, activity: "learn" }} className="font-semibold text-accent">{t("Continue Learning")}</Link></EmptyState>;
   if (!exists)
