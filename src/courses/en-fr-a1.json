@@ -4,7 +4,7 @@
   "level": "A1",
   "source": "en",
   "target": "fr",
-  "version": "1.6.4",
+  "version": "1.6.5",
   "origin": {
     "origin": "original",
     "createdBy": "Frenchie",
@@ -248,11 +248,10 @@
             "basic": [
               "Subject pronouns je and tu; matching subject and être forms.",
               "Être present: je suis and tu es.",
-              "Affirmative order: subject + verb + complement."
+              "Affirmative order: subject + verb + complement.",
+              "Choose an appropriate familiar or polite greeting and closing; recognise bonjour, bonsoir, salut and au revoir."
             ],
-            "advanced": [
-              "Use bonjour, bonsoir and salut according to time and level of formality; recognize enchanté / enchantée as agreement with the speaker."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -465,11 +464,10 @@
             "basic": [
               "Subject pronouns je, tu, il, elle, nous, vous, ils and elles; match each subject with être.",
               "Être present: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.",
-              "Affirmative order: subject + être + complement."
+              "Affirmative order: subject + être + complement.",
+              "Choose tu for one person you know and vous for a polite interaction or more than one person."
             ],
-            "advanced": [
-              "Choose tu for an informal singular interaction and vous for a polite interaction or more than one person."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -670,7 +668,8 @@
           ],
           "grammar": {
             "basic": [
-              "Recognise aller in the fixed expressions Ça va ? and Comment allez-vous ?; no full conjugation yet."
+              "Recognise aller in the fixed expressions Ça va ? and Comment allez-vous ?; no full conjugation yet.",
+              "Ask how someone is with Ça va ? or Comment allez-vous ? and answer with a short familiar response."
             ],
             "advanced": [
               "Ask short questions through intonation and with comment."
@@ -871,12 +870,10 @@
           "grammar": {
             "basic": [
               "Review subject pronouns and être in short affirmative identity statements.",
-              "Recognize aller in Ça va ? and Comment allez-vous ? as fixed conversational patterns; do not learn the full conjugation yet."
+              "Recognize aller in Ça va ? and Comment allez-vous ? as fixed conversational patterns; do not learn the full conjugation yet.",
+              "Use tu or vous according to the relationship and number of people; combine familiar questions and greetings in a short exchange."
             ],
-            "advanced": [
-              "Choose tu or vous according to the relationship and number of people.",
-              "Combine intonation questions and familiar question patterns with greetings and closings."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
@@ -928,13 +925,12 @@
             "Être in the present tense: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Use être to identify yourself and other people.",
             "Simple affirmative sentence order: subject + verb + complement.",
             "Recognise aller in the everyday expressions Ça va ? and Comment allez-vous ?; learn these as complete conversational patterns before studying the full conjugation.",
-            "Use être to identify yourself and other people; c'est, il est and elle est are introduced later with descriptions of people."
-          ],
-          "advanced": [
-            "Ask short questions through intonation and with familiar question words such as comment. Recognise the difference between Ça va ? and Comment allez-vous ?",
+            "Use être to identify yourself and other people; c'est, il est and elle est are introduced later with descriptions of people.",
             "Choose tu for an informal singular interaction and vous for a polite interaction or more than one person.",
-            "Use greeting and closing expressions according to context: bonjour, bonsoir, salut and au revoir; recognise the masculine and feminine spelling of enchanté(e)."
-          ]
+            "Ask and answer familiar questions through intonation and with comment; recognise Ça va ? and Comment allez-vous ? as useful spoken patterns.",
+            "Choose bonjour, bonsoir, salut and au revoir according to the situation; recognise enchanté / enchantée as agreement with the speaker."
+          ],
+          "advanced": []
         },
         "newWords": {
           "basic": [
@@ -1188,11 +1184,10 @@
           "grammar": {
             "basic": [
               "s'appeler in the present: je m'appelle, tu t'appelles, il/elle s'appelle.",
-              "Reflexive pronouns me, te and se before the conjugated verb; me becomes m' before a vowel."
+              "Reflexive pronouns me, te and se before the conjugated verb; me becomes m' before a vowel.",
+              "Ask for and give a name with Comment tu t'appelles ? / Je m'appelle…; recognise the polite fixed question Comment vous appelez-vous ?"
             ],
-            "advanced": [
-              "Ask for a name with Comment tu t'appelles ? and the polite inversion pattern Comment vous appelez-vous ?; answer with Je m'appelle…"
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
@@ -1383,11 +1378,10 @@
           "grammar": {
             "basic": [
               "Regular -ER verb parler in the present: je parle, tu parles, il/elle parle; notice the spoken similarity of singular forms.",
-              "Use parler + language without an article: Je parle français."
+              "Use parler + language without an article: Je parle français.",
+              "Ask about a language with Tu parles… ? and answer with Je parle…; use familiar subject forms."
             ],
-            "advanced": [
-              "Extend parler to nous, vous and ils/elles in short exchanges; ask about languages with Quelles langues parles-tu ?"
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -1588,11 +1582,10 @@
           "grammar": {
             "basic": [
               "Venir in the present: je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent.",
-              "Use venir de + place to give an origin."
+              "Use venir de + place to give an origin.",
+              "Ask Tu viens d'où ? and answer with Je viens de…; use de, du, de la, de l' and des with familiar place names."
             ],
-            "advanced": [
-              "Ask Tu viens d'où ? / D'où venez-vous ? and use de / du / de la / de l' / des with familiar place names."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -1853,11 +1846,12 @@
             "Reflexive pronouns me, te, se, nous and vous appear before the conjugated verb in s'appeler.",
             "Regular -ER verb parler in the present: je parle, tu parles, il/elle parle, nous parlons, vous parlez, ils/elles parlent. Use parler + language without an article: Je parle français.",
             "Venir in the present: je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent. Use venir de + place to say where someone comes from.",
-            "Use est-ce que and familiar intonation questions to ask for personal information; keep inversion limited to memorised polite patterns already introduced."
+            "Use est-ce que and familiar intonation questions to ask for personal information; keep inversion limited to memorised polite patterns already introduced.",
+            "Ask and answer about a name with Comment tu t'appelles ? / Je m'appelle…; recognise Comment vous appelez-vous ? as a polite fixed expression.",
+            "Ask where someone comes from with Tu viens d'où ? and answer with Je viens de…; use de, du, de la, de l' and des with familiar place names.",
+            "Ask which language someone speaks with Tu parles… ? or Vous parlez… ? using familiar forms of parler."
           ],
           "advanced": [
-            "Ask for a name with Comment tu t'appelles ? and the polite fixed pattern Comment vous appelez-vous ?; answer with Je m'appelle…",
-            "Ask where someone comes from with Tu viens d'où ? or D'où venez-vous ? and answer with Je viens de… / du… / des… according to the place name.",
             "Ask how a name is written with Comment ça s'écrit ? and use épeler as a practical expression for spelling names; give simple details with donner."
           ]
         },
@@ -2483,11 +2477,10 @@
           ],
           "grammar": {
             "basic": [
-              "Use c'est, il est and elle est to identify and describe people."
+              "Use c'est, il est and elle est to identify and describe people.",
+              "Use c'est + family relationship and il/elle s'appelle… to identify a family member by name."
             ],
-            "advanced": [
-              "Use être and s'appeler to identify family members: C'est ma sœur; elle s'appelle…"
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
@@ -2748,10 +2741,10 @@
             "Use un, une and des with familiar singular and plural family nouns; recognise grammatical gender and simple plural forms.",
             "Use possessive adjectives mon, ma and mes with family members: ma mère, mon frère, mes parents.",
             "Identify and describe people with c'est, il est and elle est; use familiar adjectives and basic masculine/feminine agreement.",
-            "Recognise grammatical gender in common nouns and use un / une for one countable item and des for plural countable items."
+            "Recognise grammatical gender in common nouns and use un / une for one countable item and des for plural countable items.",
+            "Use c'est + family relationship and il/elle s'appelle… to identify a family member by name."
           ],
           "advanced": [
-            "Use être and s'appeler to identify family members and give their names: C'est ma sœur; elle s'appelle…",
             "Use décrire with a small set of familiar adjectives to give a short description of a person.",
             "Use ressembler à + person and vivre avec + person as useful fixed patterns; do not introduce complex object-pronoun grammar."
           ]
@@ -2974,11 +2967,10 @@
           "grammar": {
             "basic": [
               "Recognise reflexive verbs; place the reflexive pronoun before the conjugated verb.",
-              "Se réveiller: je me réveille, tu te réveilles, il/elle se réveille, nous nous réveillons."
+              "Se réveiller: je me réveille, tu te réveilles, il/elle se réveille, nous nous réveillons.",
+              "Ask and answer when someone wakes up with À quelle heure… ? and à + time."
             ],
-            "advanced": [
-              "Ask and answer À quelle heure tu te réveilles ? using à + time."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
@@ -3155,11 +3147,10 @@
           "grammar": {
             "basic": [
               "Se lever: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils/elles se lèvent.",
-              "Notice the e → è spelling change."
+              "Notice the e → è spelling change.",
+              "Ask and answer when someone gets up with À quelle heure… ? and à + time."
             ],
-            "advanced": [
-              "Ask and answer À quelle heure tu te lèves ? and distinguish the spelling pattern lève / levez."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -4060,11 +4051,10 @@
           "grammar": {
             "basic": [
               "Aimer + infinitive: J'aime lire; the second verb stays infinitive.",
-              "Préférer present; notice the accent change."
+              "Préférer present; notice the accent change.",
+              "Ask which of two options someone prefers with Tu préfères… ? and compare them with ou."
             ],
-            "advanced": [
-              "Ask preferences with Tu préfères… ? and compare options with ou."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -4255,11 +4245,10 @@
           ],
           "grammar": {
             "basic": [
-              "Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse."
+              "Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse.",
+              "Ask and answer a simple activity question using familiar faire expressions."
             ],
-            "advanced": [
-              "Ask and answer Qu'est-ce que tu fais comme activité ? using familiar activity expressions with faire."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
@@ -4510,7 +4499,8 @@
             "Aimer + noun: J'aime la musique. Keep the appropriate article before a noun.",
             "Aimer + infinitive: J'aime lire. The second verb stays in the infinitive.",
             "Préférer in the present: je préfère, tu préfères, il/elle préfère, nous préférons, vous préférez, ils/elles préfèrent. Notice the accent change.",
-            "Ask about preferences with Tu préfères… ? and compare two options with ou."
+            "Ask about preferences with Tu préfères… ? and compare two options with ou.",
+            "Use faire du, de la, de l' and des with familiar activities such as faire du sport and faire de la danse."
           ],
           "advanced": [
             "Adorer and détester follow the same basic sentence patterns as aimer: J'adore…; Je déteste…",
@@ -5315,11 +5305,10 @@
             "basic": [
               "Habiter as a regular -ER verb: j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles habitent; the -ent ending is silent.",
               "Use habiter dans + type of home.",
-              "Use il y a to say what a home contains; use un, une and des with familiar objects."
+              "Use il y a to say what a home contains; use un, une and des with familiar objects.",
+              "Ask whether a room or object is present with Est-ce qu'il y a… ?; answer with Oui, il y a… / Non, il n'y a pas de…"
             ],
-            "advanced": [
-              "Ask whether a room or object exists with Est-ce qu'il y a… ? and answer with Oui, il y a… / Non, il n'y a pas de…"
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -5691,11 +5680,11 @@
           ],
           "grammar": {
             "basic": [
-              "Use dans, sur, sous, devant and derrière for basic location."
+              "Use dans, sur, sous, devant and derrière for basic location.",
+              "Use mon, ma and mes with familiar rooms and household objects."
             ],
             "advanced": [
-              "Place familiar adjectives with nouns and make basic gender and number agreement.",
-              "Use possessives mon, ma, mes and ton, ta, tes with familiar rooms and household objects."
+              "Place familiar adjectives with nouns and make basic gender and number agreement."
             ]
           },
           "englishConnection": {
@@ -5750,7 +5739,9 @@
             "Use il y a to say that something exists or is present: Dans ma maison, il y a une cuisine.",
             "Use basic location prepositions: dans, sur, sous, devant and derrière.",
             "Use the full present-tense forms of regular -ER verbs with habiter as the model; identify the silent -ent ending in ils/elles.",
-            "Use il y a / il n'y a pas de to say what is or is not in a room."
+            "Use il y a / il n'y a pas de to say what is or is not in a room.",
+            "Ask whether a room or object is present with Est-ce qu'il y a… ? and answer with Oui, il y a… / Non, il n'y a pas de…",
+            "Use mon, ma and mes with familiar rooms and household objects to describe your home."
           ],
           "advanced": [
             "Use possessive adjectives mon, ma, mes and ton, ta, tes to talk about a home and its rooms.",
@@ -5924,11 +5915,10 @@
           "grammar": {
             "basic": [
               "Use familiar place names with the fixed movement pattern aller à + place: Je vais à la gare; Je vais au supermarché.",
-              "Recognize je vais and tu vas in short destination statements; no full aller paradigm is introduced here."
+              "Recognize je vais and tu vas in short destination statements; no full aller paradigm is introduced here.",
+              "Use à la, à l', au and aux with familiar destinations; recognise au and aux as contractions."
             ],
-            "advanced": [
-              "Choose à la, à l', au and aux with familiar place names; recognize au as the contraction of à + le."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -6045,11 +6035,10 @@
           ],
           "grammar": {
             "basic": [
-              "Ask Où est… ?; understand à côté de, près de and loin de."
+              "Ask Où est… ?; understand à côté de, près de and loin de.",
+              "Ask Où est… ? for one place and Où sont… ? for more than one place."
             ],
-            "advanced": [
-              "Ask Où sont… ? and give a short plural location answer with sont and familiar location prepositions."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -6372,7 +6361,8 @@
             "Use common transport patterns: en bus, en train, en métro; use à pied for walking.",
             "Recognise and use common imperative forms for short directions: Tournez à gauche; Traversez la rue; Prenez la première rue.",
             "Use à + definite article with familiar destinations: à la, à l', au (= à + le) and aux (= à + les).",
-            "Use Où est… ? for a singular place and Où sont… ? for plural places."
+            "Use Où est… ? for a singular place and Où sont… ? for plural places.",
+            "Use à la, à l', au and aux with familiar destinations; recognise au and aux as contractions."
           ],
           "advanced": [
             "Combine imperative forms into a short route and use à gauche, à droite, tout droit, au coin de and jusqu'à to make directions clear.",
@@ -6807,11 +6797,10 @@
           ],
           "grammar": {
             "basic": [
-              "Demonstrative adjectives ce, cet, cette and ces to identify an item."
+              "Demonstrative adjectives ce, cet, cette and ces to identify an item.",
+              "Use familiar colour and size words with clothing nouns and make basic masculine/feminine agreement where needed."
             ],
-            "advanced": [
-              "Place familiar colour and size adjectives with nouns and make basic agreement."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -7008,7 +6997,8 @@
             "Ask and answer about price with Combien ça coûte ? and Ça coûte… euros.",
             "Use numbers and euro amounts to understand and say simple prices.",
             "Use demonstrative adjectives ce, cet, cette and ces to identify an item: ce pantalon, cette veste, ces chaussures.",
-            "Recognise common adjective agreement for colour and size words, including masculine/feminine and singular/plural forms."
+            "Recognise common adjective agreement for colour and size words, including masculine/feminine and singular/plural forms.",
+            "Use familiar colour and size words to identify or describe an item, with basic adjective agreement."
           ],
           "advanced": [
             "Place familiar colour and size adjectives with nouns and make basic agreement where needed.",
@@ -7176,11 +7166,10 @@
           "grammar": {
             "basic": [
               "Pouvoir in the present: je peux, tu peux, il/elle peut, nous pouvons, vous pouvez, ils/elles peuvent.",
-              "Use pouvoir + infinitive for ability or possibility."
+              "Use pouvoir + infinitive for ability or possibility.",
+              "Ask a simple pouvoir question through intonation, such as Tu peux m'aider ? or Vous pouvez répéter ?."
             ],
-            "advanced": [
-              "Use pouvoir in a polite question with intonation and answer with a short affirmative or negative response."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -7446,11 +7435,10 @@
           ],
           "grammar": {
             "basic": [
-              "After pouvoir, vouloir and devoir, the next verb stays infinitive."
+              "After pouvoir, vouloir and devoir, the next verb stays infinitive.",
+              "Ask permission with Je peux… ? or C'est possible ? using familiar intonation patterns."
             ],
-            "advanced": [
-              "Form questions with est-ce que: Est-ce que tu peux m'aider ? / Est-ce que je peux entrer ?"
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
@@ -7585,11 +7573,10 @@
           ],
           "grammar": {
             "basic": [
-              "Make negative modal sentences with ne…pas around the conjugated verb."
+              "Make negative modal sentences with ne…pas around the conjugated verb.",
+              "Use practical requests such as Vous pouvez répéter ? and Parlez plus lentement, s'il vous plaît as memorised expressions."
             ],
-            "advanced": [
-              "Use polite request patterns with s'il vous plaît and Vous pouvez répéter ?; treat as practical expressions."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
@@ -7650,7 +7637,9 @@
             "Vouloir in the present: je veux, tu veux, il/elle veut, nous voulons, vous voulez, ils/elles veulent. Use vouloir + infinitive to express a want.",
             "Devoir in the present: je dois, tu dois, il/elle doit, nous devons, vous devez, ils/elles doivent. Use devoir + infinitive for obligation or need.",
             "After pouvoir, vouloir and devoir, the next verb stays in the infinitive: Je peux venir; Je veux apprendre; Je dois partir.",
-            "Recognise the full present-tense forms of pouvoir, vouloir and devoir, including il/elle and ils/elles forms, and use each with an infinitive."
+            "Recognise the full present-tense forms of pouvoir, vouloir and devoir, including il/elle and ils/elles forms, and use each with an infinitive.",
+            "Ask simple questions with pouvoir, vouloir and devoir through intonation; use short yes/no answers.",
+            "Use survival requests such as Vous pouvez répéter ? and Parlez plus lentement, s'il vous plaît as memorised expressions."
           ],
           "advanced": [
             "Form questions with est-ce que: Est-ce que tu peux m'aider ? and Est-ce que je peux entrer ?",
@@ -7812,11 +7801,10 @@
           "grammar": {
             "basic": [
               "Describe weather with il fait + adjective: il fait chaud, il fait froid.",
-              "Use il pleut and il neige as fixed expressions."
+              "Use il pleut and il neige as fixed expressions.",
+              "Ask about the weather with Quel temps fait-il ? and answer with il fait, il pleut or il neige."
             ],
-            "advanced": [
-              "Ask about the weather with Quel temps fait-il ? and answer with familiar il fait / il pleut / il neige expressions."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
@@ -8240,7 +8228,8 @@
             "Use porter to say what someone wears and mettre to say what someone puts on.",
             "Describe the weather with il fait + adjective: il fait chaud, il fait froid.",
             "Use il pleut and il neige as fixed weather expressions.",
-            "Recognise the full present-tense forms of porter and mettre, including il/elle, vous and ils/elles forms."
+            "Recognise the full present-tense forms of porter and mettre, including il/elle, vous and ils/elles forms.",
+            "Ask about the weather with Quel temps fait-il ? and answer with familiar il fait / il pleut / il neige expressions."
           ],
           "advanced": [
             "Use common clothing nouns with articles and familiar adjectives; make basic adjective agreement where needed.",
@@ -8556,7 +8545,8 @@
           "grammar": {
             "basic": [
               "Use à + time and familiar place expressions such as devant le café.",
-              "Recognize On se retrouve… as a fixed meeting expression; do not teach a full se retrouver conjugation."
+              "Recognize On se retrouve… as a fixed meeting expression; do not teach a full se retrouver conjugation.",
+              "Ask whether a suggested time or place works with Ça te va ? and answer Oui, ça me va."
             ],
             "advanced": [
               "Ask and answer about meeting time and place; confirm an arrangement with Ça te va ? / Oui, ça me va."
@@ -8699,11 +8689,10 @@
           "grammar": {
             "basic": [
               "Use aujourd'hui, demain and samedi with a simple plan.",
-              "Suggest a time with à + time and a place with à / au + place."
+              "Suggest a time with à + time and a place with à / au + place.",
+              "Make a simple invitation with Tu veux venir… ? and accept or decline with a short familiar response."
             ],
-            "advanced": [
-              "Suggest a time and place in a short arrangement exchange."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -8876,11 +8865,10 @@
           ],
           "grammar": {
             "basic": [
-              "Combine familiar question and answer patterns in a complete everyday exchange."
+              "Combine familiar question and answer patterns in a complete everyday exchange.",
+              "Make, accept or decline a simple invitation and agree on a time and place using familiar patterns."
             ],
-            "advanced": [
-              "Make invitations with Tu veux venir ?; accept or decline with Oui, avec plaisir / D'accord / Désolé(e), je ne peux pas; recycle vouloir from Unit 10."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "review",
@@ -8948,11 +8936,11 @@
             "Form the futur proche with a present form of aller + infinitive: Je vais sortir; Nous allons manger.",
             "Ask about and describe near-future plans with Qu'est-ce que tu vas faire ? and Je vais…",
             "Use familiar time expressions such as aujourd'hui, demain and samedi with a simple plan.",
-            "Recognize on se retrouve… as a common spoken meeting expression meaning ‘let's meet’; learn it as a fixed pattern here."
+            "Recognize on se retrouve… as a common spoken meeting expression meaning ‘let's meet’; learn it as a fixed pattern here.",
+            "Invite someone with Tu veux venir… ?; accept with Oui, avec plaisir / D'accord or decline with Désolé(e), je ne peux pas.",
+            "Confirm a suggested time or place with Ça te va ? / Oui, ça me va."
           ],
           "advanced": [
-            "Make invitations with familiar patterns such as Tu veux venir ? and Est-ce que tu veux sortir ?; recycle vouloir from Unit 10.",
-            "Accept or decline an invitation with short expressions: Oui, avec plaisir; D'accord; Désolé(e), je ne peux pas.",
             "Suggest a time and place with à + time and à / au + place; recycle the question patterns and verbs from earlier units."
           ]
         },
