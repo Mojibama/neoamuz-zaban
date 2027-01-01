@@ -379,19 +379,14 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
 }
 
 function ListenSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const [revealed, setRevealed] = useState(false);
   const supplemental = section.supplemental ?? [];
   const label = (title: string) => title.split("—").at(-1)?.trim() || title;
   const expandedVocabulary = supplemental.flatMap((lesson) => lesson.vocabulary.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const slides = [
-    ...section.phrases.map((p) => (
-      <Card key={p.id}>
-        <p className="text-xs font-semibold uppercase tracking-wide text-muted">{t("Listen")}</p>
-        <p lang={course.target} dir="auto" className="mt-3 text-2xl font-semibold">{p.target}</p>
-        {p.source ? <p lang={course.source} dir="auto" className="mt-2 text-muted">{p.source}</p> : null}
-        <ListenButton text={p.target} code={course.target} />
-      </Card>
-    )),
+    <ListenFirstCard key="listen-first" course={course} section={section} />,
+    ...(section.dialogue.length ? [<Card key="transcript"><h2 className="text-lg">{t("Conversation transcript")}</h2><Dialogue course={course} section={section} hidden={!revealed} /><Button className="mt-3 w-full" size="sm" variant="secondary" onClick={() => setRevealed((value) => !value)}>{revealed ? t("Hide transcript") : t("Reveal transcript")}</Button></Card>] : []),
     ...(expandedVocabulary.length ? [<SupplementalBlocks key="listen-vocabulary" title="Expanded vocabulary" blocks={expandedVocabulary} lang={course.target} />] : []),
     ...(expandedExpressions.length ? [<SupplementalBlocks key="listen-expressions" title="Useful expressions" blocks={expandedExpressions} lang={course.target} />] : []),
     <div key="finish" className="grid gap-3">
@@ -399,7 +394,7 @@ function ListenSlides({ course, unit, section, done, context, onBack }: Props & 
       <AiPractice context={context} activity="review" />
     </div>,
   ];
-  return <SlideDeck title={t("Listen")} slides={slides} storageKey={`${section.id}/listen`} onBack={onBack} />;
+  return <SlideDeck title={t("Listen")} slides={slides} storageKey={`${section.id}/listen-v2`} onBack={onBack} />;
 }
 
 function SpeakSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
