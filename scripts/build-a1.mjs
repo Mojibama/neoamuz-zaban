@@ -138,13 +138,19 @@ export function buildCourse(markdown) {
     if (expansion.readings[lessonId]) section.reading = expansion.readings[lessonId];
   }
   units.push(...expansion.newUnits);
+  const supplements = JSON.parse(readFileSync(new URL("../src/courses/ai-generated-a1-supplements.json", import.meta.url), "utf8"));
+  const bySection = new Map(supplements.lessons.map((lesson) => [lesson.sectionId, lesson]));
+  for (const unit of units) for (const section of unit.sections) {
+    const supplemental = bySection.get(section.id);
+    if (supplemental) section.supplemental = [supplemental];
+  }
   return {
     id: "en-fr-a1",
     pathId: "en-fr",
     level: "A1",
     source: "en",
     target: "fr",
-    version: markdown.match(/\*\*Version:\*\* (\S+)/)[1],
+    version: expansion.courseVersion,
     origin: { origin: "original", createdBy: "Frenchie", license: "proprietary", commercialUseAllowed: true, adaptedFrom: null, audioPurpose: "listening-and-repetition", pronunciationAssessment: "not_supported" },
     clusters: [
       ...CLUSTERS,

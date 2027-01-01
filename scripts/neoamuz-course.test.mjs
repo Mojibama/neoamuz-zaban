@@ -27,8 +27,8 @@ test("the original NeoAmuz A1 course is the active bundled course", () => {
   assert.equal(path.bundledCourse, true);
 });
 
-test("12 units, 48 lessons, stable ids", () => {
-  assert.equal(course.units.length, 12);
+test("15 units, 60 lessons, stable ids", () => {
+  assert.equal(course.units.length, 15);
   assert.deepEqual(sections.flatMap((s) => s.lessons), course.units.flatMap((u) => [1, 2, 3, 4].map((l) => `${u.id}-l0${l}`)));
   const ids = sections.flatMap((s) => [s.id, ...s.phrases.map((p) => p.id), ...s.dialogue.map((d) => d.id), ...s.exercises.map((e) => e.id)]);
   assert.equal(new Set(ids).size, ids.length);
