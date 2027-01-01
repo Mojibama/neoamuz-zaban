@@ -439,16 +439,12 @@ function LearnSlides({ course, unit, section, done, onBack }: Props & { done: bo
   const expandedObjectives = supplemental.flatMap((lesson) => lesson.objectives.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedSlides = supplemental.flatMap((lesson) => lesson.slides.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedGrammar = supplemental.flatMap((lesson) => lesson.grammar.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
-  const expandedVocabulary = supplemental.flatMap((lesson) => lesson.vocabulary.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
-  const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   // Units 1–5 use the authored four-stage learning sequence as the complete Main Learning flow.
   // Do not prepend legacy objectives or append the old grammar/vocabulary/activity blocks here.
   if (/^a1-u0[1-5]-l\d{2}-s$/.test(section.id) && expandedSlides.length === 4) {
-    const listeningAlreadyFirst = /listen/i.test(expandedSlides[0]?.title ?? "");
-    const speakingAlreadySecond = /speak/i.test(expandedSlides[1]?.title ?? "");
     const slides = [
-      ...(!listeningAlreadyFirst ? [<ListeningPracticeCard key="listening-practice" course={course} section={section} />] : []),
-      ...(!speakingAlreadySecond ? [<RecognitionPracticeCard key="recognition-practice" section={section} />] : []),
+      <ListeningPracticeCard key="listening-practice" course={course} section={section} />,
+      <RecognitionPracticeCard key="recognition-practice" section={section} />,
       ...expandedSlides.map((slide, i) => (
         <Card key={`four-part-slide-${i}`}>
           <p className="text-xs font-semibold uppercase tracking-wide text-accent">Main Learning · {i + 1}/4</p>
@@ -463,12 +459,12 @@ function LearnSlides({ course, unit, section, done, onBack }: Props & { done: bo
       )),
     ];
     if (section.reading) slides.push(<ReadingCard key="independent-reading" reading={section.reading} />);
-    return <SlideDeck title={t("Main Learning")} slides={slides} storageKey={`${section.id}/main-learning-v4`} onBack={onBack} />;
+    return <SlideDeck title={t("Main Learning")} slides={slides} storageKey={`${section.id}/main-learning-v5`} onBack={onBack} />;
   }
 
   const slides = [
-    <ListenFirstCard key="listen-first" course={course} section={section} />,
-    <SpeakingWarmupCard key="speaking-warmup" course={course} section={section} />,
+    <ListeningPracticeCard key="listening-practice" course={course} section={section} />,
+    <RecognitionPracticeCard key="recognition-practice" section={section} />,
     ...(section.reading ? [<ReadingCard key="independent-reading" reading={section.reading} />] : []),
     ...(section.goals.length ? [<Card key="goals"><h2 className="text-lg">{t("You will be able to")}</h2><ul className="mt-2 list-disc ps-5 text-sm">{section.goals.map((g) => <li key={g}><RichText text={g} lang={course.target} /></li>)}</ul></Card>] : []),
     ...(expandedObjectives.length ? [<SupplementalBlocks key="expanded-objectives" title="Expanded learning objectives" blocks={expandedObjectives} lang={course.target} />] : []),
@@ -483,24 +479,19 @@ function LearnSlides({ course, unit, section, done, onBack }: Props & { done: bo
       <DoneButton unit={unit} section={section} activity="learn" done={done} />
     </div>,
   ];
-  return <SlideDeck title={section.title} slides={slides} storageKey={`${section.id}/learn`} onBack={onBack} />;
+  return <SlideDeck title={section.title} slides={slides} storageKey={`${section.id}/learn-v2`} onBack={onBack} />;
 }
 
 function ListenSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
-  const supplemental = section.supplemental ?? [];
-  const label = (title: string) => title.split("—").at(-1)?.trim() || title;
-  const expandedVocabulary = supplemental.flatMap((lesson) => lesson.vocabulary.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
-  const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const slides = [
-    <ListenFirstCard key="listen-first" course={course} section={section} />,
-    ...(expandedVocabulary.length ? [<SupplementalBlocks key="listen-vocabulary" title="Expanded vocabulary" blocks={expandedVocabulary} lang={course.target} />] : []),
-    ...(expandedExpressions.length ? [<SupplementalBlocks key="listen-expressions" title="Useful expressions" blocks={expandedExpressions} lang={course.target} />] : []),
+    <ListeningPracticeCard key="listening-practice" course={course} section={section} />,
+    <RecognitionPracticeCard key="recognition-practice" section={section} />,
     <div key="finish" className="grid gap-3">
       <DoneButton unit={unit} section={section} activity="listen" done={done} />
       <AiPractice context={context} activity="review" />
     </div>,
   ];
-  return <SlideDeck title={t("Listen")} slides={slides} storageKey={`${section.id}/listen-v2`} onBack={onBack} />;
+  return <SlideDeck title={t("Listen")} slides={slides} storageKey={`${section.id}/listen-v3`} onBack={onBack} />;
 }
 
 function SpeakSlides({ course, unit, section, done, onBack }: Props & { done: boolean; context: () => AiContext }) {
