@@ -4,7 +4,7 @@ import type { Course, Exercise, Section, Unit } from "./types.ts";
 
 export const ACTIVITIES = ["learn", "compare", "listen", "speak", "practice", "review", "reallife", "integrated"] as const;
 export type Activity = (typeof ACTIVITIES)[number];
-export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Speaking", practice: "Write", review: "Review", reallife: "Real-life Use", integrated: "Integrated Practice" };
+export const ACTIVITY_NAMES: Record<Activity, string> = { learn: "Learning", compare: "Compare", listen: "Listen", speak: "Recognition", practice: "Write", review: "Review", reallife: "Real-life Use", integrated: "Integrated Practice" };
 export type State = "completed" | "in_progress" | "available";
 
 export const activityName = (section: Section, activity: Activity): string =>
