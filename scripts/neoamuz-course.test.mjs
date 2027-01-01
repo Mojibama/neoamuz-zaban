@@ -55,7 +55,7 @@ test("Basic and Advanced New Words are assigned to individual lessons and stay w
   assert.equal(sections.filter((section) => section.newWords).length, 60);
   assert.ok(words.length <= language.wordLimit);
   const normalize = (value) => value.toLocaleLowerCase()
-    .replace(/^(un|une|le|la|les|l['’])\\s*/i, "").replace(/[’']/g, "'").trim();
+    .replace(/^(un|une|le|la|les|l['’])\s*/i, "").replace(/[’']/g, "'").trim();
   assert.equal(new Set(words.map((word) => normalize(word.fr))).size, words.length);
   for (const unit of course.units) {
     assert.deepEqual(unit.curriculum.newWords.basic, unit.sections.flatMap((section) => section.newWords.basic));
