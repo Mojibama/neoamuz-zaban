@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { BookOpen, Check, Play, Sparkles } from "lucide-react";
 import { useEffect, useRef } from "react";
-import { Hexagon, Pictogram, Scenery, unitColor } from "@/components/course/unit-art";
+import { Hexagon, Scenery, unitColor } from "@/components/course/unit-art";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { StateBadge } from "@/components/ui/state-badge";
@@ -61,17 +61,14 @@ function LessonStop({ unit, section, record, active, index }: {
         <span className="relative flex h-20 w-24 items-center justify-center">
           {active ? <span className="absolute inset-2 rounded-full bg-white motion-safe:animate-ping [animation-duration:2.4s] opacity-30" /> : null}
           <Hexagon unit={unit.number} />
-          <Pictogram unit={unit.number} className="relative size-11 text-white" />
+          <span className="relative flex size-11 items-center justify-center text-2xl font-extrabold leading-none text-white drop-shadow [text-shadow:0_2px_4px_rgb(20_50_120/0.55)]">{section.number}</span>
           {sum.state === "completed" ? <span className="absolute end-0 top-1 flex size-7 items-center justify-center rounded-full border-2 border-white bg-ok text-sm font-bold"><Check className="size-4"/></span> : null}
         </span>
         <span className="mt-1 text-sm leading-tight font-bold text-white [text-shadow:0_2px_4px_rgb(20_50_120/0.55)]">{section.title}</span>
-        <span className="mt-1 rounded-full bg-white/90 px-2 py-0.5 text-[0.6875rem] font-semibold text-accent">
-          {t("Lesson {n}", { n: section.number })}
-        </span>
       </Link>
 
       {active ? (
-        <Card className={`absolute mt-2 w-[min(19rem,calc(100vw-2.5rem))] border-white/80 p-3 text-start shadow-xl ${x < WIDTH / 2 ? "left-0" : "left-full -translate-x-full"}`}>
+        <Card className={`absolute top-10 -translate-y-1/2 mt-0 w-[min(19rem,calc(100vw-2.5rem))] border-white/80 p-3 text-start shadow-xl ${x < WIDTH / 2 ? "left-0" : "left-full -translate-x-full"}`}>
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
               <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
@@ -86,15 +83,15 @@ function LessonStop({ unit, section, record, active, index }: {
           <div className="mt-3 grid gap-2">
             {coreDone && integrated === "completed" ? (
               <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-accent/90">
-                <BookOpen className="size-4" />{nextLabel}
+                <BookOpen className="size-4" />{t(nextLabel)}
               </Link>
             ) : coreDone ? (
               <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "integrated" }} className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-accent/90">
-                <Sparkles className="size-4" />{nextLabel}
+                <Sparkles className="size-4" />{t(nextLabel)}
               </Link>
             ) : (
               <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: nextActivity }} className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-accent/90">
-                <Play className="size-4" />{nextLabel}
+                <Play className="size-4" />{t(nextLabel)}
               </Link>
             )}
             <div className="flex items-center justify-between gap-2 text-xs">
@@ -160,7 +157,7 @@ function RoadMap({ course, record, unitId }: { course: Course; record: CourseRec
   );
 }
 
-/** The roadmap now shows lessons as connected stops; selecting a card opens its reference content. */
+/** The roadmap shows each lesson as a numbered checkpoint on the connected path. */
 export function CourseRoadmap({ course, unitId }: { course: Course; unitId?: string }) {
   const record = useLearner((p) => p.course);
   return <RoadMap course={course} record={record} unitId={unitId} />;
