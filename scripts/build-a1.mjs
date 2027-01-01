@@ -143,6 +143,12 @@ export function buildCourse(markdown) {
     const authored = lessonLanguage.units?.[unit.id]?.sections?.[section.id];
     if (authored) section.newWords = authored;
   }
+  for (const unit of units) if (unit.curriculum) {
+    unit.curriculum.newWords = {
+      basic: unit.sections.flatMap((section) => section.newWords?.basic ?? []),
+      advanced: unit.sections.flatMap((section) => section.newWords?.advanced ?? []),
+    };
+  }
   const supplements = JSON.parse(readFileSync(new URL("../src/courses/ai-generated-a1-supplements.json", import.meta.url), "utf8"));
   const bySection = new Map();
   for (const lesson of supplements.lessons) {
