@@ -15,14 +15,14 @@ type VocabularyItem = {
   exampleEn?: string;
 };
 
-const clean = (value: string) => value.replace(/^\\*+|\\*+$/g, "").replace(/<[^>]*>/g, "").trim();
-const cellsOf = (line: string) => line.trim().replace(/^\\|/, "").replace(/\\|$/, "").split("|").map(clean);
+const clean = (value: string) => value.replace(/^\*+|\*+$/g, "").replace(/<[^>]*>/g, "").trim();
+const cellsOf = (line: string) => line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(clean);
 
 function parseVocabulary(blocks: SupplementalBlock[]): VocabularyItem[] {
   const found: VocabularyItem[] = [];
   for (const block of blocks) {
-    const lines = block.body.split(/\\r?\\n/);
-    const headerIndex = lines.findIndex((line) => /\\|\\s*french\\s*\\|/i.test(line));
+    const lines = block.body.split(/\r?\n/);
+    const headerIndex = lines.findIndex((line) => /\|\s*french\s*\|/i.test(line));
     if (headerIndex >= 0) {
       const headers = cellsOf(lines[headerIndex]!).map((cell) => cell.toLowerCase());
       for (const line of lines.slice(headerIndex + 2)) {
@@ -44,7 +44,7 @@ function parseVocabulary(blocks: SupplementalBlock[]): VocabularyItem[] {
       }
       continue;
     }
-    const pattern = /\\*([^*]+)\\*(?:\\s*\\([^)]*\\))?\\s*[—–-]\\s*([^;\\n]+)/g;
+    const pattern = /\*([^*]+)\*(?:\s*\([^)]*\))?\s*[—–-]\s*([^;\n]+)/g;
     for (const match of block.body.matchAll(pattern)) {
       const fr = clean(match[1]!);
       const en = clean(match[2]!);
@@ -66,7 +66,7 @@ export function VocabularyCards({
   const savedCards = useLearner((state) => state.leitnerCards);
   const addLeitnerCard = useProgress((state) => state.addLeitnerCard);
   const parsed = parseVocabulary(blocks);
-  const rawItems = parsed.length ? parsed : [...basic, ...advanced].map((word) => ({ ...word }));
+  const rawItems: VocabularyItem[] = parsed.length ? parsed : [...basic, ...advanced].map((word) => ({ ...word }));
   const items = rawItems.map((item) => {
     if (item.example) return item;
     const term = item.fr.toLocaleLowerCase();
