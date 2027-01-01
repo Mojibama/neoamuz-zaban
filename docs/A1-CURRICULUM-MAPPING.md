@@ -91,7 +91,7 @@ The lesson UI has now also been aligned with the first two steps of the methodol
 1. **Listen first:** Main Learning begins with phrase and dialogue playback. French text and English glosses are hidden initially and can be revealed after listening.
 2. **Speak from the start:** a short spoken-production warm-up follows. Learners repeat an expression, try to say it again without reading, and personalise it. The “I practised” control is a local self-check, not an audio recording or verified speaking assessment.
 3. **Read after listening and speaking:** in the standard lesson flow, the independent Reading card now follows the listening and speaking warm-up rather than appearing first.
-4. **AI speaking handoff:** the Main Learning AI practice card now defaults to speaking and offers conversation, role-play and writing practice among its available activity choices. It remains optional.
+4. **AI handoffs:** existing skill-specific AI practice remains optional. A separate Integrated Practice destination is now available from every lesson, with Guided Practice, Independent Challenge and Final Assessment stages using dedicated provider-independent prompt modes.
 5. **Dedicated Listen activity:** it reuses the hidden-first listening card so learners are not shown the transcript before playback.
 
 The existing four-stage special flow for Units 01–05 is preserved. If its authored first two slides are not already listening and speaking, the same two warm-up cards are inserted before the authored slides.
