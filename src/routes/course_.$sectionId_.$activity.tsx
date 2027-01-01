@@ -174,7 +174,7 @@ function LessonPartSlides({
         <div className="space-y-4">
           <section className="space-y-3">
             <h2 className="text-lg font-bold">Basic</h2>
-            <VocabularyCards blocks={hasCurriculumWords ? [] : vocabularyBlocks} basic={basic} advanced={[]} phrases={section.phrases} />
+            <VocabularyCards blocks={vocabularyBlocks} basic={basic} advanced={advanced} tier="basic" phrases={section.phrases} />
           </section>
           <button type="button" disabled={!basic.length && !vocabularyBlocks.length || basicDone} onClick={() => setBasicDone(true)} className="min-h-11 rounded-lg bg-accent px-5 text-sm font-semibold text-white disabled:opacity-50">
             {basicDone ? "Done ✓" : "Done"}
@@ -187,7 +187,7 @@ function LessonPartSlides({
           {showAdvanced ? (
             <section className="space-y-3">
               <h2 className="text-lg font-bold">Advanced</h2>
-              <VocabularyCards blocks={[]} basic={advanced} advanced={[]} phrases={section.phrases} />
+              <VocabularyCards blocks={vocabularyBlocks} basic={basic} advanced={advanced} tier="advanced" phrases={section.phrases} />
             </section>
           ) : null}
         </div>
