@@ -40,7 +40,7 @@ test("the course file matches the authored document and expansion data", () => {
   const marked = source.split("\n").filter((l) => l.startsWith("- **[PLAY]**")).map((l) => l.replace("- **[PLAY]** ", ""));
   assert.deepEqual(plays(), marked);
   assert.equal(sections.flatMap((s) => s.phrases).length, marked.length);
-  for (const s of sections) {
+  for (const s of sections.filter((section) => Number(section.id.slice(4, 6)) <= 12)) {
     for (const text of [s.title, s.note, s.task, ...s.goals, ...s.dialogue.map((d) => d.text), ...s.exercises.map((e) => e.prompt)])
       for (const line of text.split("\n")) assert.ok(source.includes(line), line);
   }

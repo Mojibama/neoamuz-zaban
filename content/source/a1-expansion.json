@@ -555,67 +555,67 @@
           "basic": [
             {
               "fr": "un métier",
-              "en": "un métier"
+              "en": "a job"
             },
             {
               "fr": "un cuisinier",
-              "en": "un cuisinier"
+              "en": "a cook"
             },
             {
               "fr": "une infirmière",
-              "en": "une infirmière"
+              "en": "a nurse"
             },
             {
               "fr": "un bureau",
-              "en": "un bureau"
+              "en": "an office"
             },
             {
               "fr": "une classe",
-              "en": "une classe"
+              "en": "a class"
             },
             {
               "fr": "un cours",
-              "en": "un cours"
+              "en": "a lesson"
             },
             {
               "fr": "un livre",
-              "en": "un livre"
+              "en": "a book"
             },
             {
               "fr": "une page",
-              "en": "une page"
+              "en": "a page"
             },
             {
               "fr": "un bureau",
-              "en": "un bureau"
+              "en": "an office"
             },
             {
               "fr": "un message",
-              "en": "un message"
+              "en": "a message"
             },
             {
               "fr": "un client",
-              "en": "un client"
+              "en": "a customer"
             },
             {
               "fr": "un document",
-              "en": "un document"
+              "en": "a document"
             },
             {
               "fr": "un renseignement",
-              "en": "un renseignement"
+              "en": "some information"
             },
             {
               "fr": "un horaire",
-              "en": "un horaire"
+              "en": "a timetable"
             },
             {
               "fr": "un service",
-              "en": "un service"
+              "en": "a service"
             },
             {
               "fr": "une information",
-              "en": "une information"
+              "en": "information"
             }
           ],
           "advanced": []
@@ -636,7 +636,7 @@
           "phrases": [
             {
               "id": "a1-u13-l01-p1",
-              "target": "être in a simple present-tense expression"
+              "target": "Je m’appelle Paul."
             },
             {
               "id": "a1-u13-l01-p2",
@@ -725,7 +725,7 @@
           "phrases": [
             {
               "id": "a1-u13-l02-p1",
-              "target": "être in a simple present-tense expression"
+              "target": "Je suis dans la classe A1."
             },
             {
               "id": "a1-u13-l02-p2",
@@ -814,7 +814,7 @@
           "phrases": [
             {
               "id": "a1-u13-l03-p1",
-              "target": "travailler in a simple present-tense expression"
+              "target": "Au bureau, je commence à huit heures."
             },
             {
               "id": "a1-u13-l03-p2",
@@ -903,7 +903,7 @@
           "phrases": [
             {
               "id": "a1-u13-l04-p1",
-              "target": "vouloir in a simple present-tense expression"
+              "target": "Bonjour, je voudrais un renseignement sur les horaires."
             },
             {
               "id": "a1-u13-l04-p2",
@@ -1026,67 +1026,67 @@
           "basic": [
             {
               "fr": "la tête",
-              "en": "la tête"
+              "en": "the head"
             },
             {
               "fr": "les yeux",
-              "en": "les yeux"
+              "en": "the eyes"
             },
             {
               "fr": "le bras",
-              "en": "le bras"
+              "en": "the arm"
             },
             {
               "fr": "la jambe",
-              "en": "la jambe"
+              "en": "the leg"
             },
             {
               "fr": "avoir mal",
-              "en": "avoir mal"
+              "en": "to be in pain"
             },
             {
               "fr": "le ventre",
-              "en": "le ventre"
+              "en": "the stomach"
             },
             {
               "fr": "la fièvre",
-              "en": "la fièvre"
+              "en": "a fever"
             },
             {
               "fr": "fatigué",
-              "en": "fatigué"
+              "en": "tired"
             },
             {
               "fr": "la gorge",
-              "en": "la gorge"
+              "en": "the throat"
             },
             {
               "fr": "tousser",
-              "en": "tousser"
+              "en": "to cough"
             },
             {
               "fr": "malade",
-              "en": "malade"
+              "en": "ill"
             },
             {
               "fr": "depuis",
-              "en": "depuis"
+              "en": "since"
             },
             {
               "fr": "où",
-              "en": "où"
+              "en": "where"
             },
             {
               "fr": "depuis quand",
-              "en": "depuis quand"
+              "en": "since when"
             },
             {
               "fr": "asseyez-vous",
-              "en": "asseyez-vous"
+              "en": "sit down"
             },
             {
               "fr": "aider",
-              "en": "aider"
+              "en": "to help"
             }
           ],
           "advanced": []
@@ -1107,7 +1107,7 @@
           "phrases": [
             {
               "id": "a1-u14-l01-p1",
-              "target": "avoir in a simple present-tense expression"
+              "target": "J’ai mal à la tête et aux yeux."
             },
             {
               "id": "a1-u14-l01-p2",
@@ -1196,7 +1196,7 @@
           "phrases": [
             {
               "id": "a1-u14-l02-p1",
-              "target": "avoir in a simple present-tense expression"
+              "target": "Depuis ce matin, j’ai mal au ventre."
             },
             {
               "id": "a1-u14-l02-p2",
@@ -1285,7 +1285,7 @@
           "phrases": [
             {
               "id": "a1-u14-l03-p1",
-              "target": "avoir in a simple present-tense expression"
+              "target": "Bonjour docteur."
             },
             {
               "id": "a1-u14-l03-p2",
@@ -1374,7 +1374,7 @@
           "phrases": [
             {
               "id": "a1-u14-l04-p1",
-              "target": "avoir in a simple present-tense expression"
+              "target": "— Vous avez mal où."
             },
             {
               "id": "a1-u14-l04-p2",
@@ -1497,63 +1497,63 @@
           "basic": [
             {
               "fr": "un train",
-              "en": "un train"
+              "en": "a train"
             },
             {
               "fr": "une gare",
-              "en": "une gare"
+              "en": "a station"
             },
             {
               "fr": "une voie",
-              "en": "une voie"
+              "en": "a platform"
             },
             {
               "fr": "arriver",
-              "en": "arriver"
+              "en": "to arrive"
             },
             {
               "fr": "un billet",
-              "en": "un billet"
+              "en": "a ticket"
             },
             {
               "fr": "un départ",
-              "en": "un départ"
+              "en": "a departure"
             },
             {
               "fr": "une arrivée",
-              "en": "une arrivée"
+              "en": "an arrival"
             },
             {
               "fr": "un horaire",
-              "en": "un horaire"
+              "en": "a timetable"
             },
             {
               "fr": "un hôtel",
-              "en": "un hôtel"
+              "en": "a hotel"
             },
             {
               "fr": "une réservation",
-              "en": "une réservation"
+              "en": "a reservation"
             },
             {
               "fr": "une chambre",
-              "en": "une chambre"
+              "en": "a room"
             },
             {
               "fr": "une nuit",
-              "en": "une nuit"
+              "en": "a night"
             },
             {
               "fr": "une annonce",
-              "en": "une annonce"
+              "en": "an announcement"
             },
             {
               "fr": "un retard",
-              "en": "un retard"
+              "en": "a delay"
             },
             {
               "fr": "une sortie",
-              "en": "une sortie"
+              "en": "an exit"
             },
             {
               "fr": "attention",
@@ -1578,7 +1578,7 @@
           "phrases": [
             {
               "id": "a1-u15-l01-p1",
-              "target": "aller in a simple present-tense expression"
+              "target": "Le train pour Paris part de la voie 3."
             },
             {
               "id": "a1-u15-l01-p2",
@@ -1667,7 +1667,7 @@
           "phrases": [
             {
               "id": "a1-u15-l02-p1",
-              "target": "vouloir in a simple present-tense expression"
+              "target": "Bonjour, un billet pour Lyon, s’il vous plaît."
             },
             {
               "id": "a1-u15-l02-p2",
@@ -1756,7 +1756,7 @@
           "phrases": [
             {
               "id": "a1-u15-l03-p1",
-              "target": "avoir in a simple present-tense expression"
+              "target": "Bonjour, j’ai une réservation au nom de Martin."
             },
             {
               "id": "a1-u15-l03-p2",
@@ -1845,7 +1845,7 @@
           "phrases": [
             {
               "id": "a1-u15-l04-p1",
-              "target": "être in a simple present-tense expression"
+              "target": "Information voyageurs : le train 824 est retardé de quinze minutes."
             },
             {
               "id": "a1-u15-l04-p2",
