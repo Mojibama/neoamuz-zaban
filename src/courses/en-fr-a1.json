@@ -4,7 +4,7 @@
   "level": "A1",
   "source": "en",
   "target": "fr",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "origin": {
     "origin": "original",
     "createdBy": "Frenchie",
@@ -253,6 +253,18 @@
             "advanced": [
               "Use bonjour, bonsoir and salut according to time and level of formality; recognize enchanté / enchantée as agreement with the speaker."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Same basic sentence order",
+            "explanation": "French and English both commonly place the subject before the verb and its complement in a simple affirmative sentence.",
+            "examples": [
+              {
+                "french": "Je suis Alex.",
+                "english": "I am Alex."
+              }
+            ],
+            "takeaway": "Both follow subject + verb + complement. The verb forms are different, but the basic order is familiar."
           }
         },
         {
@@ -458,6 +470,18 @@
             "advanced": [
               "Choose tu for an informal singular interaction and vous for a polite interaction or more than one person."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Pronouns and the verb ‘be’",
+            "explanation": "French subject pronouns have familiar English counterparts, but être changes its form with the subject more visibly than English ‘be’.",
+            "examples": [
+              {
+                "french": "Je suis; tu es; il/elle est.",
+                "english": "I am; you are; he/she is."
+              }
+            ],
+            "takeaway": "Learn each French pronoun together with its être form; do not assume one verb form fits every subject."
           }
         },
         {
@@ -651,6 +675,18 @@
             "advanced": [
               "Ask short questions through intonation and with comment."
             ]
+          },
+          "englishConnection": {
+            "type": "recognize",
+            "title": "A greeting is not a literal translation",
+            "explanation": "Ça va ? is a conventional way to ask how someone is. Its natural English equivalent is a question about how someone is doing, not a word-for-word translation.",
+            "examples": [
+              {
+                "french": "Ça va ?",
+                "english": "How are you?"
+              }
+            ],
+            "takeaway": "Learn the whole expression as a conversational chunk."
           }
         },
         {
@@ -841,6 +877,18 @@
               "Choose tu or vous according to the relationship and number of people.",
               "Combine intonation questions and familiar question patterns with greetings and closings."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Questions can keep statement word order",
+            "explanation": "English often changes the order with ‘are you…?’. In informal French, intonation can turn a statement into a question without changing its word order.",
+            "examples": [
+              {
+                "french": "Tu es Emma ?",
+                "english": "Are you Emma?"
+              }
+            ],
+            "takeaway": "French intonation can mark a question; do not automatically invert the subject and verb."
           }
         }
       ],
@@ -1145,6 +1193,18 @@
             "advanced": [
               "Ask for a name with Comment tu t'appelles ? and the polite inversion pattern Comment vous appelez-vous ?; answer with Je m'appelle…"
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "French uses a reflexive verb for names",
+            "explanation": "French expresses ‘my name is’ with s'appeler, literally a reflexive construction. English uses ‘my name is’ or ‘I am called’ in a different way.",
+            "examples": [
+              {
+                "french": "Je m'appelle Lina.",
+                "english": "My name is Lina."
+              }
+            ],
+            "takeaway": "The small pronoun me changes with the subject: je m'appelle, tu t'appelles."
           }
         },
         {
@@ -1328,6 +1388,18 @@
             "advanced": [
               "Extend parler to nous, vous and ils/elles in short exchanges; ask about languages with Quelles langues parles-tu ?"
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Language names after parler",
+            "explanation": "The sentence order is similar in both languages, but French normally uses a language name without an article after parler.",
+            "examples": [
+              {
+                "french": "Je parle français.",
+                "english": "I speak French."
+              }
+            ],
+            "takeaway": "Say parler français, not *parler le français* in this basic language-skill pattern."
           }
         },
         {
@@ -1521,6 +1593,18 @@
             "advanced": [
               "Ask Tu viens d'où ? / D'où venez-vous ? and use de / du / de la / de l' / des with familiar place names."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Coming from a place",
+            "explanation": "Both languages use venir/come to express origin, but the French preposition and article depend on the place name.",
+            "examples": [
+              {
+                "french": "Je viens de France. / Je viens du Canada.",
+                "english": "I come from France. / I come from Canada."
+              }
+            ],
+            "takeaway": "Notice de, du, de la, de l' and des with place names; do not translate ‘from’ mechanically."
           }
         },
         {
@@ -1714,6 +1798,18 @@
             "advanced": [
               "Use Comment ça s'écrit ? and Ça s'écrit… in a short exchange; give one simple detail when asked."
             ]
+          },
+          "englishConnection": {
+            "type": "recognize",
+            "title": "Spelling questions",
+            "explanation": "French ça s'écrit is a common way to ask how something is written. English often uses a passive form, ‘how is it spelled?’.",
+            "examples": [
+              {
+                "french": "Comment ça s'écrit ?",
+                "english": "How is it spelled?"
+              }
+            ],
+            "takeaway": "Learn the French question as a useful whole expression."
           }
         }
       ],
@@ -2012,6 +2108,18 @@
             "advanced": [
               "Ask and answer about family and age in a short exchange, recycling familiar numbers."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Age uses avoir, not être",
+            "explanation": "English uses ‘be’ for age, while French uses avoir (to have).",
+            "examples": [
+              {
+                "french": "J'ai vingt ans.",
+                "english": "I am twenty years old."
+              }
+            ],
+            "takeaway": "Think ‘I have twenty years’ in French; do not say *je suis vingt ans*."
           }
         },
         {
@@ -2185,6 +2293,18 @@
             "advanced": [
               "Use décrire with familiar adjectives for a short description."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Adjective agreement",
+            "explanation": "English adjectives usually do not change for the gender of the person. French adjectives often change their written form to agree with masculine or feminine nouns.",
+            "examples": [
+              {
+                "french": "Il est grand. / Elle est grande.",
+                "english": "He is tall. / She is tall."
+              }
+            ],
+            "takeaway": "The extra -e is a visible feminine marker in this example."
           }
         },
         {
@@ -2368,6 +2488,18 @@
             "advanced": [
               "Use être and s'appeler to identify family members: C'est ma sœur; elle s'appelle…"
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "C'est and ‘this is’",
+            "explanation": "C'est is a common way to identify someone or something. English ‘this is’ is a natural equivalent; French il est/elle est has other uses, especially before adjectives.",
+            "examples": [
+              {
+                "french": "C'est ma mère. / Elle est gentille.",
+                "english": "This is my mother. / She is kind."
+              }
+            ],
+            "takeaway": "Use c'est + noun phrase for identification; use elle est + adjective for description."
           }
         },
         {
@@ -2553,6 +2685,18 @@
             "advanced": [
               "Use ressembler à + person and vivre avec + person as useful fixed patterns; recognize décrire as an infinitive."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Possessives agree with the French noun",
+            "explanation": "English uses ‘my’ for masculine, feminine and plural nouns. French chooses mon, ma or mes according to the noun's gender and number.",
+            "examples": [
+              {
+                "french": "mon père; ma mère; mes parents",
+                "english": "my father; my mother; my parents"
+              }
+            ],
+            "takeaway": "Choose the French possessive to match the noun, not the owner's gender."
           }
         }
       ],
@@ -2836,6 +2980,18 @@
             "advanced": [
               "Ask and answer À quelle heure tu te réveilles ? using à + time."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Reflexive pronouns in daily routines",
+            "explanation": "French often marks routine actions with a reflexive pronoun, where English uses a plain phrasal verb.",
+            "examples": [
+              {
+                "french": "Je me réveille.",
+                "english": "I wake up."
+              }
+            ],
+            "takeaway": "Remember the pronoun before the conjugated verb: je me, tu te, il/elle se."
           }
         },
         {
@@ -3005,6 +3161,18 @@
             "advanced": [
               "Ask and answer À quelle heure tu te lèves ? and distinguish the spelling pattern lève / levez."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "A reflexive pattern with a spelling change",
+            "explanation": "Both languages express the idea of getting up, but French uses a reflexive pronoun and the verb stem changes spelling in some forms.",
+            "examples": [
+              {
+                "french": "Je me lève; nous nous levons.",
+                "english": "I get up; we get up."
+              }
+            ],
+            "takeaway": "Notice e → è in forms such as je me lève, but not nous nous levons."
           }
         },
         {
@@ -3205,6 +3373,18 @@
             "advanced": [
               "Use d'abord, ensuite and puis to order familiar daily activities."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Telling the time",
+            "explanation": "Both languages use a preposition before a clock time, but French uses à where English uses ‘at’.",
+            "examples": [
+              {
+                "french": "à sept heures",
+                "english": "at seven o'clock"
+              }
+            ],
+            "takeaway": "Connect à with a specific clock time."
           }
         },
         {
@@ -3398,6 +3578,18 @@
             "advanced": [
               "Recognize se coucher as a routine expression; do not teach its full conjugation paradigm."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Meals use different everyday verbs",
+            "explanation": "English commonly says ‘have breakfast’. French commonly uses prendre (take) with the meal expression.",
+            "examples": [
+              {
+                "french": "Je prends le petit-déjeuner.",
+                "english": "I have breakfast."
+              }
+            ],
+            "takeaway": "Learn prendre le petit-déjeuner as a natural phrase rather than translating ‘have’ literally."
           }
         }
       ],
@@ -3693,6 +3885,18 @@
             "advanced": [
               "Use beaucoup / un peu with familiar likes as simple intensifiers: J'aime beaucoup la musique; do not introduce a new verb pattern."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "French often keeps an article with likes",
+            "explanation": "English can say ‘I like music’ without an article. French normally uses a definite article with a general preference.",
+            "examples": [
+              {
+                "french": "J'aime la musique.",
+                "english": "I like music."
+              }
+            ],
+            "takeaway": "For general likes, remember aimer + le/la/l'/les + noun."
           }
         },
         {
@@ -3862,6 +4066,18 @@
             "advanced": [
               "Ask preferences with Tu préfères… ? and compare options with ou."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Préférer and prefer",
+            "explanation": "The verbs have closely related meanings and similar sentence patterns. French spelling and pronunciation still need to be learned.",
+            "examples": [
+              {
+                "french": "Je préfère le cinéma.",
+                "english": "I prefer cinema."
+              }
+            ],
+            "takeaway": "Use the familiar meaning as a memory aid, and notice the accent in préfère."
           }
         },
         {
@@ -4045,6 +4261,18 @@
             "advanced": [
               "Ask and answer Qu'est-ce que tu fais comme activité ? using familiar activity expressions with faire."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Activities use faire with an article",
+            "explanation": "English often uses ‘do’ or ‘play’ with activities. French commonly uses faire followed by a contracted or partitive article.",
+            "examples": [
+              {
+                "french": "Je fais du sport. / Je fais de la danse.",
+                "english": "I do sport. / I dance."
+              }
+            ],
+            "takeaway": "Learn faire + du/de la/de l'/des as a French pattern; it is not a word-for-word match."
           }
         },
         {
@@ -4223,6 +4451,18 @@
             "advanced": [
               "Use jouer à + sport/game and jouer de + instrument: jouer au football, jouer du piano."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Play a sport versus play an instrument",
+            "explanation": "English uses ‘play’ for both sports and instruments. French distinguishes jouer à for sports/games and jouer de for instruments.",
+            "examples": [
+              {
+                "french": "Je joue au football. / Je joue du piano.",
+                "english": "I play football. / I play the piano."
+              }
+            ],
+            "takeaway": "Use jouer à + sport/game and jouer de + instrument; the article contracts where needed."
           }
         }
       ],
@@ -4470,6 +4710,18 @@
             "advanced": [
               "Distinguish a definite article (le / la / l' / les) for a general preference from a partitive article (du / de la / de l' / des) for an unspecified amount."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Partitive articles with food",
+            "explanation": "English often uses no article with uncountable food nouns. French commonly uses du, de la or de l' for an unspecified amount.",
+            "examples": [
+              {
+                "french": "Je mange du pain. / Je bois de l'eau.",
+                "english": "I eat bread. / I drink water."
+              }
+            ],
+            "takeaway": "The partitive article signals an unspecified quantity; it is not usually translated as a separate English word."
           }
         },
         {
@@ -4580,6 +4832,18 @@
             "advanced": [
               "Use short polite follow-up patterns such as Et pour vous ? and Vous désirez autre chose ? as memorised café expressions, without teaching conditional conjugation."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Polite requests",
+            "explanation": "French je voudrais and English ‘I'd like’ are conventional polite request forms. The wording is not a literal match of individual words.",
+            "examples": [
+              {
+                "french": "Je voudrais un café, s'il vous plaît.",
+                "english": "I'd like a coffee, please."
+              }
+            ],
+            "takeaway": "Learn je voudrais as a polite fixed request at this stage; no conditional conjugation is needed."
           }
         },
         {
@@ -4690,6 +4954,18 @@
             "advanced": [
               "Use polite restaurant requests as fixed expressions, without conditional conjugation."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Food questions",
+            "explanation": "Both languages can ask what someone eats or drinks, but the French question pattern does not need an English-style auxiliary ‘do’.",
+            "examples": [
+              {
+                "french": "Qu'est-ce que tu manges ?",
+                "english": "What do you eat? / What are you eating?"
+              }
+            ],
+            "takeaway": "Use the French question frame as taught; do not insert a French equivalent of ‘do’."
           }
         },
         {
@@ -4798,6 +5074,18 @@
             "advanced": [
               "After negation, partitive/indefinite articles usually change to de/d'; use beaucoup de, un peu de and assez de."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Articles after quantity and negation",
+            "explanation": "English often leaves uncountable nouns bare after quantity words. French uses de in many quantity expressions and after a negative partitive construction.",
+            "examples": [
+              {
+                "french": "beaucoup de lait; Je ne bois pas de lait.",
+                "english": "a lot of milk; I don't drink milk."
+              }
+            ],
+            "takeaway": "Remember quantity + de and the usual change to de after ne…pas."
           }
         }
       ],
@@ -5033,6 +5321,18 @@
             "advanced": [
               "Ask whether a room or object exists with Est-ce qu'il y a… ? and answer with Oui, il y a… / Non, il n'y a pas de…"
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Il y a and there is/there are",
+            "explanation": "French uses the same expression il y a for singular and plural existence statements. English distinguishes ‘there is’ and ‘there are’.",
+            "examples": [
+              {
+                "french": "Il y a une table. / Il y a des chaises.",
+                "english": "There is a table. / There are chairs."
+              }
+            ],
+            "takeaway": "Keep il y a unchanged when the noun becomes plural."
           }
         },
         {
@@ -5145,6 +5445,18 @@
             "advanced": [
               "Use singular and plural articles with familiar household objects and answer Combien de… ? with simple numbers."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Indefinite articles",
+            "explanation": "French un/une correspond broadly to English ‘a/an’, while des often introduces plural nouns where English may use ‘some’ or no article.",
+            "examples": [
+              {
+                "french": "un canapé; une chaise; des livres",
+                "english": "a sofa; a chair; some books"
+              }
+            ],
+            "takeaway": "French indefinite articles mark grammatical gender and number."
           }
         },
         {
@@ -5262,6 +5574,18 @@
             "advanced": [
               "Distinguish Où est… ? and Où sont… ? when locating one object or several objects."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Basic location prepositions",
+            "explanation": "Many common location words have close English equivalents, making them useful vocabulary bridges.",
+            "examples": [
+              {
+                "french": "sur; sous; dans",
+                "english": "on; under; in"
+              }
+            ],
+            "takeaway": "Use the familiar meaning, but learn each preposition in a full French sentence."
           }
         },
         {
@@ -5373,6 +5697,18 @@
             "advanced": [
               "Place familiar adjectives with nouns and make basic gender and number agreement."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Adjective position differs",
+            "explanation": "English usually places an adjective before its noun. Many common French adjectives also do, but some follow the noun; this lesson focuses on agreement and familiar placement.",
+            "examples": [
+              {
+                "french": "une grande maison",
+                "english": "a big house"
+              }
+            ],
+            "takeaway": "Do not assume every French adjective follows the English order; learn placement with examples."
           }
         }
       ],
@@ -5593,6 +5929,18 @@
             "advanced": [
               "Choose à la, à l', au and aux with familiar place names; recognize au as the contraction of à + le."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Going to a place",
+            "explanation": "Both languages use a movement verb plus a destination, but French combines à with definite articles in forms such as au and aux.",
+            "examples": [
+              {
+                "french": "Je vais à la gare. / Je vais au magasin.",
+                "english": "I go to the station. / I go to the shop."
+              }
+            ],
+            "takeaway": "Learn à la, à l', au and aux with the place noun."
           }
         },
         {
@@ -5702,6 +6050,18 @@
             "advanced": [
               "Ask Où sont… ? and give a short plural location answer with sont and familiar location prepositions."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Where is…?",
+            "explanation": "The core question structure is close in both languages, but French Où est…? does not use an equivalent of English ‘does’.",
+            "examples": [
+              {
+                "french": "Où est la gare ?",
+                "english": "Where is the station?"
+              }
+            ],
+            "takeaway": "Use où for ‘where’ and est/sont to agree with the thing being located."
           }
         },
         {
@@ -5824,6 +6184,18 @@
             "advanced": [
               "Combine two or three imperative instructions into a simple route; use jusqu'à and familiar landmarks to make directions clearer."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Imperatives for directions",
+            "explanation": "Both languages can give direct instructions with an imperative. French forms such as allez and tournez are tied to the verb and the polite/plural subject form.",
+            "examples": [
+              {
+                "french": "Allez tout droit. / Tournez à gauche.",
+                "english": "Go straight ahead. / Turn left."
+              }
+            ],
+            "takeaway": "Learn the common direction commands as usable forms; English does not show the same verb ending."
           }
         },
         {
@@ -5937,6 +6309,18 @@
             "advanced": [
               "Recycle aller and venir in short movement exchanges without re-teaching their present forms."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Transport prepositions are not literal matches",
+            "explanation": "English uses ‘by bus’ but ‘on foot’. French uses en bus and à pied.",
+            "examples": [
+              {
+                "french": "en bus; à pied",
+                "english": "by bus; on foot"
+              }
+            ],
+            "takeaway": "Memorize the complete transport expressions rather than translating by/on separately."
           }
         }
       ],
@@ -6156,6 +6540,18 @@
             "advanced": [
               "Use acheter in a short shop exchange and distinguish acheter from chercher when asking for an item."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Buying something",
+            "explanation": "Acheter and ‘buy’ have the same basic meaning and can appear in similar subject–verb–object sentences.",
+            "examples": [
+              {
+                "french": "J'achète une chemise.",
+                "english": "I buy a shirt."
+              }
+            ],
+            "takeaway": "Use the shared meaning to remember the verb, while learning its French conjugation and spelling change."
           }
         },
         {
@@ -6277,6 +6673,18 @@
             "advanced": [
               "Recognise coûter as the verb used to ask or state a price."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Price questions do not need do/does",
+            "explanation": "English commonly asks ‘How much does it cost?’ with does. French can ask directly with Combien ça coûte ?",
+            "examples": [
+              {
+                "french": "Combien ça coûte ?",
+                "english": "How much does it cost?"
+              }
+            ],
+            "takeaway": "Do not add a French equivalent of do/does; use the French question pattern."
           }
         },
         {
@@ -6404,6 +6812,18 @@
             "advanced": [
               "Place familiar colour and size adjectives with nouns and make basic agreement."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Demonstratives show gender and number",
+            "explanation": "English this/these do not change for grammatical gender. French demonstratives change to agree with the noun.",
+            "examples": [
+              {
+                "french": "ce pantalon; cette robe; ces chaussures",
+                "english": "these trousers; this dress; these shoes"
+              }
+            ],
+            "takeaway": "Choose ce, cet, cette or ces according to the French noun."
           }
         },
         {
@@ -6526,6 +6946,18 @@
             "advanced": [
               "Use acheter, choisir and essayer in short shop exchanges."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Paying: similar verb, different forms",
+            "explanation": "Payer and ‘pay’ are close in meaning and use, but French conjugation has alternative spellings in some forms.",
+            "examples": [
+              {
+                "french": "Je paie / je paye.",
+                "english": "I pay."
+              }
+            ],
+            "takeaway": "Both paie and paye are accepted; recognize both spellings."
           }
         }
       ],
@@ -6749,6 +7181,18 @@
             "advanced": [
               "Use pouvoir in a polite question with intonation and answer with a short affirmative or negative response."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Pouvoir and can",
+            "explanation": "Both languages use a modal verb followed by a base verb: pouvoir + infinitive in French and can + base verb in English.",
+            "examples": [
+              {
+                "french": "Je peux parler français.",
+                "english": "I can speak French."
+              }
+            ],
+            "takeaway": "The following French verb stays in the infinitive; English uses the bare form after can."
           }
         },
         {
@@ -6876,6 +7320,18 @@
             "advanced": [
               "Choose vouloir for a want and devoir for an obligation; use the infinitive after each modal verb."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Wanting and obligation",
+            "explanation": "French vouloir and devoir are followed by an infinitive, much like English ‘want to’ and ‘have to/must’.",
+            "examples": [
+              {
+                "french": "Je veux sortir. / Je dois partir.",
+                "english": "I want to go out. / I have to leave."
+              }
+            ],
+            "takeaway": "Use the infinitive after vouloir and devoir; distinguish a desire from an obligation."
           }
         },
         {
@@ -6995,6 +7451,18 @@
             "advanced": [
               "Form questions with est-ce que: Est-ce que tu peux m'aider ? / Est-ce que je peux entrer ?"
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Question formation with modal verbs",
+            "explanation": "English usually places can before the subject. French can use intonation or est-ce que while keeping the conjugated modal before the infinitive.",
+            "examples": [
+              {
+                "french": "Est-ce que je peux entrer ?",
+                "english": "Can I come in?"
+              }
+            ],
+            "takeaway": "Do not copy English inversion mechanically; use the French question patterns introduced here."
           }
         },
         {
@@ -7122,6 +7590,18 @@
             "advanced": [
               "Use polite request patterns with s'il vous plaît and Vous pouvez répéter ?; treat as practical expressions."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "French negation surrounds the conjugated verb",
+            "explanation": "English normally places not after an auxiliary or modal. French ne…pas goes around the conjugated verb; with a modal, the infinitive remains outside the pair.",
+            "examples": [
+              {
+                "french": "Je ne peux pas venir.",
+                "english": "I cannot come."
+              }
+            ],
+            "takeaway": "Place ne before and pas after peux, not around venir."
           }
         }
       ],
@@ -7337,6 +7817,18 @@
             "advanced": [
               "Ask about the weather with Quel temps fait-il ? and answer with familiar il fait / il pleut / il neige expressions."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "Weather expressions use impersonal il",
+            "explanation": "English uses ‘it’ in ‘it's hot’. French uses an impersonal il in expressions such as il fait chaud; it does not refer to a person or object.",
+            "examples": [
+              {
+                "french": "Il fait chaud. / Il pleut.",
+                "english": "It's hot. / It's raining."
+              }
+            ],
+            "takeaway": "Learn il fait and il pleut as standard weather expressions."
           }
         },
         {
@@ -7447,6 +7939,18 @@
             "advanced": [
               "Choose en for été, hiver and automne, and au for printemps in familiar season expressions."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Season prepositions",
+            "explanation": "English generally uses ‘in’ with seasons. French uses en with été, hiver and automne, but au with printemps.",
+            "examples": [
+              {
+                "french": "en été; au printemps",
+                "english": "in summer; in spring"
+              }
+            ],
+            "takeaway": "Learn each season expression as a complete phrase."
           }
         },
         {
@@ -7566,6 +8070,18 @@
             "advanced": [
               "Use clothing nouns with articles and familiar adjectives; make basic adjective agreement."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Wear versus put on",
+            "explanation": "English distinguishes ‘wear’ (a state) and ‘put on’ (an action). French often uses porter for wearing and mettre for putting on.",
+            "examples": [
+              {
+                "french": "Je porte un manteau. / Je mets un manteau.",
+                "english": "I am wearing a coat. / I put on a coat."
+              }
+            ],
+            "takeaway": "Choose porter for what someone wears and mettre for the action of putting it on."
           }
         },
         {
@@ -7668,6 +8184,18 @@
             "advanced": [
               "Give a short description linking a season, the weather and suitable clothing."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Linking weather, season and clothing",
+            "explanation": "Both languages can connect a weather statement to a clothing choice in two short clauses. The French impersonal weather pattern remains different.",
+            "examples": [
+              {
+                "french": "Il fait froid, je mets un manteau.",
+                "english": "It's cold, so I put on a coat."
+              }
+            ],
+            "takeaway": "Reuse il fait + adjective and mettre + clothing noun as a meaningful pair."
           }
         }
       ],
@@ -7899,6 +8427,18 @@
             "advanced": [
               "Make a simple negative near-future statement with ne…pas around aller: Je ne vais pas sortir."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Near future is built similarly",
+            "explanation": "French futur proche and English ‘be going to’ both use a present-tense verb followed by an infinitive.",
+            "examples": [
+              {
+                "french": "Je vais étudier.",
+                "english": "I'm going to study."
+              }
+            ],
+            "takeaway": "Use a present form of aller + infinitive; the following verb does not conjugate."
           }
         },
         {
@@ -8021,6 +8561,18 @@
             "advanced": [
               "Ask and answer about meeting time and place; confirm an arrangement with Ça te va ? / Oui, ça me va."
             ]
+          },
+          "englishConnection": {
+            "type": "watch-out",
+            "title": "On se retrouve is not a word-for-word ‘we’",
+            "explanation": "French on often means ‘we’ in everyday speech. The fixed meeting expression On se retrouve… uses a reflexive verb, unlike the usual English ‘let's meet’.",
+            "examples": [
+              {
+                "french": "On se retrouve devant le café.",
+                "english": "Let's meet in front of the café."
+              }
+            ],
+            "takeaway": "Understand on from context; learn on se retrouve as a practical expression."
           }
         },
         {
@@ -8152,6 +8704,18 @@
             "advanced": [
               "Suggest a time and place in a short arrangement exchange."
             ]
+          },
+          "englishConnection": {
+            "type": "compare",
+            "title": "Invitations with vouloir",
+            "explanation": "French can ask an invitation with vouloir + infinitive. English uses ‘do you want to…?’ and adds the auxiliary do.",
+            "examples": [
+              {
+                "french": "Tu veux venir ?",
+                "english": "Do you want to come?"
+              }
+            ],
+            "takeaway": "French does not need a do/does auxiliary here; use intonation or a taught question frame."
           }
         },
         {
@@ -8317,6 +8881,18 @@
             "advanced": [
               "Make invitations with Tu veux venir ?; accept or decline with Oui, avec plaisir / D'accord / Désolé(e), je ne peux pas; recycle vouloir from Unit 10."
             ]
+          },
+          "englishConnection": {
+            "type": "review",
+            "title": "Use English as a bridge, not a script",
+            "explanation": "This final exchange reuses familiar sentence patterns from earlier lessons. Compare meanings where helpful, but build the French conversation from French chunks rather than translating each English word.",
+            "examples": [
+              {
+                "french": "Je m'appelle…; J'habite à…; Je parle un peu français.",
+                "english": "My name is…; I live in…; I speak a little French."
+              }
+            ],
+            "takeaway": "Reuse earlier connections: reflexive s'appeler, place preposition à and parler + language. Avoid introducing a new grammar rule."
           }
         }
       ],
