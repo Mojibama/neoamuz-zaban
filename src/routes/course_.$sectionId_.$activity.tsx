@@ -165,7 +165,6 @@ function LessonPartSlides({
   if (part === "new-words") {
     const basic = unit.curriculum?.newWords.basic ?? [];
     const advanced = unit.curriculum?.newWords.advanced ?? [];
-    const hasCurriculumWords = basic.length > 0 || advanced.length > 0;
     return (
       <div>
         <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="text-sm font-semibold text-accent">← {section.title}</Link>
