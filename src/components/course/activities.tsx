@@ -207,6 +207,8 @@ function AiPractice({ context, activity }: { context: () => AiContext; activity:
 }
 
 function ReadingCard({ reading }: { reading: NonNullable<Section["reading"]> }) {
+  const [formValues, setFormValues] = useState<Record<string, string>>({});
+  const [formChecked, setFormChecked] = useState(false);
   return (
     <Card>
       <p className="text-xs font-semibold uppercase tracking-wide text-accent">Reading · A1</p>
@@ -216,8 +218,16 @@ function ReadingCard({ reading }: { reading: NonNullable<Section["reading"]> }) 
         <div className="mt-3 overflow-hidden rounded-lg border border-line">
           <h3 className="bg-paper px-3 py-2 text-sm font-semibold">Formulaire · Personal information</h3>
           <dl className="grid grid-cols-1 divide-y divide-line sm:grid-cols-2">
-            {reading.form.map((field) => <div key={field.label} className="grid grid-cols-2 gap-2 p-3 text-sm"><dt className="font-semibold">{field.label}</dt><dd lang="fr">{field.value}</dd></div>)}
+            {reading.form.map((field) => <div key={field.label} className="grid gap-1 p-3 text-sm"><dt className="font-semibold" lang="fr">{field.label}</dt><dd lang="fr">{field.value}</dd></div>)}
           </dl>
+          <form className="border-t border-line p-3" onSubmit={(event) => { event.preventDefault(); setFormChecked(true); }}>
+            <p className="mb-3 text-sm font-semibold">Your turn: complete a personal information form.</p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {reading.form.map((field) => <label key={`practice-${field.label}`} className="grid gap-1 text-sm"><span lang="fr" className="font-medium">{field.label}</span><input value={formValues[field.label] ?? ""} onChange={(event) => { setFormValues({ ...formValues, [field.label]: event.target.value }); setFormChecked(false); }} placeholder={`Example: ${field.value}`} className="h-10 min-w-0 rounded-md border border-line bg-paper px-3" /></label>)}
+            </div>
+            <Button type="submit" variant="secondary" className="mt-3">Check completed fields</Button>
+            {formChecked ? <p role="status" className="mt-2 text-sm text-muted">{reading.form.filter((field) => formValues[field.label]?.trim()).length} / {reading.form.length} fields completed. Compare your entries with the example above.</p> : null}
+          </form>
         </div>
       ) : null}
       {reading.questions.length ? <div className="mt-4"><h3 className="mb-2 text-sm font-semibold">Check your understanding</h3><ol className="grid gap-2">{reading.questions.map((item, i) => <li key={i} className="rounded-lg border border-line p-3"><p className="text-sm font-medium">{i+1}. {item.question}</p><details className="mt-2 text-sm"><summary className="cursor-pointer font-semibold text-accent">Show answer</summary><p className="mt-2" lang="fr">{item.answer}</p></details></li>)}</ol></div> : null}
