@@ -1,7 +1,7 @@
 /** Turns a section and the learner's record into the data an assistant needs. */
 import type { AiContext } from "../../lib/ai/context.ts";
 import type { CourseRecord } from "../progress/model.ts";
-import { ACTIVITY_NAMES, activitiesOf, activityState, sectionSummary, type Activity } from "./progress.ts";
+import { ACTIVITY_NAMES, coreActivitiesOf, activityState, sectionSummary, type Activity } from "./progress.ts";
 import type { Course, Section, Unit } from "./types.ts";
 
 const plain = (text: string) => text.replace(/\*\*|`/g, "");
@@ -11,7 +11,7 @@ export function sectionContext(
   levels: { sourceLevel: string; targetLevel: string }, activity?: Activity, question?: string,
 ): AiContext {
   const summary = sectionSummary(record, section);
-  const done = activitiesOf(section).filter((a) => activityState(record, section.id, a) === "completed");
+  const done = coreActivitiesOf(section).filter((a) => activityState(record, section.id, a) === "completed");
   const answered = section.exercises.filter((e) => record.answers[e.id]);
   return {
     source: course.source,
