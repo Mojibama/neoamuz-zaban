@@ -1,11 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookOpen, GraduationCap, Library, MessagesSquare, Play, Sparkles } from "lucide-react";
+import { BookOpen, Ear, GraduationCap, Library, MessagesSquare, Mic, PenLine, Play, Sparkles } from "lucide-react";
 import { useEffect } from "react";
 import { useSection } from "@/components/course/use-course";
 import { MarkdownContent } from "@/components/course/markdown-content";
 import { EmptyState, LoadingState } from "@/components/ui/states";
 import { StateBadge } from "@/components/ui/state-badge";
-import { activityState, allSections, sectionSummary } from "@/core/course/progress";
+import { ACTIVITY_NAMES, activitiesOf, activityState, allSections, sectionSummary, type Activity } from "@/core/course/progress";
 import { progressRepository } from "@/data/repositories/progress";
 import { t } from "@/lib/i18n";
 import { useHydrated } from "@/lib/progress";
@@ -35,6 +35,11 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
   const learnState = activityState(record, section.id, "learn");
   const integratedState = activityState(record, section.id, "integrated");
   const expressions = section.supplemental?.flatMap((lesson) => lesson.expressions) ?? [];
+  const additionalActivities = activitiesOf(section).filter((activity) => !["learn", "integrated"].includes(activity));
+  const activityIcons: Record<Activity, typeof Ear> = {
+    learn: BookOpen, compare: GraduationCap, listen: Ear, speak: Mic, practice: PenLine,
+    review: BookOpen, reallife: MessagesSquare, integrated: Sparkles,
+  };
 
   return (
     <div className="mx-auto grid max-w-3xl gap-5">
@@ -66,6 +71,20 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
           <span className="min-w-0 flex-1"><span className="block font-bold">{t("New Words")}</span><span className="mt-1 block text-xs text-muted">{t("Basic and optional Advanced vocabulary")}</span></span>
         </Link>
       </section>
+
+      {additionalActivities.length ? (
+        <section className="grid gap-2">
+          <h2 className="text-sm font-bold text-muted">{t("Additional Learning Activities")}</h2>
+          {additionalActivities.map((activity) => {
+            const Icon = activityIcons[activity];
+            return <Link key={activity} to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity }} className="flex min-h-14 items-center gap-3 rounded-xl border border-line bg-card p-3 shadow-card hover:border-accent hover:bg-paper">
+              <span className="flex size-9 items-center justify-center rounded-lg bg-accent-soft text-accent"><Icon className="size-5" /></span>
+              <span className="min-w-0 flex-1 text-sm font-semibold">{t(ACTIVITY_NAMES[activity])}</span>
+              <StateBadge state={activityState(record, section.id, activity)} />
+            </Link>;
+          })}
+        </section>
+      ) : null}
 
       <section className="rounded-2xl border border-line bg-card p-4 shadow-card">
         <div className="flex items-center gap-2 font-semibold"><MessagesSquare className="size-5 text-accent" />{t("Expressions")}</div>
