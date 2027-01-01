@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { BookOpen, Check, Play, Sparkles } from "lucide-react";
 import { useEffect, useRef } from "react";
-import { Hexagon, Scenery, unitColor } from "@/components/course/unit-art";
+import { Hexagon, Scenery } from "@/components/course/unit-art";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { StateBadge } from "@/components/ui/state-badge";
@@ -43,7 +43,6 @@ function LessonStop({ unit, section, record, active, index }: {
   const sum = sectionSummary(record, section);
   const integrated = activityState(record, section.id, "integrated");
   const coreDone = sum.state === "completed";
-  const [light, dark] = unitColor(unit.number);
   const nextActivity = sectionActivity(record, section);
   const nextLabel = coreDone
     ? integrated === "completed" ? "Review Lesson" : integrated === "in_progress" ? "Continue Integrated Practice" : "Start Integrated Practice"
