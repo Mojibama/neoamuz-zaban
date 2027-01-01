@@ -46,6 +46,23 @@ test("the course file matches the authored document and expansion data", () => {
   }
 });
 
+test("Basic and Advanced New Words are assigned to individual lessons and stay within the A1 limit", () => {
+  const language = JSON.parse(read("../content/source/a1-lesson-language.json"));
+  const words = sections.flatMap((section) => [
+    ...(section.newWords?.basic ?? []),
+    ...(section.newWords?.advanced ?? []),
+  ]);
+  assert.equal(sections.filter((section) => section.newWords).length, 60);
+  assert.ok(words.length <= language.wordLimit);
+  const normalize = (value) => value.toLocaleLowerCase()
+    .replace(/^(un|une|le|la|les|l['’])\\s*/i, "").replace(/[’']/g, "'").trim();
+  assert.equal(new Set(words.map((word) => normalize(word.fr))).size, words.length);
+  for (const unit of course.units) {
+    assert.deepEqual(unit.curriculum.newWords.basic, unit.sections.flatMap((section) => section.newWords.basic));
+    assert.deepEqual(unit.curriculum.newWords.advanced, unit.sections.flatMap((section) => section.newWords.advanced));
+  }
+});
+
 test("every exercise has a usable answer; activities exist only with material", () => {
   for (const s of sections) {
     assert.ok(s.exercises.length, s.id);
