@@ -379,14 +379,12 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
 }
 
 function ListenSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
-  const [revealed, setRevealed] = useState(false);
   const supplemental = section.supplemental ?? [];
   const label = (title: string) => title.split("—").at(-1)?.trim() || title;
   const expandedVocabulary = supplemental.flatMap((lesson) => lesson.vocabulary.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   const slides = [
     <ListenFirstCard key="listen-first" course={course} section={section} />,
-    ...(section.dialogue.length ? [<Card key="transcript"><h2 className="text-lg">{t("Conversation transcript")}</h2><Dialogue course={course} section={section} hidden={!revealed} /><Button className="mt-3 w-full" size="sm" variant="secondary" onClick={() => setRevealed((value) => !value)}>{revealed ? t("Hide transcript") : t("Reveal transcript")}</Button></Card>] : []),
     ...(expandedVocabulary.length ? [<SupplementalBlocks key="listen-vocabulary" title="Expanded vocabulary" blocks={expandedVocabulary} lang={course.target} />] : []),
     ...(expandedExpressions.length ? [<SupplementalBlocks key="listen-expressions" title="Useful expressions" blocks={expandedExpressions} lang={course.target} />] : []),
     <div key="finish" className="grid gap-3">
