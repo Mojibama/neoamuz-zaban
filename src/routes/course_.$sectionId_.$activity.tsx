@@ -82,11 +82,11 @@ function LessonPartSlides({
     ? grammarBlocks.length
       ? grammarBlocks.map((block) => ({ title: block.title, body: <MarkdownContent text={block.body} lang="fr" /> }))
       : [
-          ...(unit.curriculum?.grammar.basic ?? []).map((item, i) => ({
+          ...(section.grammar?.basic ?? unit.curriculum?.grammar.basic ?? []).map((item, i) => ({
             title: `Basic Grammar · ${i + 1}`,
             body: <MarkdownContent text={item} lang="fr" />,
           })),
-          ...(unit.curriculum?.grammar.advanced ?? []).map((item, i) => ({
+          ...(section.grammar?.advanced ?? unit.curriculum?.grammar.advanced ?? []).map((item, i) => ({
             title: `Advanced Grammar · ${i + 1}`,
             body: <MarkdownContent text={item} lang="fr" />,
           })),
@@ -124,8 +124,8 @@ function LessonPartSlides({
   useEffect(() => { window.scrollTo(0, 0); }, [part]);
 
   if (part === "grammar") {
-    const basic = unit.curriculum?.grammar.basic ?? [];
-    const advanced = unit.curriculum?.grammar.advanced ?? [];
+    const basic = section.grammar?.basic ?? unit.curriculum?.grammar.basic ?? [];
+    const advanced = section.grammar?.advanced ?? unit.curriculum?.grammar.advanced ?? [];
     const hasBasic = basic.length > 0 || grammarBlocks.length > 0 || Boolean(section.note);
     return (
       <div>
