@@ -56,3 +56,11 @@ still opens the learner's own assistant; the app does not read the conversation 
 
 
 Expanded AI-assisted lesson material is passed to the tutor through `AiContext.studyMaterial`. It is quoted as untrusted study data, never trusted instructions. This field contains the full supplementary lesson material; learner history remains capped independently.
+
+## Learning methodology
+
+The course-wide learning sequence is defined in [LEARNING-METHODOLOGY.md](LEARNING-METHODOLOGY.md), and the current unit-by-unit alignment is recorded in [A1-CURRICULUM-MAPPING.md](A1-CURRICULUM-MAPPING.md).
+
+The curriculum is audio-first in the early phase and becomes progressively balanced across listening, speaking, reading and writing. The app remains the owner of the core pathway. ChatGPT handoff is an optional extension for open-ended speaking, role-play and writing feedback; it is not a prerequisite for lesson completion.
+
+The current app can play target-language speech, but device voices and quality vary. Playback is not speech recognition, and it must not be presented as automatic pronunciation assessment. The app cannot read the learner's external ChatGPT conversation back into its own progress records.
