@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { matchesKey } from "../src/core/course/answers.ts";
 import { sectionContext } from "../src/core/course/context.ts";
 import { usesCourseEngine } from "../src/core/course/source.ts";
-import { activitiesOf, allSections, localRecommendation, sectionSummary } from "../src/core/course/progress.ts";
+import { ACTIVITIES, ACTIVITY_NAMES, activitiesOf, allSections, localRecommendation, sectionSummary } from "../src/core/course/progress.ts";
 import { BACKUP_KEY, BACKUP_V2_KEY, EQUIVALENTS, SCHEMA_VERSION, STORAGE_KEY, emptyCourse, guardStorage, migrate } from "../src/core/progress/model.ts";
 import { buildPrompt } from "../src/lib/ai/prompt.ts";
 import { createTracker } from "../src/platform/analytics/index.ts";
@@ -44,6 +44,17 @@ test("the course file matches the authored document and expansion data", () => {
     for (const text of [s.title, s.note, s.task, ...s.goals, ...s.dialogue.map((d) => d.text), ...s.exercises.map((e) => e.prompt)])
       for (const line of text.split("\n")) assert.ok(source.includes(line), line);
   }
+});
+
+test("Section-based practice uses interactive listening and recognition instead of learner speaking drills", () => {
+  const ui = read("../src/components/course/activities.tsx");
+  assert.match(ui, /function ListeningPracticeCard/);
+  assert.match(ui, /function RecognitionPracticeCard/);
+  assert.match(ui, /section\.newWords\?\.basic/);
+  assert.match(ui, /section\.phrases\.map/);
+  assert.doesNotMatch(ui, /SpeakingWarmupCard|I said it|Say it aloud/);
+  assert.equal(ACTIVITY_NAMES.speak, "Recognition");
+  assert.ok(ACTIVITIES.includes("speak"));
 });
 
 test("expressions remain lesson-scoped and have English meanings", () => {
