@@ -32,12 +32,16 @@ export function activitiesOf(section: Section): Activity[] {
   return ACTIVITIES.filter((a) => has[a]);
 }
 
+/** Optional AI-supported integration is visible in lesson navigation but never gates core completion. */
+export const coreActivitiesOf = (section: Section): Activity[] =>
+  activitiesOf(section).filter((activity) => activity !== "integrated");
+
 export const activityKey = (sectionId: string, activity: Activity) => `${sectionId}/${activity}`;
 export const activityState = (record: CourseRecord, sectionId: string, activity: Activity): State =>
   record.activities[activityKey(sectionId, activity)]?.status ?? "available";
 
 export function sectionSummary(record: CourseRecord, section: Section) {
-  const all = activitiesOf(section);
+  const all = coreActivitiesOf(section);
   const done = all.filter((a) => activityState(record, section.id, a) === "completed").length;
   const touched = all.some((a) => record.activities[activityKey(section.id, a)]);
   const state: State = done === all.length ? "completed" : touched ? "in_progress" : "available";
