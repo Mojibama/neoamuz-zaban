@@ -4,7 +4,7 @@
  "level": "A1",
  "source": "en",
  "target": "fr",
- "version": "1.6.7",
+ "version": "1.6.8",
  "origin": {
   "origin": "original",
   "createdBy": "Frenchie",
@@ -295,6 +295,28 @@
         "answer": "Léa."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "bonjour",
+        "en": "hello / good morning"
+       },
+       {
+        "fr": "salut",
+        "en": "hi / bye"
+       },
+       {
+        "fr": "au revoir",
+        "en": "goodbye"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "enchanté(e)",
+        "en": "pleased to meet you"
+       }
+      ]
      }
     },
     {
@@ -521,6 +543,24 @@
         "answer": "À Lille."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "oui",
+        "en": "yes"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "bienvenue",
+        "en": "welcome"
+       },
+       {
+        "fr": "excusez-moi",
+        "en": "excuse me"
+       }
+      ]
      }
     },
     {
@@ -735,6 +775,24 @@
         "answer": "Très bien."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "merci",
+        "en": "thank you"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "prénom",
+        "en": "first name"
+       },
+       {
+        "fr": "ici",
+        "en": "here"
+       }
+      ]
      }
     },
     {
@@ -945,6 +1003,10 @@
         "answer": "Du Canada."
        }
       ]
+     },
+     "newWords": {
+      "basic": [],
+      "advanced": []
      }
     }
    ],
@@ -1269,6 +1331,20 @@
         "answer": "Vingt-deux ans."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "nom",
+        "en": "name"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "nom de famille",
+        "en": "surname"
+       }
+      ]
      }
     },
     {
@@ -1471,6 +1547,20 @@
        {
         "question": "Dans quelle salle est Daniel ?",
         "answer": "Salle 4."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "langue",
+        "en": "language"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "nationalité",
+        "en": "nationality"
        }
       ]
      }
@@ -1685,6 +1775,20 @@
        {
         "question": "Où habite Nadia ?",
         "answer": "À Strasbourg."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "pays",
+        "en": "country"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "lettre",
+        "en": "letter"
        }
       ]
      }
@@ -1924,6 +2028,28 @@
        {
         "label": "Téléphone",
         "value": "06 24 38 51 70"
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "âge",
+        "en": "age"
+       },
+       {
+        "fr": "adresse",
+        "en": "address"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "numéro",
+        "en": "number"
+       },
+       {
+        "fr": "téléphone",
+        "en": "telephone"
        }
       ]
      }
@@ -2245,6 +2371,36 @@
         "answer": "Deux."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "famille",
+        "en": "family"
+       },
+       {
+        "fr": "mère",
+        "en": "mother"
+       },
+       {
+        "fr": "père",
+        "en": "father"
+       },
+       {
+        "fr": "frère",
+        "en": "brother"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "enfant",
+        "en": "child"
+       },
+       {
+        "fr": "parents",
+        "en": "parents"
+       }
+      ]
      }
     },
     {
@@ -2438,6 +2594,24 @@
        {
         "question": "Comment sont les yeux de Karim ?",
         "answer": "Verts."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "sœur",
+        "en": "sister"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "grand-père",
+        "en": "grandfather"
+       },
+       {
+        "fr": "grand-mère",
+        "en": "grandmother"
        }
       ]
      }
@@ -2642,6 +2816,15 @@
        {
         "question": "Comment s’appelle le père ?",
         "answer": "Marc."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [],
+      "advanced": [
+       {
+        "fr": "ami(e)",
+        "en": "friend"
        }
       ]
      }
@@ -2851,6 +3034,10 @@
         "answer": "À Lyon."
        }
       ]
+     },
+     "newWords": {
+      "basic": [],
+      "advanced": []
      }
     }
    ],
@@ -3154,6 +3341,20 @@
         "answer": "À sept heures quinze."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "matin",
+        "en": "morning"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "petit-déjeuner",
+        "en": "breakfast"
+       }
+      ]
      }
     },
     {
@@ -3342,6 +3543,20 @@
        {
         "question": "Que prépare Marc ?",
         "answer": "Un café."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "travail",
+        "en": "work"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "routine",
+        "en": "routine"
        }
       ]
      }
@@ -3566,6 +3781,20 @@
         "answer": "Lundi à 9 heures."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "heure",
+        "en": "time / hour"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "déjeuner",
+        "en": "lunch"
+       }
+      ]
      }
     },
     {
@@ -3779,6 +4008,28 @@
        {
         "question": "À quelle heure Nina se couche-t-elle ?",
         "answer": "À 22 h 30."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "soir",
+        "en": "evening"
+       },
+       {
+        "fr": "journée",
+        "en": "daytime / day"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "dîner",
+        "en": "dinner"
+       },
+       {
+        "fr": "week-end",
+        "en": "weekend"
        }
       ]
      }
@@ -4098,6 +4349,20 @@
         "answer": "Le football."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "musique",
+        "en": "music"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "football",
+        "en": "football"
+       }
+      ]
      }
     },
     {
@@ -4286,6 +4551,20 @@
        {
         "question": "Que préfère Maya ?",
         "answer": "Écouter de la musique."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "cinéma",
+        "en": "cinema"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "activité",
+        "en": "activity"
        }
       ]
      }
@@ -4492,6 +4771,20 @@
         "answer": "Mardi."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "sport",
+        "en": "sport"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "chanson",
+        "en": "song"
+       }
+      ]
      }
     },
     {
@@ -4690,6 +4983,28 @@
        {
         "question": "Qu’est-ce que Léa fait le week-end ?",
         "answer": "Du vélo."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "livre",
+        "en": "book"
+       },
+       {
+        "fr": "jeu",
+        "en": "game"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "piano",
+        "en": "piano"
+       },
+       {
+        "fr": "danse",
+        "en": "dance"
        }
       ]
      }
@@ -4962,6 +5277,36 @@
         "answer": "2,50 €."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "eau",
+        "en": "water"
+       },
+       {
+        "fr": "pain",
+        "en": "bread"
+       },
+       {
+        "fr": "pomme",
+        "en": "apple"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "fromage",
+        "en": "cheese"
+       },
+       {
+        "fr": "viande",
+        "en": "meat"
+       },
+       {
+        "fr": "légumes",
+        "en": "vegetables"
+       }
+      ]
      }
     },
     {
@@ -5092,6 +5437,20 @@
        {
         "question": "Que commande la personne ?",
         "answer": "Un sandwich et une eau."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "café",
+        "en": "coffee"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "jus",
+        "en": "juice"
        }
       ]
      }
@@ -5226,6 +5585,10 @@
         "answer": "Une pomme."
        }
       ]
+     },
+     "newWords": {
+      "basic": [],
+      "advanced": []
      }
     },
     {
@@ -5354,6 +5717,20 @@
        {
         "question": "Combien de pommes faut-il acheter ?",
         "answer": "Deux."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "lait",
+        "en": "milk"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "fruit",
+        "en": "fruit"
        }
       ]
      }
@@ -5611,6 +5988,28 @@
         "answer": "Deux."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "maison",
+        "en": "house"
+       },
+       {
+        "fr": "appartement",
+        "en": "apartment"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "salon",
+        "en": "living room"
+       },
+       {
+        "fr": "salle de bains",
+        "en": "bathroom"
+       }
+      ]
      }
     },
     {
@@ -5743,6 +6142,32 @@
        {
         "question": "Où est la fenêtre ?",
         "answer": "À côté de la porte."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "cuisine",
+        "en": "kitchen"
+       },
+       {
+        "fr": "porte",
+        "en": "door"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "table",
+        "en": "table"
+       },
+       {
+        "fr": "chaise",
+        "en": "chair"
+       },
+       {
+        "fr": "fenêtre",
+        "en": "window"
        }
       ]
      }
@@ -5884,6 +6309,10 @@
         "answer": "Dans le sac."
        }
       ]
+     },
+     "newWords": {
+      "basic": [],
+      "advanced": []
      }
     },
     {
@@ -6018,6 +6447,15 @@
         "answer": "Au troisième étage."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "chambre",
+        "en": "bedroom / room"
+       }
+      ],
+      "advanced": []
      }
     }
    ],
@@ -6260,6 +6698,28 @@
         "answer": "Le supermarché."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "ville",
+        "en": "town / city"
+       },
+       {
+        "fr": "magasin",
+        "en": "shop"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "banque",
+        "en": "bank"
+       },
+       {
+        "fr": "pharmacie",
+        "en": "pharmacy"
+       }
+      ]
      }
     },
     {
@@ -6388,6 +6848,20 @@
        {
         "question": "Où faut-il tourner ?",
         "answer": "À gauche."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "rue",
+        "en": "street"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "place",
+        "en": "square"
        }
       ]
      }
@@ -6534,6 +7008,15 @@
         "answer": "Rue Victor-Hugo."
        }
       ]
+     },
+     "newWords": {
+      "basic": [],
+      "advanced": [
+       {
+        "fr": "carrefour",
+        "en": "crossroads"
+       }
+      ]
      }
     },
     {
@@ -6667,6 +7150,24 @@
        {
         "question": "Quel bus va au centre-ville ?",
         "answer": "Le bus 12."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "gare",
+        "en": "station"
+       },
+       {
+        "fr": "bus",
+        "en": "bus"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "pont",
+        "en": "bridge"
        }
       ]
      }
@@ -6911,6 +7412,20 @@
         "answer": "18 €."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "taille",
+        "en": "size"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "cadeau",
+        "en": "gift"
+       }
+      ]
      }
     },
     {
@@ -7052,6 +7567,28 @@
        {
         "question": "Quel est le prix du vélo ?",
         "answer": "80 €."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "prix",
+        "en": "price"
+       },
+       {
+        "fr": "euro",
+        "en": "euro"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "réduction",
+        "en": "discount"
+       },
+       {
+        "fr": "monnaie",
+        "en": "change"
        }
       ]
      }
@@ -7202,6 +7739,20 @@
         "answer": "S, M et L."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "couleur",
+        "en": "colour"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "bon marché",
+        "en": "cheap"
+       }
+      ]
      }
     },
     {
@@ -7344,6 +7895,20 @@
        {
         "question": "Combien la personne reçoit-elle ?",
         "answer": "Dix-huit euros."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "argent",
+        "en": "money"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "cher",
+        "en": "expensive"
        }
       ]
      }
@@ -7590,6 +8155,20 @@
         "answer": "À 9 heures."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "besoin",
+        "en": "need"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "possibilité",
+        "en": "possibility"
+       }
+      ]
      }
     },
     {
@@ -7739,6 +8318,24 @@
         "answer": "Un verre d’eau."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "aide",
+        "en": "help"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "permission",
+        "en": "permission"
+       },
+       {
+        "fr": "demande",
+        "en": "request"
+       }
+      ]
      }
     },
     {
@@ -7877,6 +8474,20 @@
        {
         "question": "Que veut ouvrir la personne ?",
         "answer": "La fenêtre."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "question",
+        "en": "question"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "service",
+        "en": "service"
        }
       ]
      }
@@ -8025,6 +8636,24 @@
        {
         "question": "Que demande la personne ?",
         "answer": "De répéter plus lentement."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "problème",
+        "en": "problem"
+       },
+       {
+        "fr": "réponse",
+        "en": "answer"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "information",
+        "en": "information"
        }
       ]
      }
@@ -8263,6 +8892,24 @@
         "answer": "Il pleut et il fait froid."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "soleil",
+        "en": "sun"
+       },
+       {
+        "fr": "pluie",
+        "en": "rain"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "parapluie",
+        "en": "umbrella"
+       }
+      ]
      }
     },
     {
@@ -8391,6 +9038,36 @@
        {
         "question": "Quel mois est mentionné ?",
         "answer": "Juillet."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "chaud",
+        "en": "hot / warm"
+       },
+       {
+        "fr": "froid",
+        "en": "cold"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "saison",
+        "en": "season"
+       },
+       {
+        "fr": "hiver",
+        "en": "winter"
+       },
+       {
+        "fr": "été",
+        "en": "summer"
+       },
+       {
+        "fr": "automne",
+        "en": "autumn"
        }
       ]
      }
@@ -8534,6 +9211,24 @@
         "answer": "12 €."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "manteau",
+        "en": "coat"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "chaussures",
+        "en": "shoes"
+       },
+       {
+        "fr": "veste",
+        "en": "jacket"
+       }
+      ]
      }
     },
     {
@@ -8656,6 +9351,15 @@
        {
         "question": "Quel temps fait-il le matin ?",
         "answer": "Il y a du soleil."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [],
+      "advanced": [
+       {
+        "fr": "printemps",
+        "en": "spring"
        }
       ]
      }
@@ -8910,6 +9614,28 @@
         "answer": "À 16 heures."
        }
       ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "aujourd'hui",
+        "en": "today"
+       },
+       {
+        "fr": "demain",
+        "en": "tomorrow"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "invitation",
+        "en": "invitation"
+       },
+       {
+        "fr": "bientôt",
+        "en": "soon"
+       }
+      ]
      }
     },
     {
@@ -9051,6 +9777,20 @@
        {
         "question": "Quand commence le film ?",
         "answer": "À 20 h 30."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "rendez-vous",
+        "en": "appointment / meeting"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "disponible",
+        "en": "available"
        }
       ]
      }
@@ -9203,6 +9943,20 @@
        {
         "question": "Quel autre jour est proposé ?",
         "answer": "Jeudi."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "samedi",
+        "en": "Saturday"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "vacances",
+        "en": "holiday / vacation"
        }
       ]
      }
@@ -9389,6 +10143,20 @@
        {
         "question": "Où est le rendez-vous ?",
         "answer": "Devant la gare."
+       }
+      ]
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "temps",
+        "en": "time / weather"
+       }
+      ],
+      "advanced": [
+       {
+        "fr": "ensemble",
+        "en": "together"
        }
       ]
      }
@@ -9714,6 +10482,27 @@
        }
       ],
       "takeaway": "Do not automatically add un or une after être when stating a profession."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "un métier",
+        "en": "a job"
+       },
+       {
+        "fr": "un cuisinier",
+        "en": "a cook"
+       },
+       {
+        "fr": "une infirmière",
+        "en": "a nurse"
+       },
+       {
+        "fr": "un bureau",
+        "en": "an office"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -9815,6 +10604,27 @@
        }
       ],
       "takeaway": "Use the shared meaning to recognise the situation, then practise the French expression as a whole."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "une classe",
+        "en": "a class"
+       },
+       {
+        "fr": "un cours",
+        "en": "a lesson"
+       },
+       {
+        "fr": "un livre",
+        "en": "a book"
+       },
+       {
+        "fr": "une page",
+        "en": "a page"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -9916,6 +10726,27 @@
        }
       ],
       "takeaway": "The basic word order is familiar; learn the French verb form and the natural French preposition."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "un bureau",
+        "en": "an office"
+       },
+       {
+        "fr": "un message",
+        "en": "a message"
+       },
+       {
+        "fr": "un client",
+        "en": "a customer"
+       },
+       {
+        "fr": "un document",
+        "en": "a document"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -10017,6 +10848,27 @@
        }
       ],
       "takeaway": "Learn polite requests as complete expressions rather than translating each word mechanically."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "un renseignement",
+        "en": "some information"
+       },
+       {
+        "fr": "un horaire",
+        "en": "a timetable"
+       },
+       {
+        "fr": "un service",
+        "en": "a service"
+       },
+       {
+        "fr": "une information",
+        "en": "information"
+       }
+      ],
+      "advanced": []
      }
     }
    ]
@@ -10234,6 +11086,27 @@
        }
       ],
       "takeaway": "Use the French pattern avoir mal à; do not translate the English possessive structure word for word."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "la tête",
+        "en": "the head"
+       },
+       {
+        "fr": "les yeux",
+        "en": "the eyes"
+       },
+       {
+        "fr": "le bras",
+        "en": "the arm"
+       },
+       {
+        "fr": "la jambe",
+        "en": "the leg"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -10335,6 +11208,27 @@
        }
       ],
       "takeaway": "Learn each symptom expression in its natural French pattern instead of assuming every English structure transfers."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "avoir mal",
+        "en": "to be in pain"
+       },
+       {
+        "fr": "le ventre",
+        "en": "the stomach"
+       },
+       {
+        "fr": "la fièvre",
+        "en": "a fever"
+       },
+       {
+        "fr": "fatigué",
+        "en": "tired"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -10436,6 +11330,27 @@
        }
       ],
       "takeaway": "Recognise ne … pas as the common French negative frame and keep the reflexive pronoun with the verb."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "la gorge",
+        "en": "the throat"
+       },
+       {
+        "fr": "tousser",
+        "en": "to cough"
+       },
+       {
+        "fr": "malade",
+        "en": "ill"
+       },
+       {
+        "fr": "depuis",
+        "en": "since"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -10537,6 +11452,27 @@
        }
       ],
       "takeaway": "Use vous in a polite request and learn the whole question as a practical expression."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "où",
+        "en": "where"
+       },
+       {
+        "fr": "depuis quand",
+        "en": "since when"
+       },
+       {
+        "fr": "asseyez-vous",
+        "en": "sit down"
+       },
+       {
+        "fr": "aider",
+        "en": "to help"
+       }
+      ],
+      "advanced": []
      }
     }
    ]
@@ -10754,6 +11690,27 @@
        }
       ],
       "takeaway": "For a railway station, use gare rather than assuming station is always the right French word."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "un train",
+        "en": "a train"
+       },
+       {
+        "fr": "une gare",
+        "en": "a station"
+       },
+       {
+        "fr": "une voie",
+        "en": "a platform"
+       },
+       {
+        "fr": "arriver",
+        "en": "to arrive"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -10855,6 +11812,27 @@
        }
       ],
       "takeaway": "Learn pour as part of the destination expression un billet pour + place."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "un billet",
+        "en": "a ticket"
+       },
+       {
+        "fr": "un départ",
+        "en": "a departure"
+       },
+       {
+        "fr": "une arrivée",
+        "en": "an arrival"
+       },
+       {
+        "fr": "un horaire",
+        "en": "a timetable"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -10956,6 +11934,27 @@
        }
       ],
       "takeaway": "Use the present form j'ai to state that you have a booking."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "un hôtel",
+        "en": "a hotel"
+       },
+       {
+        "fr": "une réservation",
+        "en": "a reservation"
+       },
+       {
+        "fr": "une chambre",
+        "en": "a room"
+       },
+       {
+        "fr": "une nuit",
+        "en": "a night"
+       }
+      ],
+      "advanced": []
      }
     },
     {
@@ -11057,6 +12056,27 @@
        }
       ],
       "takeaway": "When reading public signs, recognise sortie as the way out or exit."
+     },
+     "newWords": {
+      "basic": [
+       {
+        "fr": "une annonce",
+        "en": "an announcement"
+       },
+       {
+        "fr": "un retard",
+        "en": "a delay"
+       },
+       {
+        "fr": "une sortie",
+        "en": "an exit"
+       },
+       {
+        "fr": "attention",
+        "en": "attention"
+       }
+      ],
+      "advanced": []
      }
     }
    ]
