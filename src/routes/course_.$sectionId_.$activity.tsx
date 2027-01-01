@@ -88,6 +88,7 @@ function LessonPartSlides({
   const [showAdvanced, setShowAdvanced] = useState(false);
   const supplemental = section.supplemental ?? [];
   const grammarBlocks = supplemental.flatMap((lesson) => lesson.grammar);
+  const vocabularyBlocks = supplemental.flatMap((lesson) => lesson.vocabulary);
   const slides: Slide[] = part === "grammar"
     ? grammarBlocks.length
       ? grammarBlocks.map((block) => ({ title: block.title, body: <MarkdownContent text={block.body} lang="fr" /> }))
