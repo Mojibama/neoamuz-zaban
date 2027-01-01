@@ -233,7 +233,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Recognize and use at least three common greetings.\n- Introduce yourself with Je suis…\n- Choose between a familiar and a more neutral greeting."
+                  "body": "- Recognize and use common greetings in an appropriate situation.\n- Introduce yourself with a simple être sentence.\n- Choose an appropriate greeting and closing for a first encounter."
                 }
               ],
               "aiContext": [
@@ -611,7 +611,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Recognize Ça va ? as a question about well-being.\n- Give a short positive or neutral response.\n- Recognize Comment allez-vous ? as the polite form."
+                  "body": "- Recognize aller in Ça va ? and Comment allez-vous ?\n- Ask how someone is and give a short response.\n- Continue a first-meeting exchange politely."
                 }
               ],
               "aiContext": [
@@ -1636,7 +1636,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Ask someone to spell a name and spell it aloud.\n- Use épeler and donner in short practical expressions.\n- Exchange a name and a simple piece of information without introducing a new verb paradigm."
+                  "body": "- Ask how a name is written and spell it aloud using letter names.\n- Recognize épeler and donner as useful infinitives for spelling and sharing details.\n- Exchange a name and a simple piece of information."
                 }
               ],
               "aiContext": [
@@ -2103,7 +2103,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Identify people with c'est, il est or elle est.\n- Use être with common descriptive adjectives.\n- Recognize simple adjective agreement."
+                  "body": "- Identify people with c'est, il est and elle est.\n- Use être with familiar descriptive adjectives.\n- Recognize basic adjective agreement."
                 }
               ],
               "aiContext": [
@@ -2276,7 +2276,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Ask and say family members' names.\n- Recycle s'appeler in familiar forms.\n- Use c'est and il/elle s'appelle to identify people."
+                  "body": "- Ask and say family members' names.\n- Recycle s'appeler in familiar forms.\n- Identify people using c'est and il/elle s'appelle."
                 }
               ],
               "aiContext": [
@@ -2345,7 +2345,7 @@
             {
               "id": "a1-u03-l04-d1",
               "speaker": "A",
-              "text": "Tu peux décrire ton frère ?"
+              "text": "Comment est ton frère ?"
             },
             {
               "id": "a1-u03-l04-d2",
@@ -2409,11 +2409,11 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu peux décrire ton frère ?\nB: Il est grand et sympa.\nA: Il ressemble à qui ?\nB: Il ressemble à mon père.\n\nTask: Describe one person: name, relationship, age and two characteristics."
+                  "body": "A: Comment est ton frère ?\nB: Il est grand et sympa.\nA: Il ressemble à qui ?\nB: Il ressemble à mon père.\n\nTask: Describe one person using two familiar adjectives."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Use décrire in a simple sentence; learn ressembler à + person and vivre avec / à as useful A1 patterns. Recycle être + adjective, avoir + age and s'appeler."
+                  "body": "Use être + adjective to describe someone. Learn ressembler à + person and vivre avec / à as useful expressions. Recycle family nouns and possessives."
                 },
                 {
                   "title": "Read and write",
@@ -2431,7 +2431,7 @@
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Tu peux décrire ton frère ?\nB: Il est grand et sympa.\nA: Il ressemble à qui ?\nB: Il ressemble à mon père."
+                  "body": "A: Comment est ton frère ?\nB: Il est grand et sympa.\nA: Il ressemble à qui ?\nB: Il ressemble à mon père."
                 }
               ],
               "writing": [
@@ -2449,13 +2449,13 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Describe a family member in simple sentences.\n- Use ressembler à and vivre avec as useful expressions.\n- Combine names, ages and descriptions."
+                  "body": "- Describe a family member in simple sentences.\n- Use décrire, ressembler à and vivre with familiar expressions.\n- Combine names, ages and descriptions in a short exchange."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l04\",\n  \"topic\": \"Family Descriptions and Resemblance\",\n  \"objectives\": [\n    \"Describe a family member in simple sentences.\",\n    \"Use ressembler à and vivre avec as useful expressions.\",\n    \"Combine names, ages and descriptions.\"\n  ],\n  \"grammarScope\": [\n    \"Use décrire in a simple sentence; learn ressembler à + person and vivre avec / à as useful A1 patterns. Recycle être + adjective, avoir + age and s'appeler.\"\n  ],\n  \"vocabulary\": \"décrire — to describe; ressembler — to look like; vivre — to live; avec — with; très — very\",\n  \"expressions\": [\n    \"Je décris ma famille.\",\n    \"Elle ressemble à sa mère.\",\n    \"Il ressemble à son père.\",\n    \"Je vis avec ma famille.\",\n    \"Nous vivons à Paris.\",\n    \"Elle est très sympa.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Describe one person: name, relationship, age and two characteristics.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u03\",\n  \"lessonId\": \"a1-u03-l04\",\n  \"topic\": \"Family Descriptions and Resemblance\",\n  \"objectives\": [\n    \"Describe a family member in simple sentences.\",\n    \"Use décrire, ressembler à and vivre with familiar expressions.\",\n    \"Combine names, ages and descriptions in a short exchange.\"\n  ],\n  \"grammarScope\": [\n    \"Use un, une and des with family nouns.\",\n    \"Use possessives mon, ma and mes with family members.\",\n    \"Use être + adjective to describe a person.\",\n    \"Use ressembler à + person and vivre avec + person as useful fixed patterns; recognize décrire as an infinitive.\"\n  ],\n  \"vocabulary\": \"décrire — to describe; ressembler — to look like; vivre — to live; avec — with; très — very\",\n  \"expressions\": [\n    \"Je décris ma famille.\",\n    \"Elle ressemble à sa mère.\",\n    \"Il ressemble à son père.\",\n    \"Je vis avec ma famille.\",\n    \"Nous vivons à Paris.\",\n    \"Elle est très sympa.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Describe a family member in simple sentences. Use décrire, ressembler à and vivre with familiar expressions. Combine names, ages and descriptions in a short exchange.\"\n}"
                 }
               ]
             }
@@ -2463,10 +2463,11 @@
           "grammar": {
             "basic": [
               "Use un, une and des with family nouns.",
-              "Possessives mon, ma and mes with family members."
+              "Use possessives mon, ma and mes with family members.",
+              "Use être + adjective to describe a person."
             ],
             "advanced": [
-              "Use ressembler à + person and vivre avec + person as fixed patterns."
+              "Use ressembler à + person and vivre avec + person as useful fixed patterns; recognize décrire as an infinitive."
             ]
           }
         }
@@ -2667,8 +2668,8 @@
           "task": "Recognize and use se réveiller in a daily routine.",
           "criteria": [
             "Recognize and use se réveiller in a daily routine.",
-            "Say when you wake up.",
-            "Place the reflexive pronoun before the conjugated verb."
+            "Say when you and familiar people wake up.",
+            "Place the correct reflexive pronoun before the conjugated verb."
           ],
           "supplemental": [
             {
@@ -2730,13 +2731,13 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Recognize se réveiller in a routine.\n- Say when you wake up.\n- Use the reflexive pronoun before the verb."
+                  "body": "- Recognize and use se réveiller in a daily routine.\n- Say when you and familiar people wake up.\n- Place the correct reflexive pronoun before the conjugated verb."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l01\",\n  \"topic\": \"Waking Up: Se réveiller\",\n  \"objectives\": [\n    \"Recognize se réveiller in a routine.\",\n    \"Say when you wake up.\",\n    \"Use the reflexive pronoun before the verb.\"\n  ],\n  \"grammarScope\": [\n    \"Se réveiller is reflexive. The pronoun comes before the verb: je me réveille, tu te réveilles, il se réveille, nous nous réveillons.\"\n  ],\n  \"vocabulary\": \"se réveiller — to wake up; matin — morning; tôt — early; tard — late; heure — hour/time\",\n  \"expressions\": [\n    \"Je me réveille à sept heures.\",\n    \"Tu te réveilles tôt ?\",\n    \"Il se réveille à huit heures.\",\n    \"Nous nous réveillons le matin.\",\n    \"Je me réveille tard le dimanche.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Say when you wake up on a weekday and at the weekend.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l01\",\n  \"topic\": \"Waking Up: Se réveiller\",\n  \"objectives\": [\n    \"Recognize and use se réveiller in a daily routine.\",\n    \"Say when you wake up.\",\n    \"Place the reflexive pronoun before the conjugated verb.\"\n  ],\n  \"grammarScope\": [\n    \"Recognise reflexive verbs; place the reflexive pronoun before the conjugated verb.\",\n    \"Se réveiller: je me réveille, tu te réveilles, il/elle se réveille, nous nous réveillons.\"\n  ],\n  \"vocabulary\": \"se réveiller — to wake up; matin — morning; tôt — early; tard — late; heure — hour/time\",\n  \"expressions\": [\n    \"Je me réveille à sept heures.\",\n    \"Tu te réveilles tôt ?\",\n    \"Il se réveille à huit heures.\",\n    \"Nous nous réveillons le matin.\",\n    \"Je me réveille tard le dimanche.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Recognize and use se réveiller in a daily routine. Say when you and familiar people wake up. Place the correct reflexive pronoun before the conjugated verb.\"\n}"
                 }
               ]
             }
@@ -2744,7 +2745,7 @@
           "grammar": {
             "basic": [
               "Recognise reflexive verbs; place the reflexive pronoun before the conjugated verb.",
-              "Se réveiller: je me réveille, tu te réveilles, il/elle se réveille."
+              "Se réveiller: je me réveille, tu te réveilles, il/elle se réveille, nous nous réveillons."
             ],
             "advanced": []
           }
@@ -2897,7 +2898,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Say when you get up.\n- Use se lever with common subject forms.\n- Distinguish waking up from getting up."
+                  "body": "- Say when you get up.\n- Use familiar present forms of se lever.\n- Distinguish waking up from getting up."
                 }
               ],
               "aiContext": [
@@ -3506,7 +3507,7 @@
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Use aimer + noun with its article (J'aime la musique) or aimer + infinitive (J'aime lire). Ask Qu'est-ce que tu aimes ?"
+                  "body": "Use aimer + noun with its article (J'aime la musique) or aimer + infinitive (J'aime lire). The second verb stays in the infinitive. Ask Qu'est-ce que tu aimes ?"
                 },
                 {
                   "title": "Read and write",
@@ -3542,20 +3543,21 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Ask and say what you like.\n- Use aimer with a noun or infinitive.\n- Include the article after aimer + noun."
+                  "body": "- Ask and say what you like.\n- Use aimer with a familiar noun or infinitive.\n- Include the appropriate article after aimer + noun."
                 }
               ],
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l01\",\n  \"topic\": \"Saying What You Like: Aimer\",\n  \"objectives\": [\n    \"Ask and say what you like.\",\n    \"Use aimer with a noun or infinitive.\",\n    \"Include the article after aimer + noun.\"\n  ],\n  \"grammarScope\": [\n    \"Use aimer + noun with its article (J'aime la musique) or aimer + infinitive (J'aime lire). Ask Qu'est-ce que tu aimes ?\"\n  ],\n  \"vocabulary\": \"aimer — to like/love; musique — music; cinéma — cinema; livre — book; lire — to read\",\n  \"expressions\": [\n    \"J'aime la musique.\",\n    \"Tu aimes le cinéma ?\",\n    \"J'aime lire.\",\n    \"Elle aime le sport.\",\n    \"Nous aimons écouter de la musique.\",\n    \"Qu'est-ce que tu aimes ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Tell someone three things you like, including one activity.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l01\",\n  \"topic\": \"Saying What You Like: Aimer\",\n  \"objectives\": [\n    \"Ask and say what you like.\",\n    \"Use aimer with a familiar noun or infinitive.\",\n    \"Include the appropriate article after aimer + noun.\"\n  ],\n  \"grammarScope\": [\n    \"Aimer + noun: J'aime la musique; keep the appropriate article.\",\n    \"Aimer + infinitive: J'aime lire; the second verb stays in the infinitive.\"\n  ],\n  \"vocabulary\": \"aimer — to like/love; musique — music; cinéma — cinema; livre — book; lire — to read\",\n  \"expressions\": [\n    \"J'aime la musique.\",\n    \"Tu aimes le cinéma ?\",\n    \"J'aime lire.\",\n    \"Elle aime le sport.\",\n    \"Nous aimons écouter de la musique.\",\n    \"Qu'est-ce que tu aimes ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask and say what you like. Use aimer with a familiar noun or infinitive. Include the appropriate article after aimer + noun.\"\n}"
                 }
               ]
             }
           ],
           "grammar": {
             "basic": [
-              "Aimer + noun: J'aime la musique; keep the appropriate article."
+              "Aimer + noun: J'aime la musique; keep the appropriate article.",
+              "Aimer + infinitive: J'aime lire; the second verb stays in the infinitive."
             ],
             "advanced": []
           }
@@ -3882,7 +3884,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Talk about hobbies using faire.\n- Use faire du / de la with activities.\n- Ask and answer Qu'est-ce que tu fais ?"
+                  "body": "- Talk about common hobbies using faire as a supporting verb.\n- Use familiar faire du / de la expressions.\n- Ask and answer a simple question about free-time activities."
                 }
               ],
               "aiContext": [
@@ -4053,7 +4055,7 @@
               "assessment": [
                 {
                   "title": "Success criteria",
-                  "body": "- Express strong likes and dislikes with adorer and détester.\n- Use jouer à for sports/games and jouer de for instruments.\n- Combine preferences and hobbies in a conversation."
+                  "body": "- Express strong likes and dislikes with adorer and détester.\n- Use jouer à for sports or games and jouer de for instruments.\n- Combine preferences and hobbies in a short conversation."
                 }
               ],
               "aiContext": [
@@ -4251,7 +4253,7 @@
             {
               "id": "a1-u06-l01-d1",
               "speaker": "A",
-              "text": "Tu prends du café ?"
+              "text": "Tu bois du café ?"
             },
             {
               "id": "a1-u06-l01-d2",
@@ -4284,18 +4286,21 @@
             },
             {
               "id": "a1-u06-l01-e3",
-              "prompt": "Make negative: `Je bois du café.`",
-              "answer": "Je ne bois pas de café.",
+              "prompt": "Choose the correct sentence: `Je bois de l'eau.` / `Je bois eau.`",
+              "answer": "Je bois de l'eau.",
               "type": "typed"
             }
           ],
           "task": "Describe a simple breakfast using four food or drink words.",
           "criteria": [
-            "Names common foods and uses basic partitive forms in affirmative sentences."
+            "Name common foods and drinks.",
+            "Use manger and boire in simple present-tense statements.",
+            "Use du, de la and de l' in familiar affirmative food and drink expressions."
           ],
           "grammar": {
             "basic": [
-              "Use present forms of manger and boire in simple statements."
+              "Use present forms of manger and boire in simple statements.",
+              "Use du, de la and de l' with food and drink in affirmative statements; recognize these as partitive articles."
             ],
             "advanced": []
           }
@@ -4611,7 +4616,11 @@
             }
           ],
           "task": "Make three food or drink requests using a quantity, `avec`, or `sans`.",
-          "criteria": [],
+          "criteria": [
+            "Ask for and give familiar food and drink quantities.",
+            "Distinguish un/une from partitive articles in simple contexts.",
+            "Use de/d' after negation and quantity expressions such as beaucoup de and un peu de."
+          ],
           "grammar": {
             "basic": [
               "Use partitive articles du, de la, de l' and des.",
@@ -4778,6 +4787,11 @@
               "id": "a1-u07-l01-p8",
               "target": "J'habite dans un appartement.",
               "source": "I live in an apartment."
+            },
+            {
+              "id": "a1-u07-l01-p9",
+              "target": "Il y a deux chambres.",
+              "source": "There are two bedrooms."
             }
           ],
           "note": "",
@@ -4826,15 +4840,25 @@
               "prompt": "Translate: “I live in a house.”",
               "answer": "J'habite dans une maison.",
               "type": "typed"
+            },
+            {
+              "id": "a1-u07-l01-e4",
+              "prompt": "Complete: `Dans ma maison, il y ______ trois chambres.`",
+              "answer": "a",
+              "type": "typed"
             }
           ],
           "task": "Describe your home in three short sentences.",
           "criteria": [
-            "Names at least four rooms and says what kind of home someone lives in."
+            "Name common rooms and say what kind of home you live in.",
+            "Use habiter dans with a type of home.",
+            "Use il y a with familiar singular and plural room nouns."
           ],
           "grammar": {
             "basic": [
-              "Habiter as a regular -ER verb: j'habite, tu habites, il/elle habite."
+              "Habiter as a regular -ER verb: j'habite, tu habites, il/elle habite.",
+              "Use habiter dans + type of home.",
+              "Use il y a to say what a home contains; use un, une and des with familiar objects."
             ],
             "advanced": []
           }
@@ -4937,15 +4961,16 @@
           ],
           "task": "Describe one room and list five objects in it.",
           "criteria": [
-            "Uses `il y a` with singular and plural nouns."
+            "Name familiar furniture and household objects.",
+            "Say what is in a room using il y a.",
+            "Use singular and plural nouns with familiar articles."
           ],
           "grammar": {
             "basic": [
-              "Use habiter à + city and habiter dans + type of place."
+              "Use il y a to say what furniture and objects are in a room.",
+              "Use un, une and des with familiar furniture and household nouns."
             ],
-            "advanced": [
-              "Use vivre with a familiar expression such as vivre avec ma famille; distinguish vivre from habiter."
-            ]
+            "advanced": []
           }
         },
         {
@@ -5051,15 +5076,16 @@
           ],
           "task": "Write four sentences locating objects in a room.",
           "criteria": [
-            "Uses être and common prepositions to locate objects."
+            "Ask where a familiar object is.",
+            "Use être with common location prepositions.",
+            "Distinguish il est / elle est from ils sont / elles sont when locating objects."
           ],
           "grammar": {
             "basic": [
-              "Use il y a to say something exists or is present."
+              "Use être with common location prepositions: sur, sous, dans, devant, derrière and à côté de.",
+              "Match être with the subject when locating an object."
             ],
-            "advanced": [
-              "Use possessives mon, ma, mes and ton, ta, tes for rooms and home."
-            ]
+            "advanced": []
           }
         },
         {
@@ -5159,7 +5185,11 @@
             }
           ],
           "task": "Write a short description of an imaginary apartment using four adjectives.",
-          "criteria": [],
+          "criteria": [
+            "Describe a home with familiar adjectives.",
+            "Use basic masculine and feminine adjective agreement.",
+            "Say what you like about a home using familiar present-tense expressions."
+          ],
           "grammar": {
             "basic": [
               "Use dans, sur, sous, devant and derrière for basic location."
@@ -5368,11 +5398,14 @@
           ],
           "task": "Say where you go on three different days.",
           "criteria": [
-            "Names common town places and uses basic `à` contractions."
+            "Name common places in a town.",
+            "Say where you are going with aller à + place.",
+            "Use à and au correctly with familiar place names."
           ],
           "grammar": {
             "basic": [
-              "Learn common place names and use familiar place nouns in short statements."
+              "Use familiar place names with the fixed movement pattern aller à + place: Je vais à la gare; Je vais au supermarché.",
+              "Recognize je vais and tu vas in short destination statements; no full aller paradigm is introduced here."
             ],
             "advanced": []
           }
@@ -5435,7 +5468,7 @@
             {
               "id": "a1-u08-l02-d2",
               "speaker": "B",
-              "text": "Allez tout droit. C'est à gauche."
+              "text": "C'est à gauche, près de la banque."
             },
             {
               "id": "a1-u08-l02-d3",
@@ -5519,8 +5552,8 @@
             },
             {
               "id": "a1-u08-l03-p6",
-              "target": "Prenez la première rue.",
-              "source": "Take the first street."
+              "target": "Continuez jusqu'au feu.",
+              "source": "Continue until the traffic light."
             },
             {
               "id": "a1-u08-l03-s-p7",
@@ -5531,6 +5564,11 @@
               "id": "a1-u08-l03-s-p8",
               "target": "La pharmacie est au coin de la rue.",
               "source": "The pharmacy is on the corner."
+            },
+            {
+              "id": "a1-u08-l03-p9",
+              "target": "La première rue est à droite.",
+              "source": "The first street is on the right."
             }
           ],
           "note": "",
@@ -5572,9 +5610,9 @@
           ],
           "task": "Give a short route using simple instructions.",
           "criteria": [
-            "Give a short route using simple instructions.",
-            "Recognize and use common imperative forms in polite directions.",
-            "Combine direction expressions into a clear two- or three-step route."
+            "Give a short route using familiar imperative instructions.",
+            "Use direction expressions such as à gauche, à droite and tout droit.",
+            "Combine two or three instructions into a clear short route."
           ],
           "grammar": {
             "basic": [
@@ -5684,7 +5722,11 @@
             }
           ],
           "task": "Describe how you get to work, school, or a familiar place.",
-          "criteria": [],
+          "criteria": [
+            "Name common transport options.",
+            "Say how you travel to a familiar place.",
+            "Use prendre in the present with common transport expressions."
+          ],
           "grammar": {
             "basic": [
               "Prendre present: je prends, tu prends, il/elle prend, nous prenons, vous prenez, ils/elles prennent.",
@@ -5957,11 +5999,13 @@
             },
             {
               "id": "a1-u09-l02-p7",
-              "target": "trente, quarante, cinquante, soixante"
+              "target": "trente, quarante, cinquante, soixante",
+              "source": "thirty, forty, fifty, sixty"
             },
             {
               "id": "a1-u09-l02-p8",
-              "target": "soixante-dix, quatre-vingts, quatre-vingt-dix, cent"
+              "target": "soixante-dix, quatre-vingts, quatre-vingt-dix, cent",
+              "source": "seventy, eighty, ninety, one hundred"
             }
           ],
           "note": "",
@@ -6056,7 +6100,8 @@
             },
             {
               "id": "a1-u09-l03-p5",
-              "target": "rouge, bleu / bleue, noir / noire, blanc / blanche"
+              "target": "rouge, bleu / bleue, noir / noire, blanc / blanche",
+              "source": "red, blue (masculine/feminine), black (masculine/feminine), white (masculine/feminine)"
             },
             {
               "id": "a1-u09-l03-p6",
@@ -6079,7 +6124,7 @@
             {
               "id": "a1-u09-l03-d1",
               "speaker": "Client",
-              "text": "Je peux essayer cette robe ?"
+              "text": "Je cherche une robe rouge."
             },
             {
               "id": "a1-u09-l03-d2",
@@ -6124,7 +6169,9 @@
           ],
           "task": "Describe an outfit using three clothing words and two colors.",
           "criteria": [
-            "Names basic clothes and asks for a size."
+            "Name familiar clothes and colours.",
+            "Ask for a size in a shop.",
+            "Use familiar colour and size adjectives with basic agreement."
           ],
           "grammar": {
             "basic": [
@@ -6150,8 +6197,8 @@
           "phrases": [
             {
               "id": "a1-u09-l04-p1",
-              "target": "Je peux payer par carte ?",
-              "source": "Can I pay by card?"
+              "target": "Je paie par carte.",
+              "source": "I pay by card."
             },
             {
               "id": "a1-u09-l04-p2",
@@ -6189,17 +6236,17 @@
             {
               "id": "a1-u09-l04-d1",
               "speaker": "Client",
-              "text": "Je peux payer par carte ?"
+              "text": "Vous payez comment ?"
             },
             {
               "id": "a1-u09-l04-d2",
               "speaker": "Vendeur",
-              "text": "Oui, bien sûr."
+              "text": "Par carte, s'il vous plaît."
             },
             {
               "id": "a1-u09-l04-d3",
               "speaker": "Client",
-              "text": "Voilà."
+              "text": "Très bien. Voici le reçu."
             },
             {
               "id": "a1-u09-l04-d4",
@@ -6221,8 +6268,8 @@
             },
             {
               "id": "a1-u09-l04-e2",
-              "prompt": "Complete: `Je peux ______ par carte ?`",
-              "answer": "payer",
+              "prompt": "Complete: `Je ______ par carte.` (I pay)",
+              "answer": "paie / paye",
               "type": "typed"
             },
             {
@@ -6238,7 +6285,11 @@
             }
           ],
           "task": "Write a complete shop interaction: request, price, payment, farewell.",
-          "criteria": [],
+          "criteria": [
+            "Ask about and state a payment method.",
+            "Use familiar present forms of payer.",
+            "Complete a simple purchase politely."
+          ],
           "grammar": {
             "basic": [
               "Payer present: je paie/paye, tu paies/payes, il/elle paie/paye, nous payons, vous payez, ils/elles paient/payent."
@@ -6504,6 +6555,16 @@
               "id": "a1-u10-l02-p7",
               "target": "avoir besoin de",
               "source": "to need"
+            },
+            {
+              "id": "a1-u10-l02-p8",
+              "target": "Je dois partir.",
+              "source": "I have to leave."
+            },
+            {
+              "id": "a1-u10-l02-p9",
+              "target": "Tu dois étudier ?",
+              "source": "Do you have to study?"
             }
           ],
           "note": "",
@@ -6521,12 +6582,12 @@
             {
               "id": "a1-u10-l02-d3",
               "speaker": "A",
-              "text": "Tu as besoin de sucre ?"
+              "text": "Tu dois partir maintenant ?"
             },
             {
               "id": "a1-u10-l02-d4",
               "speaker": "B",
-              "text": "Non, merci."
+              "text": "Oui, je dois partir."
             }
           ],
           "exercises": [
@@ -6556,7 +6617,9 @@
           ],
           "task": "Write a short exchange about offering something and asking what the other person needs.",
           "criteria": [
-            "Distinguishes a direct want from a polite request and uses `avoir besoin de`."
+            "Express a want with vouloir.",
+            "Express an obligation with devoir + infinitive.",
+            "Use avoir besoin de to say what you need."
           ],
           "grammar": {
             "basic": [
@@ -6717,6 +6780,11 @@
               "id": "a1-u10-l04-p7",
               "target": "Aidez-moi, s'il vous plaît.",
               "source": "Help me, please."
+            },
+            {
+              "id": "a1-u10-l04-p8",
+              "target": "Je ne peux pas venir.",
+              "source": "I can't come."
             }
           ],
           "note": "",
@@ -6724,22 +6792,22 @@
             {
               "id": "a1-u10-l04-d1",
               "speaker": "A",
-              "text": "Ouvrez le livre à la page dix."
+              "text": "Tu peux venir demain ?"
             },
             {
               "id": "a1-u10-l04-d2",
               "speaker": "B",
-              "text": "Pardon, je ne comprends pas."
+              "text": "Non, je ne peux pas venir."
             },
             {
               "id": "a1-u10-l04-d3",
               "speaker": "A",
-              "text": "Ouvrez le livre, page dix."
+              "text": "Tu peux répéter, s'il te plaît ?"
             },
             {
               "id": "a1-u10-l04-d4",
               "speaker": "B",
-              "text": "Ah, d'accord. Merci."
+              "text": "Oui, bien sûr."
             }
           ],
           "exercises": [
@@ -6768,7 +6836,11 @@
             }
           ],
           "task": "Write a mini classroom conversation using at least three help expressions.",
-          "criteria": [],
+          "criteria": [
+            "Ask someone to repeat or speak more slowly.",
+            "Say that you do not understand or cannot do something.",
+            "Use ne…pas around a conjugated modal verb."
+          ],
           "grammar": {
             "basic": [
               "Make negative modal sentences with ne…pas around the conjugated verb."
@@ -7025,15 +7097,18 @@
             },
             {
               "id": "a1-u11-l02-p5",
-              "target": "janvier, février, mars, avril"
+              "target": "janvier, février, mars, avril",
+              "source": "January, February, March, April"
             },
             {
               "id": "a1-u11-l02-p6",
-              "target": "mai, juin, juillet, août"
+              "target": "mai, juin, juillet, août",
+              "source": "May, June, July, August"
             },
             {
               "id": "a1-u11-l02-p7",
-              "target": "septembre, octobre, novembre, décembre"
+              "target": "septembre, octobre, novembre, décembre",
+              "source": "September, October, November, December"
             },
             {
               "id": "a1-u11-l02-p8",
@@ -7522,17 +7597,16 @@
           "task": "Use faire in the present tense in familiar activities.",
           "criteria": [
             "Use faire in the present tense in familiar activities.",
-            "Say what you are going to do using futur proche.",
+            "Form futur proche with the present tense of aller + an infinitive.",
             "Ask and answer simple questions about near-future plans."
           ],
           "grammar": {
             "basic": [
               "Faire in the present: je fais, tu fais, il/elle fait, nous faisons, vous faites, ils/elles font.",
-              "Form futur proche with a present form of aller + infinitive: Je vais sortir; Nous allons manger."
+              "Futur proche: use a present form of aller + infinitive. Learn the forms needed here: je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont.",
+              "Use familiar time expressions such as demain and ce soir with futur proche."
             ],
-            "advanced": [
-              "Ask about and describe near-future plans with Qu'est-ce que tu vas faire ? / Je vais…; use familiar time expressions such as demain and ce soir."
-            ]
+            "advanced": []
           }
         },
         {
@@ -7778,39 +7852,48 @@
           "phrases": [
             {
               "id": "a1-u12-l04-p1",
-              "target": "Bonjour, comment ça va ?"
+              "target": "Bonjour, comment ça va ?",
+              "source": "Hello, how are you?"
             },
             {
               "id": "a1-u12-l04-p2",
-              "target": "Je m'appelle…"
+              "target": "Je m'appelle…",
+              "source": "My name is…"
             },
             {
               "id": "a1-u12-l04-p3",
-              "target": "J'habite à…"
+              "target": "J'habite à…",
+              "source": "I live in…"
             },
             {
               "id": "a1-u12-l04-p4",
-              "target": "Je parle un peu français."
+              "target": "Je parle un peu français.",
+              "source": "I speak a little French."
             },
             {
               "id": "a1-u12-l04-p5",
-              "target": "J'aime…"
+              "target": "J'aime…",
+              "source": "I like…"
             },
             {
               "id": "a1-u12-l04-p6",
-              "target": "Je voudrais…"
+              "target": "Je voudrais…",
+              "source": "I would like…"
             },
             {
               "id": "a1-u12-l04-p7",
-              "target": "Est-ce que tu peux… ?"
+              "target": "Est-ce que tu peux… ?",
+              "source": "Can you…? / Could you…?"
             },
             {
               "id": "a1-u12-l04-p8",
-              "target": "On se retrouve à… ?"
+              "target": "On se retrouve à… ?",
+              "source": "Shall we meet at…?"
             },
             {
               "id": "a1-u12-l04-p9",
-              "target": "À bientôt !"
+              "target": "À bientôt !",
+              "source": "See you soon!"
             }
           ],
           "note": "",
@@ -7905,13 +7988,10 @@
           ],
           "task": "Record or write a 10–12 line conversation that includes a greeting, introduction, one personal detail, one preference, one invitation, a time/place arrangement, and a farewell.",
           "criteria": [
-            "Can exchange basic personal information.",
-            "Can use familiar present-tense patterns in short sentences.",
-            "Can ask and answer simple questions.",
-            "Can express likes, needs, ability, and near-future plans.",
-            "Can manage common café, shop, home, and direction interactions.",
-            "Can use a basic polite register with `vous` and informal register with `tu`.",
-            "Can ask for repetition or clarification when communication breaks down."
+            "Exchange basic personal information using familiar present-tense patterns.",
+            "Ask and answer simple questions about preferences and everyday life.",
+            "Make, accept or decline a simple invitation and agree on a time and place.",
+            "Use familiar polite requests and ask for repetition or clarification when needed."
           ],
           "grammar": {
             "basic": [
