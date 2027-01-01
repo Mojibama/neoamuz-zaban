@@ -157,7 +157,7 @@ export function buildCourse(markdown) {
     throw new Error(`A1 New Words exceed the ${lessonLanguage.wordLimit}-word limit (${allNewWords.length}).`);
   }
   const normalizedWords = allNewWords.map((word) => word.fr.toLocaleLowerCase()
-    .replace(/^(un|une|le|la|les|l['’])\\s*/i, "").replace(/[’']/g, "'").trim());
+    .replace(/^(un|une|le|la|les|l['’])\s*/i, "").replace(/[’']/g, "'").trim());
   if (new Set(normalizedWords).size !== normalizedWords.length) {
     throw new Error("A1 New Words contain duplicate French entries.");
   }
