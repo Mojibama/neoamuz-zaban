@@ -13,7 +13,7 @@ import { useLearner, type CourseRecord } from "@/lib/progress";
 
 const LATER = ["B1", "B2", "C1", "C2"];
 const WIDTH = 360;
-const STEP = 250;
+const STEP = 300;
 const TOP = 112;
 const COLUMNS = [104, 256, 132, 228];
 const stop = (i: number) => ({ x: COLUMNS[i % COLUMNS.length]!, y: TOP + i * STEP });
@@ -71,7 +71,7 @@ function LessonStop({ unit, section, record, active, index }: {
       </Link>
 
       {active ? (
-        <Card className="relative left-1/2 mt-2 w-[min(19rem,calc(100vw-2.5rem))] -translate-x-1/2 border-white/80 p-3 text-start shadow-xl">
+        <Card className={`absolute mt-2 w-[min(19rem,calc(100vw-2.5rem))] border-white/80 p-3 text-start shadow-xl ${x < WIDTH / 2 ? "left-0" : "left-full -translate-x-full"}`}>
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
               <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
