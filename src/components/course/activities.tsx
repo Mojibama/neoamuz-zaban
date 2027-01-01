@@ -1,11 +1,10 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { PracticeWithAI } from "@/components/practice-with-ai";
 import { can } from "@/platform/entitlements";
 import { SlideDeck } from "@/components/course/slide-deck";
 import { SupplementalBlocks } from "@/components/course/supplemental-content";
 import { MarkdownContent } from "@/components/course/markdown-content";
 import type { AiActivity, AiContext } from "@/lib/ai/prompt";
-import { Play, Square } from "lucide-react";
 import { RichText } from "@/components/course/rich-text";
 import { ListenButton } from "@/components/listen";
 import { ChoiceList } from "@/components/choices";
@@ -18,7 +17,6 @@ import { progressRepository } from "@/data/repositories/progress";
 import { cn } from "@/lib/cn";
 import { t } from "@/lib/i18n";
 import { useLearner, useProgress } from "@/lib/progress";
-import { canSpeak, speakSequence, stopSpeaking } from "@/lib/speech";
 
 type Props = { course: Course; unit: Unit; section: Section; onBack?: () => void };
 
@@ -66,99 +64,6 @@ function Note({ course, section }: { course: Course; section: Section }) {
   );
 }
 
-function Dialogue({ course, section, hidden }: { course: Course; section: Section; hidden?: boolean }) {
-  const [playing, setPlaying] = useState(-1);
-  const stop = useRef<(() => void) | null>(null);
-  useEffect(() => () => stopSpeaking(), []);
-  if (!section.dialogue.length) return null;
-  return (
-    <Card className="mt-4">
-      <div className="flex items-center justify-between gap-3">
-        <h2 className="text-lg">{t("Conversation")}</h2>
-        <Button
-          variant="secondary" size="sm" disabled={!canSpeak()}
-          onClick={() => {
-            if (playing >= 0) return stop.current?.();
-            stop.current = speakSequence(section.dialogue.map((l) => l.text), setPlaying);
-          }}
-        >
-          {playing >= 0 ? <Square className="size-4" /> : <Play className="size-4" />}
-          {playing >= 0 ? t("Stop") : t("Play conversation")}
-        </Button>
-      </div>
-      <ol className="mt-3 grid gap-2">
-        {section.dialogue.map((line, i) => (
-          <li key={line.id} className={cn("flex items-center gap-2 rounded-md p-2", playing === i ? "bg-target-soft" : "bg-paper")}>
-            <span className="shrink-0 text-xs font-bold text-muted">{line.speaker}</span>
-            <span lang={course.target} dir="auto" className="min-w-0 flex-1">{hidden ? "• • •" : line.text}</span>
-            <ListenButton text={line.text} code={course.target} label={t("Play")} />
-          </li>
-        ))}
-      </ol>
-    </Card>
-  );
-}
-
-function ListenFirstCard({ course, section }: { course: Course; section: Section }) {
-  const [revealed, setRevealed] = useState(false);
-  const [playing, setPlaying] = useState(-1);
-  const stop = useRef<(() => void) | null>(null);
-  useEffect(() => () => stopSpeaking(), []);
-  const lines = section.dialogue.map((line) => line.text);
-  if (!section.phrases.length && !lines.length) return null;
-  return (
-    <Card>
-      <p className="text-xs font-semibold uppercase tracking-wide text-accent">Step 1 · Listen first</p>
-      <h2 className="mt-1 text-lg">Listen before reading</h2>
-      <p className="mt-2 text-sm text-muted">Listen to the French phrases and conversation first. Try to recognise familiar sounds and the general situation before revealing the written text.</p>
-      {section.phrases.length ? (
-        <ul className="mt-3 grid gap-2">
-          {section.phrases.map((phrase, index) => (
-            <li key={phrase.id} className="flex items-center justify-between gap-3 rounded-md bg-paper p-2">
-              <span className="min-w-0 flex-1 text-sm">
-                <span className="block font-medium" lang={course.target}>{revealed ? phrase.target : `Phrase ${index + 1}`}</span>
-                {revealed && phrase.source ? <span className="block text-muted" lang={course.source}>{phrase.source}</span> : null}
-              </span>
-              <ListenButton text={phrase.target} code={course.target} label={`Play phrase ${index + 1}`} />
-            </li>
-          ))}
-        </ul>
-      ) : null}
-      {lines.length ? (
-        <div className="mt-3 rounded-lg border border-line p-3">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-sm font-semibold">Conversation audio</h3>
-            <Button
-              size="sm"
-              variant="secondary"
-              disabled={!canSpeak()}
-              onClick={() => {
-                if (playing >= 0) return stop.current?.();
-                stop.current = speakSequence(lines, setPlaying);
-              }}
-            >
-              {playing >= 0 ? <Square className="size-4" /> : <Play className="size-4" />}
-              {playing >= 0 ? t("Stop") : t("Play conversation")}
-            </Button>
-          </div>
-          <ol className="mt-2 grid gap-2">
-            {section.dialogue.map((line, index) => (
-              <li key={line.id} className={cn("flex items-center gap-2 rounded-md p-2 text-sm", playing === index ? "bg-target-soft" : "bg-paper")}>
-                <span className="shrink-0 text-xs font-bold text-muted">{line.speaker}</span>
-                <span className="min-w-0 flex-1" lang={course.target}>{revealed ? line.text : "••••••••"}</span>
-                <ListenButton text={line.text} code={course.target} label={`Play line ${index + 1}`} />
-              </li>
-            ))}
-          </ol>
-        </div>
-      ) : null}
-      <Button className="mt-3 w-full" size="sm" variant="secondary" onClick={() => setRevealed((value) => !value)}>
-        {revealed ? t("Hide transcript") : t("Reveal transcript")}
-      </Button>
-    </Card>
-  );
-}
-
 type LessonPracticeItem = { id: string; target: string; meaning: string };
 
 function lessonPracticeItems(section: Section): LessonPracticeItem[] {
@@ -177,6 +82,13 @@ function lessonPracticeItems(section: Section): LessonPracticeItem[] {
   });
 }
 
+function quizOptions(items: LessonPracticeItem[], current: LessonPracticeItem, index: number, field: "target" | "meaning") {
+  const values = [...new Set([current[field], ...items.filter((item) => item.id !== current.id).map((item) => item[field])])].slice(0, 4);
+  const shift = index % values.length;
+  const choices = [...values.slice(shift), ...values.slice(0, shift)];
+  return { choices, answer: choices.indexOf(current[field]) };
+}
+
 function ListeningPracticeCard({ course, section }: { course: Course; section: Section }) {
   const items = lessonPracticeItems(section).slice(0, 5);
   const [index, setIndex] = useState(0);
@@ -184,7 +96,7 @@ function ListeningPracticeCard({ course, section }: { course: Course; section: S
   const [score, setScore] = useState(0);
   if (!items.length) return null;
   const current = items[index]!;
-  const choices = [current.meaning, ...items.filter((item) => item.id !== current.id).slice(0, 3).map((item) => item.meaning)];
+  const { choices, answer } = quizOptions(items, current, index, "meaning");
   const next = () => { setIndex((value) => value + 1); setPicked(null); };
   return (
     <Card>
@@ -199,12 +111,12 @@ function ListeningPracticeCard({ course, section }: { course: Course; section: S
           </div>
           <div className="mt-4">
             <p className="mb-2 text-sm font-semibold">What does it mean?</p>
-            <ChoiceList choices={choices} answer={0} picked={picked} onPick={(choice) => { setPicked(choice); if (choice === 0) setScore((value) => value + 1); }} />
+            <ChoiceList choices={choices} answer={answer} picked={picked} onPick={(choice) => { setPicked(choice); if (choice === answer) setScore((value) => value + 1); }} />
           </div>
           {picked !== null ? (
             <div className="mt-3">
-              <p role="status" className={cn("rounded-md p-3 text-sm font-medium", picked === 0 ? "bg-ok-soft text-ok" : "bg-danger-soft text-danger")}>
-                {picked === 0 ? "Correct!" : `Not quite. The meaning is: ${current.meaning}`}
+              <p role="status" className={cn("rounded-md p-3 text-sm font-medium", picked === answer ? "bg-ok-soft text-ok" : "bg-danger-soft text-danger")}>
+                {picked === answer ? "Correct!" : `Not quite. The meaning is: ${current.meaning}`}
               </p>
               <Button className="mt-3 w-full" onClick={next}>{index === items.length - 1 ? "See result" : "Next"}</Button>
             </div>
@@ -228,7 +140,7 @@ function RecognitionPracticeCard({ section }: { section: Section }) {
   const [score, setScore] = useState(0);
   if (!items.length) return null;
   const current = items[index]!;
-  const choices = [current.target, ...items.filter((item) => item.id !== current.id).slice(0, 3).map((item) => item.target)];
+  const { choices, answer } = quizOptions(items, current, index, "target");
   const next = () => { setIndex((value) => value + 1); setPicked(null); };
   return (
     <Card>
@@ -243,12 +155,12 @@ function RecognitionPracticeCard({ section }: { section: Section }) {
           </div>
           <div className="mt-4">
             <p className="mb-2 text-sm font-semibold">Choose the French equivalent</p>
-            <ChoiceList choices={choices} answer={0} picked={picked} onPick={(choice) => { setPicked(choice); if (choice === 0) setScore((value) => value + 1); }} />
+            <ChoiceList choices={choices} answer={answer} picked={picked} onPick={(choice) => { setPicked(choice); if (choice === answer) setScore((value) => value + 1); }} />
           </div>
           {picked !== null ? (
             <div className="mt-3">
-              <p role="status" className={cn("rounded-md p-3 text-sm font-medium", picked === 0 ? "bg-ok-soft text-ok" : "bg-danger-soft text-danger")}>
-                {picked === 0 ? "Correct!" : `The correct French is: ${current.target}`}
+              <p role="status" className={cn("rounded-md p-3 text-sm font-medium", picked === answer ? "bg-ok-soft text-ok" : "bg-danger-soft text-danger")}>
+                {picked === answer ? "Correct!" : `The correct French is: ${current.target}`}
               </p>
               <Button className="mt-3 w-full" onClick={next}>{index === items.length - 1 ? "See result" : "Next"}</Button>
             </div>
