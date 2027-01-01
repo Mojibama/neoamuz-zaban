@@ -39,7 +39,11 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: Ac
     progressRepository.openSection(unit, section);
     if (!lessonPart) progressRepository.start(unit, section, activity as Activity);
   }, [unit, section, exists, activity, lessonPart]);
-  if (!course || !unit || !section || !exists)
+  if (!course || !unit || !section)
+    return <EmptyState title={t("This activity was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
+  if (integratedLocked)
+    return <EmptyState title={t("Complete Section-based Learning to unlock Integrated Practice.")}><Link to="/course/$sectionId/$activity" params={{ sectionId, activity: "learn" }} className="font-semibold text-accent">{t("Continue Learning")}</Link></EmptyState>;
+  if (!exists)
     return <EmptyState title={t("This activity was not found.")}><Link to="/path" className="font-semibold text-accent">{t("Roadmap")}</Link></EmptyState>;
   if (lessonPart) return <LessonPartSlides section={section} unit={unit} part={activity} context={() => aiContext() ?? {
     source: course.source, target: course.target,
