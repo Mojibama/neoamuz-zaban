@@ -67,7 +67,7 @@ export function VocabularyCards({
   const savedCards = useLearner((state) => state.leitnerCards);
   const addLeitnerCard = useProgress((state) => state.addLeitnerCard);
   const parsed = parseVocabulary(blocks);
-  const normalizeTerm = (value: string) => value.toLocaleLowerCase().replace(/^(un|une|le|la|les|l['’])\\s*/i, "").trim();
+  const normalizeTerm = (value: string) => value.toLocaleLowerCase().replace(/^(un|une|le|la|les|l['’])\s*/i, "").trim();
   const advancedTerms = new Set(advanced.map((word) => normalizeTerm(word.fr)));
   const tierParsed = tier
     ? parsed.filter((item) => tier === "advanced"
@@ -83,7 +83,7 @@ export function VocabularyCards({
   const items = rawItems.map((item) => {
     if (item.example) return item;
     const term = item.fr.toLocaleLowerCase();
-    const withoutArticle = term.replace(/^(un|une|le|la|les|l['’])\\s*/i, "");
+    const withoutArticle = term.replace(/^(un|une|le|la|les|l['’])\s*/i, "");
     const phrase = phrases
       .filter((candidate) => candidate.target.toLocaleLowerCase().includes(term) || candidate.target.toLocaleLowerCase().includes(withoutArticle))
       .sort((left, right) => left.target.length - right.target.length)[0];
