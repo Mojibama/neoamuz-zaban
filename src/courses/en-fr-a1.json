@@ -1064,16 +1064,16 @@
        "en": "hi / bye"
       },
       {
-       "fr": "merci",
-       "en": "thank you"
+       "fr": "au revoir",
+       "en": "goodbye"
       },
       {
        "fr": "oui",
        "en": "yes"
       },
       {
-       "fr": "au revoir",
-       "en": "goodbye"
+       "fr": "merci",
+       "en": "thank you"
       }
      ],
      "advanced": [
@@ -2109,20 +2109,20 @@
        "en": "name"
       },
       {
-       "fr": "âge",
-       "en": "age"
-      },
-      {
        "fr": "langue",
        "en": "language"
       },
       {
-       "fr": "adresse",
-       "en": "address"
-      },
-      {
        "fr": "pays",
        "en": "country"
+      },
+      {
+       "fr": "âge",
+       "en": "age"
+      },
+      {
+       "fr": "adresse",
+       "en": "address"
       }
      ],
      "advanced": [
@@ -2131,20 +2131,20 @@
        "en": "surname"
       },
       {
-       "fr": "numéro",
-       "en": "number"
-      },
-      {
-       "fr": "téléphone",
-       "en": "telephone"
+       "fr": "nationalité",
+       "en": "nationality"
       },
       {
        "fr": "lettre",
        "en": "letter"
       },
       {
-       "fr": "nationalité",
-       "en": "nationality"
+       "fr": "numéro",
+       "en": "number"
+      },
+      {
+       "fr": "téléphone",
+       "en": "telephone"
       }
      ]
     },
@@ -4096,20 +4096,20 @@
        "en": "morning"
       },
       {
-       "fr": "soir",
-       "en": "evening"
+       "fr": "travail",
+       "en": "work"
       },
       {
        "fr": "heure",
        "en": "time / hour"
       },
       {
-       "fr": "journée",
-       "en": "daytime / day"
+       "fr": "soir",
+       "en": "evening"
       },
       {
-       "fr": "travail",
-       "en": "work"
+       "fr": "journée",
+       "en": "daytime / day"
       }
      ],
      "advanced": [
@@ -4118,16 +4118,16 @@
        "en": "breakfast"
       },
       {
+       "fr": "routine",
+       "en": "routine"
+      },
+      {
        "fr": "déjeuner",
        "en": "lunch"
       },
       {
        "fr": "dîner",
        "en": "dinner"
-      },
-      {
-       "fr": "routine",
-       "en": "routine"
       },
       {
        "fr": "week-end",
@@ -5071,12 +5071,12 @@
        "en": "music"
       },
       {
-       "fr": "sport",
-       "en": "sport"
-      },
-      {
        "fr": "cinéma",
        "en": "cinema"
+      },
+      {
+       "fr": "sport",
+       "en": "sport"
       },
       {
        "fr": "livre",
@@ -5093,20 +5093,20 @@
        "en": "football"
       },
       {
-       "fr": "piano",
-       "en": "piano"
-      },
-      {
-       "fr": "danse",
-       "en": "dance"
+       "fr": "activité",
+       "en": "activity"
       },
       {
        "fr": "chanson",
        "en": "song"
       },
       {
-       "fr": "activité",
-       "en": "activity"
+       "fr": "piano",
+       "en": "piano"
+      },
+      {
+       "fr": "danse",
+       "en": "dance"
       }
      ]
     },
@@ -5795,16 +5795,16 @@
        "en": "bread"
       },
       {
+       "fr": "pomme",
+       "en": "apple"
+      },
+      {
        "fr": "café",
        "en": "coffee"
       },
       {
        "fr": "lait",
        "en": "milk"
-      },
-      {
-       "fr": "pomme",
-       "en": "apple"
       }
      ],
      "advanced": [
@@ -5821,12 +5821,12 @@
        "en": "vegetables"
       },
       {
-       "fr": "fruit",
-       "en": "fruit"
-      },
-      {
        "fr": "jus",
        "en": "juice"
+      },
+      {
+       "fr": "fruit",
+       "en": "fruit"
       }
      ]
     },
@@ -6517,16 +6517,16 @@
        "en": "apartment"
       },
       {
-       "fr": "chambre",
-       "en": "bedroom / room"
-      },
-      {
        "fr": "cuisine",
        "en": "kitchen"
       },
       {
        "fr": "porte",
        "en": "door"
+      },
+      {
+       "fr": "chambre",
+       "en": "bedroom / room"
       }
      ],
      "advanced": [
@@ -7232,20 +7232,20 @@
     "newWords": {
      "basic": [
       {
-       "fr": "rue",
-       "en": "street"
-      },
-      {
        "fr": "ville",
        "en": "town / city"
       },
       {
-       "fr": "gare",
-       "en": "station"
-      },
-      {
        "fr": "magasin",
        "en": "shop"
+      },
+      {
+       "fr": "rue",
+       "en": "street"
+      },
+      {
+       "fr": "gare",
+       "en": "station"
       },
       {
        "fr": "bus",
@@ -7971,6 +7971,10 @@
     "newWords": {
      "basic": [
       {
+       "fr": "taille",
+       "en": "size"
+      },
+      {
        "fr": "prix",
        "en": "price"
       },
@@ -7979,19 +7983,19 @@
        "en": "euro"
       },
       {
-       "fr": "argent",
-       "en": "money"
-      },
-      {
-       "fr": "taille",
-       "en": "size"
-      },
-      {
        "fr": "couleur",
        "en": "colour"
+      },
+      {
+       "fr": "argent",
+       "en": "money"
       }
      ],
      "advanced": [
+      {
+       "fr": "cadeau",
+       "en": "gift"
+      },
       {
        "fr": "réduction",
        "en": "discount"
@@ -8001,16 +8005,12 @@
        "en": "change"
       },
       {
-       "fr": "cher",
-       "en": "expensive"
-      },
-      {
        "fr": "bon marché",
        "en": "cheap"
       },
       {
-       "fr": "cadeau",
-       "en": "gift"
+       "fr": "cher",
+       "en": "expensive"
       }
      ]
     },
@@ -8715,12 +8715,12 @@
     "newWords": {
      "basic": [
       {
-       "fr": "aide",
-       "en": "help"
-      },
-      {
        "fr": "besoin",
        "en": "need"
+      },
+      {
+       "fr": "aide",
+       "en": "help"
       },
       {
        "fr": "question",
@@ -8737,16 +8737,16 @@
      ],
      "advanced": [
       {
+       "fr": "possibilité",
+       "en": "possibility"
+      },
+      {
        "fr": "permission",
        "en": "permission"
       },
       {
        "fr": "demande",
        "en": "request"
-      },
-      {
-       "fr": "possibilité",
-       "en": "possibility"
       },
       {
        "fr": "service",
@@ -9438,20 +9438,12 @@
      ],
      "advanced": [
       {
-       "fr": "chaussures",
-       "en": "shoes"
-      },
-      {
        "fr": "parapluie",
        "en": "umbrella"
       },
       {
        "fr": "saison",
        "en": "season"
-      },
-      {
-       "fr": "printemps",
-       "en": "spring"
       },
       {
        "fr": "hiver",
@@ -9466,8 +9458,16 @@
        "en": "autumn"
       },
       {
+       "fr": "chaussures",
+       "en": "shoes"
+      },
+      {
        "fr": "veste",
        "en": "jacket"
+      },
+      {
+       "fr": "printemps",
+       "en": "spring"
       }
      ]
     },
@@ -10231,26 +10231,22 @@
        "en": "tomorrow"
       },
       {
+       "fr": "rendez-vous",
+       "en": "appointment / meeting"
+      },
+      {
        "fr": "samedi",
        "en": "Saturday"
       },
       {
        "fr": "temps",
        "en": "time / weather"
-      },
-      {
-       "fr": "rendez-vous",
-       "en": "appointment / meeting"
       }
      ],
      "advanced": [
       {
        "fr": "invitation",
        "en": "invitation"
-      },
-      {
-       "fr": "ensemble",
-       "en": "together"
       },
       {
        "fr": "bientôt",
@@ -10263,6 +10259,10 @@
       {
        "fr": "vacances",
        "en": "holiday / vacation"
+      },
+      {
+       "fr": "ensemble",
+       "en": "together"
       }
      ]
     },
@@ -10338,16 +10338,8 @@
        "en": "a lesson"
       },
       {
-       "fr": "un livre",
-       "en": "a book"
-      },
-      {
        "fr": "une page",
        "en": "a page"
-      },
-      {
-       "fr": "un bureau",
-       "en": "an office"
       },
       {
        "fr": "un message",
@@ -10368,10 +10360,6 @@
       {
        "fr": "un horaire",
        "en": "a timetable"
-      },
-      {
-       "fr": "un service",
-       "en": "a service"
       },
       {
        "fr": "une information",
@@ -10616,10 +10604,6 @@
         "en": "a lesson"
        },
        {
-        "fr": "un livre",
-        "en": "a book"
-       },
-       {
         "fr": "une page",
         "en": "a page"
        }
@@ -10729,10 +10713,6 @@
      },
      "newWords": {
       "basic": [
-       {
-        "fr": "un bureau",
-        "en": "an office"
-       },
        {
         "fr": "un message",
         "en": "a message"
@@ -10858,10 +10838,6 @@
        {
         "fr": "un horaire",
         "en": "a timetable"
-       },
-       {
-        "fr": "un service",
-        "en": "a service"
        },
        {
         "fr": "une information",
@@ -11550,10 +11526,6 @@
        "en": "an arrival"
       },
       {
-       "fr": "un horaire",
-       "en": "a timetable"
-      },
-      {
        "fr": "un hôtel",
        "en": "a hotel"
       },
@@ -11826,10 +11798,6 @@
        {
         "fr": "une arrivée",
         "en": "an arrival"
-       },
-       {
-        "fr": "un horaire",
-        "en": "a timetable"
        }
       ],
       "advanced": []
