@@ -115,7 +115,7 @@ function RoadMap({ course, record, unitId }: { course: Course; record: CourseRec
   const firstIncomplete = sections.find((section) => sectionSummary(record, section).state !== "completed");
   const last = record.lastSection ? findSection(course, record.lastSection)?.section : null;
   const unitFallback = unitId ? course.units.find((unit) => unit.id === unitId)?.sections[0] : null;
-  const current = last ?? firstIncomplete ?? unitFallback ?? sections[0];
+  const current = firstIncomplete ?? last ?? unitFallback ?? sections[0];
   const currentIndex = current ? sections.findIndex((section) => section.id === current.id) : 0;
   const height = TOP + Math.max(0, sections.length - 1) * STEP + 210;
   const d = road(sections.length);
