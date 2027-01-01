@@ -4,7 +4,7 @@
   "level": "A1",
   "source": "en",
   "target": "fr",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "origin": {
     "origin": "original",
     "createdBy": "Frenchie",
@@ -243,7 +243,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Subject pronouns je and tu; matching subject and être forms.",
+              "Être present: je suis and tu es.",
+              "Affirmative order: subject + verb + complement."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u01-l02-s",
@@ -423,7 +431,17 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Subject pronouns il and elle; être with il/elle: est.",
+              "Être present: nous sommes, vous êtes, ils/elles sont.",
+              "Identify another person with être: Elle est Emma."
+            ],
+            "advanced": [
+              "Choose tu for informal singular and vous for polite or plural interaction."
+            ]
+          }
         },
         {
           "id": "a1-u01-l03-s",
@@ -603,7 +621,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Recognise aller in the fixed expressions Ça va ? and Comment allez-vous ?; no full conjugation yet."
+            ],
+            "advanced": [
+              "Ask short questions through intonation and with comment."
+            ]
+          }
         },
         {
           "id": "a1-u01-l04-s",
@@ -788,7 +814,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Combine subject pronouns and être in a short first-meeting exchange."
+            ],
+            "advanced": [
+              "Choose bonjour, bonsoir, salut and au revoir by context; recognise enchanté / enchantée."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -1058,7 +1092,16 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "s'appeler: je m'appelle and tu t'appelles.",
+              "Reflexive pronouns me and te; me becomes m' before a vowel."
+            ],
+            "advanced": [
+              "Ask a name with Comment tu t'appelles ? and the polite fixed pattern Comment vous appelez-vous ?; answer Je m'appelle…"
+            ]
+          }
         },
         {
           "id": "a1-u02-l02-s",
@@ -1223,7 +1266,16 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Regular -ER parler in the present: je parle, tu parles, il/elle parle.",
+              "parler + language without an article: Je parle français."
+            ],
+            "advanced": [
+              "Use parler + language in a simple exchange."
+            ]
+          }
         },
         {
           "id": "a1-u02-l03-s",
@@ -1393,7 +1445,16 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Venir in the present: je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent.",
+              "venir de + place."
+            ],
+            "advanced": [
+              "Ask Tu viens d'où ? / D'où venez-vous ? and use de / du / des with familiar place names."
+            ]
+          }
         },
         {
           "id": "a1-u02-l04-s",
@@ -1558,7 +1619,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Review spelling names and sharing simple details."
+            ],
+            "advanced": [
+              "Ask Comment ça s'écrit ?; use épeler and donner to spell a name and share a simple detail."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -1827,7 +1896,14 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Avoir in the present: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+              "Use avoir with family nouns: J'ai une sœur."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u03-l02-s",
@@ -1992,7 +2068,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use être + familiar adjective to describe a person; basic masculine/feminine agreement."
+            ],
+            "advanced": [
+              "Use décrire with familiar adjectives for a short description."
+            ]
+          }
         },
         {
           "id": "a1-u03-l03-s",
@@ -2157,7 +2241,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use c'est, il est and elle est to identify and describe people."
+            ],
+            "advanced": [
+              "Use être and s'appeler to identify family members: C'est ma sœur; elle s'appelle…"
+            ]
+          }
         },
         {
           "id": "a1-u03-l04-s",
@@ -2322,7 +2414,16 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use un, une and des with family nouns.",
+              "Possessives mon, ma and mes with family members."
+            ],
+            "advanced": [
+              "Use ressembler à + person and vivre avec + person as fixed patterns."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -2594,7 +2695,14 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Recognise reflexive verbs; place the reflexive pronoun before the conjugated verb.",
+              "Se réveiller: je me réveille, tu te réveilles, il/elle se réveille."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u04-l02-s",
@@ -2754,7 +2862,14 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Se lever: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils/elles se lèvent.",
+              "Notice the e → è spelling change."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u04-l03-s",
@@ -2919,7 +3034,16 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Tell the time with à + time.",
+              "Use le matin, l'après-midi and le soir with routine actions."
+            ],
+            "advanced": [
+              "Use d'abord, ensuite and puis to order activities."
+            ]
+          }
         },
         {
           "id": "a1-u04-l04-s",
@@ -3084,7 +3208,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Build short routine statements with prendre, manger and dormir; distinguish se réveiller, se lever, dormir and se coucher."
+            ],
+            "advanced": [
+              "Recognise se coucher as a routine expression; do not teach a full conjugation paradigm."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -3359,7 +3491,13 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Aimer + noun: J'aime la musique; keep the appropriate article."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u05-l02-s",
@@ -3519,7 +3657,16 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Aimer + infinitive: J'aime lire; the second verb stays infinitive.",
+              "Préférer present; notice the accent change."
+            ],
+            "advanced": [
+              "Ask preferences with Tu préfères… ? and compare options with ou."
+            ]
+          }
         },
         {
           "id": "a1-u05-l03-s",
@@ -3684,7 +3831,13 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u05-l04-s",
@@ -3849,7 +4002,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use adorer and détester with the same patterns as aimer."
+            ],
+            "advanced": [
+              "Use jouer à + sport/game and jouer de + instrument: jouer au football, jouer du piano."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -4070,7 +4231,13 @@
           "task": "Describe a simple breakfast using four food or drink words.",
           "criteria": [
             "Names common foods and uses basic partitive forms in affirmative sentences."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use present forms of manger and boire in simple statements."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u06-l02-s",
@@ -4172,7 +4339,13 @@
           "task": "Write a café order with two items and specify for here or takeaway.",
           "criteria": [
             "Makes a polite order and understands the two service options."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use polite café request patterns: Un café, s'il vous plaît; Je voudrais… (memorised expression only)."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u06-l03-s",
@@ -4274,7 +4447,15 @@
           "task": "Create a four-line restaurant exchange from arrival to ordering.",
           "criteria": [
             "Uses polite restaurant expressions and understands basic meal vocabulary."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Ask and answer food questions with Qu'est-ce que tu manges ? and Qu'est-ce que tu bois ?."
+            ],
+            "advanced": [
+              "Use polite restaurant requests as fixed expressions, without conditional conjugation."
+            ]
+          }
         },
         {
           "id": "a1-u06-l04-s",
@@ -4369,7 +4550,16 @@
             }
           ],
           "task": "Make three food or drink requests using a quantity, `avec`, or `sans`.",
-          "criteria": []
+          "criteria": [],
+          "grammar": {
+            "basic": [
+              "Use partitive articles du, de la, de l' and des.",
+              "Distinguish un/une from partitives for unspecified amounts."
+            ],
+            "advanced": [
+              "After negation, partitive/indefinite articles usually change to de/d'; use beaucoup de, un peu de and assez de."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -4580,7 +4770,13 @@
           "task": "Describe your home in three short sentences.",
           "criteria": [
             "Names at least four rooms and says what kind of home someone lives in."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Habiter as a regular -ER verb: j'habite, tu habites, il/elle habite."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u07-l02-s",
@@ -4681,7 +4877,15 @@
           "task": "Describe one room and list five objects in it.",
           "criteria": [
             "Uses `il y a` with singular and plural nouns."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use habiter à + city and habiter dans + type of place."
+            ],
+            "advanced": [
+              "Use vivre with a familiar expression such as vivre avec ma famille; distinguish vivre from habiter."
+            ]
+          }
         },
         {
           "id": "a1-u07-l03-s",
@@ -4787,7 +4991,15 @@
           "task": "Write four sentences locating objects in a room.",
           "criteria": [
             "Uses être and common prepositions to locate objects."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use il y a to say something exists or is present."
+            ],
+            "advanced": [
+              "Use possessives mon, ma, mes and ton, ta, tes for rooms and home."
+            ]
+          }
         },
         {
           "id": "a1-u07-l04-s",
@@ -4886,7 +5098,15 @@
             }
           ],
           "task": "Write a short description of an imaginary apartment using four adjectives.",
-          "criteria": []
+          "criteria": [],
+          "grammar": {
+            "basic": [
+              "Use dans, sur, sous, devant and derrière for basic location."
+            ],
+            "advanced": [
+              "Place familiar adjectives with nouns and make basic gender and number agreement."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -5088,7 +5308,13 @@
           "task": "Say where you go on three different days.",
           "criteria": [
             "Names common town places and uses basic `à` contractions."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Learn common place names and use familiar place nouns in short statements."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u08-l02-s",
@@ -5184,7 +5410,13 @@
           "task": "Ask for directions to two places and write a short answer for each.",
           "criteria": [
             "Asks where a place is and understands basic direction vocabulary."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Ask Où est… ?; understand à côté de, près de and loin de."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u08-l03-s",
@@ -5280,7 +5512,16 @@
           "task": "Give a three-step route from a station to a café.",
           "criteria": [
             "Produces at least three understandable direction steps."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use simple directions with prendre: prenez la rue…; recognise the imperative.",
+              "Use Tournez à gauche; Traversez la rue; Prenez la première rue; à gauche, à droite, tout droit, au coin de."
+            ],
+            "advanced": [
+              "Use the imperative for short directions and route expressions."
+            ]
+          }
         },
         {
           "id": "a1-u08-l04-s",
@@ -5380,7 +5621,16 @@
             }
           ],
           "task": "Describe how you get to work, school, or a familiar place.",
-          "criteria": []
+          "criteria": [],
+          "grammar": {
+            "basic": [
+              "Prendre present: je prends, tu prends, il/elle prend, nous prenons, vous prenez, ils/elles prennent.",
+              "Transport patterns: en bus, en train, en métro and à pied."
+            ],
+            "advanced": [
+              "Recycle aller and venir in short movement exchanges without re-teaching their present forms."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -5593,7 +5843,13 @@
           "task": "Write a short exchange in which you ask for a product and choose one.",
           "criteria": [
             "Uses `je cherche`, `vous avez`, and `je voudrais` in a shop context."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Acheter present and spelling change: j'achète, tu achètes, il/elle achète, nous achetons, vous achetez, ils/elles achètent."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u09-l02-s",
@@ -5693,7 +5949,16 @@
           "task": "Write five imaginary prices in French words and read them aloud with TTS.",
           "criteria": [
             "Asks for a price and recognizes common tens up to 100."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Ask and answer prices: Combien ça coûte ? / Ça coûte… euros.",
+              "Use numbers and euro amounts for simple prices."
+            ],
+            "advanced": [
+              "Recognise coûter as the verb used to ask or state a price."
+            ]
+          }
         },
         {
           "id": "a1-u09-l03-s",
@@ -5799,7 +6064,15 @@
           "task": "Describe an outfit using three clothing words and two colors.",
           "criteria": [
             "Names basic clothes and asks for a size."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Demonstrative adjectives ce, cet, cette and ces to identify an item."
+            ],
+            "advanced": [
+              "Place familiar colour and size adjectives with nouns and make basic agreement."
+            ]
+          }
         },
         {
           "id": "a1-u09-l04-s",
@@ -5904,7 +6177,15 @@
             }
           ],
           "task": "Write a complete shop interaction: request, price, payment, farewell.",
-          "criteria": []
+          "criteria": [],
+          "grammar": {
+            "basic": [
+              "Payer present: je paie/paye, tu paies/payes, il/elle paie/paye, nous payons, vous payez, ils/elles paient/payent."
+            ],
+            "advanced": [
+              "Use acheter, choisir and essayer in short shop exchanges."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -6110,7 +6391,13 @@
           "task": "Write three things you can do and two things you cannot do.",
           "criteria": [
             "Uses pouvoir plus infinitive in simple affirmative and negative sentences."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Pouvoir present and pouvoir + infinitive for ability or possibility."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u10-l02-s",
@@ -6211,7 +6498,14 @@
           "task": "Write a short exchange about offering something and asking what the other person needs.",
           "criteria": [
             "Distinguishes a direct want from a polite request and uses `avoir besoin de`."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Vouloir present and vouloir + infinitive for wants.",
+              "Devoir present and devoir + infinitive for obligation or need."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u10-l03-s",
@@ -6307,7 +6601,15 @@
           "task": "Create two permission requests and two possible responses.",
           "criteria": [
             "Forms a polite permission question with pouvoir."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "After pouvoir, vouloir and devoir, the next verb stays infinitive."
+            ],
+            "advanced": [
+              "Form questions with est-ce que: Est-ce que tu peux m'aider ? / Est-ce que je peux entrer ?"
+            ]
+          }
         },
         {
           "id": "a1-u10-l04-s",
@@ -6407,7 +6709,15 @@
             }
           ],
           "task": "Write a mini classroom conversation using at least three help expressions.",
-          "criteria": []
+          "criteria": [],
+          "grammar": {
+            "basic": [
+              "Make negative modal sentences with ne…pas around the conjugated verb."
+            ],
+            "advanced": [
+              "Use polite request patterns with s'il vous plaît and Vous pouvez répéter ?; treat as practical expressions."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -6612,7 +6922,14 @@
           "task": "Describe the weather today and the weather you prefer.",
           "criteria": [
             "Asks about weather and uses at least four weather expressions."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Describe weather with il fait + adjective: il fait chaud, il fait froid.",
+              "Use il pleut and il neige as fixed expressions."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u11-l02-s",
@@ -6711,7 +7028,13 @@
           "task": "Say your favorite season and month and give one simple reason.",
           "criteria": [
             "Names the four seasons and uses basic time prepositions with seasons and months."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Talk about seasons with en été, en hiver, au printemps and en automne."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u11-l03-s",
@@ -6817,7 +7140,15 @@
           "task": "Describe what you wear on a hot day and on a cold day.",
           "criteria": [
             "Names at least five clothing items and distinguishes porter from mettre in basic contexts."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use porter and mettre in the present; distinguish wearing from putting on."
+            ],
+            "advanced": [
+              "Use clothing nouns with articles and familiar adjectives; make basic adjective agreement."
+            ]
+          }
         },
         {
           "id": "a1-u11-l04-s",
@@ -6916,7 +7247,15 @@
             }
           ],
           "task": "Make three simple plans for different weather conditions.",
-          "criteria": []
+          "criteria": [],
+          "grammar": {
+            "basic": [
+              "Combine weather and clothing: Il fait froid, je mets un manteau."
+            ],
+            "advanced": [
+              "Combine season, weather and clothing expressions in a short description."
+            ]
+          }
         }
       ],
       "curriculum": {
@@ -7129,7 +7468,13 @@
           "task": "Write three plans: tonight, tomorrow, and next week.",
           "criteria": [
             "Forms the near future with the correct form of aller plus infinitive."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Faire present: je fais, tu fais, il/elle fait, nous faisons, vous faites, ils/elles font."
+            ],
+            "advanced": []
+          }
         },
         {
           "id": "a1-u12-l02-s",
@@ -7230,7 +7575,15 @@
           "task": "Arrange a meeting with a friend using a place, a time, and a confirmation.",
           "criteria": [
             "Suggests and confirms a simple meeting arrangement."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Form futur proche with a present form of aller + infinitive: Je vais sortir; Nous allons manger."
+            ],
+            "advanced": [
+              "Ask about and describe near-future plans with Qu'est-ce que tu vas faire ? / Je vais…"
+            ]
+          }
         },
         {
           "id": "a1-u12-l03-s",
@@ -7337,7 +7690,16 @@
           "task": "Write an invitation, a decline with a reason, and a new suggestion.",
           "criteria": [
             "Handles an invitation with an acceptance or a polite alternative."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Use aujourd'hui, demain and samedi with a simple plan.",
+              "Suggest a time with à + time and a place with à / au + place."
+            ],
+            "advanced": [
+              "Suggest a time and place in a short arrangement exchange."
+            ]
+          }
         },
         {
           "id": "a1-u12-l04-s",
@@ -7488,7 +7850,15 @@
             "Can manage common café, shop, home, and direction interactions.",
             "Can use a basic polite register with `vous` and informal register with `tu`.",
             "Can ask for repetition or clarification when communication breaks down."
-          ]
+          ],
+          "grammar": {
+            "basic": [
+              "Combine familiar question and answer patterns in a complete everyday exchange."
+            ],
+            "advanced": [
+              "Make invitations with Tu veux venir ?; accept or decline with Oui, avec plaisir / D'accord / Désolé(e), je ne peux pas; recycle vouloir from Unit 10."
+            ]
+          }
         }
       ],
       "curriculum": {
