@@ -768,7 +768,7 @@ Avoir is irregular: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont
 2. Complete: Vous ______ une voiture.
 3. Complete: Ils ______ deux amis.
 
-**Answer key:** ai avez ont
+**Answer key:** 1. ai 2. avez 3. ont
 
 **Independent task:** Say three things you have and ask another person Tu as ... ?
 
@@ -806,7 +806,7 @@ French uses avoir for age: J'ai vingt ans. Do not use être to give your age. Le
 2. Translate: “How old are you?” (informal)
 3. Write 14 in French.
 
-**Answer key:** ai Quel âge as-tu ? quatorze
+**Answer key:** 1. ai 2. Quel âge as-tu ? 3. quatorze
 
 **Independent task:** Ask and answer about age using real or fictional ages. Say five numbers in random order.
 
@@ -846,7 +846,7 @@ French nouns are masculine or feminine. Use un with masculine singular nouns and
 2. Choose: `un` / `une` livre.
 3. Complete: C'est ______ chaise.
 
-**Answer key:** une un une
+**Answer key:** 1. une 2. un 3. une
 
 **Independent task:** Listen to six noun-and-article pairs. Repeat each pair as one unit, then identify the correct article.
 
@@ -886,7 +886,7 @@ Use avoir for possessions, family relationships and age. In an affirmative sente
 2. Translate: “I have a book.”
 3. Complete: Nous ______ deux enfants.
 
-**Answer key:** a J'ai un livre. avons
+**Answer key:** 1. a 2. J'ai un livre. 3. avons
 
 **Independent task:** Give a four-sentence profile about a fictional person: age, family and two possessions.
 
@@ -931,7 +931,7 @@ Use un/une to introduce a non-specific singular noun. Qu'est-ce que c'est ? asks
 2. Complete: C'est ______ table.
 3. Ask “What is it?”
 
-**Answer key:** un une Qu'est-ce que c'est ?
+**Answer key:** 1. un 2. une 3. Qu'est-ce que c'est ?
 
 **Independent task:** Look around and name five objects aloud with un or une.
 
@@ -971,7 +971,7 @@ Use le with masculine singular nouns, la with feminine singular nouns, l' before
 2. Choose: `le` / `la` chaise.
 3. Choose: `les` / `la` livres.
 
-**Answer key:** L' la les
+**Answer key:** 1. L' 2. la 3. les
 
 **Independent task:** Listen to noun phrases and identify the article before viewing the text. Make one sentence with each article form.
 
@@ -1010,7 +1010,7 @@ Most French nouns form the plural by adding -s in writing; this final -s is usua
 2. Complete: ______ livres sont ici. (the)
 3. Choose singular: `le livre` / `les livres`.
 
-**Answer key:** des chaises Les le livre
+**Answer key:** 1. des chaises 2. Les 3. le livre
 
 **Independent task:** Sort six spoken noun phrases into singular and plural groups. Say two plural objects you can see.
 
@@ -1049,7 +1049,7 @@ Use c'est to identify one item and ce sont for plural items. Use est with a sing
 2. Complete: Les cahiers ______ ici.
 3. Translate: “The key is on the table.”
 
-**Answer key:** Ce sont sont La clé est sur la table.
+**Answer key:** 1. Ce sont 2. sont 3. La clé est sur la table.
 
 **Independent task:** Describe the location of three objects. Include one singular and one plural sentence.
 
@@ -1096,7 +1096,7 @@ Many common French verbs end in -er. Remove -er to find the stem, then add an en
 2. Complete: Je ______ français. (parler)
 3. Choose the infinitive: `travaille` / `travailler`.
 
-**Answer key:** parl parle travailler
+**Answer key:** 1. parl 2. parle 3. travailler
 
 **Independent task:** Listen to the infinitives, then say one simple sentence with each of three verbs.
 
@@ -1137,7 +1137,7 @@ Regular -ER endings are -e, -es, -e, -ons, -ez, -ent. Je parle, tu parles, il pa
 2. Complete: Vous travaill______ ici.
 3. Complete: Ils parl______ français.
 
-**Answer key:** parlons travaillez parlent
+**Answer key:** 1. parlons 2. travaillez 3. parlent
 
 **Independent task:** Conjugate parler aloud with all six pronouns, then repeat with travailler.
 
@@ -1176,7 +1176,7 @@ Build a basic sentence with subject + conjugated verb + complement. The verb end
 2. Translate: “We watch a film.”
 3. Complete: Tu ______ le français. (étudier)
 
-**Answer key:** écoute Nous regardons un film. étudies
+**Answer key:** 1. écoute 2. Nous regardons un film. 3. étudies
 
 **Independent task:** Describe three activities you do during the day using regular -ER verbs.
 
@@ -1215,7 +1215,7 @@ Use short spoken patterns such as Tu travailles ? and Qu'est-ce que tu étudies 
 2. Complete: Nous ______ français. (parler)
 3. Choose: `Vous habitez` / `Vous habite` ici ?
 
-**Answer key:** J'étudie le français. parlons Vous habitez
+**Answer key:** 1. J'étudie le français. 2. parlons 3. Vous habitez
 
 **Independent task:** Have a short conversation about work, study and free time. Use at least four regular -ER verbs.
 
@@ -1260,7 +1260,7 @@ In standard written French, put ne before the conjugated verb and pas after it: 
 2. Complete: Elle ______ est pas ici.
 3. Complete: Nous ne ______ pas en classe.
 
-**Answer key:** Je ne suis pas français. n' sommes
+**Answer key:** 1. Je ne suis pas français. 2. n' 3. sommes
 
 **Independent task:** Say three positive facts about yourself, then make each one negative.
 
@@ -1299,7 +1299,7 @@ Use ne ... pas around the conjugated form of avoir. Because ai begins with a vow
 2. Complete: Je n'ai pas ______ voiture.
 3. Complete: Elle n'______ pas d'enfant.
 
-**Answer key:** Je n'ai pas de livre. de a
+**Answer key:** 1. Je n'ai pas de livre. 2. de 3. a
 
 **Independent task:** Make two positive and two negative sentences about things a fictional person has.
 
@@ -1338,7 +1338,7 @@ Keep the conjugated verb inside the negative frame: subject + ne/n' + verb + pas
 2. Complete: Il n'______ pas la radio. (écouter)
 3. Complete: Nous ne ______ pas la télévision. (regarder)
 
-**Answer key:** Je ne travaille pas le soir. écoute regardons
+**Answer key:** 1. Je ne travaille pas le soir. 2. écoute 3. regardons
 
 **Independent task:** Describe three activities you do and three you do not do, using regular -ER verbs.
 
@@ -1380,7 +1380,7 @@ Choose the correct verb first, then place ne/n' ... pas around that conjugated v
 2. Make negative: Il a un téléphone.
 3. Make negative: Nous parlons français.
 
-**Answer key:** Elle n'est pas ici. Il n'a pas de téléphone. Nous ne parlons pas français.
+**Answer key:** 1. Elle n'est pas ici. 2. Il n'a pas de téléphone. 3. Nous ne parlons pas français.
 
 **Independent task:** Hold a short interview about identity, possessions and activities. Use both positive and negative sentences.
 
