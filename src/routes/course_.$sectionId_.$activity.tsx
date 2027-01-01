@@ -73,6 +73,8 @@ function LessonPartSlides({
   context: () => AiContext;
 }) {
   const [index, setIndex] = useState(0);
+  const [basicDone, setBasicDone] = useState(false);
+  const [showAdvanced, setShowAdvanced] = useState(false);
   const supplemental = section.supplemental ?? [];
   const grammarBlocks = supplemental.flatMap((lesson) => lesson.grammar);
   const vocabularyBlocks = supplemental.flatMap((lesson) => lesson.vocabulary);
@@ -122,28 +124,40 @@ function LessonPartSlides({
   useEffect(() => { window.scrollTo(0, 0); }, [part]);
 
   if (part === "grammar") {
-    const hasLessonGrammar = grammarBlocks.length > 0;
     const basic = unit.curriculum?.grammar.basic ?? [];
     const advanced = unit.curriculum?.grammar.advanced ?? [];
+    const hasBasic = basic.length > 0 || grammarBlocks.length > 0 || Boolean(section.note);
     return (
       <div>
         <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="text-sm font-semibold text-accent">← {section.title}</Link>
         <h1 className="mb-1 mt-3 text-2xl">Grammar</h1>
         <p className="mb-5 text-sm text-muted">{section.title}</p>
-        <div className="space-y-5">
-          {hasLessonGrammar ? grammarBlocks.map((block, i) => (
-            <section key={`grammar-${i}`} className="rounded-2xl border border-line bg-card p-5 shadow-card">
-              <h2 className="mb-3 text-lg font-bold">{block.title}</h2>
-              <div className="text-sm leading-7"><MarkdownContent text={block.body} lang="fr" /></div>
+        <div className="space-y-4">
+          {hasBasic ? (
+            <section className="rounded-2xl border border-line bg-card p-5 shadow-card">
+              <h2 className="mb-3 text-lg font-bold">Basic</h2>
+              <div className="space-y-3 text-sm leading-7">
+                {basic.length > 0
+                  ? basic.map((item, i) => <MarkdownContent key={`basic-${i}`} text={item} lang="fr" />)
+                  : grammarBlocks.map((block, i) => <div key={`lesson-grammar-${i}`}><h3 className="mb-1 font-semibold">{block.title}</h3><MarkdownContent text={block.body} lang="fr" /></div>)}
+                {section.note ? <div><h3 className="mb-1 font-semibold">In this lesson</h3><MarkdownContent text={section.note} lang="fr" /></div> : null}
+              </div>
             </section>
-          )) : (
-            <>
-              {basic.length > 0 ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">Basic Grammar</h2><div className="space-y-3 text-sm leading-7">{basic.map((item, i) => <MarkdownContent key={`basic-${i}`} text={item} lang="fr" />)}</div></section> : null}
-              {advanced.length > 0 ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">Advanced Grammar</h2><div className="space-y-3 text-sm leading-7">{advanced.map((item, i) => <MarkdownContent key={`advanced-${i}`} text={item} lang="fr" />)}</div></section> : null}
-              {section.note ? <section className="rounded-2xl border border-line bg-card p-5 shadow-card"><h2 className="mb-3 text-lg font-bold">In this lesson</h2><div className="text-sm leading-7"><MarkdownContent text={section.note} lang="fr" /></div></section> : null}
-            </>
-          )}
-          {!hasLessonGrammar && basic.length === 0 && advanced.length === 0 && !section.note ? <p className="text-sm text-muted">There is no grammar content for this lesson yet.</p> : null}
+          ) : <p className="text-sm text-muted">There is no basic grammar content for this lesson yet.</p>}
+          <button type="button" disabled={!hasBasic || basicDone} onClick={() => setBasicDone(true)} className="min-h-11 rounded-lg bg-accent px-5 text-sm font-semibold text-white disabled:opacity-50">
+            {basicDone ? "Done ✓" : "Done"}
+          </button>
+          {basicDone && advanced.length > 0 ? (
+            <button type="button" onClick={() => setShowAdvanced((value) => !value)} className="block min-h-11 rounded-lg border border-line px-5 text-sm font-semibold">
+              {showAdvanced ? "Hide Advanced" : "Advanced"}
+            </button>
+          ) : null}
+          {showAdvanced ? (
+            <section className="rounded-2xl border border-line bg-card p-5 shadow-card">
+              <h2 className="mb-3 text-lg font-bold">Advanced</h2>
+              <div className="space-y-3 text-sm leading-7">{advanced.map((item, i) => <MarkdownContent key={`advanced-${i}`} text={item} lang="fr" />)}</div>
+            </section>
+          ) : null}
         </div>
       </div>
     );
@@ -152,17 +166,31 @@ function LessonPartSlides({
   if (part === "new-words") {
     const basic = unit.curriculum?.newWords.basic ?? [];
     const advanced = unit.curriculum?.newWords.advanced ?? [];
+    const hasCurriculumWords = basic.length > 0 || advanced.length > 0;
     return (
       <div>
         <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="text-sm font-semibold text-accent">← {section.title}</Link>
         <h1 className="mb-1 mt-3 text-2xl">New Words</h1>
         <p className="mb-5 text-sm text-muted">{section.title}</p>
-        <div className="space-y-5">
-          {vocabularyBlocks.length ? (
-            <VocabularyCards blocks={vocabularyBlocks} basic={basic} advanced={advanced} phrases={section.phrases} />
-          ) : (
-            <VocabularyCards blocks={[]} basic={basic} advanced={advanced} phrases={section.phrases} />
-          )}
+        <div className="space-y-4">
+          <section className="space-y-3">
+            <h2 className="text-lg font-bold">Basic</h2>
+            <VocabularyCards blocks={hasCurriculumWords ? [] : vocabularyBlocks} basic={basic} advanced={[]} phrases={section.phrases} />
+          </section>
+          <button type="button" disabled={!basic.length && !vocabularyBlocks.length || basicDone} onClick={() => setBasicDone(true)} className="min-h-11 rounded-lg bg-accent px-5 text-sm font-semibold text-white disabled:opacity-50">
+            {basicDone ? "Done ✓" : "Done"}
+          </button>
+          {basicDone && advanced.length > 0 ? (
+            <button type="button" onClick={() => setShowAdvanced((value) => !value)} className="block min-h-11 rounded-lg border border-line px-5 text-sm font-semibold">
+              {showAdvanced ? "Hide Advanced" : "Advanced"}
+            </button>
+          ) : null}
+          {showAdvanced ? (
+            <section className="space-y-3">
+              <h2 className="text-lg font-bold">Advanced</h2>
+              <VocabularyCards blocks={[]} basic={advanced} advanced={[]} phrases={section.phrases} />
+            </section>
+          ) : null}
         </div>
       </div>
     );
