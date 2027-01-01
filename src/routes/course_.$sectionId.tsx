@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookOpen, Ear, GraduationCap, Library, MessagesSquare, Mic, PenLine, Play, Sparkles } from "lucide-react";
+import { BookOpen, Ear, GraduationCap, Library, MessagesSquare, Mic, PenLine, Sparkles } from "lucide-react";
 import { useEffect } from "react";
 import { useSection } from "@/components/course/use-course";
 import { MarkdownContent } from "@/components/course/markdown-content";
@@ -35,7 +35,6 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
   const next = lessons[lessonIndex + 1];
   const lessonUnlocked = !previous || sectionSummary(record, previous).state === "completed";
   const core = sectionSummary(record, section);
-  const learnState = activityState(record, section.id, "learn");
   const integratedState = activityState(record, section.id, "integrated");
   const expressions = section.supplemental?.flatMap((lesson) => lesson.expressions) ?? [];
   const additionalActivities = activitiesOf(section).filter((activity) => !["learn", "integrated"].includes(activity));
@@ -52,19 +51,6 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
         <h1 className="mt-1 text-2xl font-bold">{section.title}</h1>
         <p className="mt-2 text-sm leading-6 text-muted">{section.goals[0] ?? section.task}</p>
       </div>
-
-      <section className="rounded-2xl border border-line bg-card p-4 shadow-card">
-        <div className="flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2 font-semibold"><BookOpen className="size-5 text-accent" />{t("Section-based Learning")}</div>
-          <StateBadge state={learnState} />
-        </div>
-        <p className="mt-2 text-sm leading-6 text-muted">{t("Learn step by step through listening, speaking, language discovery and reading.")}</p>
-        {lessonUnlocked ? (
-          <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "learn" }} className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-4 py-2 text-sm font-bold text-white">
-            <Play className="size-4" />{learnState === "in_progress" ? t("Continue Learning") : learnState === "completed" ? t("Review Learning") : t("Start Learning")}
-          </Link>
-        ) : <p className="mt-3 text-xs font-medium text-muted">{t("Complete the previous lesson to unlock this learning path. Lesson content remains available for preview.")}</p>}
-      </section>
 
       <section className="grid gap-3 sm:grid-cols-2" aria-label={t("Lesson Content")}>
         <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "grammar" }} className="flex min-h-24 items-center gap-3 rounded-xl border border-line bg-card p-4 shadow-card transition-colors hover:border-accent hover:bg-paper">
