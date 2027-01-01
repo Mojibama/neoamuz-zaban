@@ -29,7 +29,7 @@ function RecommendationCard({ course, record, mistakes }: { course: Course; reco
           </p>
           <p className="text-sm text-muted">
             {found ? `${t("Unit {n}", { n: found.unit.number })} · ${found.unit.title}` : null}
-            {pick.activity ? ` · ${t(activityName(found.section, pick.activity))}` : null}
+            {found && pick.activity ? ` · ${t(activityName(found.section, pick.activity))}` : null}
           </p>
           <p className="mt-2 text-sm">{t(REASONS[pick.kind])}</p>
           <Button asChild className="mt-3 w-full">
