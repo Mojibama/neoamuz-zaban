@@ -55,18 +55,31 @@ function parseVocabulary(blocks: SupplementalBlock[]): VocabularyItem[] {
 }
 
 export function VocabularyCards({
-  blocks, basic, advanced, phrases,
+  blocks, basic, advanced, phrases, tier,
 }: {
   blocks: SupplementalBlock[];
   basic: { fr: string; en: string }[];
   advanced: { fr: string; en: string }[];
   phrases: { target: string; source?: string }[];
+  tier?: "basic" | "advanced";
 }) {
   const hydrated = useHydrated();
   const savedCards = useLearner((state) => state.leitnerCards);
   const addLeitnerCard = useProgress((state) => state.addLeitnerCard);
   const parsed = parseVocabulary(blocks);
-  const rawItems: VocabularyItem[] = parsed.length ? parsed : [...basic, ...advanced].map((word) => ({ ...word }));
+  const normalizeTerm = (value: string) => value.toLocaleLowerCase().replace(/^(un|une|le|la|les|l['’])\\s*/i, "").trim();
+  const advancedTerms = new Set(advanced.map((word) => normalizeTerm(word.fr)));
+  const tierParsed = tier
+    ? parsed.filter((item) => tier === "advanced"
+      ? advancedTerms.has(normalizeTerm(item.fr))
+      : !advancedTerms.has(normalizeTerm(item.fr)))
+    : parsed;
+  const selectedWords = tier === "basic" ? basic : tier === "advanced" ? advanced : [...basic, ...advanced];
+  const knownTerms = new Set(tierParsed.map((item) => normalizeTerm(item.fr)));
+  const rawItems: VocabularyItem[] = [
+    ...tierParsed,
+    ...selectedWords.filter((word) => !knownTerms.has(normalizeTerm(word.fr))).map((word) => ({ ...word })),
+  ];
   const items = rawItems.map((item) => {
     if (item.example) return item;
     const term = item.fr.toLocaleLowerCase();
