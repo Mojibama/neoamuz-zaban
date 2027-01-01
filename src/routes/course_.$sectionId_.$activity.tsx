@@ -30,7 +30,7 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: Ac
   const aiContext = () => course && unit && section && path
     ? sectionContext(course, unit, section, record, levels(path, profile), activity)
     : null;
-  const lessonPart = ["grammar", "new-words", "practice-with-ai"].includes(activity);
+  const lessonPart = activity === "grammar" || activity === "new-words" || activity === "practice-with-ai";
   const exists = Boolean(section && (lessonPart || activitiesOf(section).includes(activity)));
   useEffect(() => {
     window.scrollTo(0, 0);
