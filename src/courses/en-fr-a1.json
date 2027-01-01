@@ -1006,6 +1006,11 @@
               "id": "a1-u02-l01-v-mon-nom-de-famille-est-marti",
               "target": "Mon nom de famille est Martin.",
               "source": "My surname is Martin."
+            },
+            {
+              "id": "a1-u02-l01-v-quel-age-as-tu",
+              "target": "Quel âge as-tu ?",
+              "source": "How old are you?"
             }
           ],
           "note": "",
@@ -1377,6 +1382,11 @@
               "id": "a1-u02-l03-s-p8",
               "target": "D'où venez-vous ?",
               "source": "Where do you come from? (formal)"
+            },
+            {
+              "id": "a1-u02-l03-v-je-viens-de-ce-pays",
+              "target": "Je viens de ce pays.",
+              "source": "I come from this country."
             }
           ],
           "note": "",
@@ -2224,6 +2234,11 @@
               "id": "a1-u03-l03-v-c-est-mon-ami-c-est-mon-amie",
               "target": "C'est mon ami. / C'est mon amie.",
               "source": "This is my friend."
+            },
+            {
+              "id": "a1-u03-l03-v-c-est-un-ami-c-est-une-amie",
+              "target": "C'est un ami. / C'est une amie.",
+              "source": "He is a friend. / She is a friend."
             }
           ],
           "note": "",
@@ -3054,6 +3069,11 @@
               "id": "a1-u04-l03-v-je-vais-au-travail-le-matin",
               "target": "Je vais au travail le matin.",
               "source": "I go to work in the morning."
+            },
+            {
+              "id": "a1-u04-l03-v-le-soir-je-rentre-a-la-maiso",
+              "target": "Le soir, je rentre à la maison.",
+              "source": "In the evening, I go home."
             }
           ],
           "note": "",
@@ -3244,6 +3264,11 @@
               "id": "a1-u04-l04-v-le-week-end-je-me-repose",
               "target": "Le week-end, je me repose.",
               "source": "At the weekend, I rest."
+            },
+            {
+              "id": "a1-u04-l04-v-ma-routine-est-simple",
+              "target": "Ma routine est simple.",
+              "source": "My routine is simple."
             }
           ],
           "note": "",
@@ -3886,6 +3911,11 @@
               "id": "a1-u05-l03-v-quelle-activite-tu-preferes",
               "target": "Quelle activité tu préfères ?",
               "source": "Which activity do you prefer?"
+            },
+            {
+              "id": "a1-u05-l03-v-je-fais-de-la-danse",
+              "target": "Je fais de la danse.",
+              "source": "I do dance."
             }
           ],
           "note": "",
@@ -5611,6 +5641,11 @@
               "id": "a1-u08-l02-p7",
               "target": "au coin de la rue",
               "source": "at the street corner"
+            },
+            {
+              "id": "a1-u08-l02-v-la-place-est-pres-de-la-gare",
+              "target": "La place est près de la gare.",
+              "source": "The square is near the station."
             }
           ],
           "note": "",
@@ -6656,6 +6691,11 @@
               "id": "a1-u10-l01-v-c-est-une-possibilite",
               "target": "C'est une possibilité.",
               "source": "It is a possibility."
+            },
+            {
+              "id": "a1-u10-l01-v-j-ai-une-question",
+              "target": "J'ai une question.",
+              "source": "I have a question."
             }
           ],
           "note": "",
@@ -7800,6 +7840,11 @@
               "id": "a1-u12-l01-s-p8",
               "target": "On va manger ensemble.",
               "source": "We're going to eat together."
+            },
+            {
+              "id": "a1-u12-l01-v-aujourd-hui-je-travaille",
+              "target": "Aujourd'hui, je travaille.",
+              "source": "Today, I work."
             }
           ],
           "note": "",
@@ -8035,6 +8080,11 @@
               "id": "a1-u12-l03-v-je-pars-en-vacances-demain",
               "target": "Je pars en vacances demain.",
               "source": "I am going on holiday tomorrow."
+            },
+            {
+              "id": "a1-u12-l03-v-j-ai-une-invitation-pour-sam",
+              "target": "J'ai une invitation pour samedi.",
+              "source": "I have an invitation for Saturday."
             }
           ],
           "note": "",
