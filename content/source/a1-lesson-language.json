@@ -855,10 +855,6 @@
               "en": "a lesson"
             },
             {
-              "fr": "un livre",
-              "en": "a book"
-            },
-            {
               "fr": "une page",
               "en": "a page"
             }
@@ -867,10 +863,6 @@
         },
         "a1-u13-l03-s": {
           "basic": [
-            {
-              "fr": "un bureau",
-              "en": "an office"
-            },
             {
               "fr": "un message",
               "en": "a message"
@@ -895,10 +887,6 @@
             {
               "fr": "un horaire",
               "en": "a timetable"
-            },
-            {
-              "fr": "un service",
-              "en": "a service"
             },
             {
               "fr": "une information",
@@ -1033,10 +1021,6 @@
             {
               "fr": "une arrivée",
               "en": "an arrival"
-            },
-            {
-              "fr": "un horaire",
-              "en": "a timetable"
             }
           ],
           "advanced": []
