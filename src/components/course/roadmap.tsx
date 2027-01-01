@@ -1,11 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import { BookOpen, Check, ChevronRight, Lock, Play, Sparkles } from "lucide-react";
+import { BookOpen, Check, Play, Sparkles } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { Hexagon, Pictogram, Scenery, unitColor } from "@/components/course/unit-art";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { StateBadge } from "@/components/ui/state-badge";
-import { ACTIVITY_NAMES, activitiesOf, activityState, allSections, findSection, sectionSummary, unitSummary } from "@/core/course/progress";
+import { activitiesOf, activityState, allSections, findSection, sectionSummary } from "@/core/course/progress";
 import type { Activity } from "@/core/course/progress";
 import type { Course, Section, Unit } from "@/core/course/types";
 import { t } from "@/lib/i18n";
@@ -36,8 +36,8 @@ function sectionActivity(record: CourseRecord, section: Section): Activity {
     ?? "learn";
 }
 
-function LessonStop({ course, unit, section, record, active, index }: {
-  course: Course; unit: Unit; section: Section; record: CourseRecord; active: boolean; index: number;
+function LessonStop({ unit, section, record, active, index }: {
+  unit: Unit; section: Section; record: CourseRecord; active: boolean; index: number;
 }) {
   const { x, y } = stop(index);
   const sum = sectionSummary(record, section);
@@ -48,12 +48,6 @@ function LessonStop({ course, unit, section, record, active, index }: {
   const nextLabel = coreDone
     ? integrated === "completed" ? "Review Lesson" : integrated === "in_progress" ? "Continue Integrated Practice" : "Start Integrated Practice"
     : activityState(record, section.id, nextActivity) === "in_progress" ? "Continue Learning" : "Start";
-  const actionTo = coreDone
-    ? integrated === "completed" ? "/course/$sectionId" : "/course/$sectionId/$activity"
-    : "/course/$sectionId/$activity";
-  const actionParams = coreDone
-    ? integrated === "completed" ? { sectionId: section.id } : { sectionId: section.id, activity: "integrated" }
-    : { sectionId: section.id, activity: nextActivity };
   const percent = sum.total ? Math.round((sum.done / sum.total) * 100) : 0;
 
   return (
@@ -77,7 +71,7 @@ function LessonStop({ course, unit, section, record, active, index }: {
       </Link>
 
       {active ? (
-        <Card className="mt-2 w-[min(19rem,calc(100vw-2.5rem))] -translate-x-1/2 border-white/80 p-3 text-start shadow-xl" style={{ marginInlineStart: "50%" }}>
+        <Card className="relative left-1/2 mt-2 w-[min(19rem,calc(100vw-2.5rem))] -translate-x-1/2 border-white/80 p-3 text-start shadow-xl">
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
               <p className="text-[0.6875rem] font-semibold uppercase tracking-wide text-muted">{t("Unit {n}", { n: unit.number })} · {unit.title}</p>
@@ -90,14 +84,19 @@ function LessonStop({ course, unit, section, record, active, index }: {
             <span className="text-xs font-semibold tabular-nums text-muted">{percent}%</span>
           </div>
           <div className="mt-3 grid gap-2">
-            <Link
-              to={actionTo as "/course/$sectionId" | "/course/$sectionId/$activity"}
-              params={actionParams as { sectionId: string; activity?: string }}
-              className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-accent/90"
-            >
-              {coreDone ? <Sparkles className="size-4"/> : <Play className="size-4"/>}
-              {nextLabel}
-            </Link>
+            {coreDone && integrated === "completed" ? (
+              <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-accent/90">
+                <BookOpen className="size-4" />{nextLabel}
+              </Link>
+            ) : coreDone ? (
+              <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: "integrated" }} className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-accent/90">
+                <Sparkles className="size-4" />{nextLabel}
+              </Link>
+            ) : (
+              <Link to="/course/$sectionId/$activity" params={{ sectionId: section.id, activity: nextActivity }} className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-accent/90">
+                <Play className="size-4" />{nextLabel}
+              </Link>
+            )}
             <div className="flex items-center justify-between gap-2 text-xs">
               <span className={coreDone ? "font-semibold text-ok" : "text-muted"}>
                 {coreDone ? t("Integrated Practice unlocked") : t("{done} of {total} learning activities", { done: sum.done, total: sum.total })}
@@ -151,7 +150,7 @@ function RoadMap({ course, record, unitId }: { course: Course; record: CourseRec
           <ol className="absolute inset-0">
             {sections.map((section, index) => {
               const unit = course.units.find((item) => item.sections.some((own) => own.id === section.id))!;
-              return <LessonStop key={section.id} course={course} unit={unit} section={section} record={record} active={section.id === current?.id} index={index} />;
+              return <LessonStop key={section.id} unit={unit} section={section} record={record} active={section.id === current?.id} index={index} />;
             })}
           </ol>
           <div className="absolute bottom-3 left-1/2 -translate-x-1/2 rounded-full bg-[#2f62c4]/85 px-4 py-2 text-xs font-semibold text-white">{t("End of this level")}</div>
