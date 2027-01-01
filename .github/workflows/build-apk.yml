@@ -34,6 +34,11 @@ jobs:
             package.json
             package-lock.json
 
+      # The authored Markdown is the source of truth. Regenerate its JSON projection
+      # before checking it, so the APK always contains the latest authored A1 content.
+      - name: Generate A1 course data
+        run: node scripts/build-a1.mjs
+
       - name: Check content and engine
         run: |
           npm run check:version
