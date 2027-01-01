@@ -4,7 +4,7 @@
   "level": "A1",
   "source": "en",
   "target": "fr",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "origin": {
     "origin": "original",
     "createdBy": "Frenchie",
@@ -57,8 +57,8 @@
       "id": "a1-u01",
       "number": 1,
       "title": "First Contact — Premier contact",
-      "outcome": "Greet someone, introduce yourself and another person, exchange names, ask how someone is, and give a simple detail about where you come from or live.",
-      "review": "Have a six-to-eight-line first-meeting conversation. Include a greeting, your name, the other person's name, a Ça va ? exchange, and one detail about origin or residence.",
+      "outcome": "Greet people, introduce yourself and others, ask how someone is, and complete a short first-meeting exchange using the present forms and expressions introduced in this unit.",
+      "review": "Complete a short first-meeting conversation: greet someone, introduce yourself with être, ask and answer Ça va ?, and close the conversation.",
       "sections": [
         {
           "id": "a1-u01-l01-s",
@@ -68,9 +68,9 @@
           "number": 1,
           "title": "Greetings and First Introductions",
           "goals": [
-            "Recognize common greetings and choose an appropriate greeting.",
-            "Greet someone and introduce yourself with a simple être sentence.",
-            "Recognize saluer in common greeting expressions."
+            "Recognize and use common greetings in an appropriate situation.",
+            "Introduce yourself with a simple être sentence.",
+            "Choose an appropriate greeting and closing for a first encounter."
           ],
           "phrases": [
             {
@@ -167,11 +167,11 @@
               "type": "typed"
             }
           ],
-          "task": "Say hello, introduce yourself with Je suis…, say Enchanté(e), and say goodbye.",
+          "task": "Recognize and use common greetings in an appropriate situation.",
           "criteria": [
-            "Recognize and use at least three common greetings.",
-            "Introduce yourself with Je suis…",
-            "Choose between a familiar and a more neutral greeting."
+            "Recognize and use common greetings in an appropriate situation.",
+            "Introduce yourself with a simple être sentence.",
+            "Choose an appropriate greeting and closing for a first encounter."
           ],
           "supplemental": [
             {
@@ -261,11 +261,11 @@
             "a1-u01-l02"
           ],
           "number": 2,
-          "title": "Names: s'appeler and dire",
+          "title": "Introducing Yourself and Others",
           "goals": [
-            "Ask someone their name and give your own name.",
-            "Recognize and use je m'appelle and tu t'appelles.",
-            "Understand dire in the expression Je vous dis… / Je te dis… at a basic recognition level."
+            "Say who you are and identify another person with être.",
+            "Use je, tu, il and elle in short introductions.",
+            "Distinguish informal tu from polite or plural vous in a first meeting."
           ],
           "phrases": [
             {
@@ -357,11 +357,11 @@
               "type": "typed"
             }
           ],
-          "task": "Ask a partner's name, answer with Je m'appelle…, and ask Et toi ?",
+          "task": "Say who you are and identify another person with être.",
           "criteria": [
-            "Ask and answer a name question.",
-            "Use je m'appelle and recognise il/elle s'appelle.",
-            "Distinguish tu and vous in the model questions."
+            "Say who you are and identify another person with être.",
+            "Use je, tu, il and elle in short introductions.",
+            "Distinguish informal tu from polite or plural vous in a first meeting."
           ],
           "supplemental": [
             {
@@ -453,9 +453,9 @@
           "number": 3,
           "title": "Asking How Someone Is: aller",
           "goals": [
-            "Recognize aller in the common expression Ça va ?",
+            "Recognize aller in Ça va ? and Comment allez-vous ?",
             "Ask how someone is and give a short response.",
-            "Continue a first-meeting conversation with a polite follow-up."
+            "Continue a first-meeting exchange politely."
           ],
           "phrases": [
             {
@@ -547,11 +547,11 @@
               "type": "typed"
             }
           ],
-          "task": "Ask two people Ça va ? and answer with two different short responses.",
+          "task": "Recognize aller in Ça va ? and Comment allez-vous ?",
           "criteria": [
-            "Recognize Ça va ? as a question about well-being.",
-            "Give a short positive or neutral response.",
-            "Recognize Comment allez-vous ? as the polite form."
+            "Recognize aller in Ça va ? and Comment allez-vous ?",
+            "Ask how someone is and give a short response.",
+            "Continue a first-meeting exchange politely."
           ],
           "supplemental": [
             {
@@ -641,11 +641,11 @@
             "a1-u01-l04"
           ],
           "number": 4,
-          "title": "Where Are You From? First-Meeting Conversation",
+          "title": "A Complete First-Meeting Conversation",
           "goals": [
-            "Say where you come from using venir de as a memorised expression.",
-            "Say where you live using habiter à as a memorised expression.",
-            "Combine greetings, names, well-being and one personal detail in a short conversation."
+            "Combine greetings, introductions and a Ça va ? exchange.",
+            "Use familiar names and simple identity statements.",
+            "Complete a short first-meeting conversation without introducing future-unit verb paradigms."
           ],
           "phrases": [
             {
@@ -742,12 +742,11 @@
               "type": "typed"
             }
           ],
-          "task": "Have a short first-meeting conversation. Greet someone, exchange names, ask Ça va ?, and ask where they come from or live.",
+          "task": "Combine greetings, introductions and a Ça va ? exchange.",
           "criteria": [
-            "Exchange greetings and names.",
-            "Ask and answer Ça va ?",
-            "Give one simple origin or residence detail.",
-            "Complete a short first-meeting conversation using at least three Core verbs."
+            "Combine greetings, introductions and a Ça va ? exchange.",
+            "Use familiar names and simple identity statements.",
+            "Complete a short first-meeting conversation without introducing future-unit verb paradigms."
           ],
           "supplemental": [
             {
@@ -836,15 +835,11 @@
         "coreVerbs": [
           {
             "verb": "être",
-            "focus": "identify yourself and others; say how someone is"
+            "focus": "identify yourself and others"
           },
           {
             "verb": "aller",
             "focus": "ask and answer Ça va ?"
-          },
-          {
-            "verb": "s'appeler",
-            "focus": "ask and say someone's name"
           }
         ],
         "supportingLinks": [
@@ -855,22 +850,16 @@
           },
           {
             "core": "aller",
-            "verb": "venir",
-            "focus": "say where someone comes from"
-          },
-          {
-            "core": "s'appeler",
             "verb": "dire",
-            "focus": "give a name or a short piece of information"
+            "focus": "use a short greeting or response"
           }
         ],
         "mainLearningSequence": [
-          "Listen and identify the Core verbs in short, meaningful phrases.",
-          "Recognise how each Core verb changes the meaning of a simple sentence or question.",
-          "Listen to and identify the useful expressions and short dialogue patterns.",
-          "Listen to and recognise the four Basic New Words before reading their spelling.",
-          "Practise the linked Supporting verbs and Advanced expressions in a new but familiar context.",
-          "Combine Core and Supporting verbs, Basic and Advanced words in a short guided conversation."
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
         ],
         "grammar": {
           "basic": [
@@ -923,15 +912,15 @@
             }
           ]
         },
-        "aiPracticeScope": "Practise a first meeting: greet and say goodbye, exchange names, ask Ça va ?, and ask where someone comes from or lives. Use être, s'appeler and the common aller expressions; use saluer, dire, venir and habiter only in the expressions introduced in this unit. Ask one short question at a time and do not introduce future-unit grammar."
+        "aiPracticeScope": "Practise the communication goal of First Contact — Premier contact. Prioritise the Core verbs listed for this unit; use Supporting verbs only in the limited expressions introduced here. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
     },
     {
       "id": "a1-u02",
       "number": 2,
       "title": "Personal Information — Informations personnelles",
-      "outcome": "Exchange basic personal information: age, languages, spelling of a name, and place of residence.",
-      "review": "Give a short personal profile and ask another person for their age, languages, name spelling, and city.",
+      "outcome": "Exchange basic personal information by asking and giving names, languages, origin, and simple spelling or contact details.",
+      "review": "Complete a short personal profile exchange: ask and give names, say which languages you speak, say where you come from, and spell a name or give a simple detail.",
       "sections": [
         {
           "id": "a1-u02-l01-s",
@@ -939,10 +928,11 @@
             "a1-u02-l01"
           ],
           "number": 1,
-          "title": "Avoir: The Verb 'To Have'",
+          "title": "Names: s'appeler",
           "goals": [
-            "Recognize avoir in common spoken sentences.",
-            "Use the six present-tense forms of avoir with familiar nouns."
+            "Ask someone their name and give your own using s'appeler.",
+            "Use je m'appelle, tu t'appelles and il/elle s'appelle.",
+            "Choose between familiar and polite name questions."
           ],
           "phrases": [
             {
@@ -1024,10 +1014,11 @@
               "type": "typed"
             }
           ],
-          "task": "Say three things you have and ask another person Tu as ... ?",
+          "task": "Ask someone their name and give your own using s'appeler.",
           "criteria": [
-            "Recognize avoir in common spoken sentences.",
-            "Use the six present-tense forms of avoir with familiar nouns."
+            "Ask someone their name and give your own using s'appeler.",
+            "Use je m'appelle, tu t'appelles and il/elle s'appelle.",
+            "Choose between familiar and polite name questions."
           ],
           "supplemental": [
             {
@@ -1117,11 +1108,11 @@
             "a1-u02-l02"
           ],
           "number": 2,
-          "title": "Age and Numbers",
+          "title": "Languages: parler",
           "goals": [
-            "Understand numbers from 0 to 20 by listening.",
-            "Ask and give age using avoir.",
-            "Say a simple number or age clearly."
+            "Say which language or languages you speak.",
+            "Use parler with a language in short present-tense statements.",
+            "Ask another person which languages they speak."
           ],
           "phrases": [
             {
@@ -1198,11 +1189,11 @@
               "type": "typed"
             }
           ],
-          "task": "Ask and answer about age using real or fictional ages. Say five numbers in random order.",
+          "task": "Say which language or languages you speak.",
           "criteria": [
-            "Understand numbers from 0 to 20 by listening.",
-            "Ask and give age using avoir.",
-            "Say a simple number or age clearly."
+            "Say which language or languages you speak.",
+            "Use parler with a language in short present-tense statements.",
+            "Ask another person which languages they speak."
           ],
           "supplemental": [
             {
@@ -1292,11 +1283,11 @@
             "a1-u02-l03"
           ],
           "number": 3,
-          "title": "Noun Gender and Un / Une",
+          "title": "Where You Come From: venir",
           "goals": [
-            "Recognize that French nouns have grammatical gender.",
-            "Choose un or une with familiar singular nouns.",
-            "Learn each new noun together with its article."
+            "Ask where someone comes from.",
+            "Use venir de + place in familiar present-tense forms.",
+            "Give a simple detail about your origin."
           ],
           "phrases": [
             {
@@ -1378,11 +1369,11 @@
               "type": "typed"
             }
           ],
-          "task": "Listen to six noun-and-article pairs. Repeat each pair as one unit, then identify the correct article.",
+          "task": "Ask where someone comes from.",
           "criteria": [
-            "Recognize that French nouns have grammatical gender.",
-            "Choose un or une with familiar singular nouns.",
-            "Learn each new noun together with its article."
+            "Ask where someone comes from.",
+            "Use venir de + place in familiar present-tense forms.",
+            "Give a simple detail about your origin."
           ],
           "supplemental": [
             {
@@ -1472,11 +1463,11 @@
             "a1-u02-l04"
           ],
           "number": 4,
-          "title": "Languages and Where I Live",
+          "title": "Spelling Names and Sharing Details",
           "goals": [
-            "Say which languages you speak using parler.",
-            "Say where you live using habiter à + city.",
-            "Combine age, language and residence in a short profile."
+            "Ask someone to spell a name and spell it aloud.",
+            "Use épeler and donner in short practical expressions.",
+            "Exchange a name and one simple contact detail."
           ],
           "phrases": [
             {
@@ -1553,11 +1544,11 @@
               "type": "typed"
             }
           ],
-          "task": "Give a short profile with your age, languages and city.",
+          "task": "Ask someone to spell a name and spell it aloud.",
           "criteria": [
-            "Say which languages you speak using parler.",
-            "Say where you live using habiter à + city.",
-            "Combine age, language and residence in a short profile."
+            "Ask someone to spell a name and spell it aloud.",
+            "Use épeler and donner in short practical expressions.",
+            "Exchange a name and one simple contact detail."
           ],
           "supplemental": [
             {
@@ -1645,42 +1636,36 @@
       "curriculum": {
         "coreVerbs": [
           {
-            "verb": "avoir",
-            "focus": "give age and talk about simple possessions"
+            "verb": "s'appeler",
+            "focus": "ask and say someone's name"
           },
           {
             "verb": "parler",
             "focus": "say which languages someone speaks"
           },
           {
-            "verb": "habiter",
-            "focus": "say where someone lives"
-          }
-        ],
-        "supportingLinks": [
-          {
-            "core": "avoir",
-            "verb": "donner",
-            "focus": "give a phone number or a simple detail"
-          },
-          {
-            "core": "parler",
-            "verb": "épeler",
-            "focus": "spell a name"
-          },
-          {
-            "core": "habiter",
             "verb": "venir",
             "focus": "say where someone comes from"
           }
         ],
+        "supportingLinks": [
+          {
+            "core": "s'appeler",
+            "verb": "épeler",
+            "focus": "spell a person's name"
+          },
+          {
+            "core": "parler",
+            "verb": "donner",
+            "focus": "give a simple number or contact detail"
+          }
+        ],
         "mainLearningSequence": [
-          "Listen and identify avoir, parler and habiter in short personal-information exchanges.",
-          "Use Core verbs to ask and answer about age, languages and residence.",
-          "Recognise the question and answer patterns used to request personal information.",
-          "Listen to and recognise the four Basic New Words before reading their spelling.",
-          "Practise donner, épeler and venir as Supporting verbs in short exchanges.",
-          "Combine the information in a short profile and follow-up conversation."
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
         ],
         "grammar": {
           "basic": [
@@ -1731,15 +1716,15 @@
             }
           ]
         },
-        "aiPracticeScope": "Conduct a personal-information exchange using age, languages, spelling, residence and origin. Keep questions and answers short and recycle only grammar introduced in Units 1–2."
+        "aiPracticeScope": "Practise the communication goal of Personal Information — Informations personnelles. Prioritise the Core verbs listed for this unit; use Supporting verbs only in the limited expressions introduced here. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
     },
     {
       "id": "a1-u03",
       "number": 3,
       "title": "Family & People — La famille et les personnes",
-      "outcome": "Talk simply about family members and people, identify them, and describe a few basic characteristics.",
-      "review": "Introduce two family members and describe who they are, what they are like, and one simple fact about their lives.",
+      "outcome": "Talk about family members, give their ages, identify people by name, and describe a few basic characteristics and relationships.",
+      "review": "Introduce two family members, give their names and ages, and describe one person with a few familiar adjectives.",
       "sections": [
         {
           "id": "a1-u03-l01-s",
@@ -1750,8 +1735,8 @@
           "title": "Family Members and Avoir",
           "goals": [
             "Name close family members.",
-            "Use avoir for family relationships and age.",
-            "Ask and answer a simple family question."
+            "Use avoir to talk about family relationships and age.",
+            "Ask and answer a simple question about family."
           ],
           "phrases": [
             {
@@ -1828,11 +1813,11 @@
               "type": "typed"
             }
           ],
-          "task": "Introduce your family or describe a fictional family in three or four sentences.",
+          "task": "Name close family members.",
           "criteria": [
             "Name close family members.",
-            "Use avoir for family relationships and age.",
-            "Ask and answer a simple family question."
+            "Use avoir to talk about family relationships and age.",
+            "Ask and answer a simple question about family."
           ],
           "supplemental": [
             {
@@ -1924,9 +1909,9 @@
           "number": 2,
           "title": "Describing People with Être",
           "goals": [
-            "Identify people with c'est, il est or elle est.",
-            "Use être with common descriptive adjectives.",
-            "Recognize simple adjective agreement."
+            "Identify people with c'est, il est and elle est.",
+            "Use être with familiar descriptive adjectives.",
+            "Recognize basic adjective agreement."
           ],
           "phrases": [
             {
@@ -2003,11 +1988,11 @@
               "type": "typed"
             }
           ],
-          "task": "Describe two family members using être and familiar adjectives.",
+          "task": "Identify people with c'est, il est and elle est.",
           "criteria": [
-            "Identify people with c'est, il est or elle est.",
-            "Use être with common descriptive adjectives.",
-            "Recognize simple adjective agreement."
+            "Identify people with c'est, il est and elle est.",
+            "Use être with familiar descriptive adjectives.",
+            "Recognize basic adjective agreement."
           ],
           "supplemental": [
             {
@@ -2101,7 +2086,7 @@
           "goals": [
             "Ask and say family members' names.",
             "Recycle s'appeler in familiar forms.",
-            "Use c'est and il/elle s'appelle to identify people."
+            "Identify people using c'est and il/elle s'appelle."
           ],
           "phrases": [
             {
@@ -2178,11 +2163,11 @@
               "type": "typed"
             }
           ],
-          "task": "Introduce two family members, say their names and identify who they are.",
+          "task": "Ask and say family members' names.",
           "criteria": [
             "Ask and say family members' names.",
             "Recycle s'appeler in familiar forms.",
-            "Use c'est and il/elle s'appelle to identify people."
+            "Identify people using c'est and il/elle s'appelle."
           ],
           "supplemental": [
             {
@@ -2275,8 +2260,8 @@
           "title": "Family Descriptions and Resemblance",
           "goals": [
             "Describe a family member in simple sentences.",
-            "Use ressembler à and vivre avec as useful expressions.",
-            "Combine names, ages and descriptions."
+            "Use décrire, ressembler à and vivre with familiar expressions.",
+            "Combine names, ages and descriptions in a short exchange."
           ],
           "phrases": [
             {
@@ -2353,11 +2338,11 @@
               "type": "typed"
             }
           ],
-          "task": "Describe one person: name, relationship, age and two characteristics.",
+          "task": "Describe a family member in simple sentences.",
           "criteria": [
             "Describe a family member in simple sentences.",
-            "Use ressembler à and vivre avec as useful expressions.",
-            "Combine names, ages and descriptions."
+            "Use décrire, ressembler à and vivre with familiar expressions.",
+            "Combine names, ages and descriptions in a short exchange."
           ],
           "supplemental": [
             {
@@ -2446,41 +2431,42 @@
         "coreVerbs": [
           {
             "verb": "avoir",
-            "focus": "talk about family relationships and age"
-          },
-          {
-            "verb": "être",
-            "focus": "identify and give a basic description"
-          },
-          {
-            "verb": "s'appeler",
-            "focus": "say and ask family members' names"
+            "focus": "talk about family relationships, age and possessions"
           }
         ],
         "supportingLinks": [
+          {
+            "core": "avoir",
+            "verb": "être",
+            "focus": "identify people and describe simple characteristics"
+          },
+          {
+            "core": "avoir",
+            "verb": "s'appeler",
+            "focus": "give family members' names"
+          },
+          {
+            "core": "avoir",
+            "verb": "décrire",
+            "focus": "describe a person"
+          },
           {
             "core": "avoir",
             "verb": "ressembler",
             "focus": "say who someone looks like"
           },
           {
-            "core": "être",
-            "verb": "décrire",
-            "focus": "give a short description"
-          },
-          {
-            "core": "s'appeler",
+            "core": "avoir",
             "verb": "vivre",
-            "focus": "say with whom or where someone lives"
+            "focus": "say with whom someone lives"
           }
         ],
         "mainLearningSequence": [
-          "Listen and identify avoir, être and s'appeler in family introductions.",
-          "Use Core verbs to give names, ages and family relationships.",
-          "Recognise short expressions for identifying and describing people.",
-          "Listen to and recognise the four Basic New Words before reading their spelling.",
-          "Practise ressembler, décrire and vivre with familiar people and places.",
-          "Introduce and describe two people in a short guided conversation."
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
         ],
         "grammar": {
           "basic": [
@@ -2531,15 +2517,15 @@
             }
           ]
         },
-        "aiPracticeScope": "Ask about a small fictional family, names, ages and simple descriptions. Use only the unit's family words and previously learned être, avoir and s'appeler patterns."
+        "aiPracticeScope": "Practise the communication goal of Family & People — La famille et les personnes. Prioritise the Core verbs listed for this unit; use Supporting verbs only in the limited expressions introduced here. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
     },
     {
       "id": "a1-u04",
       "number": 4,
       "title": "Daily Life & Time — La vie quotidienne et l'heure",
-      "outcome": "Describe a simple daily routine, ask about times, and talk about waking up, getting up, eating and sleeping.",
-      "review": "Describe a simple day in sequence using at least three core routine verbs and one supporting verb, with a few time expressions.",
+      "outcome": "Describe a simple daily routine, say when you wake up and get up, and connect these actions with familiar activities, meals and sleep.",
+      "review": "Describe a typical day from waking up to bedtime using time expressions and the reflexive verbs learned in this unit.",
       "sections": [
         {
           "id": "a1-u04-l01-s",
@@ -2549,9 +2535,9 @@
           "number": 1,
           "title": "Waking Up: Se réveiller",
           "goals": [
-            "Recognize se réveiller in a routine.",
+            "Recognize and use se réveiller in a daily routine.",
             "Say when you wake up.",
-            "Use the reflexive pronoun before the verb."
+            "Place the reflexive pronoun before the conjugated verb."
           ],
           "phrases": [
             {
@@ -2623,11 +2609,11 @@
               "type": "typed"
             }
           ],
-          "task": "Say when you wake up on a weekday and at the weekend.",
+          "task": "Recognize and use se réveiller in a daily routine.",
           "criteria": [
-            "Recognize se réveiller in a routine.",
+            "Recognize and use se réveiller in a daily routine.",
             "Say when you wake up.",
-            "Use the reflexive pronoun before the verb."
+            "Place the reflexive pronoun before the conjugated verb."
           ],
           "supplemental": [
             {
@@ -2720,7 +2706,7 @@
           "title": "Getting Up: Se lever",
           "goals": [
             "Say when you get up.",
-            "Use se lever with common subject forms.",
+            "Use familiar present forms of se lever.",
             "Distinguish waking up from getting up."
           ],
           "phrases": [
@@ -2793,10 +2779,10 @@
               "type": "typed"
             }
           ],
-          "task": "Describe your morning using se réveiller and se lever.",
+          "task": "Say when you get up.",
           "criteria": [
             "Say when you get up.",
-            "Use se lever with common subject forms.",
+            "Use familiar present forms of se lever.",
             "Distinguish waking up from getting up."
           ],
           "supplemental": [
@@ -2887,11 +2873,11 @@
             "a1-u04-l03"
           ],
           "number": 3,
-          "title": "Breakfast and Taking: Prendre",
+          "title": "Times and Daily Routine",
           "goals": [
-            "Use prendre for breakfast and common choices.",
-            "Recognize common present forms of prendre.",
-            "Use time expressions for meals."
+            "Ask and answer what time an action happens.",
+            "Sequence simple daily activities.",
+            "Use commencer and finir in familiar routine expressions."
           ],
           "phrases": [
             {
@@ -2968,11 +2954,11 @@
               "type": "typed"
             }
           ],
-          "task": "Say what you have for breakfast and at what time.",
+          "task": "Ask and answer what time an action happens.",
           "criteria": [
-            "Use prendre for breakfast and common choices.",
-            "Recognize common present forms of prendre.",
-            "Use time expressions for meals."
+            "Ask and answer what time an action happens.",
+            "Sequence simple daily activities.",
+            "Use commencer and finir in familiar routine expressions."
           ],
           "supplemental": [
             {
@@ -3062,11 +3048,11 @@
             "a1-u04-l04"
           ],
           "number": 4,
-          "title": "A Complete Daily Routine",
+          "title": "Meals and Sleep",
           "goals": [
-            "Combine waking up, getting up and meals.",
-            "Use commencer, manger and dormir in simple statements.",
-            "Describe a typical day with time expressions."
+            "Talk about breakfast and meals using familiar expressions.",
+            "Recognize prendre and manger in daily-routine contexts.",
+            "Use dormir to say when or how you sleep."
           ],
           "phrases": [
             {
@@ -3143,11 +3129,11 @@
               "type": "typed"
             }
           ],
-          "task": "Describe your day from waking up to sleeping, using at least four time expressions.",
+          "task": "Talk about breakfast and meals using familiar expressions.",
           "criteria": [
-            "Combine waking up, getting up and meals.",
-            "Use commencer, manger and dormir in simple statements.",
-            "Describe a typical day with time expressions."
+            "Talk about breakfast and meals using familiar expressions.",
+            "Recognize prendre and manger in daily-routine contexts.",
+            "Use dormir to say when or how you sleep."
           ],
           "supplemental": [
             {
@@ -3235,19 +3221,20 @@
       "curriculum": {
         "coreVerbs": [
           {
-            "verb": "se lever",
-            "focus": "say when someone gets up"
-          },
-          {
             "verb": "se réveiller",
             "focus": "say when someone wakes up"
           },
           {
-            "verb": "prendre",
-            "focus": "talk about breakfast and common daily choices"
+            "verb": "se lever",
+            "focus": "say when someone gets up"
           }
         ],
         "supportingLinks": [
+          {
+            "core": "se réveiller",
+            "verb": "dormir",
+            "focus": "talk about sleep in a simple routine"
+          },
           {
             "core": "se lever",
             "verb": "commencer",
@@ -3255,22 +3242,21 @@
           },
           {
             "core": "se réveiller",
-            "verb": "dormir",
-            "focus": "say how much or when someone sleeps"
+            "verb": "prendre",
+            "focus": "talk about breakfast and daily choices"
           },
           {
-            "core": "prendre",
+            "core": "se lever",
             "verb": "manger",
-            "focus": "talk about meals and food"
+            "focus": "talk about meals"
           }
         ],
         "mainLearningSequence": [
-          "Listen and identify se lever, se réveiller and prendre in routine statements.",
-          "Use Core verbs to describe waking up, getting up and breakfast.",
-          "Recognise time expressions and the order of daily activities.",
-          "Listen to and recognise the four Basic New Words before reading their spelling.",
-          "Practise commencer, dormir and manger in a simple daily routine.",
-          "Combine the verbs and time expressions to describe a typical day."
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
         ],
         "grammar": {
           "basic": [
@@ -3321,15 +3307,15 @@
             }
           ]
         },
-        "aiPracticeScope": "Guide the learner through a simple morning-to-evening routine. Ask about wake-up time, getting up, meals and sleep. Use present tense only; avoid adding future-unit vocabulary."
+        "aiPracticeScope": "Practise the communication goal of Daily Life & Time — La vie quotidienne et l'heure. Prioritise the Core verbs listed for this unit; use Supporting verbs only in the limited expressions introduced here. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
     },
     {
       "id": "a1-u05",
       "number": 5,
       "title": "Likes, Dislikes & Hobbies — Les goûts et les loisirs",
-      "outcome": "Express likes, dislikes and preferences, and talk about a few hobbies and leisure activities.",
-      "review": "Have a short conversation about two likes, one dislike, a preference and a leisure activity.",
+      "outcome": "Express likes and preferences, describe leisure activities, and talk about stronger likes and dislikes in simple everyday exchanges.",
+      "review": "Have a short conversation about free-time activities: say what you like, compare two preferences, and mention an activity you do or play.",
       "sections": [
         {
           "id": "a1-u05-l01-s",
@@ -3340,8 +3326,8 @@
           "title": "Saying What You Like: Aimer",
           "goals": [
             "Ask and say what you like.",
-            "Use aimer with a noun or infinitive.",
-            "Include the article after aimer + noun."
+            "Use aimer with a familiar noun or infinitive.",
+            "Include the appropriate article after aimer + noun."
           ],
           "phrases": [
             {
@@ -3418,11 +3404,11 @@
               "type": "typed"
             }
           ],
-          "task": "Tell someone three things you like, including one activity.",
+          "task": "Ask and say what you like.",
           "criteria": [
             "Ask and say what you like.",
-            "Use aimer with a noun or infinitive.",
-            "Include the article after aimer + noun."
+            "Use aimer with a familiar noun or infinitive.",
+            "Include the appropriate article after aimer + noun."
           ],
           "supplemental": [
             {
@@ -3588,7 +3574,7 @@
               "type": "typed"
             }
           ],
-          "task": "Compare two hobbies and explain which you prefer.",
+          "task": "Ask which activity someone prefers.",
           "criteria": [
             "Ask which activity someone prefers.",
             "Express preferences with préférer.",
@@ -3682,11 +3668,11 @@
             "a1-u05-l03"
           ],
           "number": 3,
-          "title": "Activities with Faire",
+          "title": "Hobbies and Activities with Faire",
           "goals": [
-            "Talk about hobbies using faire.",
-            "Use faire du / de la with activities.",
-            "Ask and answer Qu'est-ce que tu fais ?"
+            "Talk about common hobbies using faire as a supporting verb.",
+            "Use familiar faire du / de la expressions.",
+            "Ask and answer a simple question about free-time activities."
           ],
           "phrases": [
             {
@@ -3763,11 +3749,11 @@
               "type": "typed"
             }
           ],
-          "task": "Describe two activities you do in your free time using faire.",
+          "task": "Talk about common hobbies using faire as a supporting verb.",
           "criteria": [
-            "Talk about hobbies using faire.",
-            "Use faire du / de la with activities.",
-            "Ask and answer Qu'est-ce que tu fais ?"
+            "Talk about common hobbies using faire as a supporting verb.",
+            "Use familiar faire du / de la expressions.",
+            "Ask and answer a simple question about free-time activities."
           ],
           "supplemental": [
             {
@@ -3860,8 +3846,8 @@
           "title": "Strong Likes, Dislikes and Playing",
           "goals": [
             "Express strong likes and dislikes with adorer and détester.",
-            "Use jouer à for sports/games and jouer de for instruments.",
-            "Combine preferences and hobbies in a conversation."
+            "Use jouer à for sports or games and jouer de for instruments.",
+            "Combine preferences and hobbies in a short conversation."
           ],
           "phrases": [
             {
@@ -3938,11 +3924,11 @@
               "type": "typed"
             }
           ],
-          "task": "Have a conversation about what you like, dislike, prefer and play.",
+          "task": "Express strong likes and dislikes with adorer and détester.",
           "criteria": [
             "Express strong likes and dislikes with adorer and détester.",
-            "Use jouer à for sports/games and jouer de for instruments.",
-            "Combine preferences and hobbies in a conversation."
+            "Use jouer à for sports or games and jouer de for instruments.",
+            "Combine preferences and hobbies in a short conversation."
           ],
           "supplemental": [
             {
@@ -4036,10 +4022,6 @@
           {
             "verb": "préférer",
             "focus": "compare preferences and say what someone prefers"
-          },
-          {
-            "verb": "faire",
-            "focus": "talk about common activities and hobbies"
           }
         ],
         "supportingLinks": [
@@ -4054,18 +4036,22 @@
             "focus": "express a strong dislike"
           },
           {
-            "core": "faire",
+            "core": "aimer",
+            "verb": "faire",
+            "focus": "talk about common activities"
+          },
+          {
+            "core": "préférer",
             "verb": "jouer",
-            "focus": "talk about playing a sport or game"
+            "focus": "talk about playing a sport, game or instrument"
           }
         ],
         "mainLearningSequence": [
-          "Listen and identify aimer, préférer and faire in conversations about free time.",
-          "Use Core verbs to express likes, preferences and activities.",
-          "Recognise common question and answer expressions about hobbies.",
-          "Listen to and recognise the four Basic New Words before reading their spelling.",
-          "Practise adorer, détester and jouer to express stronger opinions and name activities.",
-          "Combine preferences and hobbies in a short conversation."
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
         ],
         "grammar": {
           "basic": [
@@ -4116,7 +4102,7 @@
             }
           ]
         },
-        "aiPracticeScope": "Have a friendly conversation about hobbies and preferences. Ask what the learner likes, prefers, adores or dislikes, then ask one follow-up about an activity. Keep jouer à / jouer de examples simple."
+        "aiPracticeScope": "Practise the communication goal of Likes, Dislikes & Hobbies — Les goûts et les loisirs. Prioritise the Core verbs listed for this unit; use Supporting verbs only in the limited expressions introduced here. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
     },
     {
@@ -4536,7 +4522,52 @@
           "task": "Make three food or drink requests using a quantity, `avec`, or `sans`.",
           "criteria": []
         }
-      ]
+      ],
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "manger",
+            "focus": "talk about eating food"
+          },
+          {
+            "verb": "boire",
+            "focus": "talk about drinks"
+          }
+        ],
+        "supportingLinks": [
+          {
+            "core": "manger",
+            "verb": "commander",
+            "focus": "order food and drinks"
+          },
+          {
+            "core": "boire",
+            "verb": "choisir",
+            "focus": "choose a drink or meal"
+          },
+          {
+            "core": "manger",
+            "verb": "goûter",
+            "focus": "talk about tasting food"
+          }
+        ],
+        "mainLearningSequence": [
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
+        ],
+        "grammar": {
+          "basic": [],
+          "advanced": []
+        },
+        "newWords": {
+          "basic": [],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise the communication goal of Food & Drinks. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
+      }
     },
     {
       "id": "a1-u07",
@@ -4957,7 +4988,48 @@
           "task": "Write a short description of an imaginary apartment using four adjectives.",
           "criteria": []
         }
-      ]
+      ],
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "habiter",
+            "focus": "describe where and how you live"
+          }
+        ],
+        "supportingLinks": [
+          {
+            "core": "habiter",
+            "verb": "vivre",
+            "focus": "say how or with whom someone lives"
+          },
+          {
+            "core": "habiter",
+            "verb": "ouvrir",
+            "focus": "describe simple actions at home"
+          },
+          {
+            "core": "habiter",
+            "verb": "fermer",
+            "focus": "describe simple actions at home"
+          }
+        ],
+        "mainLearningSequence": [
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
+        ],
+        "grammar": {
+          "basic": [],
+          "advanced": []
+        },
+        "newWords": {
+          "basic": [],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise the communication goal of Home & Living. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
+      }
     },
     {
       "id": "a1-u08",
@@ -5359,7 +5431,58 @@
           "task": "Describe how you get to work, school, or a familiar place.",
           "criteria": []
         }
-      ]
+      ],
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "prendre",
+            "focus": "use transport and follow simple routes"
+          }
+        ],
+        "supportingLinks": [
+          {
+            "core": "prendre",
+            "verb": "aller",
+            "focus": "say where you are going"
+          },
+          {
+            "core": "prendre",
+            "verb": "tourner",
+            "focus": "give a simple direction"
+          },
+          {
+            "core": "prendre",
+            "verb": "traverser",
+            "focus": "describe crossing a street"
+          },
+          {
+            "core": "prendre",
+            "verb": "chercher",
+            "focus": "look for a place"
+          },
+          {
+            "core": "prendre",
+            "verb": "trouver",
+            "focus": "say where a place is"
+          }
+        ],
+        "mainLearningSequence": [
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
+        ],
+        "grammar": {
+          "basic": [],
+          "advanced": []
+        },
+        "newWords": {
+          "basic": [],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise the communication goal of City & Directions. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
+      }
     },
     {
       "id": "a1-u09",
@@ -5781,7 +5904,57 @@
           "task": "Write a complete shop interaction: request, price, payment, farewell.",
           "criteria": []
         }
-      ]
+      ],
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "acheter",
+            "focus": "ask for and buy an item"
+          },
+          {
+            "verb": "payer",
+            "focus": "pay for a purchase"
+          }
+        ],
+        "supportingLinks": [
+          {
+            "core": "acheter",
+            "verb": "coûter",
+            "focus": "ask or say how much something costs"
+          },
+          {
+            "core": "acheter",
+            "verb": "choisir",
+            "focus": "choose an item"
+          },
+          {
+            "core": "acheter",
+            "verb": "essayer",
+            "focus": "try an item"
+          },
+          {
+            "core": "payer",
+            "verb": "vendre",
+            "focus": "recognise a simple sale interaction"
+          }
+        ],
+        "mainLearningSequence": [
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
+        ],
+        "grammar": {
+          "basic": [],
+          "advanced": []
+        },
+        "newWords": {
+          "basic": [],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise the communication goal of Shopping & Prices. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
+      }
     },
     {
       "id": "a1-u10",
@@ -6183,7 +6356,56 @@
           "task": "Write a mini classroom conversation using at least three help expressions.",
           "criteria": []
         }
-      ]
+      ],
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "pouvoir",
+            "focus": "express ability and possibility"
+          },
+          {
+            "verb": "vouloir",
+            "focus": "express wants and requests"
+          },
+          {
+            "verb": "devoir",
+            "focus": "express obligation and need"
+          }
+        ],
+        "supportingLinks": [
+          {
+            "core": "pouvoir",
+            "verb": "demander",
+            "focus": "make a simple request"
+          },
+          {
+            "core": "vouloir",
+            "verb": "aider",
+            "focus": "ask for or offer help"
+          },
+          {
+            "core": "devoir",
+            "verb": "donner",
+            "focus": "give something or provide help"
+          }
+        ],
+        "mainLearningSequence": [
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
+        ],
+        "grammar": {
+          "basic": [],
+          "advanced": []
+        },
+        "newWords": {
+          "basic": [],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise the communication goal of Ability, Needs & Requests. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
+      }
     },
     {
       "id": "a1-u11",
@@ -6592,7 +6814,52 @@
           "task": "Make three simple plans for different weather conditions.",
           "criteria": []
         }
-      ]
+      ],
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "porter",
+            "focus": "say what someone wears"
+          },
+          {
+            "verb": "mettre",
+            "focus": "say what someone puts on"
+          }
+        ],
+        "supportingLinks": [
+          {
+            "core": "porter",
+            "verb": "faire",
+            "focus": "describe the weather with il fait"
+          },
+          {
+            "core": "mettre",
+            "verb": "pleuvoir",
+            "focus": "talk about rain"
+          },
+          {
+            "core": "mettre",
+            "verb": "neiger",
+            "focus": "talk about snow"
+          }
+        ],
+        "mainLearningSequence": [
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
+        ],
+        "grammar": {
+          "basic": [],
+          "advanced": []
+        },
+        "newWords": {
+          "basic": [],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise the communication goal of Weather, Seasons & Clothes. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
+      }
     },
     {
       "id": "a1-u12",
@@ -7056,7 +7323,63 @@
             "Can ask for repetition or clarification when communication breaks down."
           ]
         }
-      ]
+      ],
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "faire",
+            "focus": "talk about plans and everyday activities"
+          }
+        ],
+        "supportingLinks": [
+          {
+            "core": "faire",
+            "verb": "proposer",
+            "focus": "make a suggestion"
+          },
+          {
+            "core": "faire",
+            "verb": "accepter",
+            "focus": "accept an invitation"
+          },
+          {
+            "core": "faire",
+            "verb": "refuser",
+            "focus": "decline politely"
+          },
+          {
+            "core": "faire",
+            "verb": "retrouver",
+            "focus": "arrange to meet someone"
+          },
+          {
+            "core": "faire",
+            "verb": "partir",
+            "focus": "talk about leaving"
+          },
+          {
+            "core": "faire",
+            "verb": "venir",
+            "focus": "invite someone to come"
+          }
+        ],
+        "mainLearningSequence": [
+          "Listen and identify the unit's Core verbs in short, meaningful phrases.",
+          "Use the Core verbs to achieve the unit's main communication goal.",
+          "Recognise useful question, answer and dialogue patterns for the topic.",
+          "Practise Supporting verbs as short expressions in familiar contexts.",
+          "Combine Core and Supporting verbs in a guided everyday conversation."
+        ],
+        "grammar": {
+          "basic": [],
+          "advanced": []
+        },
+        "newWords": {
+          "basic": [],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise the communication goal of Plans, Invitations & Everyday Interaction. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
+      }
     }
   ]
 }
