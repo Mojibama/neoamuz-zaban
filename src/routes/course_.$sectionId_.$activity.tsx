@@ -88,7 +88,6 @@ function LessonPartSlides({
   const [showAdvanced, setShowAdvanced] = useState(false);
   const supplemental = section.supplemental ?? [];
   const grammarBlocks = supplemental.flatMap((lesson) => lesson.grammar);
-  const vocabularyBlocks = supplemental.flatMap((lesson) => lesson.vocabulary);
   const slides: Slide[] = part === "grammar"
     ? grammarBlocks.length
       ? grammarBlocks.map((block) => ({ title: block.title, body: <MarkdownContent text={block.body} lang="fr" /> }))
@@ -105,13 +104,13 @@ function LessonPartSlides({
         ]
     : part === "new-words"
       ? vocabularyBlocks.length
-        ? vocabularyBlocks.map((block) => ({ title: block.title, body: <MarkdownContent text={block.body} lang="fr" /> }))
+        ? []
         : [
-            ...(unit.curriculum?.newWords.basic ?? []).map((word, i) => ({
+            ...(section.newWords?.basic ?? unit.curriculum?.newWords.basic ?? []).map((word, i) => ({
               title: `Basic New Words · ${i + 1}`,
               body: <p><strong lang="fr">{word.fr}</strong><span className="ms-2 text-muted">{word.en}</span></p>,
             })),
-            ...(unit.curriculum?.newWords.advanced ?? []).map((word, i) => ({
+            ...(section.newWords?.advanced ?? unit.curriculum?.newWords.advanced ?? []).map((word, i) => ({
               title: `Advanced New Words · ${i + 1}`,
               body: <p><strong lang="fr">{word.fr}</strong><span className="ms-2 text-muted">{word.en}</span></p>,
             })),
@@ -174,8 +173,8 @@ function LessonPartSlides({
   }
 
   if (part === "new-words") {
-    const basic = unit.curriculum?.newWords.basic ?? [];
-    const advanced = unit.curriculum?.newWords.advanced ?? [];
+    const basic = section.newWords?.basic ?? unit.curriculum?.newWords.basic ?? [];
+    const advanced = section.newWords?.advanced ?? unit.curriculum?.newWords.advanced ?? [];
     return (
       <div>
         <Link to="/course/$sectionId" params={{ sectionId: section.id }} className="text-sm font-semibold text-accent">← {section.title}</Link>
@@ -184,7 +183,7 @@ function LessonPartSlides({
         <div className="space-y-4">
           <section className="space-y-3">
             <h2 className="text-lg font-bold">Basic</h2>
-            <VocabularyCards blocks={vocabularyBlocks} basic={basic} advanced={advanced} tier="basic" phrases={section.phrases} />
+            <VocabularyCards blocks={[]} basic={basic} advanced={advanced} tier="basic" phrases={section.phrases} />
           </section>
           <button type="button" disabled={!basic.length && !vocabularyBlocks.length || basicDone} onClick={() => setBasicDone(true)} className="min-h-11 rounded-lg bg-accent px-5 text-sm font-semibold text-white disabled:opacity-50">
             {basicDone ? "Done ✓" : "Done"}
@@ -197,7 +196,7 @@ function LessonPartSlides({
           {showAdvanced ? (
             <section className="space-y-3">
               <h2 className="text-lg font-bold">Advanced</h2>
-              <VocabularyCards blocks={vocabularyBlocks} basic={basic} advanced={advanced} tier="advanced" phrases={section.phrases} />
+              <VocabularyCards blocks={[]} basic={basic} advanced={advanced} tier="advanced" phrases={section.phrases} />
             </section>
           ) : null}
         </div>
