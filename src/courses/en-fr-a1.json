@@ -1488,9 +1488,9 @@
           "number": 4,
           "title": "Spelling Names and Sharing Details",
           "goals": [
-            "Ask someone to spell a name and spell it aloud.",
-            "Use épeler and donner in short practical expressions.",
-            "Exchange a name and a simple piece of information without introducing a new verb paradigm."
+            "Ask how a name is written and spell it aloud using letter names.",
+            "Recognize épeler and donner as useful infinitives for spelling and sharing details.",
+            "Exchange a name and a simple piece of information."
           ],
           "phrases": [
             {
@@ -1505,33 +1505,23 @@
             },
             {
               "id": "a1-u02-l04-p3",
-              "target": "Vous pouvez épeler votre nom ?",
-              "source": "Can you spell your name? (formal)"
+              "target": "épeler un nom",
+              "source": "to spell a name"
             },
             {
               "id": "a1-u02-l04-p4",
-              "target": "J'épelle mon prénom.",
-              "source": "I spell my first name."
-            },
-            {
-              "id": "a1-u02-l04-p5",
               "target": "Je m'appelle Lina.",
               "source": "My name is Lina."
             },
             {
-              "id": "a1-u02-l04-p6",
-              "target": "Je donne mon numéro.",
-              "source": "I give my number."
+              "id": "a1-u02-l04-p5",
+              "target": "donner un numéro",
+              "source": "to give a number"
             },
             {
-              "id": "a1-u02-l04-s-p7",
+              "id": "a1-u02-l04-p6",
               "target": "Merci beaucoup.",
               "source": "Thank you very much."
-            },
-            {
-              "id": "a1-u02-l04-s-p8",
-              "target": "Et vous ?",
-              "source": "And you? (formal/plural)"
             }
           ],
           "note": "",
@@ -1571,11 +1561,11 @@
               "type": "typed"
             }
           ],
-          "task": "Ask someone to spell a name and spell it aloud.",
+          "task": "Ask how a name is written and spell it aloud using letter names.",
           "criteria": [
-            "Ask someone to spell a name and spell it aloud.",
-            "Use épeler and donner in short practical expressions.",
-            "Exchange a name and a simple piece of information without introducing a new verb paradigm."
+            "Ask how a name is written and spell it aloud using letter names.",
+            "Recognize épeler and donner as useful infinitives for spelling and sharing details.",
+            "Exchange a name and a simple piece of information."
           ],
           "supplemental": [
             {
@@ -1587,21 +1577,21 @@
               "objectives": [
                 {
                   "title": "Learning objectives",
-                  "body": "Ask someone to spell a name and spell it aloud.\nUse épeler and donner in short practical expressions.\nExchange a name and a simple piece of information without introducing a new verb paradigm."
+                  "body": "Ask how a name is written and spell it aloud using letter names.\nRecognize épeler and donner as useful infinitives for spelling and sharing details.\nExchange a name and a simple piece of information."
                 }
               ],
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Comment ça s'écrit ? — How is it spelled?\n- Ça s'écrit L-I-N-A. — It's spelled L-I-N-A.\n- Vous pouvez épeler votre nom ? — Can you spell your name? (formal)\n- J'épelle mon prénom. — I spell my first name.\n- Je m'appelle Lina. — My name is Lina.\n- Je donne mon numéro. — I give my number.\n- Merci beaucoup. — Thank you very much.\n- Et vous ? — And you? (formal/plural)"
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Comment ça s'écrit ? — How is it spelled?\n- Ça s'écrit L-I-N-A. — It's spelled L-I-N-A.\n- épeler un nom — to spell a name\n- Je m'appelle Lina. — My name is Lina.\n- donner un numéro — to give a number\n- Merci beaucoup. — Thank you very much."
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Vous pouvez épeler votre nom ?\nB: Oui. Je donne mon numéro aussi.\n\nTask: Ask someone to spell a name and spell it aloud."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Vous pouvez épeler votre nom ?\nB: Oui. Je donne mon numéro aussi.\n\nTask: Ask how a name is written and spell it aloud using letter names."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Basic: Use practical spelling questions and letter names to clarify how a name is written.\nBasic: Use donner in a memorised practical expression; no full verb study is required here.\nAdvanced: Ask Comment ça s'écrit ?; use épeler and donner to spell a name and share a simple detail."
+                  "body": "Basic: Ask how a name is written with Comment ça s'écrit ? and spell a short name using letter names.\nBasic: Recognize épeler and donner as useful infinitives; learn them as vocabulary and practical expressions rather than full verb paradigms.\nAdvanced: Use Comment ça s'écrit ? and Ça s'écrit… in a short exchange; give one simple detail when asked."
                 },
                 {
                   "title": "Read and write",
@@ -1617,7 +1607,7 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Comment ça s'écrit ? — How is it spelled?\n- Ça s'écrit L-I-N-A. — It's spelled L-I-N-A.\n- Vous pouvez épeler votre nom ? — Can you spell your name? (formal)\n- J'épelle mon prénom. — I spell my first name.\n- Je m'appelle Lina. — My name is Lina.\n- Je donne mon numéro. — I give my number.\n- Merci beaucoup. — Thank you very much.\n- Et vous ? — And you? (formal/plural)"
+                  "body": "- Comment ça s'écrit ? — How is it spelled?\n- Ça s'écrit L-I-N-A. — It's spelled L-I-N-A.\n- épeler un nom — to spell a name\n- Je m'appelle Lina. — My name is Lina.\n- donner un numéro — to give a number\n- Merci beaucoup. — Thank you very much."
                 }
               ],
               "dialogues": [
@@ -1647,7 +1637,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l04\",\n  \"topic\": \"Spelling Names and Sharing Details\",\n  \"objectives\": [\n    \"Ask someone to spell a name and spell it aloud.\",\n    \"Use épeler and donner in short practical expressions.\",\n    \"Exchange a name and a simple piece of information without introducing a new verb paradigm.\"\n  ],\n  \"grammarScope\": [\n    \"Use practical spelling questions and letter names to clarify how a name is written.\",\n    \"Use donner in a memorised practical expression; no full verb study is required here.\",\n    \"Ask Comment ça s'écrit ?; use épeler and donner to spell a name and share a simple detail.\"\n  ],\n  \"vocabulary\": \"âge — age; langue — language; français — French; anglais — English; adresse — address; ville — city\",\n  \"expressions\": [\n    \"Comment ça s'écrit ?\",\n    \"Ça s'écrit L-I-N-A.\",\n    \"Vous pouvez épeler votre nom ?\",\n    \"J'épelle mon prénom.\",\n    \"Je m'appelle Lina.\",\n    \"Je donne mon numéro.\",\n    \"Merci beaucoup.\",\n    \"Et vous ?\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask someone to spell a name and spell it aloud.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u02\",\n  \"lessonId\": \"a1-u02-l04\",\n  \"topic\": \"Spelling Names and Sharing Details\",\n  \"objectives\": [\n    \"Ask how a name is written and spell it aloud using letter names.\",\n    \"Recognize épeler and donner as useful infinitives for spelling and sharing details.\",\n    \"Exchange a name and a simple piece of information.\"\n  ],\n  \"grammarScope\": [\n    \"Ask how a name is written with Comment ça s'écrit ? and spell a short name using letter names.\",\n    \"Recognize épeler and donner as useful infinitives; learn them as vocabulary and practical expressions rather than full verb paradigms.\",\n    \"Use Comment ça s'écrit ? and Ça s'écrit… in a short exchange; give one simple detail when asked.\"\n  ],\n  \"vocabulary\": \"âge — age; langue — language; français — French; anglais — English; adresse — address; ville — city\",\n  \"expressions\": [\n    \"Comment ça s'écrit ?\",\n    \"Ça s'écrit L-I-N-A.\",\n    \"épeler un nom\",\n    \"Je m'appelle Lina.\",\n    \"donner un numéro\",\n    \"Merci beaucoup.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask how a name is written and spell it aloud using letter names.\"\n}"
                 }
               ],
               "topic": "Spelling Names and Sharing Details"
@@ -1655,11 +1645,11 @@
           ],
           "grammar": {
             "basic": [
-              "Use practical spelling questions and letter names to clarify how a name is written.",
-              "Use donner in a memorised practical expression; no full verb study is required here."
+              "Ask how a name is written with Comment ça s'écrit ? and spell a short name using letter names.",
+              "Recognize épeler and donner as useful infinitives; learn them as vocabulary and practical expressions rather than full verb paradigms."
             ],
             "advanced": [
-              "Ask Comment ça s'écrit ?; use épeler and donner to spell a name and share a simple detail."
+              "Use Comment ça s'écrit ? and Ça s'écrit… in a short exchange; give one simple detail when asked."
             ]
           }
         }
@@ -2956,8 +2946,8 @@
             },
             {
               "id": "a1-u04-l03-p5",
-              "target": "Nous travaillons le matin.",
-              "source": "We work in the morning."
+              "target": "Je me réveille le matin.",
+              "source": "I wake up in the morning."
             },
             {
               "id": "a1-u04-l03-p6",
@@ -3034,7 +3024,7 @@
               "slides": [
                 {
                   "title": "Listen and recognize",
-                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Tu te lèves à quelle heure ? — What time do you get up?\n- Je me lève à sept heures. — I get up at seven.\n- Je prends le petit-déjeuner à huit heures. — I have breakfast at eight.\n- Elle mange à midi. — She eats at noon.\n- Nous travaillons le matin. — We work in the morning.\n- D'abord, je me réveille. — First, I wake up.\n- Ensuite, je me lève. — Then, I get up.\n- Puis, je prends le petit-déjeuner. — Next, I have breakfast."
+                  "body": "Listen before reading translations. Identify the situation and key expressions.\n\n- Tu te lèves à quelle heure ? — What time do you get up?\n- Je me lève à sept heures. — I get up at seven.\n- Je prends le petit-déjeuner à huit heures. — I have breakfast at eight.\n- Elle mange à midi. — She eats at noon.\n- Je me réveille le matin. — I wake up in the morning.\n- D'abord, je me réveille. — First, I wake up.\n- Ensuite, je me lève. — Then, I get up.\n- Puis, je prends le petit-déjeuner. — Next, I have breakfast."
                 },
                 {
                   "title": "Speak and use it",
@@ -3059,7 +3049,7 @@
               "expressions": [
                 {
                   "title": "Useful expressions",
-                  "body": "- Tu te lèves à quelle heure ? — What time do you get up?\n- Je me lève à sept heures. — I get up at seven.\n- Je prends le petit-déjeuner à huit heures. — I have breakfast at eight.\n- Elle mange à midi. — She eats at noon.\n- Nous travaillons le matin. — We work in the morning.\n- D'abord, je me réveille. — First, I wake up.\n- Ensuite, je me lève. — Then, I get up.\n- Puis, je prends le petit-déjeuner. — Next, I have breakfast."
+                  "body": "- Tu te lèves à quelle heure ? — What time do you get up?\n- Je me lève à sept heures. — I get up at seven.\n- Je prends le petit-déjeuner à huit heures. — I have breakfast at eight.\n- Elle mange à midi. — She eats at noon.\n- Je me réveille le matin. — I wake up in the morning.\n- D'abord, je me réveille. — First, I wake up.\n- Ensuite, je me lève. — Then, I get up.\n- Puis, je prends le petit-déjeuner. — Next, I have breakfast."
                 }
               ],
               "dialogues": [
@@ -3089,7 +3079,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l03\",\n  \"topic\": \"Times and Daily Routine\",\n  \"objectives\": [\n    \"Ask and answer what time a routine action happens.\",\n    \"Use à + time and common parts of the day.\",\n    \"Sequence two familiar routine actions and use prendre le petit-déjeuner as a fixed expression.\"\n  ],\n  \"grammarScope\": [\n    \"Tell the time with à + time.\",\n    \"Use le matin, l'après-midi and le soir with routine actions.\",\n    \"Recognize prendre le petit-déjeuner as a useful fixed expression; full conjugation is taught later.\",\n    \"Use d'abord, ensuite and puis to order familiar daily activities.\"\n  ],\n  \"vocabulary\": \"prendre — to take/have; petit-déjeuner — breakfast; café — coffee; thé — tea; pain — bread\",\n  \"expressions\": [\n    \"Tu te lèves à quelle heure ?\",\n    \"Je me lève à sept heures.\",\n    \"Je prends le petit-déjeuner à huit heures.\",\n    \"Elle mange à midi.\",\n    \"Nous travaillons le matin.\",\n    \"D'abord, je me réveille.\",\n    \"Ensuite, je me lève.\",\n    \"Puis, je prends le petit-déjeuner.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask and answer what time a routine action happens.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u04\",\n  \"lessonId\": \"a1-u04-l03\",\n  \"topic\": \"Times and Daily Routine\",\n  \"objectives\": [\n    \"Ask and answer what time a routine action happens.\",\n    \"Use à + time and common parts of the day.\",\n    \"Sequence two familiar routine actions and use prendre le petit-déjeuner as a fixed expression.\"\n  ],\n  \"grammarScope\": [\n    \"Tell the time with à + time.\",\n    \"Use le matin, l'après-midi and le soir with routine actions.\",\n    \"Recognize prendre le petit-déjeuner as a useful fixed expression; full conjugation is taught later.\",\n    \"Use d'abord, ensuite and puis to order familiar daily activities.\"\n  ],\n  \"vocabulary\": \"prendre — to take/have; petit-déjeuner — breakfast; café — coffee; thé — tea; pain — bread\",\n  \"expressions\": [\n    \"Tu te lèves à quelle heure ?\",\n    \"Je me lève à sept heures.\",\n    \"Je prends le petit-déjeuner à huit heures.\",\n    \"Elle mange à midi.\",\n    \"Je me réveille le matin.\",\n    \"D'abord, je me réveille.\",\n    \"Ensuite, je me lève.\",\n    \"Puis, je prends le petit-déjeuner.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Ask and answer what time a routine action happens.\"\n}"
                 }
               ],
               "topic": "Times and Daily Routine"
@@ -3831,13 +3821,13 @@
             {
               "id": "a1-u05-l03",
               "sectionId": "a1-u05-l03-s",
-              "title": "Activities with Faire",
+              "title": "Hobbies and Activities with Faire",
               "sourceFile": "a1-u05-l03.md",
               "provenance": "NeoAmuz original A1 content; editorial review pending",
               "objectives": [
                 {
                   "title": "Learning objectives",
-                  "body": "Talk about hobbies using faire.\nUse faire du / de la with activities.\nAsk and answer Qu'est-ce que tu fais ?"
+                  "body": "Talk about common hobbies using faire as a supporting verb.\nUse familiar faire du / de la expressions.\nAsk and answer a simple question about free-time activities."
                 }
               ],
               "slides": [
@@ -3847,11 +3837,11 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Qu'est-ce que tu fais le week-end ?\nB: Je fais du sport et du vélo.\nA: Tu fais de la musique ?\nB: Oui, je fais de la musique.\n\nTask: Describe two activities you do in your free time using faire."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Qu'est-ce que tu fais le week-end ?\nB: Je fais du sport et du vélo.\nA: Tu fais de la musique ?\nB: Oui, je fais de la musique.\n\nTask: Talk about common hobbies using faire as a supporting verb."
                 },
                 {
                   "title": "Notice the grammar",
-                  "body": "Forms of faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font. Learn faire du sport, faire de la musique, faire du vélo as chunks."
+                  "body": "Basic: Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse."
                 },
                 {
                   "title": "Read and write",
@@ -3893,7 +3883,7 @@
               "aiContext": [
                 {
                   "title": "Provider-independent AI tutor instructions",
-                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l03\",\n  \"topic\": \"Activities with Faire\",\n  \"objectives\": [\n    \"Talk about hobbies using faire.\",\n    \"Use faire du / de la with activities.\",\n    \"Ask and answer Qu'est-ce que tu fais ?\"\n  ],\n  \"grammarScope\": [\n    \"Forms of faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font. Learn faire du sport, faire de la musique, faire du vélo as chunks.\"\n  ],\n  \"vocabulary\": \"faire — to do/make; sport — sport; vélo — cycling; natation — swimming; week-end — weekend\",\n  \"expressions\": [\n    \"Je fais du sport.\",\n    \"Tu fais de la musique ?\",\n    \"Elle fait du yoga.\",\n    \"Nous faisons du vélo.\",\n    \"Qu'est-ce que tu fais le week-end ?\",\n    \"Je fais de la natation.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Describe two activities you do in your free time using faire.\"\n}"
+                  "body": "{\n  \"cefr\": \"A1\",\n  \"unitId\": \"a1-u05\",\n  \"lessonId\": \"a1-u05-l03\",\n  \"topic\": \"Hobbies and Activities with Faire\",\n  \"objectives\": [\n    \"Talk about common hobbies using faire as a supporting verb.\",\n    \"Use familiar faire du / de la expressions.\",\n    \"Ask and answer a simple question about free-time activities.\"\n  ],\n  \"grammarScope\": [\n    \"Use faire du, de la, de l' and des with activities: faire du sport, faire de la danse.\"\n  ],\n  \"vocabulary\": \"faire — to do/make; sport — sport; vélo — cycling; natation — swimming; week-end — weekend\",\n  \"expressions\": [\n    \"Je fais du sport.\",\n    \"Tu fais de la musique ?\",\n    \"Elle fait du yoga.\",\n    \"Nous faisons du vélo.\",\n    \"Qu'est-ce que tu fais le week-end ?\",\n    \"Je fais de la natation.\"\n  ],\n  \"allowedContent\": \"Current lesson plus previously completed lessons only.\",\n  \"activities\": [\n    \"listening comprehension\",\n    \"recognition\",\n    \"guided question and answer\",\n    \"short roleplay\",\n    \"gentle correction\",\n    \"review\"\n  ],\n  \"rules\": [\n    \"Ask one short question at a time.\",\n    \"Prioritize listening and meaning before spelling.\",\n    \"Use only current and previously completed lesson content.\",\n    \"Do not introduce future-unit grammar or vocabulary.\",\n    \"Correct errors gently.\",\n    \"Do not claim to score pronunciation; speech recognition is not guaranteed.\"\n  ],\n  \"expectedPerformance\": \"Talk about common hobbies using faire as a supporting verb.\"\n}"
                 }
               ]
             }
@@ -5850,8 +5840,8 @@
             },
             {
               "id": "a1-u09-l01-p6",
-              "target": "Vous achetez cette veste ?",
-              "source": "Are you buying this jacket?"
+              "target": "Vous achetez un cadeau ?",
+              "source": "Are you buying a gift?"
             },
             {
               "id": "a1-u09-l01-p7",
