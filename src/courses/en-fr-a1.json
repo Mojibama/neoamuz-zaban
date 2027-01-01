@@ -210,12 +210,7 @@
                   "body": "Use bonjour in most daytime first encounters and bonsoir in the evening. Salut is informal and can mean either hi or bye. Je suis gives a simple introduction with être. Enchanté(e) is a conventional response when meeting someone. The verb saluer is useful for describing the act of greeting, while the expressions above are the forms learners should use first."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -400,12 +395,7 @@
                   "body": "s'appeler is a pronominal verb. Learn the useful forms as complete sound patterns first: je m'appelle, tu t'appelles, il s'appelle and elle s'appelle. Dire means to say or tell; at this stage, recognise it in short expressions rather than learning its full conjugation. Use tu with friends and people you know; use vous for polite or plural address."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -590,12 +580,7 @@
                   "body": "Ça va ? is one of the most common ways to ask how someone is. The expression comes from aller, but learn it first as a complete everyday phrase. Comment allez-vous ? is a more formal question. A short Ça va bien, merci is a natural answer; learners do not need the full conjugation of aller yet."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -785,12 +770,7 @@
                   "body": "venir de + place gives a simple origin and habiter à + city gives a place of residence. Treat these as useful expressions for a first conversation; detailed conjugation of venir and habiter belongs to later learning. The purpose here is to understand and use the phrases in context, not to memorise every verb form."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "bonjour — hello / good morning; salut — hi / bye; enchanté(e) — pleased to meet you; au revoir — goodbye; prénom — first name; France — France; ville — city; ici — here"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -885,8 +865,12 @@
               "en": "hi / bye"
             },
             {
-              "fr": "enchanté(e)",
-              "en": "pleased to meet you"
+              "fr": "merci",
+              "en": "thank you"
+            },
+            {
+              "fr": "oui",
+              "en": "yes"
             },
             {
               "fr": "au revoir",
@@ -895,16 +879,20 @@
           ],
           "advanced": [
             {
+              "fr": "enchanté(e)",
+              "en": "pleased to meet you"
+            },
+            {
+              "fr": "bienvenue",
+              "en": "welcome"
+            },
+            {
+              "fr": "excusez-moi",
+              "en": "excuse me"
+            },
+            {
               "fr": "prénom",
               "en": "first name"
-            },
-            {
-              "fr": "France",
-              "en": "France"
-            },
-            {
-              "fr": "ville",
-              "en": "city"
             },
             {
               "fr": "ici",
@@ -1057,12 +1045,7 @@
                   "body": "Avoir is irregular: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Je becomes j' before the vowel in ai."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "un livre — a book; un téléphone — a phone; un frère — a brother; une sœur — a sister; un stylo — a pen."
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -1232,12 +1215,7 @@
                   "body": "French uses avoir for age: J'ai vingt ans. Do not use être to give your age. Learn numbers by sound first, then connect them to their written forms."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "un an — one year; deux ans — two years; quel âge — how old; vingt — twenty; dix-huit — eighteen."
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -1412,12 +1390,7 @@
                   "body": "French nouns are masculine or feminine. Use un with masculine singular nouns and une with feminine singular nouns. Gender is grammatical; memorize the article with the noun: un livre, une table."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "un sac — a bag; une clé — a key; une maison — a house; un crayon — a pencil."
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -1587,12 +1560,7 @@
                   "body": "Use parler + language without an article: Je parle français. Use habiter à + city: J'habite à Paris. Recycle avoir for age. Keep questions short and use only forms introduced so far."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "âge — age; langue — language; français — French; anglais — English; adresse — address; ville — city"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -1681,6 +1649,10 @@
         "newWords": {
           "basic": [
             {
+              "fr": "nom",
+              "en": "name"
+            },
+            {
               "fr": "âge",
               "en": "age"
             },
@@ -1689,15 +1661,19 @@
               "en": "language"
             },
             {
-              "fr": "français",
-              "en": "French"
-            },
-            {
               "fr": "adresse",
               "en": "address"
+            },
+            {
+              "fr": "pays",
+              "en": "country"
             }
           ],
           "advanced": [
+            {
+              "fr": "nom de famille",
+              "en": "surname"
+            },
             {
               "fr": "numéro",
               "en": "number"
@@ -1711,8 +1687,8 @@
               "en": "letter"
             },
             {
-              "fr": "pays",
-              "en": "country"
+              "fr": "nationalité",
+              "en": "nationality"
             }
           ]
         },
@@ -1856,12 +1832,7 @@
                   "body": "Use avoir for family relationships and age: j'ai un frère; elle a deux enfants; mon père a cinquante ans. Learn each family noun with its article."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "famille — family; mère — mother; père — father; frère — brother; sœur — sister; enfant — child"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -2031,12 +2002,7 @@
                   "body": "Use c'est + noun to identify a person and il/elle est + adjective to describe them. Notice simple agreement: grand/grande, petit/petite, gentil/gentille."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "grand/grande — tall/big; petit/petite — short/small; sympa — nice; gentil/gentille — kind; personne — person"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -2206,12 +2172,7 @@
                   "body": "Recycle s'appeler: je m'appelle, tu t'appelles, il s'appelle, elle s'appelle. Use c'est + noun phrase to identify someone and il/elle s'appelle + name."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "nom — name; mère — mother; père — father; frère — brother; sœur — sister"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -2381,12 +2342,7 @@
                   "body": "Use décrire in a simple sentence; learn ressembler à + person and vivre avec / à as useful A1 patterns. Recycle être + adjective, avoir + age and s'appeler."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "décrire — to describe; ressembler — to look like; vivre — to live; avec — with; très — very"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -2496,24 +2452,32 @@
             {
               "fr": "frère",
               "en": "brother"
-            }
-          ],
-          "advanced": [
+            },
             {
               "fr": "sœur",
               "en": "sister"
-            },
+            }
+          ],
+          "advanced": [
             {
               "fr": "enfant",
               "en": "child"
             },
             {
-              "fr": "grand(e)",
-              "en": "tall / big"
+              "fr": "parents",
+              "en": "parents"
             },
             {
-              "fr": "sympa",
-              "en": "nice / friendly"
+              "fr": "grand-père",
+              "en": "grandfather"
+            },
+            {
+              "fr": "grand-mère",
+              "en": "grandmother"
+            },
+            {
+              "fr": "ami(e)",
+              "en": "friend"
             }
           ]
         },
@@ -2652,12 +2616,7 @@
                   "body": "Se réveiller is reflexive. The pronoun comes before the verb: je me réveille, tu te réveilles, il se réveille, nous nous réveillons."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "se réveiller — to wake up; matin — morning; tôt — early; tard — late; heure — hour/time"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -2822,12 +2781,7 @@
                   "body": "Se lever means get up; se réveiller means wake up. Notice je me lève / tu te lèves / il se lève but nous nous levons."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "se lever — to get up; se réveiller — to wake up; à sept heures — at seven; puis — then"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -2997,12 +2951,7 @@
                   "body": "Prendre is irregular. Learn je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent as sound patterns. Use prendre with meals and simple food expressions."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "prendre — to take/have; petit-déjeuner — breakfast; café — coffee; thé — tea; pain — bread"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -3172,12 +3121,7 @@
                   "body": "Use commencer + noun or commencer à + infinitive. Manger and dormir are introduced as useful present-tense chunks. Dormir means sleep; se coucher means go to bed. Recycle reflexive verbs and prendre."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "commencer — to start; manger — to eat; dormir — to sleep; puis — then; après — after; midi — noon"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -3276,19 +3220,27 @@
               "en": "morning"
             },
             {
+              "fr": "soir",
+              "en": "evening"
+            },
+            {
               "fr": "heure",
               "en": "time / hour"
             },
             {
-              "fr": "petit-déjeuner",
-              "en": "breakfast"
+              "fr": "journée",
+              "en": "daytime / day"
             },
             {
-              "fr": "routine",
-              "en": "routine"
+              "fr": "travail",
+              "en": "work"
             }
           ],
           "advanced": [
+            {
+              "fr": "petit-déjeuner",
+              "en": "breakfast"
+            },
             {
               "fr": "déjeuner",
               "en": "lunch"
@@ -3298,12 +3250,12 @@
               "en": "dinner"
             },
             {
-              "fr": "tard",
-              "en": "late"
+              "fr": "routine",
+              "en": "routine"
             },
             {
-              "fr": "tôt",
-              "en": "early"
+              "fr": "week-end",
+              "en": "weekend"
             }
           ]
         },
@@ -3447,12 +3399,7 @@
                   "body": "Use aimer + noun with its article (J'aime la musique) or aimer + infinitive (J'aime lire). Ask Qu'est-ce que tu aimes ?"
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "aimer — to like/love; musique — music; cinéma — cinema; livre — book; lire — to read"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -3617,12 +3564,7 @@
                   "body": "Préférer means prefer. Forms: je préfère, tu préfères, il préfère, nous préférons, vous préférez, ils préfèrent. Compare options with ou."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "préférer — to prefer; ou — or; musique — music; sport — sport; cinéma — cinema"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -3792,12 +3734,7 @@
                   "body": "Forms of faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font. Learn faire du sport, faire de la musique, faire du vélo as chunks."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "faire — to do/make; sport — sport; vélo — cycling; natation — swimming; week-end — weekend"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -3967,12 +3904,7 @@
                   "body": "Adorer and détester follow the aimer pattern. Use jouer à for sports/games (jouer au football) and jouer de for instruments (jouer du piano). Learn these as fixed A1 patterns."
                 }
               ],
-              "vocabulary": [
-                {
-                  "title": "Core vocabulary",
-                  "body": "adorer — to love; détester — to hate; jouer — to play; football — football; piano — piano; guitare — guitar"
-                }
-              ],
+              "vocabulary": [],
               "expressions": [
                 {
                   "title": "Useful expressions",
@@ -4079,8 +4011,12 @@
               "en": "cinema"
             },
             {
-              "fr": "loisir",
-              "en": "hobby / leisure activity"
+              "fr": "livre",
+              "en": "book"
+            },
+            {
+              "fr": "jeu",
+              "en": "game"
             }
           ],
           "advanced": [
@@ -4093,12 +4029,16 @@
               "en": "piano"
             },
             {
-              "fr": "livre",
-              "en": "book"
+              "fr": "danse",
+              "en": "dance"
             },
             {
-              "fr": "week-end",
-              "en": "weekend"
+              "fr": "chanson",
+              "en": "song"
+            },
+            {
+              "fr": "activité",
+              "en": "activity"
             }
           ]
         },
@@ -4563,8 +4503,50 @@
           "advanced": []
         },
         "newWords": {
-          "basic": [],
-          "advanced": []
+          "basic": [
+            {
+              "fr": "eau",
+              "en": "water"
+            },
+            {
+              "fr": "pain",
+              "en": "bread"
+            },
+            {
+              "fr": "café",
+              "en": "coffee"
+            },
+            {
+              "fr": "lait",
+              "en": "milk"
+            },
+            {
+              "fr": "pomme",
+              "en": "apple"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "fromage",
+              "en": "cheese"
+            },
+            {
+              "fr": "viande",
+              "en": "meat"
+            },
+            {
+              "fr": "légumes",
+              "en": "vegetables"
+            },
+            {
+              "fr": "fruit",
+              "en": "fruit"
+            },
+            {
+              "fr": "jus",
+              "en": "juice"
+            }
+          ]
         },
         "aiPracticeScope": "Practise the communication goal of Food & Drinks. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
@@ -5025,8 +5007,50 @@
           "advanced": []
         },
         "newWords": {
-          "basic": [],
-          "advanced": []
+          "basic": [
+            {
+              "fr": "maison",
+              "en": "house"
+            },
+            {
+              "fr": "appartement",
+              "en": "apartment"
+            },
+            {
+              "fr": "chambre",
+              "en": "bedroom / room"
+            },
+            {
+              "fr": "cuisine",
+              "en": "kitchen"
+            },
+            {
+              "fr": "porte",
+              "en": "door"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "salon",
+              "en": "living room"
+            },
+            {
+              "fr": "salle de bains",
+              "en": "bathroom"
+            },
+            {
+              "fr": "table",
+              "en": "table"
+            },
+            {
+              "fr": "chaise",
+              "en": "chair"
+            },
+            {
+              "fr": "fenêtre",
+              "en": "window"
+            }
+          ]
         },
         "aiPracticeScope": "Practise the communication goal of Home & Living. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
@@ -5478,8 +5502,50 @@
           "advanced": []
         },
         "newWords": {
-          "basic": [],
-          "advanced": []
+          "basic": [
+            {
+              "fr": "rue",
+              "en": "street"
+            },
+            {
+              "fr": "ville",
+              "en": "town / city"
+            },
+            {
+              "fr": "gare",
+              "en": "station"
+            },
+            {
+              "fr": "magasin",
+              "en": "shop"
+            },
+            {
+              "fr": "bus",
+              "en": "bus"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "banque",
+              "en": "bank"
+            },
+            {
+              "fr": "pharmacie",
+              "en": "pharmacy"
+            },
+            {
+              "fr": "place",
+              "en": "square"
+            },
+            {
+              "fr": "carrefour",
+              "en": "crossroads"
+            },
+            {
+              "fr": "pont",
+              "en": "bridge"
+            }
+          ]
         },
         "aiPracticeScope": "Practise the communication goal of City & Directions. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
@@ -5950,8 +6016,50 @@
           "advanced": []
         },
         "newWords": {
-          "basic": [],
-          "advanced": []
+          "basic": [
+            {
+              "fr": "prix",
+              "en": "price"
+            },
+            {
+              "fr": "euro",
+              "en": "euro"
+            },
+            {
+              "fr": "argent",
+              "en": "money"
+            },
+            {
+              "fr": "taille",
+              "en": "size"
+            },
+            {
+              "fr": "couleur",
+              "en": "colour"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "réduction",
+              "en": "discount"
+            },
+            {
+              "fr": "monnaie",
+              "en": "change"
+            },
+            {
+              "fr": "cher",
+              "en": "expensive"
+            },
+            {
+              "fr": "bon marché",
+              "en": "cheap"
+            },
+            {
+              "fr": "cadeau",
+              "en": "gift"
+            }
+          ]
         },
         "aiPracticeScope": "Practise the communication goal of Shopping & Prices. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
@@ -6401,8 +6509,50 @@
           "advanced": []
         },
         "newWords": {
-          "basic": [],
-          "advanced": []
+          "basic": [
+            {
+              "fr": "aide",
+              "en": "help"
+            },
+            {
+              "fr": "besoin",
+              "en": "need"
+            },
+            {
+              "fr": "question",
+              "en": "question"
+            },
+            {
+              "fr": "problème",
+              "en": "problem"
+            },
+            {
+              "fr": "réponse",
+              "en": "answer"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "permission",
+              "en": "permission"
+            },
+            {
+              "fr": "demande",
+              "en": "request"
+            },
+            {
+              "fr": "possibilité",
+              "en": "possibility"
+            },
+            {
+              "fr": "service",
+              "en": "service"
+            },
+            {
+              "fr": "information",
+              "en": "information"
+            }
+          ]
         },
         "aiPracticeScope": "Practise the communication goal of Ability, Needs & Requests. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
@@ -6855,8 +7005,62 @@
           "advanced": []
         },
         "newWords": {
-          "basic": [],
-          "advanced": []
+          "basic": [
+            {
+              "fr": "soleil",
+              "en": "sun"
+            },
+            {
+              "fr": "pluie",
+              "en": "rain"
+            },
+            {
+              "fr": "chaud",
+              "en": "hot / warm"
+            },
+            {
+              "fr": "froid",
+              "en": "cold"
+            },
+            {
+              "fr": "manteau",
+              "en": "coat"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "chaussures",
+              "en": "shoes"
+            },
+            {
+              "fr": "parapluie",
+              "en": "umbrella"
+            },
+            {
+              "fr": "saison",
+              "en": "season"
+            },
+            {
+              "fr": "printemps",
+              "en": "spring"
+            },
+            {
+              "fr": "hiver",
+              "en": "winter"
+            },
+            {
+              "fr": "été",
+              "en": "summer"
+            },
+            {
+              "fr": "automne",
+              "en": "autumn"
+            },
+            {
+              "fr": "veste",
+              "en": "jacket"
+            }
+          ]
         },
         "aiPracticeScope": "Practise the communication goal of Weather, Seasons & Clothes. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
@@ -7375,8 +7579,50 @@
           "advanced": []
         },
         "newWords": {
-          "basic": [],
-          "advanced": []
+          "basic": [
+            {
+              "fr": "aujourd'hui",
+              "en": "today"
+            },
+            {
+              "fr": "demain",
+              "en": "tomorrow"
+            },
+            {
+              "fr": "samedi",
+              "en": "Saturday"
+            },
+            {
+              "fr": "temps",
+              "en": "time / weather"
+            },
+            {
+              "fr": "rendez-vous",
+              "en": "appointment / meeting"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "invitation",
+              "en": "invitation"
+            },
+            {
+              "fr": "ensemble",
+              "en": "together"
+            },
+            {
+              "fr": "bientôt",
+              "en": "soon"
+            },
+            {
+              "fr": "disponible",
+              "en": "available"
+            },
+            {
+              "fr": "vacances",
+              "en": "holiday / vacation"
+            }
+          ]
         },
         "aiPracticeScope": "Practise the communication goal of Plans, Invitations & Everyday Interaction. Prioritise this unit's Core verbs; use Supporting verbs in short familiar expressions. Recycle earlier-unit content and do not teach future-unit grammar or vocabulary."
       }
