@@ -19,10 +19,10 @@ export const Route = createFileRoute("/course_/$sectionId_/$activity")({ compone
 function ActivityRoute() {
   const hydrated = useHydrated();
   const { sectionId, activity } = Route.useParams();
-  return hydrated ? <ActivityPage key={`${sectionId}/${activity}`} sectionId={sectionId} activity={activity} /> : <LoadingState />;
+  return hydrated ? <ActivityPage key={`${sectionId}/${activity}`} sectionId={sectionId} activity={activity as Activity | "grammar" | "new-words" | "practice-with-ai"} /> : <LoadingState />;
 }
 
-function ActivityPage({ sectionId, activity }: { sectionId: string; activity: string }) {
+function ActivityPage({ sectionId, activity }: { sectionId: string; activity: Activity | "grammar" | "new-words" | "practice-with-ai" }) {
   const navigate = useNavigate();
   const { course, record, unit, section } = useSection(sectionId);
   const { path } = usePath();
