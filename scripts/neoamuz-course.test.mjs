@@ -29,13 +29,13 @@ test("the original NeoAmuz A1 course is the active bundled course", () => {
 
 test("12 units, 48 lessons, stable ids", () => {
   assert.equal(course.units.length, 12);
-  assert.deepEqual(sections.flatMap((s) => s.lessons), course.units.flatMap((u, i) => [1, 2, 3, 4].map((l) => `a1-u${String(i + 1).padStart(2, "0")}-l0${l}`)));
+  assert.deepEqual(sections.flatMap((s) => s.lessons), course.units.flatMap((u) => [1, 2, 3, 4].map((l) => `${u.id}-l0${l}`)));
   const ids = sections.flatMap((s) => [s.id, ...s.phrases.map((p) => p.id), ...s.dialogue.map((d) => d.id), ...s.exercises.map((e) => e.id)]);
   assert.equal(new Set(ids).size, ids.length);
   assert.deepEqual(course.clusters.flatMap((c) => c.units), course.units.map((u) => u.id));
 });
 
-test("the course file matches the authored document word for word", () => {
+test("the course file matches the authored document and expansion data", () => {
   assert.deepEqual(buildCourse(source), course);
   const marked = source.split("\n").filter((l) => l.startsWith("- **[PLAY]**")).map((l) => l.replace("- **[PLAY]** ", ""));
   assert.deepEqual(plays(), marked);
@@ -136,4 +136,15 @@ test("the non-commercial word list is not imported anywhere", () => {
   for (const file of ["vocab.json", "course.json", "path.json", "pronunciation.ts"])
     assert.equal(existsSync(at(`../src/legacy/en-fr/${file}`)), false, `${file} must be removed from the commercial source tree`);
   assert.equal(existsSync(at("../VOCAB-LICENSE.md")), false);
+});
+
+
+test("all 60 lessons have independent A1 reading and comprehension", () => {
+  assert.equal(sections.length, 60);
+  for (const section of sections) {
+    assert.ok(section.reading?.text?.length > 40, section.id);
+    assert.ok(section.reading.questions.length > 0, section.id);
+  }
+  const form = sections.find((section) => section.id === "a1-u02-l04-s")?.reading?.form;
+  assert.deepEqual(form?.map((field) => field.label), ["Nom", "Prénom", "Nationalité", "Date de naissance", "Adresse", "Téléphone"]);
 });

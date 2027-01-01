@@ -206,6 +206,25 @@ function AiPractice({ context, activity }: { context: () => AiContext; activity:
   );
 }
 
+function ReadingCard({ reading }: { reading: NonNullable<Section["reading"]> }) {
+  return (
+    <Card>
+      <p className="text-xs font-semibold uppercase tracking-wide text-accent">Reading · A1</p>
+      <h2 className="mt-1 text-lg">{reading.title}</h2>
+      <div className="mt-3 whitespace-pre-line rounded-lg bg-paper p-4 text-sm leading-7" lang="fr">{reading.text}</div>
+      {reading.form?.length ? (
+        <div className="mt-3 overflow-hidden rounded-lg border border-line">
+          <h3 className="bg-paper px-3 py-2 text-sm font-semibold">Formulaire · Personal information</h3>
+          <dl className="grid grid-cols-1 divide-y divide-line sm:grid-cols-2">
+            {reading.form.map((field) => <div key={field.label} className="grid grid-cols-2 gap-2 p-3 text-sm"><dt className="font-semibold">{field.label}</dt><dd lang="fr">{field.value}</dd></div>)}
+          </dl>
+        </div>
+      ) : null}
+      {reading.questions.length ? <div className="mt-4"><h3 className="mb-2 text-sm font-semibold">Check your understanding</h3><ol className="grid gap-2">{reading.questions.map((item, i) => <li key={i} className="rounded-lg border border-line p-3"><p className="text-sm font-medium">{i+1}. {item.question}</p><details className="mt-2 text-sm"><summary className="cursor-pointer font-semibold text-accent">Show answer</summary><p className="mt-2" lang="fr">{item.answer}</p></details></li>)}</ol></div> : null}
+    </Card>
+  );
+}
+
 function LearnSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
   const supplemental = section.supplemental ?? [];
   const label = (title: string) => title.split("—").at(-1)?.trim() || title;
@@ -230,10 +249,12 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
         ) : null}
       </Card>
     ));
-    return <SlideDeck title={t("Main Learning")} slides={slides} storageKey={`${section.id}/main-learning-v2`} onBack={onBack} />;
+    if (section.reading) slides.push(<ReadingCard key="independent-reading" reading={section.reading} />);
+    return <SlideDeck title={t("Main Learning")} slides={slides} storageKey={`${section.id}/main-learning-v3`} onBack={onBack} />;
   }
 
   const slides = [
+    ...(section.reading ? [<ReadingCard key="independent-reading" reading={section.reading} />] : []),
     ...(section.goals.length ? [<Card key="goals"><h2 className="text-lg">{t("You will be able to")}</h2><ul className="mt-2 list-disc ps-5 text-sm">{section.goals.map((g) => <li key={g}><RichText text={g} lang={course.target} /></li>)}</ul></Card>] : []),
     ...(expandedObjectives.length ? [<SupplementalBlocks key="expanded-objectives" title="Expanded learning objectives" blocks={expandedObjectives} lang={course.target} />] : []),
     ...(expandedSlides.map((slide, i) => <Card key={`expanded-slide-${i}`}><p className="text-xs font-semibold uppercase tracking-wide text-accent">Expanded lesson · {i + 1}/{expandedSlides.length}</p><h2 className="mt-1 text-lg">{slide.title}</h2><div className="mt-3"><MarkdownContent text={slide.body} lang={course.target} /></div></Card>) ?? []),

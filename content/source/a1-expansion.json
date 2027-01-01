@@ -1,0 +1,1927 @@
+{
+  "schemaVersion": 1,
+  "courseVersion": "1.6.6",
+  "readings": {
+    "a1-u01-l01": {
+      "title": "Une première rencontre",
+      "text": "Bonjour ! Je m’appelle Léa. Je suis étudiante à Lyon. Et toi, comment tu t’appelles ?",
+      "questions": [
+        {
+          "question": "Qui est étudiante ?",
+          "answer": "Léa."
+        }
+      ]
+    },
+    "a1-u01-l02": {
+      "title": "Deux nouveaux amis",
+      "text": "Voici Paul. Il est français et il habite à Lille. Voici Anna. Elle vient d’Italie et elle habite à Lyon.",
+      "questions": [
+        {
+          "question": "Où habite Paul ?",
+          "answer": "À Lille."
+        }
+      ]
+    },
+    "a1-u01-l03": {
+      "title": "Au café",
+      "text": "— Salut, ça va ? — Oui, très bien, merci. Et toi ? — Ça va bien ! À bientôt !",
+      "questions": [
+        {
+          "question": "Comment va la deuxième personne ?",
+          "answer": "Très bien."
+        }
+      ]
+    },
+    "a1-u01-l04": {
+      "title": "Une petite conversation",
+      "text": "— Bonjour, je m’appelle Hugo. — Enchantée, moi, c’est Sara. — Tu viens d’où ? — Je viens du Canada.",
+      "questions": [
+        {
+          "question": "D’où vient Sara ?",
+          "answer": "Du Canada."
+        }
+      ]
+    },
+    "a1-u02-l01": {
+      "title": "Un profil personnel",
+      "text": "Je m’appelle Emma Martin. J’ai vingt-deux ans. Je parle français et anglais. J’habite à Nantes.",
+      "questions": [
+        {
+          "question": "Quel âge a Emma ?",
+          "answer": "Vingt-deux ans."
+        }
+      ]
+    },
+    "a1-u02-l02": {
+      "title": "À l’école de langues",
+      "text": "Bonjour, je suis Daniel. Je parle espagnol et un peu français. Je suis dans le cours A1, salle 4.",
+      "questions": [
+        {
+          "question": "Dans quelle salle est Daniel ?",
+          "answer": "Salle 4."
+        }
+      ]
+    },
+    "a1-u02-l03": {
+      "title": "Une nouvelle collègue",
+      "text": "Voici Nadia. Elle vient du Maroc. Elle habite à Strasbourg et elle parle arabe et français.",
+      "questions": [
+        {
+          "question": "Où habite Nadia ?",
+          "answer": "À Strasbourg."
+        }
+      ]
+    },
+    "a1-u02-l04": {
+      "title": "Formulaire d’inscription",
+      "text": "Nom : Bernard\nPrénom : Alice\nNationalité : française\nDate de naissance : 14/06/2001\nAdresse : 8, rue Victor-Hugo, 44000 Nantes\nTéléphone : 06 24 38 51 70",
+      "questions": [
+        {
+          "question": "Quelle est la date de naissance d’Alice ?",
+          "answer": "Le 14 juin 2001."
+        }
+      ],
+      "form": [
+        {
+          "label": "Nom",
+          "value": "Bernard"
+        },
+        {
+          "label": "Prénom",
+          "value": "Alice"
+        },
+        {
+          "label": "Nationalité",
+          "value": "française"
+        },
+        {
+          "label": "Date de naissance",
+          "value": "14/06/2001"
+        },
+        {
+          "label": "Adresse",
+          "value": "8, rue Victor-Hugo, 44000 Nantes"
+        },
+        {
+          "label": "Téléphone",
+          "value": "06 24 38 51 70"
+        }
+      ]
+    },
+    "a1-u03-l01": {
+      "title": "La famille de Tom",
+      "text": "Tom a une sœur et deux frères. Sa sœur s’appelle Julie. Elle a dix-neuf ans et elle est étudiante.",
+      "questions": [
+        {
+          "question": "Combien de frères a Tom ?",
+          "answer": "Deux."
+        }
+      ]
+    },
+    "a1-u03-l02": {
+      "title": "Un portrait",
+      "text": "Mon ami Karim est grand et sympathique. Il a les cheveux bruns et les yeux verts. Il est très calme.",
+      "questions": [
+        {
+          "question": "Comment sont les yeux de Karim ?",
+          "answer": "Verts."
+        }
+      ]
+    },
+    "a1-u03-l03": {
+      "title": "Qui est-ce ?",
+      "text": "Sur la photo, c’est ma mère, Claire. À côté, c’est mon père, Marc. Mes parents habitent à Bordeaux.",
+      "questions": [
+        {
+          "question": "Comment s’appelle le père ?",
+          "answer": "Marc."
+        }
+      ]
+    },
+    "a1-u03-l04": {
+      "title": "Une famille à Lyon",
+      "text": "La famille de Lina habite à Lyon. Son père est professeur et sa mère est médecin. Elle a un petit frère, Sami.",
+      "questions": [
+        {
+          "question": "Où habite la famille ?",
+          "answer": "À Lyon."
+        }
+      ]
+    },
+    "a1-u04-l01": {
+      "title": "Le matin de Zoé",
+      "text": "Zoé se réveille à sept heures. Elle se lève à sept heures quinze. Elle prend le petit-déjeuner à sept heures trente.",
+      "questions": [
+        {
+          "question": "À quelle heure Zoé se lève-t-elle ?",
+          "answer": "À sept heures quinze."
+        }
+      ]
+    },
+    "a1-u04-l02": {
+      "title": "Avant le travail",
+      "text": "Marc se lève tôt. Il prend une douche, s’habille et prépare un café. À huit heures, il part au travail.",
+      "questions": [
+        {
+          "question": "Que prépare Marc ?",
+          "answer": "Un café."
+        }
+      ]
+    },
+    "a1-u04-l03": {
+      "title": "L’emploi du temps",
+      "text": "Lundi : français à 9 h. Mardi : sport à 18 h. Mercredi : travail de 8 h à 16 h.",
+      "questions": [
+        {
+          "question": "Quand est le cours de français ?",
+          "answer": "Lundi à 9 heures."
+        }
+      ]
+    },
+    "a1-u04-l04": {
+      "title": "Le soir",
+      "text": "Le soir, Nina dîne à 19 h 30. Elle lit un livre et se couche à 22 h 30. Elle ne regarde pas la télévision.",
+      "questions": [
+        {
+          "question": "À quelle heure Nina se couche-t-elle ?",
+          "answer": "À 22 h 30."
+        }
+      ]
+    },
+    "a1-u05-l01": {
+      "title": "Le profil de Lucas",
+      "text": "J’aime la musique et le cinéma. Le samedi, je joue au football avec mes amis. Le dimanche, je préfère rester à la maison.",
+      "questions": [
+        {
+          "question": "Quel sport Lucas pratique-t-il ?",
+          "answer": "Le football."
+        }
+      ]
+    },
+    "a1-u05-l02": {
+      "title": "Deux préférences",
+      "text": "Maya aime danser, mais elle préfère écouter de la musique. Son frère adore le tennis et n’aime pas la natation.",
+      "questions": [
+        {
+          "question": "Que préfère Maya ?",
+          "answer": "Écouter de la musique."
+        }
+      ]
+    },
+    "a1-u05-l03": {
+      "title": "Au club",
+      "text": "Le club propose du yoga le lundi, de la danse le mardi et du football le jeudi. L’inscription est gratuite.",
+      "questions": [
+        {
+          "question": "Quel jour est le cours de danse ?",
+          "answer": "Mardi."
+        }
+      ]
+    },
+    "a1-u05-l04": {
+      "title": "Les loisirs de Léa",
+      "text": "Léa aime lire et dessiner. Elle fait aussi du vélo le week-end. Elle n’aime pas courir.",
+      "questions": [
+        {
+          "question": "Qu’est-ce que Léa fait le week-end ?",
+          "answer": "Du vélo."
+        }
+      ]
+    },
+    "a1-u06-l01": {
+      "title": "La carte du café",
+      "text": "Café du Parc : un café 2 €, un thé 2,50 €, un jus d’orange 3 €. Un croissant coûte 1,80 €.",
+      "questions": [
+        {
+          "question": "Combien coûte un thé ?",
+          "answer": "2,50 €."
+        }
+      ]
+    },
+    "a1-u06-l02": {
+      "title": "Une commande simple",
+      "text": "— Bonjour, je voudrais un sandwich et une eau, s’il vous plaît. — Bien sûr. Sur place ou à emporter ? — À emporter, merci.",
+      "questions": [
+        {
+          "question": "Que commande la personne ?",
+          "answer": "Un sandwich et une eau."
+        }
+      ]
+    },
+    "a1-u06-l03": {
+      "title": "Au restaurant",
+      "text": "Le menu du jour : soupe de légumes, poulet et riz, puis une pomme. Le menu coûte 14 euros.",
+      "questions": [
+        {
+          "question": "Quel est le dessert ?",
+          "answer": "Une pomme."
+        }
+      ]
+    },
+    "a1-u06-l04": {
+      "title": "Pour les courses",
+      "text": "Il faut acheter un litre de lait, six œufs, du pain et deux pommes. La liste est sur la table.",
+      "questions": [
+        {
+          "question": "Combien de pommes faut-il acheter ?",
+          "answer": "Deux."
+        }
+      ]
+    },
+    "a1-u07-l01": {
+      "title": "À louer",
+      "text": "Appartement à louer : deux pièces, une cuisine, une salle de bains et un petit balcon. Près du centre-ville. 650 € par mois.",
+      "questions": [
+        {
+          "question": "Combien de pièces y a-t-il ?",
+          "answer": "Deux."
+        }
+      ]
+    },
+    "a1-u07-l02": {
+      "title": "Dans la cuisine",
+      "text": "Dans ma cuisine, il y a une table, quatre chaises et un réfrigérateur. La fenêtre est à côté de la porte.",
+      "questions": [
+        {
+          "question": "Où est la fenêtre ?",
+          "answer": "À côté de la porte."
+        }
+      ]
+    },
+    "a1-u07-l03": {
+      "title": "Où sont les clés ?",
+      "text": "Les clés sont sur la table, devant le livre. Le sac est sous la chaise et le téléphone est dans le sac.",
+      "questions": [
+        {
+          "question": "Où est le téléphone ?",
+          "answer": "Dans le sac."
+        }
+      ]
+    },
+    "a1-u07-l04": {
+      "title": "Mon appartement",
+      "text": "J’habite dans un petit appartement au troisième étage. Il y a une chambre, un salon et une cuisine. J’aime mon balcon.",
+      "questions": [
+        {
+          "question": "À quel étage habite la personne ?",
+          "answer": "Au troisième étage."
+        }
+      ]
+    },
+    "a1-u08-l01": {
+      "title": "Les commerces du quartier",
+      "text": "La pharmacie est en face de la banque. La boulangerie est à côté de la poste. Le supermarché est près de la gare.",
+      "questions": [
+        {
+          "question": "Qu’est-ce qui est près de la gare ?",
+          "answer": "Le supermarché."
+        }
+      ]
+    },
+    "a1-u08-l02": {
+      "title": "Demander son chemin",
+      "text": "— Excusez-moi, où est la mairie ? — Continuez tout droit, puis tournez à gauche. — Merci beaucoup !",
+      "questions": [
+        {
+          "question": "Où faut-il tourner ?",
+          "answer": "À gauche."
+        }
+      ]
+    },
+    "a1-u08-l03": {
+      "title": "Un petit plan",
+      "text": "La bibliothèque est rue Victor-Hugo. Pour aller au parc, traversez la rue et continuez tout droit.",
+      "questions": [
+        {
+          "question": "Où est la bibliothèque ?",
+          "answer": "Rue Victor-Hugo."
+        }
+      ]
+    },
+    "a1-u08-l04": {
+      "title": "À la gare",
+      "text": "Le bus 12 va au centre-ville. Le bus part de l’arrêt devant la gare toutes les vingt minutes.",
+      "questions": [
+        {
+          "question": "Quel bus va au centre-ville ?",
+          "answer": "Le bus 12."
+        }
+      ]
+    },
+    "a1-u09-l01": {
+      "title": "Dans une boutique",
+      "text": "Boutique Mode : pantalons 25 €, chemises 18 €, robes 32 €. Ouvert du lundi au samedi.",
+      "questions": [
+        {
+          "question": "Combien coûte une chemise ?",
+          "answer": "18 €."
+        }
+      ]
+    },
+    "a1-u09-l02": {
+      "title": "Une annonce",
+      "text": "Vélo bleu à vendre : 80 €. Très bon état. Téléphonez après 17 heures.",
+      "questions": [
+        {
+          "question": "Quel est le prix du vélo ?",
+          "answer": "80 €."
+        }
+      ]
+    },
+    "a1-u09-l03": {
+      "title": "Choisir une taille",
+      "text": "Cette veste est disponible en tailles S, M et L. La couleur noire est aussi disponible en bleu.",
+      "questions": [
+        {
+          "question": "Quelles tailles sont disponibles ?",
+          "answer": "S, M et L."
+        }
+      ]
+    },
+    "a1-u09-l04": {
+      "title": "À la caisse",
+      "text": "— Ça fait combien ? — Trente-deux euros. — Voilà cinquante euros. — Voici dix-huit euros.",
+      "questions": [
+        {
+          "question": "Combien la personne reçoit-elle ?",
+          "answer": "Dix-huit euros."
+        }
+      ]
+    },
+    "a1-u10-l01": {
+      "title": "À la piscine",
+      "text": "La piscine ouvre à 9 heures. Vous pouvez nager jusqu’à 18 heures. Les enfants doivent être accompagnés.",
+      "questions": [
+        {
+          "question": "À quelle heure ouvre la piscine ?",
+          "answer": "À 9 heures."
+        }
+      ]
+    },
+    "a1-u10-l02": {
+      "title": "Un besoin",
+      "text": "Je voudrais un verre d’eau, s’il vous plaît. J’ai très soif après le sport.",
+      "questions": [
+        {
+          "question": "Que demande la personne ?",
+          "answer": "Un verre d’eau."
+        }
+      ]
+    },
+    "a1-u10-l03": {
+      "title": "Demander la permission",
+      "text": "— Je peux ouvrir la fenêtre ? — Oui, bien sûr. Il fait chaud ici.",
+      "questions": [
+        {
+          "question": "Que veut ouvrir la personne ?",
+          "answer": "La fenêtre."
+        }
+      ]
+    },
+    "a1-u10-l04": {
+      "title": "Un message important",
+      "text": "Pardon, je ne comprends pas. Vous pouvez répéter plus lentement, s’il vous plaît ?",
+      "questions": [
+        {
+          "question": "Que demande la personne ?",
+          "answer": "De répéter plus lentement."
+        }
+      ]
+    },
+    "a1-u11-l01": {
+      "title": "La météo aujourd’hui",
+      "text": "Aujourd’hui, il fait froid et il pleut à Lille. La température est de 8 degrés. Prenez un parapluie !",
+      "questions": [
+        {
+          "question": "Quel temps fait-il à Lille ?",
+          "answer": "Il pleut et il fait froid."
+        }
+      ]
+    },
+    "a1-u11-l02": {
+      "title": "En été",
+      "text": "En juillet, il fait souvent chaud. Nous allons à la plage et nous portons des vêtements légers.",
+      "questions": [
+        {
+          "question": "Quel mois est mentionné ?",
+          "answer": "Juillet."
+        }
+      ]
+    },
+    "a1-u11-l03": {
+      "title": "Dans le magasin",
+      "text": "Manteau rouge : 59 €. Écharpe grise : 12 €. Gants noirs : 9 €. Promotion jusqu’à dimanche.",
+      "questions": [
+        {
+          "question": "Combien coûte l’écharpe ?",
+          "answer": "12 €."
+        }
+      ]
+    },
+    "a1-u11-l04": {
+      "title": "Prévisions",
+      "text": "Demain : soleil le matin, nuages l’après-midi. Température maximale : 21 degrés.",
+      "questions": [
+        {
+          "question": "Quel temps fait-il le matin ?",
+          "answer": "Il y a du soleil."
+        }
+      ]
+    },
+    "a1-u12-l01": {
+      "title": "Un message",
+      "text": "Salut Paul ! On se retrouve au café à 16 heures samedi ? À bientôt, Emma.",
+      "questions": [
+        {
+          "question": "À quelle heure est le rendez-vous ?",
+          "answer": "À 16 heures."
+        }
+      ]
+    },
+    "a1-u12-l02": {
+      "title": "Une invitation",
+      "text": "Bonjour ! Tu veux venir au cinéma vendredi soir ? Le film commence à 20 h 30.",
+      "questions": [
+        {
+          "question": "Quand commence le film ?",
+          "answer": "À 20 h 30."
+        }
+      ]
+    },
+    "a1-u12-l03": {
+      "title": "Changer les plans",
+      "text": "Désolé, je ne peux pas venir mardi. Est-ce que jeudi à 18 heures, c’est possible ?",
+      "questions": [
+        {
+          "question": "Quel autre jour est proposé ?",
+          "answer": "Jeudi."
+        }
+      ]
+    },
+    "a1-u12-l04": {
+      "title": "Une confirmation",
+      "text": "D’accord pour samedi ! Rendez-vous devant la gare à 10 heures. À samedi !",
+      "questions": [
+        {
+          "question": "Où est le rendez-vous ?",
+          "answer": "Devant la gare."
+        }
+      ]
+    }
+  },
+  "newUnits": [
+    {
+      "id": "a1-u13",
+      "number": 13,
+      "title": "Work, Study & Everyday Services",
+      "outcome": "Talk about jobs, studies, simple workplace routines and ask for basic information or services.",
+      "review": "Use a short dialogue and understand a practical written message about work, study & everyday services.",
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "être",
+            "focus": "use être in a basic everyday exchange"
+          },
+          {
+            "verb": "travailler",
+            "focus": "use travailler in a basic everyday exchange"
+          },
+          {
+            "verb": "être",
+            "focus": "use être in a basic everyday exchange"
+          },
+          {
+            "verb": "avoir",
+            "focus": "use avoir in a basic everyday exchange"
+          }
+        ],
+        "supportingLinks": [],
+        "mainLearningSequence": [
+          "Read a short practical text and identify its key information.",
+          "Listen to and repeat the useful expressions.",
+          "Practise a short exchange in the situation.",
+          "Use the new language in a simple independent response."
+        ],
+        "grammar": {
+          "basic": [
+            "Present-tense expressions for familiar situations.",
+            "Simple questions and polite requests."
+          ],
+          "advanced": [
+            "Add a short reason or extra detail using familiar connectors."
+          ]
+        },
+        "newWords": {
+          "basic": [
+            {
+              "fr": "un métier",
+              "en": "un métier"
+            },
+            {
+              "fr": "un cuisinier",
+              "en": "un cuisinier"
+            },
+            {
+              "fr": "une infirmière",
+              "en": "une infirmière"
+            },
+            {
+              "fr": "un bureau",
+              "en": "un bureau"
+            },
+            {
+              "fr": "une classe",
+              "en": "une classe"
+            },
+            {
+              "fr": "un cours",
+              "en": "un cours"
+            },
+            {
+              "fr": "un livre",
+              "en": "un livre"
+            },
+            {
+              "fr": "une page",
+              "en": "une page"
+            },
+            {
+              "fr": "un bureau",
+              "en": "un bureau"
+            },
+            {
+              "fr": "un message",
+              "en": "un message"
+            },
+            {
+              "fr": "un client",
+              "en": "un client"
+            },
+            {
+              "fr": "un document",
+              "en": "un document"
+            },
+            {
+              "fr": "un renseignement",
+              "en": "un renseignement"
+            },
+            {
+              "fr": "un horaire",
+              "en": "un horaire"
+            },
+            {
+              "fr": "un service",
+              "en": "un service"
+            },
+            {
+              "fr": "une information",
+              "en": "une information"
+            }
+          ],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise work, study & everyday services with short A1 questions and answers. Do not introduce grammar beyond A1."
+      },
+      "sections": [
+        {
+          "id": "a1-u13-l01-s",
+          "lessons": [
+            "a1-u13-l01"
+          ],
+          "number": 1,
+          "title": "Jobs and Occupations",
+          "goals": [
+            "Understand and use basic French about jobs and occupations."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u13-l01-p1",
+              "target": "être in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u13-l01-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u13-l01-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. être, travailler.",
+          "dialogue": [
+            {
+              "id": "a1-u13-l01-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u13-l01-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u13-l01-d3",
+              "speaker": "A",
+              "text": "Je m’appelle Paul."
+            },
+            {
+              "id": "a1-u13-l01-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u13-l01-e1",
+              "prompt": "Quel est le métier de Paul ?",
+              "answer": "Cuisinier.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u13-l01-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Jobs and Occupations",
+            "text": "Je m’appelle Paul. Je suis cuisinier dans un restaurant. Ma sœur est infirmière. Elle travaille à l’hôpital.",
+            "questions": [
+              {
+                "question": "Quel est le métier de Paul ?",
+                "answer": "Cuisinier."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use être, travailler in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u13-l02-s",
+          "lessons": [
+            "a1-u13-l02"
+          ],
+          "number": 2,
+          "title": "School, Study and Classroom Language",
+          "goals": [
+            "Understand and use basic French about school, study and classroom language."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u13-l02-p1",
+              "target": "être in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u13-l02-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u13-l02-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. être, avoir.",
+          "dialogue": [
+            {
+              "id": "a1-u13-l02-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u13-l02-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u13-l02-d3",
+              "speaker": "A",
+              "text": "Je suis dans la classe A1."
+            },
+            {
+              "id": "a1-u13-l02-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u13-l02-e1",
+              "prompt": "À quelle heure commence le cours ?",
+              "answer": "À neuf heures.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u13-l02-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "School, Study and Classroom Language",
+            "text": "Je suis dans la classe A1. Le cours commence à neuf heures. Ouvrez le livre à la page dix et écoutez, s’il vous plaît.",
+            "questions": [
+              {
+                "question": "À quelle heure commence le cours ?",
+                "answer": "À neuf heures."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use être, avoir in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u13-l03-s",
+          "lessons": [
+            "a1-u13-l03"
+          ],
+          "number": 3,
+          "title": "Workplace and Simple Daily Tasks",
+          "goals": [
+            "Understand and use basic French about workplace and simple daily tasks."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u13-l03-p1",
+              "target": "travailler in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u13-l03-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u13-l03-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. travailler, préparer.",
+          "dialogue": [
+            {
+              "id": "a1-u13-l03-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u13-l03-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u13-l03-d3",
+              "speaker": "A",
+              "text": "Au bureau, je commence à huit heures."
+            },
+            {
+              "id": "a1-u13-l03-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u13-l03-e1",
+              "prompt": "Que prépare la personne ?",
+              "answer": "Les documents.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u13-l03-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Workplace and Simple Daily Tasks",
+            "text": "Au bureau, je commence à huit heures. Je lis mes messages, je téléphone à un client et je prépare les documents.",
+            "questions": [
+              {
+                "question": "Que prépare la personne ?",
+                "answer": "Les documents."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use travailler, préparer in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u13-l04-s",
+          "lessons": [
+            "a1-u13-l04"
+          ],
+          "number": 4,
+          "title": "Asking for Basic Information and Services",
+          "goals": [
+            "Understand and use basic French about asking for basic information and services."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u13-l04-p1",
+              "target": "vouloir in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u13-l04-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u13-l04-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. vouloir, ouvrir, fermer.",
+          "dialogue": [
+            {
+              "id": "a1-u13-l04-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u13-l04-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u13-l04-d3",
+              "speaker": "A",
+              "text": "Bonjour, je voudrais un renseignement sur les horaires."
+            },
+            {
+              "id": "a1-u13-l04-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u13-l04-e1",
+              "prompt": "À quelle heure ferme le service ?",
+              "answer": "À seize heures.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u13-l04-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Asking for Basic Information and Services",
+            "text": "Bonjour, je voudrais un renseignement sur les horaires. Le service ouvre à neuf heures et ferme à seize heures.",
+            "questions": [
+              {
+                "question": "À quelle heure ferme le service ?",
+                "answer": "À seize heures."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use vouloir, ouvrir, fermer in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u14",
+      "number": 14,
+      "title": "Health, Body & Basic Needs",
+      "outcome": "Name common body parts, describe a simple symptom or pain and ask for basic help.",
+      "review": "Use a short dialogue and understand a practical written message about health, body & basic needs.",
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "avoir",
+            "focus": "use avoir in a basic everyday exchange"
+          },
+          {
+            "verb": "être",
+            "focus": "use être in a basic everyday exchange"
+          },
+          {
+            "verb": "avoir",
+            "focus": "use avoir in a basic everyday exchange"
+          },
+          {
+            "verb": "être",
+            "focus": "use être in a basic everyday exchange"
+          }
+        ],
+        "supportingLinks": [],
+        "mainLearningSequence": [
+          "Read a short practical text and identify its key information.",
+          "Listen to and repeat the useful expressions.",
+          "Practise a short exchange in the situation.",
+          "Use the new language in a simple independent response."
+        ],
+        "grammar": {
+          "basic": [
+            "Present-tense expressions for familiar situations.",
+            "Simple questions and polite requests."
+          ],
+          "advanced": [
+            "Add a short reason or extra detail using familiar connectors."
+          ]
+        },
+        "newWords": {
+          "basic": [
+            {
+              "fr": "la tête",
+              "en": "la tête"
+            },
+            {
+              "fr": "les yeux",
+              "en": "les yeux"
+            },
+            {
+              "fr": "le bras",
+              "en": "le bras"
+            },
+            {
+              "fr": "la jambe",
+              "en": "la jambe"
+            },
+            {
+              "fr": "avoir mal",
+              "en": "avoir mal"
+            },
+            {
+              "fr": "le ventre",
+              "en": "le ventre"
+            },
+            {
+              "fr": "la fièvre",
+              "en": "la fièvre"
+            },
+            {
+              "fr": "fatigué",
+              "en": "fatigué"
+            },
+            {
+              "fr": "la gorge",
+              "en": "la gorge"
+            },
+            {
+              "fr": "tousser",
+              "en": "tousser"
+            },
+            {
+              "fr": "malade",
+              "en": "malade"
+            },
+            {
+              "fr": "depuis",
+              "en": "depuis"
+            },
+            {
+              "fr": "où",
+              "en": "où"
+            },
+            {
+              "fr": "depuis quand",
+              "en": "depuis quand"
+            },
+            {
+              "fr": "asseyez-vous",
+              "en": "asseyez-vous"
+            },
+            {
+              "fr": "aider",
+              "en": "aider"
+            }
+          ],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise health, body & basic needs with short A1 questions and answers. Do not introduce grammar beyond A1."
+      },
+      "sections": [
+        {
+          "id": "a1-u14-l01-s",
+          "lessons": [
+            "a1-u14-l01"
+          ],
+          "number": 1,
+          "title": "Parts of the Body",
+          "goals": [
+            "Understand and use basic French about parts of the body."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u14-l01-p1",
+              "target": "avoir in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u14-l01-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u14-l01-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. avoir, être.",
+          "dialogue": [
+            {
+              "id": "a1-u14-l01-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u14-l01-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u14-l01-d3",
+              "speaker": "A",
+              "text": "J’ai mal à la tête et aux yeux."
+            },
+            {
+              "id": "a1-u14-l01-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u14-l01-e1",
+              "prompt": "Quelles parties du corps font mal ?",
+              "answer": "La tête et les yeux.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u14-l01-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Parts of the Body",
+            "text": "J’ai mal à la tête et aux yeux. Mon bras va bien, mais ma jambe est fatiguée après le sport.",
+            "questions": [
+              {
+                "question": "Quelles parties du corps font mal ?",
+                "answer": "La tête et les yeux."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use avoir, être in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u14-l02-s",
+          "lessons": [
+            "a1-u14-l02"
+          ],
+          "number": 2,
+          "title": "Simple Symptoms and Pain",
+          "goals": [
+            "Understand and use basic French about simple symptoms and pain."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u14-l02-p1",
+              "target": "avoir in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u14-l02-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u14-l02-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. avoir, être.",
+          "dialogue": [
+            {
+              "id": "a1-u14-l02-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u14-l02-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u14-l02-d3",
+              "speaker": "A",
+              "text": "Depuis ce matin, j’ai mal au ventre."
+            },
+            {
+              "id": "a1-u14-l02-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u14-l02-e1",
+              "prompt": "Quel est le problème ?",
+              "answer": "Un mal au ventre et un peu de fièvre.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u14-l02-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Simple Symptoms and Pain",
+            "text": "Depuis ce matin, j’ai mal au ventre. Je suis fatigué et j’ai un peu de fièvre.",
+            "questions": [
+              {
+                "question": "Quel est le problème ?",
+                "answer": "Un mal au ventre et un peu de fièvre."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use avoir, être in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u14-l03-s",
+          "lessons": [
+            "a1-u14-l03"
+          ],
+          "number": 3,
+          "title": "Explaining a Basic Health Problem",
+          "goals": [
+            "Understand and use basic French about explaining a basic health problem."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u14-l03-p1",
+              "target": "avoir in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u14-l03-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u14-l03-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. avoir, se sentir.",
+          "dialogue": [
+            {
+              "id": "a1-u14-l03-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u14-l03-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u14-l03-d3",
+              "speaker": "A",
+              "text": "Bonjour docteur."
+            },
+            {
+              "id": "a1-u14-l03-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u14-l03-e1",
+              "prompt": "Depuis quand la personne ne se sent-elle pas bien ?",
+              "answer": "Depuis hier.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u14-l03-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Explaining a Basic Health Problem",
+            "text": "Bonjour docteur. J’ai mal à la gorge et je tousse. Je ne me sens pas bien depuis hier.",
+            "questions": [
+              {
+                "question": "Depuis quand la personne ne se sent-elle pas bien ?",
+                "answer": "Depuis hier."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use avoir, se sentir in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u14-l04-s",
+          "lessons": [
+            "a1-u14-l04"
+          ],
+          "number": 4,
+          "title": "Understanding Simple Questions and Asking for Help",
+          "goals": [
+            "Understand and use basic French about understanding simple questions and asking for help."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u14-l04-p1",
+              "target": "avoir in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u14-l04-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u14-l04-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. avoir, pouvoir.",
+          "dialogue": [
+            {
+              "id": "a1-u14-l04-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u14-l04-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u14-l04-d3",
+              "speaker": "A",
+              "text": "— Vous avez mal où ? — À la tête."
+            },
+            {
+              "id": "a1-u14-l04-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u14-l04-e1",
+              "prompt": "Où la personne a-t-elle mal ?",
+              "answer": "À la tête.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u14-l04-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Understanding Simple Questions and Asking for Help",
+            "text": "— Vous avez mal où ? — À la tête. — Depuis quand ? — Depuis ce matin. — D’accord, asseyez-vous, s’il vous plaît.",
+            "questions": [
+              {
+                "question": "Où la personne a-t-elle mal ?",
+                "answer": "À la tête."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use avoir, pouvoir in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1-u15",
+      "number": 15,
+      "title": "Travel, Accommodation & Public Information",
+      "outcome": "Understand basic transport information, ask about tickets and times, check into simple accommodation and read public signs.",
+      "review": "Use a short dialogue and understand a practical written message about travel, accommodation & public information.",
+      "curriculum": {
+        "coreVerbs": [
+          {
+            "verb": "aller",
+            "focus": "use aller in a basic everyday exchange"
+          },
+          {
+            "verb": "partir",
+            "focus": "use partir in a basic everyday exchange"
+          },
+          {
+            "verb": "vouloir",
+            "focus": "use vouloir in a basic everyday exchange"
+          },
+          {
+            "verb": "partir",
+            "focus": "use partir in a basic everyday exchange"
+          }
+        ],
+        "supportingLinks": [],
+        "mainLearningSequence": [
+          "Read a short practical text and identify its key information.",
+          "Listen to and repeat the useful expressions.",
+          "Practise a short exchange in the situation.",
+          "Use the new language in a simple independent response."
+        ],
+        "grammar": {
+          "basic": [
+            "Present-tense expressions for familiar situations.",
+            "Simple questions and polite requests."
+          ],
+          "advanced": [
+            "Add a short reason or extra detail using familiar connectors."
+          ]
+        },
+        "newWords": {
+          "basic": [
+            {
+              "fr": "un train",
+              "en": "un train"
+            },
+            {
+              "fr": "une gare",
+              "en": "une gare"
+            },
+            {
+              "fr": "une voie",
+              "en": "une voie"
+            },
+            {
+              "fr": "arriver",
+              "en": "arriver"
+            },
+            {
+              "fr": "un billet",
+              "en": "un billet"
+            },
+            {
+              "fr": "un départ",
+              "en": "un départ"
+            },
+            {
+              "fr": "une arrivée",
+              "en": "une arrivée"
+            },
+            {
+              "fr": "un horaire",
+              "en": "un horaire"
+            },
+            {
+              "fr": "un hôtel",
+              "en": "un hôtel"
+            },
+            {
+              "fr": "une réservation",
+              "en": "une réservation"
+            },
+            {
+              "fr": "une chambre",
+              "en": "une chambre"
+            },
+            {
+              "fr": "une nuit",
+              "en": "une nuit"
+            },
+            {
+              "fr": "une annonce",
+              "en": "une annonce"
+            },
+            {
+              "fr": "un retard",
+              "en": "un retard"
+            },
+            {
+              "fr": "une sortie",
+              "en": "une sortie"
+            },
+            {
+              "fr": "attention",
+              "en": "attention"
+            }
+          ],
+          "advanced": []
+        },
+        "aiPracticeScope": "Practise travel, accommodation & public information with short A1 questions and answers. Do not introduce grammar beyond A1."
+      },
+      "sections": [
+        {
+          "id": "a1-u15-l01-s",
+          "lessons": [
+            "a1-u15-l01"
+          ],
+          "number": 1,
+          "title": "Transport and Stations",
+          "goals": [
+            "Understand and use basic French about transport and stations."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u15-l01-p1",
+              "target": "aller in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u15-l01-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u15-l01-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. aller, partir.",
+          "dialogue": [
+            {
+              "id": "a1-u15-l01-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u15-l01-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u15-l01-d3",
+              "speaker": "A",
+              "text": "Le train pour Paris part de la voie 3."
+            },
+            {
+              "id": "a1-u15-l01-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u15-l01-e1",
+              "prompt": "De quelle voie part le train ?",
+              "answer": "De la voie 3.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u15-l01-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Transport and Stations",
+            "text": "Le train pour Paris part de la voie 3. La gare est au centre-ville. Le prochain train arrive dans dix minutes.",
+            "questions": [
+              {
+                "question": "De quelle voie part le train ?",
+                "answer": "De la voie 3."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use aller, partir in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u15-l02-s",
+          "lessons": [
+            "a1-u15-l02"
+          ],
+          "number": 2,
+          "title": "Tickets, Times and Travel Information",
+          "goals": [
+            "Understand and use basic French about tickets, times and travel information."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u15-l02-p1",
+              "target": "vouloir in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u15-l02-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u15-l02-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. vouloir, partir, arriver.",
+          "dialogue": [
+            {
+              "id": "a1-u15-l02-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u15-l02-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u15-l02-d3",
+              "speaker": "A",
+              "text": "Bonjour, un billet pour Lyon, s’il vous plaît."
+            },
+            {
+              "id": "a1-u15-l02-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u15-l02-e1",
+              "prompt": "À quelle heure est le départ ?",
+              "answer": "À 14 h 20.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u15-l02-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Tickets, Times and Travel Information",
+            "text": "Bonjour, un billet pour Lyon, s’il vous plaît. Le départ est à 14 h 20 et l’arrivée à 16 h 05.",
+            "questions": [
+              {
+                "question": "À quelle heure est le départ ?",
+                "answer": "À 14 h 20."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use vouloir, partir, arriver in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u15-l03-s",
+          "lessons": [
+            "a1-u15-l03"
+          ],
+          "number": 3,
+          "title": "Hotels and Basic Accommodation",
+          "goals": [
+            "Understand and use basic French about hotels and basic accommodation."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u15-l03-p1",
+              "target": "avoir in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u15-l03-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u15-l03-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. avoir, être.",
+          "dialogue": [
+            {
+              "id": "a1-u15-l03-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u15-l03-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u15-l03-d3",
+              "speaker": "A",
+              "text": "Bonjour, j’ai une réservation au nom de Martin."
+            },
+            {
+              "id": "a1-u15-l03-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u15-l03-e1",
+              "prompt": "Pour combien de nuits est la réservation ?",
+              "answer": "Deux nuits.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u15-l03-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Hotels and Basic Accommodation",
+            "text": "Bonjour, j’ai une réservation au nom de Martin. Une chambre pour deux nuits, s’il vous plaît. Le petit-déjeuner est inclus ?",
+            "questions": [
+              {
+                "question": "Pour combien de nuits est la réservation ?",
+                "answer": "Deux nuits."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use avoir, être in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        },
+        {
+          "id": "a1-u15-l04-s",
+          "lessons": [
+            "a1-u15-l04"
+          ],
+          "number": 4,
+          "title": "Understanding Signs, Announcements and Public Information",
+          "goals": [
+            "Understand and use basic French about understanding signs, announcements and public information."
+          ],
+          "phrases": [
+            {
+              "id": "a1-u15-l04-p1",
+              "target": "être in a simple present-tense expression"
+            },
+            {
+              "id": "a1-u15-l04-p2",
+              "target": "Je voudrais un renseignement, s’il vous plaît.",
+              "source": "I would like some information, please."
+            },
+            {
+              "id": "a1-u15-l04-p3",
+              "target": "Vous pouvez répéter, s’il vous plaît ?",
+              "source": "Can you repeat, please?"
+            }
+          ],
+          "note": "Use short, polite expressions in this situation. être, comprendre.",
+          "dialogue": [
+            {
+              "id": "a1-u15-l04-d1",
+              "speaker": "A",
+              "text": "Bonjour, excusez-moi."
+            },
+            {
+              "id": "a1-u15-l04-d2",
+              "speaker": "B",
+              "text": "Bonjour. Je peux vous aider ?"
+            },
+            {
+              "id": "a1-u15-l04-d3",
+              "speaker": "A",
+              "text": "Information voyageurs : le train 824 est retardé de quinze minutes."
+            },
+            {
+              "id": "a1-u15-l04-d4",
+              "speaker": "B",
+              "text": "D’accord, merci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "a1-u15-l04-e1",
+              "prompt": "De combien de minutes le train est-il retardé ?",
+              "answer": "De quinze minutes.",
+              "type": "open"
+            },
+            {
+              "id": "a1-u15-l04-e2",
+              "prompt": "Complete the expression: « Je voudrais ___ renseignement. »",
+              "answer": "un",
+              "type": "typed"
+            }
+          ],
+          "task": "Read the short text, then give one or two simple sentences about the same situation.",
+          "criteria": [
+            "I can identify the main information in a short text.",
+            "I can ask or answer one simple question."
+          ],
+          "reading": {
+            "title": "Understanding Signs, Announcements and Public Information",
+            "text": "Information voyageurs : le train 824 est retardé de quinze minutes. Attention : sortie à droite. Merci de votre compréhension.",
+            "questions": [
+              {
+                "question": "De combien de minutes le train est-il retardé ?",
+                "answer": "De quinze minutes."
+              }
+            ]
+          },
+          "grammar": {
+            "basic": [
+              "Use être, comprendre in short present-tense expressions relevant to this situation.",
+              "Use simple questions with où, quand, combien and est-ce que when needed.",
+              "Use polite requests with s’il vous plaît and je voudrais."
+            ],
+            "advanced": [
+              "Add one simple detail with et, mais or parce que."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

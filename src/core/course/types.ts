@@ -13,6 +13,8 @@ export type SupplementalLesson = {
   vocabulary: SupplementalBlock[]; expressions: SupplementalBlock[]; dialogues: SupplementalBlock[];
   writing: SupplementalBlock[]; speaking: SupplementalBlock[]; assessment: SupplementalBlock[]; aiContext: SupplementalBlock[];
 };
+export type ReadingQuestion = { question: string; answer: string };
+export type Reading = { title: string; text: string; questions: ReadingQuestion[]; form?: { label: string; value: string }[] };
 export type Section = {
   id: string;
   /** Authored lesson ids. One today; a section may hold more. */
@@ -26,6 +28,8 @@ export type Section = {
   exercises: Exercise[];
   task: string;
   criteria: string[];
+  /** Independent A1 reading passage and comprehension questions. */
+  reading?: Reading;
   /** Lesson-scoped grammar topics, split into progressive Basic and Advanced tiers. */
   grammar?: { basic: string[]; advanced: string[] };
   supplemental?: SupplementalLesson[];

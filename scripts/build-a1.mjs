@@ -132,6 +132,12 @@ export function buildCourse(markdown) {
       unit.curriculum = authored.curriculum;
     }
   }
+  const expansion = JSON.parse(readFileSync(new URL("../content/source/a1-expansion.json", import.meta.url), "utf8"));
+  for (const unit of units) for (const section of unit.sections) {
+    const lessonId = section.lessons[0];
+    if (expansion.readings[lessonId]) section.reading = expansion.readings[lessonId];
+  }
+  units.push(...expansion.newUnits);
   return {
     id: "en-fr-a1",
     pathId: "en-fr",
@@ -140,7 +146,12 @@ export function buildCourse(markdown) {
     target: "fr",
     version: markdown.match(/\*\*Version:\*\* (\S+)/)[1],
     origin: { origin: "original", createdBy: "Frenchie", license: "proprietary", commercialUseAllowed: true, adaptedFrom: null, audioPurpose: "listening-and-repetition", pronunciationAssessment: "not_supported" },
-    clusters: CLUSTERS,
+    clusters: [
+      ...CLUSTERS,
+      { id: "work-study", title: "Work, study and services", units: ["a1-u13"] },
+      { id: "health", title: "Health and basic needs", units: ["a1-u14"] },
+      { id: "travel", title: "Travel and public information", units: ["a1-u15"] },
+    ],
     units,
   };
 }
