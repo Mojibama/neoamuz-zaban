@@ -1539,12 +1539,17 @@
             {
               "id": "a1-u02-l04-s-d3",
               "speaker": "A",
-              "text": "Vous pouvez épeler votre nom ?"
+              "text": "Et ton prénom ?"
             },
             {
               "id": "a1-u02-l04-s-d4",
               "speaker": "B",
-              "text": "Oui. Je donne mon numéro aussi."
+              "text": "Je m'appelle Lina."
+            },
+            {
+              "id": "a1-u02-l04-s-d5",
+              "speaker": "A",
+              "text": "Merci beaucoup."
             }
           ],
           "exercises": [
@@ -1587,7 +1592,7 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Vous pouvez épeler votre nom ?\nB: Oui. Je donne mon numéro aussi.\n\nTask: Ask how a name is written and spell it aloud using letter names."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Et ton prénom ?\nB: Je m'appelle Lina.\nA: Merci beaucoup.\n\nTask: Ask how a name is written and spell it aloud using letter names."
                 },
                 {
                   "title": "Notice the grammar",
@@ -1613,7 +1618,7 @@
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Vous pouvez épeler votre nom ?\nB: Oui. Je donne mon numéro aussi."
+                  "body": "A: Comment ça s'écrit ?\nB: Ça s'écrit L-I-N-A.\nA: Et ton prénom ?\nB: Je m'appelle Lina.\nA: Merci beaucoup."
                 }
               ],
               "writing": [
@@ -2985,7 +2990,7 @@
             {
               "id": "a1-u04-l03-s-d4",
               "speaker": "B",
-              "text": "D'abord, je prends le petit-déjeuner. Ensuite, je travaille."
+              "text": "D'abord, je me réveille. Ensuite, je prends le petit-déjeuner."
             }
           ],
           "exercises": [
@@ -3028,7 +3033,7 @@
                 },
                 {
                   "title": "Speak and use it",
-                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Et après ?\nB: D'abord, je prends le petit-déjeuner. Ensuite, je travaille.\n\nTask: Ask and answer what time a routine action happens."
+                  "body": "Repeat the dialogue, then answer with your own information.\n\nA: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Et après ?\nB: D'abord, je me réveille. Ensuite, je prends le petit-déjeuner.\n\nTask: Ask and answer what time a routine action happens."
                 },
                 {
                   "title": "Notice the grammar",
@@ -3055,7 +3060,7 @@
               "dialogues": [
                 {
                   "title": "Guided dialogue",
-                  "body": "A: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Et après ?\nB: D'abord, je prends le petit-déjeuner. Ensuite, je travaille."
+                  "body": "A: Tu te lèves à quelle heure ?\nB: Je me lève à sept heures.\nA: Et après ?\nB: D'abord, je me réveille. Ensuite, je prends le petit-déjeuner."
                 }
               ],
               "writing": [
@@ -5869,12 +5874,12 @@
             {
               "id": "a1-u09-l01-s-d3",
               "speaker": "A",
-              "text": "Vous achetez cette veste ?"
+              "text": "Vous achetez un cadeau ?"
             },
             {
               "id": "a1-u09-l01-s-d4",
               "speaker": "B",
-              "text": "Non, j'achète une chemise."
+              "text": "Oui, j'achète un cadeau."
             }
           ],
           "exercises": [
