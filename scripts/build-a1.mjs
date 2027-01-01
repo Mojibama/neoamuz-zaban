@@ -139,10 +139,15 @@ export function buildCourse(markdown) {
   }
   units.push(...expansion.newUnits);
   const supplements = JSON.parse(readFileSync(new URL("../src/courses/ai-generated-a1-supplements.json", import.meta.url), "utf8"));
-  const bySection = new Map(supplements.lessons.map((lesson) => [lesson.sectionId, lesson]));
+  const bySection = new Map();
+  for (const lesson of supplements.lessons) {
+    const list = bySection.get(lesson.sectionId) ?? [];
+    list.push(lesson);
+    bySection.set(lesson.sectionId, list);
+  }
   for (const unit of units) for (const section of unit.sections) {
     const supplemental = bySection.get(section.id);
-    if (supplemental) section.supplemental = [supplemental];
+    if (supplemental) section.supplemental = supplemental;
   }
   return {
     id: "en-fr-a1",
