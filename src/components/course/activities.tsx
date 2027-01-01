@@ -353,7 +353,7 @@ function IntegratedPracticeSlides({ unit, section, done, context, onBack }: Prop
   ];
   return <SlideDeck title={t("Integrated Practice")} slides={slides} storageKey={`${section.id}/integrated-v1`} onBack={onBack} />;
 }
-function LearnSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
+function LearnSlides({ course, unit, section, done, onBack }: Props & { done: boolean }) {
   const supplemental = section.supplemental ?? [];
   const label = (title: string) => title.split("—").at(-1)?.trim() || title;
   const expandedObjectives = supplemental.flatMap((lesson) => lesson.objectives.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
@@ -377,7 +377,6 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
           {i === 3 ? (
             <div className="mt-5 grid gap-3">
               <DoneButton unit={unit} section={section} activity="learn" done={done} />
-              <AiPractice context={context} activity="speaking" />
             </div>
           ) : null}
         </Card>
@@ -404,7 +403,6 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
     ...(section.task ? [<Card key="task"><h2 className="text-lg">{t("Try it")}</h2><p className="mt-2"><RichText text={section.task} lang={course.target} /></p><p className="mt-2 text-sm text-muted">{t("Try saying or writing your own response before moving on.")}</p></Card>] : []),
     <div key="finish" className="grid gap-3">
       <DoneButton unit={unit} section={section} activity="learn" done={done} />
-      <AiPractice context={context} activity="speaking" />
     </div>,
   ];
   return <SlideDeck title={section.title} slides={slides} storageKey={`${section.id}/learn`} onBack={onBack} />;
