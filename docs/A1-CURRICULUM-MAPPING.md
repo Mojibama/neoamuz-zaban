@@ -79,22 +79,36 @@ Important distinction:
   - Hotels and Basic Accommodation — compare J'ai une réservation with “I have a reservation”, using avoir for possession.
   - Understanding Signs, Announcements and Public Information — recognise sortie as “exit”; warn that English “sortie” has a different specialised meaning.
 
-## 4. Implementation boundary
+## 4. Implementation status and remaining boundary
 
 Version 1.6.7 updates the course content source and generated course data for:
 - the audio-first sequence of Units 13–15;
 - the missing English Connection notes in Units 13–15;
 - the course version marker.
 
-It does **not** implement new UI screens, new exercise types, audio assets, speech recognition, pronunciation scoring, automatic ChatGPT transcript import or a new assessment engine.
+The lesson UI has now also been aligned with the first two steps of the methodology:
 
-The existing app's playback and AI handoff can support parts of the methodology, but the following remain implementation/audit work:
-1. Ensure listening-first reveal order is honoured by the lesson UI, especially for Units 06–15.
-2. Provide explicit listening comprehension tasks that require information heard from playback, not merely reading the transcript.
-3. Provide a clear spoken-production cue in every lesson; distinguish self-directed oral practice from AI conversation.
-4. Add or configure integrated practice that combines skills without making every item artificially multi-skill.
-5. Keep external AI practice optional and never block core lesson completion.
-6. Record skill-specific evidence only when the corresponding skill is genuinely practised and measured.
+1. **Listen first:** Main Learning begins with phrase and dialogue playback. French text and English glosses are hidden initially and can be revealed after listening.
+2. **Speak from the start:** a short spoken-production warm-up follows. Learners repeat an expression, try to say it again without reading, and personalise it. The “I practised” control is a local self-check, not an audio recording or verified speaking assessment.
+3. **Read after listening and speaking:** in the standard lesson flow, the independent Reading card now follows the listening and speaking warm-up rather than appearing first.
+4. **AI speaking handoff:** the Main Learning AI practice card now defaults to speaking and offers conversation, role-play and writing practice among its available activity choices. It remains optional.
+5. **Dedicated Listen activity:** it reuses the hidden-first listening card so learners are not shown the transcript before playback.
+
+The existing four-stage special flow for Units 01–05 is preserved. If its authored first two slides are not already listening and speaking, the same two warm-up cards are inserted before the authored slides.
+
+The following capabilities are **not** implemented by these UI changes:
+- recorded/native-speaker audio assets; current playback uses the device speech engine and voice quality may vary;
+- structured listening-comprehension questions that verify details heard from playback;
+- microphone capture, speech recognition, transcript analysis or automatic pronunciation scoring;
+- automatic import of ChatGPT conversation or writing feedback into app progress;
+- a new skill-specific assessment engine.
+
+The following remain implementation/audit work:
+1. Add explicit listening comprehension tasks that require information heard from playback, not merely reading the transcript.
+2. Expand speaking beyond repetition and learner self-report into guided spoken production and optional AI interaction.
+3. Add integrated practice that combines skills without making every item artificially multi-skill.
+4. Keep external AI practice optional and never block core lesson completion.
+5. Record skill-specific evidence only when the corresponding skill is genuinely practised and measured.
 
 ## 5. Validation checklist for the next stage
 
