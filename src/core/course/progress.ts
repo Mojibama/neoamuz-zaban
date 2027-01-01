@@ -13,7 +13,7 @@ export const activityName = (section: Section, activity: Activity): string =>
 /** Only activities the section has material for. */
 export function activitiesOf(section: Section): Activity[] {
   // The redesigned A1 Units 1–5 teach each lesson as one four-stage Main Learning flow.
-  // Keep the legacy Listen / Speaking / Write destinations out of these lesson pages.
+  // Keep the legacy Listen / Recognition / Write destinations out of these lesson pages.
   if (/^a1-u0[1-5]-l\d{2}-s$/.test(section.id)) return ["learn", "integrated"];
 
   const has: Record<Activity, boolean> = {
