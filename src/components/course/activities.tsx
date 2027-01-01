@@ -321,6 +321,38 @@ function ReadingCard({ reading }: { reading: NonNullable<Section["reading"]> }) 
   );
 }
 
+function IntegratedPracticeSlides({ unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
+  const stages = [
+    { number: "01", title: "Guided Practice", description: "Practise the lesson in small steps. The assistant can give hints, ask follow-up questions and explain corrections.", activity: "guided-integrated" as const },
+    { number: "02", title: "Independent Challenge", description: "Use the lesson language in a new everyday situation. Try first without hints or model answers.", activity: "independent-integrated" as const },
+    { number: "03", title: "Final Assessment", description: "Complete a realistic task and receive feedback based only on the language evidence you provide.", activity: "final-assessment" as const },
+  ];
+  const slides = [
+    <Card key="integrated-intro">
+      <p className="text-xs font-semibold uppercase tracking-wide text-accent">Lesson completion · Stage 2</p>
+      <h2 className="mt-1 text-xl">Use everything you have learned</h2>
+      <p className="mt-2 text-sm leading-6 text-muted">Integrated Practice connects the lesson skills in realistic situations. It is an optional AI-supported extension: your core learning path remains available without an AI handoff.</p>
+      <div className="mt-4 grid grid-cols-3 gap-2">
+        {stages.map((stage) => <div key={stage.number} className="rounded-lg bg-paper p-2 text-center"><span className="block text-xs font-bold text-accent">{stage.number}</span><span className="mt-1 block text-xs font-semibold">{stage.title}</span></div>)}
+      </div>
+      {!can("ai.handoff") ? <p className="mt-4 rounded-lg bg-paper p-3 text-sm text-muted">AI practice is not available in the current access mode. You can still complete the lesson learning activities.</p> : null}
+    </Card>,
+    ...stages.map((stage) => (
+      <Card key={stage.activity}>
+        <p className="text-xs font-semibold uppercase tracking-wide text-accent">Integrated Practice · {stage.number}/03</p>
+        <h2 className="mt-1 text-xl">{stage.title}</h2>
+        <p className="mt-2 text-sm leading-6 text-muted">{stage.description}</p>
+        {can("ai.handoff") ? <PracticeWithAI context={context} activity={stage.activity} only={[stage.activity]} /> : null}
+      </Card>
+    )),
+    <Card key="integrated-finish">
+      <h2 className="text-lg">Finish this lesson's integrated practice</h2>
+      <p className="mt-2 text-sm text-muted">The AI conversation takes place outside the app. After you finish the stages you chose, return here and confirm completion. This is a learner confirmation, not an automatically verified assessment result.</p>
+      <DoneButton unit={unit} section={section} activity="integrated" done={done} />
+    </Card>,
+  ];
+  return <SlideDeck title={t("Integrated Practice")} slides={slides} storageKey={`${section.id}/integrated-v1`} onBack={onBack} />;
+}
 function LearnSlides({ course, unit, section, done, context, onBack }: Props & { done: boolean; context: () => AiContext }) {
   const supplemental = section.supplemental ?? [];
   const label = (title: string) => title.split("—").at(-1)?.trim() || title;
@@ -457,5 +489,6 @@ export function ActivityView({ activity, done, ...props }: Props & { activity: A
   if (activity === "listen") return <ListenSlides {...props} done={done} />;
   if (activity === "speak") return <SpeakSlides {...props} done={done} />;
   if (activity === "practice") return <WriteSlides {...props} done={done} />;
+  if (activity === "integrated") return <IntegratedPracticeSlides {...props} done={done} />;
   return <LearnSlides {...props} done={done} />;
 }
