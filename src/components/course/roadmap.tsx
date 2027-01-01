@@ -47,7 +47,7 @@ function LessonStop({ unit, section, record, active, index }: {
   const nextActivity = sectionActivity(record, section);
   const nextLabel = coreDone
     ? integrated === "completed" ? "Review Lesson" : integrated === "in_progress" ? "Continue Integrated Practice" : "Start Integrated Practice"
-    : activityState(record, section.id, nextActivity) === "in_progress" ? "Continue Learning" : "Start";
+    : sum.state === "in_progress" ? "Continue Learning" : "Start";
   const percent = sum.total ? Math.round((sum.done / sum.total) * 100) : 0;
 
   return (
