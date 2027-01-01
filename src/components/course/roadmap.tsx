@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { BookOpen, Check, Play, Sparkles } from "lucide-react";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type Ref } from "react";
 import { Scenery } from "@/components/course/unit-art";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
@@ -36,8 +36,8 @@ function sectionActivity(record: CourseRecord, section: Section): Activity {
     ?? "learn";
 }
 
-function LessonStop({ unit, section, record, active, index }: {
-  unit: Unit; section: Section; record: CourseRecord; active: boolean; index: number;
+function LessonStop({ unit, section, record, active, index, itemRef }: {
+  unit: Unit; section: Section; record: CourseRecord; active: boolean; index: number; itemRef?: Ref<HTMLLIElement>;
 }) {
   const { x, y } = stop(index);
   const sum = sectionSummary(record, section);
@@ -57,9 +57,9 @@ function LessonStop({ unit, section, record, active, index }: {
 
   return (
     <li
+      ref={itemRef}
       className="absolute w-48 -translate-x-1/2"
-      style={{ left: `${(x / WIDTH) * 100}%`, top: y - 25, scrollMarginTop: "9rem" }}
-      ref={active ? undefined : undefined}
+      style={{ left: `${(x / WIDTH) * 100}%`, top: y - 25, scrollMarginTop: "10rem" }}
     >
       <Link
         to="/course/$sectionId"
@@ -159,14 +159,16 @@ function RoadMap({ course, record, unitId }: { course: Course; record: CourseRec
           <ol className="absolute inset-0">
             {sections.map((section, index) => {
               const unit = course.units.find((item) => item.sections.some((own) => own.id === section.id))!;
+              const active = section.id === current?.id;
               return (
                 <LessonStop
                   key={section.id}
                   unit={unit}
                   section={section}
                   record={record}
-                  active={section.id === current?.id}
+                  active={active}
                   index={index}
+                  itemRef={active ? here : undefined}
                 />
               );
             })}
