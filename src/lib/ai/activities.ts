@@ -11,6 +11,9 @@ export const AI_ACTIVITIES = {
   compare: "Compare and explain",
   exercises: "Personalised exercises",
   writing: "Writing practice",
+  "guided-integrated": "Guided integrated practice",
+  "independent-integrated": "Independent integrated challenge",
+  "final-assessment": "Final integrated assessment",
 } as const;
 export type AiActivity = keyof typeof AI_ACTIVITIES;
 
@@ -26,4 +29,7 @@ export const TASKS: Record<AiActivity, (target: string) => string> = {
   exercises: (t) => `Write short ${t} exercises that target my mistakes and weak points in this lesson, one at a time.`,
   writing: (t) => `Give me a short, realistic writing task in ${t} based on this lesson. Let me write first, then correct my text and explain the corrections in my source language.`,
   assessment: () => "Test me with questions that get easier or harder according to my answers, one at a time, then summarise what to study.",
+  "guided-integrated": (t) => "Run a guided, multi-skill practice session in " + t + " for this lesson. Combine listening or spoken-input comprehension where available, short spoken responses, a small reading item and a brief written response as appropriate to the lesson. Give one step at a time, offer hints when needed, and explain corrections in my source language. Do not turn this into a final test.",
+  "independent-integrated": (t) => "Give me an independent real-life challenge in " + t + " that combines at least two relevant language skills and requires me to use this lesson vocabulary and structures in a new situation. Do not provide hints or model answers before I try. Give one prompt at a time, then give concise feedback. Do not claim to assess audio or pronunciation unless you actually receive suitable audio.",
+  "final-assessment": (t) => "Conduct a final integrated assessment for this lesson in " + t + ". Assess only skills for which you receive observable evidence. Use a realistic task that combines relevant skills, ask one prompt at a time, do not reveal answers in advance, and keep the task within the current and previously learned material. At the end, provide a structured report with separate skill outcomes, evidence, strengths, errors and next steps. Do not invent scores or assess pronunciation from text.",
 };
