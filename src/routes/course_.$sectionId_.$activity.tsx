@@ -137,9 +137,8 @@ function LessonPartSlides({
             <section className="rounded-2xl border border-line bg-card p-5 shadow-card">
               <h2 className="mb-3 text-lg font-bold">Basic</h2>
               <div className="space-y-3 text-sm leading-7">
-                {basic.length > 0
-                  ? basic.map((item, i) => <MarkdownContent key={`basic-${i}`} text={item} lang="fr" />)
-                  : grammarBlocks.map((block, i) => <div key={`lesson-grammar-${i}`}><h3 className="mb-1 font-semibold">{block.title}</h3><MarkdownContent text={block.body} lang="fr" /></div>)}
+                {basic.map((item, i) => <MarkdownContent key={`basic-${i}`} text={item} lang="fr" />)}
+                {grammarBlocks.map((block, i) => <div key={`lesson-grammar-${i}`}><h3 className="mb-1 font-semibold">{block.title}</h3><MarkdownContent text={block.body} lang="fr" /></div>)}
                 {section.note ? <div><h3 className="mb-1 font-semibold">In this lesson</h3><MarkdownContent text={section.note} lang="fr" /></div> : null}
               </div>
             </section>
