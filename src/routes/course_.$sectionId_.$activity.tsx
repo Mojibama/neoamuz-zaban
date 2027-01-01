@@ -7,7 +7,7 @@ import { VocabularyCards } from "@/components/course/vocabulary-cards";
 import type { AiContext } from "@/lib/ai/prompt";
 import { useSection } from "@/components/course/use-course";
 import { EmptyState, LoadingState } from "@/components/ui/states";
-import { activityName, activitiesOf, activityState, type Activity } from "@/core/course/progress";
+import { activityName, activitiesOf, activityState, sectionSummary, type Activity } from "@/core/course/progress";
 import { progressRepository } from "@/data/repositories/progress";
 import { sectionContext } from "@/core/course/context";
 import { levels, usePath } from "@/lib/learning";
@@ -31,7 +31,8 @@ function ActivityPage({ sectionId, activity }: { sectionId: string; activity: Ac
     ? sectionContext(course, unit, section, record, levels(path, profile), activity as Activity)
     : null;
   const lessonPart = activity === "grammar" || activity === "new-words" || activity === "practice-with-ai";
-  const exists = Boolean(section && (lessonPart || activitiesOf(section).includes(activity)));
+  const integratedLocked = Boolean(section && activity === "integrated" && sectionSummary(record, section).state !== "completed");
+  const exists = Boolean(section && !integratedLocked && (lessonPart || activitiesOf(section).includes(activity)));
   useEffect(() => {
     window.scrollTo(0, 0);
     if (!unit || !section || !exists) return;
