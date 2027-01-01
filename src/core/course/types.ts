@@ -28,6 +28,8 @@ export type Section = {
   exercises: Exercise[];
   task: string;
   criteria: string[];
+  /** Lesson-scoped Basic and Advanced vocabulary, aggregated at unit level in UnitCurriculum. */
+  newWords?: { basic: { fr: string; en: string }[]; advanced: { fr: string; en: string }[] };
   /** Independent A1 reading passage and comprehension questions. */
   reading?: Reading;
   /** Lesson-scoped grammar topics, split into progressive Basic and Advanced tiers. */
