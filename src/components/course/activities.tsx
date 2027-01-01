@@ -409,7 +409,7 @@ function ListenSlides({ course, unit, section, done, context, onBack }: Props & 
   return <SlideDeck title={t("Listen")} slides={slides} storageKey={`${section.id}/listen-v3`} onBack={onBack} />;
 }
 
-function SpeakSlides({ course, unit, section, done, onBack }: Props & { done: boolean; context: () => AiContext }) {
+function RecognitionSlides({ course, unit, section, done, onBack }: Props & { done: boolean; context: () => AiContext }) {
   const slides = [
     <ListeningPracticeCard key="listening-practice" course={course} section={section} />,
     <RecognitionPracticeCard key="recognition-practice" section={section} />,
@@ -450,7 +450,7 @@ function WriteSlides({ course, unit, section, context, done, onBack }: Props & {
 export function ActivityView({ activity, done, ...props }: Props & { activity: Activity; done: boolean; context: () => AiContext }) {
   if (activity === "learn" || activity === "compare") return <LearnSlides {...props} done={done} />;
   if (activity === "listen") return <ListenSlides {...props} done={done} />;
-  if (activity === "speak") return <SpeakSlides {...props} done={done} />;
+  if (activity === "speak") return <RecognitionSlides {...props} done={done} />;
   if (activity === "practice") return <WriteSlides {...props} done={done} />;
   if (activity === "integrated") return <IntegratedPracticeSlides {...props} done={done} />;
   return <LearnSlides {...props} done={done} />;
