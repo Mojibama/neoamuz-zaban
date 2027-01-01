@@ -1,0 +1,1089 @@
+{
+  "schemaVersion": 1,
+  "level": "A1",
+  "sourceLanguage": "en",
+  "targetLanguage": "fr",
+  "wordLimit": 400,
+  "units": {
+    "a1-u01": {
+      "sections": {
+        "a1-u01-l01-s": {
+          "basic": [
+            {
+              "fr": "bonjour",
+              "en": "hello / good morning"
+            },
+            {
+              "fr": "salut",
+              "en": "hi / bye"
+            },
+            {
+              "fr": "au revoir",
+              "en": "goodbye"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "enchanté(e)",
+              "en": "pleased to meet you"
+            }
+          ]
+        },
+        "a1-u01-l02-s": {
+          "basic": [
+            {
+              "fr": "oui",
+              "en": "yes"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "bienvenue",
+              "en": "welcome"
+            },
+            {
+              "fr": "excusez-moi",
+              "en": "excuse me"
+            }
+          ]
+        },
+        "a1-u01-l03-s": {
+          "basic": [
+            {
+              "fr": "merci",
+              "en": "thank you"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "prénom",
+              "en": "first name"
+            },
+            {
+              "fr": "ici",
+              "en": "here"
+            }
+          ]
+        },
+        "a1-u01-l04-s": {
+          "basic": [],
+          "advanced": []
+        }
+      }
+    },
+    "a1-u02": {
+      "sections": {
+        "a1-u02-l01-s": {
+          "basic": [
+            {
+              "fr": "nom",
+              "en": "name"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "nom de famille",
+              "en": "surname"
+            }
+          ]
+        },
+        "a1-u02-l02-s": {
+          "basic": [
+            {
+              "fr": "langue",
+              "en": "language"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "nationalité",
+              "en": "nationality"
+            }
+          ]
+        },
+        "a1-u02-l03-s": {
+          "basic": [
+            {
+              "fr": "pays",
+              "en": "country"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "lettre",
+              "en": "letter"
+            }
+          ]
+        },
+        "a1-u02-l04-s": {
+          "basic": [
+            {
+              "fr": "âge",
+              "en": "age"
+            },
+            {
+              "fr": "adresse",
+              "en": "address"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "numéro",
+              "en": "number"
+            },
+            {
+              "fr": "téléphone",
+              "en": "telephone"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u03": {
+      "sections": {
+        "a1-u03-l01-s": {
+          "basic": [
+            {
+              "fr": "famille",
+              "en": "family"
+            },
+            {
+              "fr": "mère",
+              "en": "mother"
+            },
+            {
+              "fr": "père",
+              "en": "father"
+            },
+            {
+              "fr": "frère",
+              "en": "brother"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "enfant",
+              "en": "child"
+            },
+            {
+              "fr": "parents",
+              "en": "parents"
+            }
+          ]
+        },
+        "a1-u03-l02-s": {
+          "basic": [
+            {
+              "fr": "sœur",
+              "en": "sister"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "grand-père",
+              "en": "grandfather"
+            },
+            {
+              "fr": "grand-mère",
+              "en": "grandmother"
+            }
+          ]
+        },
+        "a1-u03-l03-s": {
+          "basic": [],
+          "advanced": [
+            {
+              "fr": "ami(e)",
+              "en": "friend"
+            }
+          ]
+        },
+        "a1-u03-l04-s": {
+          "basic": [],
+          "advanced": []
+        }
+      }
+    },
+    "a1-u04": {
+      "sections": {
+        "a1-u04-l01-s": {
+          "basic": [
+            {
+              "fr": "matin",
+              "en": "morning"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "petit-déjeuner",
+              "en": "breakfast"
+            }
+          ]
+        },
+        "a1-u04-l02-s": {
+          "basic": [
+            {
+              "fr": "travail",
+              "en": "work"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "routine",
+              "en": "routine"
+            }
+          ]
+        },
+        "a1-u04-l03-s": {
+          "basic": [
+            {
+              "fr": "heure",
+              "en": "time / hour"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "déjeuner",
+              "en": "lunch"
+            }
+          ]
+        },
+        "a1-u04-l04-s": {
+          "basic": [
+            {
+              "fr": "soir",
+              "en": "evening"
+            },
+            {
+              "fr": "journée",
+              "en": "daytime / day"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "dîner",
+              "en": "dinner"
+            },
+            {
+              "fr": "week-end",
+              "en": "weekend"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u05": {
+      "sections": {
+        "a1-u05-l01-s": {
+          "basic": [
+            {
+              "fr": "musique",
+              "en": "music"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "football",
+              "en": "football"
+            }
+          ]
+        },
+        "a1-u05-l02-s": {
+          "basic": [
+            {
+              "fr": "cinéma",
+              "en": "cinema"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "activité",
+              "en": "activity"
+            }
+          ]
+        },
+        "a1-u05-l03-s": {
+          "basic": [
+            {
+              "fr": "sport",
+              "en": "sport"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "chanson",
+              "en": "song"
+            }
+          ]
+        },
+        "a1-u05-l04-s": {
+          "basic": [
+            {
+              "fr": "livre",
+              "en": "book"
+            },
+            {
+              "fr": "jeu",
+              "en": "game"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "piano",
+              "en": "piano"
+            },
+            {
+              "fr": "danse",
+              "en": "dance"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u06": {
+      "sections": {
+        "a1-u06-l01-s": {
+          "basic": [
+            {
+              "fr": "eau",
+              "en": "water"
+            },
+            {
+              "fr": "pain",
+              "en": "bread"
+            },
+            {
+              "fr": "pomme",
+              "en": "apple"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "fromage",
+              "en": "cheese"
+            },
+            {
+              "fr": "viande",
+              "en": "meat"
+            },
+            {
+              "fr": "légumes",
+              "en": "vegetables"
+            }
+          ]
+        },
+        "a1-u06-l02-s": {
+          "basic": [
+            {
+              "fr": "café",
+              "en": "coffee"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "jus",
+              "en": "juice"
+            }
+          ]
+        },
+        "a1-u06-l03-s": {
+          "basic": [],
+          "advanced": []
+        },
+        "a1-u06-l04-s": {
+          "basic": [
+            {
+              "fr": "lait",
+              "en": "milk"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "fruit",
+              "en": "fruit"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u07": {
+      "sections": {
+        "a1-u07-l01-s": {
+          "basic": [
+            {
+              "fr": "maison",
+              "en": "house"
+            },
+            {
+              "fr": "appartement",
+              "en": "apartment"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "salon",
+              "en": "living room"
+            },
+            {
+              "fr": "salle de bains",
+              "en": "bathroom"
+            }
+          ]
+        },
+        "a1-u07-l02-s": {
+          "basic": [
+            {
+              "fr": "cuisine",
+              "en": "kitchen"
+            },
+            {
+              "fr": "porte",
+              "en": "door"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "table",
+              "en": "table"
+            },
+            {
+              "fr": "chaise",
+              "en": "chair"
+            },
+            {
+              "fr": "fenêtre",
+              "en": "window"
+            }
+          ]
+        },
+        "a1-u07-l03-s": {
+          "basic": [],
+          "advanced": []
+        },
+        "a1-u07-l04-s": {
+          "basic": [
+            {
+              "fr": "chambre",
+              "en": "bedroom / room"
+            }
+          ],
+          "advanced": []
+        }
+      }
+    },
+    "a1-u08": {
+      "sections": {
+        "a1-u08-l01-s": {
+          "basic": [
+            {
+              "fr": "ville",
+              "en": "town / city"
+            },
+            {
+              "fr": "magasin",
+              "en": "shop"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "banque",
+              "en": "bank"
+            },
+            {
+              "fr": "pharmacie",
+              "en": "pharmacy"
+            }
+          ]
+        },
+        "a1-u08-l02-s": {
+          "basic": [
+            {
+              "fr": "rue",
+              "en": "street"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "place",
+              "en": "square"
+            }
+          ]
+        },
+        "a1-u08-l03-s": {
+          "basic": [],
+          "advanced": [
+            {
+              "fr": "carrefour",
+              "en": "crossroads"
+            }
+          ]
+        },
+        "a1-u08-l04-s": {
+          "basic": [
+            {
+              "fr": "gare",
+              "en": "station"
+            },
+            {
+              "fr": "bus",
+              "en": "bus"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "pont",
+              "en": "bridge"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u09": {
+      "sections": {
+        "a1-u09-l01-s": {
+          "basic": [
+            {
+              "fr": "taille",
+              "en": "size"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "cadeau",
+              "en": "gift"
+            }
+          ]
+        },
+        "a1-u09-l02-s": {
+          "basic": [
+            {
+              "fr": "prix",
+              "en": "price"
+            },
+            {
+              "fr": "euro",
+              "en": "euro"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "réduction",
+              "en": "discount"
+            },
+            {
+              "fr": "monnaie",
+              "en": "change"
+            }
+          ]
+        },
+        "a1-u09-l03-s": {
+          "basic": [
+            {
+              "fr": "couleur",
+              "en": "colour"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "bon marché",
+              "en": "cheap"
+            }
+          ]
+        },
+        "a1-u09-l04-s": {
+          "basic": [
+            {
+              "fr": "argent",
+              "en": "money"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "cher",
+              "en": "expensive"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u10": {
+      "sections": {
+        "a1-u10-l01-s": {
+          "basic": [
+            {
+              "fr": "besoin",
+              "en": "need"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "possibilité",
+              "en": "possibility"
+            }
+          ]
+        },
+        "a1-u10-l02-s": {
+          "basic": [
+            {
+              "fr": "aide",
+              "en": "help"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "permission",
+              "en": "permission"
+            },
+            {
+              "fr": "demande",
+              "en": "request"
+            }
+          ]
+        },
+        "a1-u10-l03-s": {
+          "basic": [
+            {
+              "fr": "question",
+              "en": "question"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "service",
+              "en": "service"
+            }
+          ]
+        },
+        "a1-u10-l04-s": {
+          "basic": [
+            {
+              "fr": "problème",
+              "en": "problem"
+            },
+            {
+              "fr": "réponse",
+              "en": "answer"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "information",
+              "en": "information"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u11": {
+      "sections": {
+        "a1-u11-l01-s": {
+          "basic": [
+            {
+              "fr": "soleil",
+              "en": "sun"
+            },
+            {
+              "fr": "pluie",
+              "en": "rain"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "parapluie",
+              "en": "umbrella"
+            }
+          ]
+        },
+        "a1-u11-l02-s": {
+          "basic": [
+            {
+              "fr": "chaud",
+              "en": "hot / warm"
+            },
+            {
+              "fr": "froid",
+              "en": "cold"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "saison",
+              "en": "season"
+            },
+            {
+              "fr": "hiver",
+              "en": "winter"
+            },
+            {
+              "fr": "été",
+              "en": "summer"
+            },
+            {
+              "fr": "automne",
+              "en": "autumn"
+            }
+          ]
+        },
+        "a1-u11-l03-s": {
+          "basic": [
+            {
+              "fr": "manteau",
+              "en": "coat"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "chaussures",
+              "en": "shoes"
+            },
+            {
+              "fr": "veste",
+              "en": "jacket"
+            }
+          ]
+        },
+        "a1-u11-l04-s": {
+          "basic": [],
+          "advanced": [
+            {
+              "fr": "printemps",
+              "en": "spring"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u12": {
+      "sections": {
+        "a1-u12-l01-s": {
+          "basic": [
+            {
+              "fr": "aujourd'hui",
+              "en": "today"
+            },
+            {
+              "fr": "demain",
+              "en": "tomorrow"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "invitation",
+              "en": "invitation"
+            },
+            {
+              "fr": "bientôt",
+              "en": "soon"
+            }
+          ]
+        },
+        "a1-u12-l02-s": {
+          "basic": [
+            {
+              "fr": "rendez-vous",
+              "en": "appointment / meeting"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "disponible",
+              "en": "available"
+            }
+          ]
+        },
+        "a1-u12-l03-s": {
+          "basic": [
+            {
+              "fr": "samedi",
+              "en": "Saturday"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "vacances",
+              "en": "holiday / vacation"
+            }
+          ]
+        },
+        "a1-u12-l04-s": {
+          "basic": [
+            {
+              "fr": "temps",
+              "en": "time / weather"
+            }
+          ],
+          "advanced": [
+            {
+              "fr": "ensemble",
+              "en": "together"
+            }
+          ]
+        }
+      }
+    },
+    "a1-u13": {
+      "sections": {
+        "a1-u13-l01-s": {
+          "basic": [
+            {
+              "fr": "un métier",
+              "en": "a job"
+            },
+            {
+              "fr": "un cuisinier",
+              "en": "a cook"
+            },
+            {
+              "fr": "une infirmière",
+              "en": "a nurse"
+            },
+            {
+              "fr": "un bureau",
+              "en": "an office"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u13-l02-s": {
+          "basic": [
+            {
+              "fr": "une classe",
+              "en": "a class"
+            },
+            {
+              "fr": "un cours",
+              "en": "a lesson"
+            },
+            {
+              "fr": "un livre",
+              "en": "a book"
+            },
+            {
+              "fr": "une page",
+              "en": "a page"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u13-l03-s": {
+          "basic": [
+            {
+              "fr": "un bureau",
+              "en": "an office"
+            },
+            {
+              "fr": "un message",
+              "en": "a message"
+            },
+            {
+              "fr": "un client",
+              "en": "a customer"
+            },
+            {
+              "fr": "un document",
+              "en": "a document"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u13-l04-s": {
+          "basic": [
+            {
+              "fr": "un renseignement",
+              "en": "some information"
+            },
+            {
+              "fr": "un horaire",
+              "en": "a timetable"
+            },
+            {
+              "fr": "un service",
+              "en": "a service"
+            },
+            {
+              "fr": "une information",
+              "en": "information"
+            }
+          ],
+          "advanced": []
+        }
+      }
+    },
+    "a1-u14": {
+      "sections": {
+        "a1-u14-l01-s": {
+          "basic": [
+            {
+              "fr": "la tête",
+              "en": "the head"
+            },
+            {
+              "fr": "les yeux",
+              "en": "the eyes"
+            },
+            {
+              "fr": "le bras",
+              "en": "the arm"
+            },
+            {
+              "fr": "la jambe",
+              "en": "the leg"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u14-l02-s": {
+          "basic": [
+            {
+              "fr": "avoir mal",
+              "en": "to be in pain"
+            },
+            {
+              "fr": "le ventre",
+              "en": "the stomach"
+            },
+            {
+              "fr": "la fièvre",
+              "en": "a fever"
+            },
+            {
+              "fr": "fatigué",
+              "en": "tired"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u14-l03-s": {
+          "basic": [
+            {
+              "fr": "la gorge",
+              "en": "the throat"
+            },
+            {
+              "fr": "tousser",
+              "en": "to cough"
+            },
+            {
+              "fr": "malade",
+              "en": "ill"
+            },
+            {
+              "fr": "depuis",
+              "en": "since"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u14-l04-s": {
+          "basic": [
+            {
+              "fr": "où",
+              "en": "where"
+            },
+            {
+              "fr": "depuis quand",
+              "en": "since when"
+            },
+            {
+              "fr": "asseyez-vous",
+              "en": "sit down"
+            },
+            {
+              "fr": "aider",
+              "en": "to help"
+            }
+          ],
+          "advanced": []
+        }
+      }
+    },
+    "a1-u15": {
+      "sections": {
+        "a1-u15-l01-s": {
+          "basic": [
+            {
+              "fr": "un train",
+              "en": "a train"
+            },
+            {
+              "fr": "une gare",
+              "en": "a station"
+            },
+            {
+              "fr": "une voie",
+              "en": "a platform"
+            },
+            {
+              "fr": "arriver",
+              "en": "to arrive"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u15-l02-s": {
+          "basic": [
+            {
+              "fr": "un billet",
+              "en": "a ticket"
+            },
+            {
+              "fr": "un départ",
+              "en": "a departure"
+            },
+            {
+              "fr": "une arrivée",
+              "en": "an arrival"
+            },
+            {
+              "fr": "un horaire",
+              "en": "a timetable"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u15-l03-s": {
+          "basic": [
+            {
+              "fr": "un hôtel",
+              "en": "a hotel"
+            },
+            {
+              "fr": "une réservation",
+              "en": "a reservation"
+            },
+            {
+              "fr": "une chambre",
+              "en": "a room"
+            },
+            {
+              "fr": "une nuit",
+              "en": "a night"
+            }
+          ],
+          "advanced": []
+        },
+        "a1-u15-l04-s": {
+          "basic": [
+            {
+              "fr": "une annonce",
+              "en": "an announcement"
+            },
+            {
+              "fr": "un retard",
+              "en": "a delay"
+            },
+            {
+              "fr": "une sortie",
+              "en": "an exit"
+            },
+            {
+              "fr": "attention",
+              "en": "attention"
+            }
+          ],
+          "advanced": []
+        }
+      }
+    }
+  }
+}
