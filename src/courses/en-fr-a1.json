@@ -671,9 +671,7 @@
               "Recognise aller in the fixed expressions Ça va ? and Comment allez-vous ?; no full conjugation yet.",
               "Ask how someone is with Ça va ? or Comment allez-vous ? and answer with a short familiar response."
             ],
-            "advanced": [
-              "Ask short questions through intonation and with comment."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "recognize",
@@ -1788,9 +1786,7 @@
               "Ask how a name is written with Comment ça s'écrit ? and spell a short name using letter names.",
               "Recognize épeler and donner as useful infinitives; learn them as vocabulary and practical expressions rather than full verb paradigms."
             ],
-            "advanced": [
-              "Use Comment ça s'écrit ? and Ça s'écrit… in a short exchange; give one simple detail when asked."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "recognize",
@@ -1851,9 +1847,7 @@
             "Ask where someone comes from with Tu viens d'où ? and answer with Je viens de…; use de, du, de la, de l' and des with familiar place names.",
             "Ask which language someone speaks with Tu parles… ? or Vous parlez… ? using familiar forms of parler."
           ],
-          "advanced": [
-            "Ask how a name is written with Comment ça s'écrit ? and use épeler as a practical expression for spelling names; give simple details with donner."
-          ]
+          "advanced": []
         },
         "newWords": {
           "basic": [
@@ -5744,7 +5738,6 @@
             "Use mon, ma and mes with familiar rooms and household objects to describe your home."
           ],
           "advanced": [
-            "Use possessive adjectives mon, ma, mes and ton, ta, tes to talk about a home and its rooms.",
             "Place common adjectives with nouns and make basic masculine/feminine and singular/plural agreement.",
             "Use vivre as a supporting verb in familiar expressions such as vivre avec ma famille; distinguish it from habiter."
           ]
@@ -7001,7 +6994,6 @@
             "Use familiar colour and size words to identify or describe an item, with basic adjective agreement."
           ],
           "advanced": [
-            "Place familiar colour and size adjectives with nouns and make basic agreement where needed.",
             "Use acheter, choisir and essayer in short shop exchanges; recognise coûter as the verb used to ask or state a price."
           ]
         },
@@ -7643,8 +7635,7 @@
           ],
           "advanced": [
             "Form questions with est-ce que: Est-ce que tu peux m'aider ? and Est-ce que je peux entrer ?",
-            "Make a sentence negative with ne…pas around the conjugated modal verb: Je ne peux pas venir.",
-            "Use polite request patterns with s'il vous plaît and short requests such as Vous pouvez répéter ?; treat these as practical expressions."
+            "Make a sentence negative with ne…pas around the conjugated modal verb: Je ne peux pas venir."
           ]
         },
         "newWords": {
@@ -7924,9 +7915,7 @@
             "basic": [
               "Talk about seasons with en été, en hiver, au printemps and en automne."
             ],
-            "advanced": [
-              "Choose en for été, hiver and automne, and au for printemps in familiar season expressions."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "compare",
@@ -8233,7 +8222,6 @@
           ],
           "advanced": [
             "Use common clothing nouns with articles and familiar adjectives; make basic adjective agreement where needed.",
-            "Talk about seasons with en été, en hiver, au printemps and en automne.",
             "Combine weather and clothing in a simple explanation: Il fait froid, je mets un manteau."
           ]
         },
@@ -8548,9 +8536,7 @@
               "Recognize On se retrouve… as a fixed meeting expression; do not teach a full se retrouver conjugation.",
               "Ask whether a suggested time or place works with Ça te va ? and answer Oui, ça me va."
             ],
-            "advanced": [
-              "Ask and answer about meeting time and place; confirm an arrangement with Ça te va ? / Oui, ça me va."
-            ]
+            "advanced": []
           },
           "englishConnection": {
             "type": "watch-out",
