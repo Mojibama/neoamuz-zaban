@@ -4,7 +4,7 @@
   "level": "A1",
   "source": "en",
   "target": "fr",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "origin": {
     "origin": "original",
     "createdBy": "Frenchie",
@@ -1601,7 +1601,7 @@
             "examples": [
               {
                 "french": "Je viens de France. / Je viens du Canada.",
-                "english": "I come from France. / I come from Canada."
+                "english": "I'm from France. / I'm from Canada."
               }
             ],
             "takeaway": "Notice de, du, de la, de l' and des with place names; do not translate ‘from’ mechanically."
@@ -4269,7 +4269,7 @@
             "examples": [
               {
                 "french": "Je fais du sport. / Je fais de la danse.",
-                "english": "I do sport. / I dance."
+                "english": "I play sports. / I dance."
               }
             ],
             "takeaway": "Learn faire + du/de la/de l'/des as a French pattern; it is not a word-for-word match."
@@ -6820,7 +6820,7 @@
             "examples": [
               {
                 "french": "ce pantalon; cette robe; ces chaussures",
-                "english": "these trousers; this dress; these shoes"
+                "english": "this pair of trousers; this dress; these shoes"
               }
             ],
             "takeaway": "Choose ce, cet, cette or ces according to the French noun."
