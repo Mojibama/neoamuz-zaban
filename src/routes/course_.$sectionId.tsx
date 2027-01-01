@@ -36,7 +36,6 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
   const lessonUnlocked = !previous || sectionSummary(record, previous).state === "completed";
   const core = sectionSummary(record, section);
   const integratedState = activityState(record, section.id, "integrated");
-  const expressions = section.supplemental?.flatMap((lesson) => lesson.expressions) ?? [];
   const additionalActivities = activitiesOf(section).filter((activity) => !["learn", "integrated"].includes(activity));
   const activityIcons: Record<Activity, typeof Ear> = {
     learn: BookOpen, compare: GraduationCap, listen: Ear, speak: Mic, practice: PenLine,
@@ -79,20 +78,13 @@ function LessonContentPage({ sectionId }: { sectionId: string }) {
 
       <section className="rounded-2xl border border-line bg-card p-4 shadow-card">
         <div className="flex items-center gap-2 font-semibold"><MessagesSquare className="size-5 text-accent" />{t("Expressions")}</div>
-        {expressions.length ? (
-          <div className="mt-3 grid gap-3">
-            {expressions.map((item, index) => <div key={`${item.title}-${index}`} className="border-s border-line ps-3">
-              <h3 className="font-semibold">{item.title}</h3>
-              <div className="mt-1 text-sm leading-6"><MarkdownContent text={item.body} lang="fr" /></div>
-            </div>)}
-          </div>
-        ) : (
+        {section.phrases.length ? (
           <div className="mt-3 grid gap-2">
-            {section.phrases.slice(0, 8).map((phrase) => <div key={phrase.id} className="flex flex-wrap items-baseline justify-between gap-2 rounded-lg bg-paper p-3">
+            {section.phrases.map((phrase) => <div key={phrase.id} className="flex flex-wrap items-baseline justify-between gap-2 rounded-lg bg-paper p-3">
               <strong lang="fr">{phrase.target}</strong><span className="text-sm text-muted">{phrase.source}</span>
             </div>)}
           </div>
-        )}
+        ) : <p className="mt-3 text-sm text-muted">There are no expressions for this lesson yet.</p>}
       </section>
 
       <section className={`rounded-2xl border p-4 ${core.state === "completed" ? "border-ok/40 bg-ok/5" : "border-line bg-card"}`}>
