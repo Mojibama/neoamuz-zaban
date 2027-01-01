@@ -99,6 +99,92 @@ function Dialogue({ course, section, hidden }: { course: Course; section: Sectio
   );
 }
 
+function ListenFirstCard({ course, section }: { course: Course; section: Section }) {
+  const [revealed, setRevealed] = useState(false);
+  const [playing, setPlaying] = useState(-1);
+  const stop = useRef<(() => void) | null>(null);
+  useEffect(() => () => stopSpeaking(), []);
+  const lines = section.dialogue.map((line) => line.text);
+  if (!section.phrases.length && !lines.length) return null;
+  return (
+    <Card>
+      <p className="text-xs font-semibold uppercase tracking-wide text-accent">Step 1 · Listen first</p>
+      <h2 className="mt-1 text-lg">Listen before reading</h2>
+      <p className="mt-2 text-sm text-muted">Listen to the French phrases and conversation first. Try to recognise familiar sounds and the general situation before revealing the written text.</p>
+      {section.phrases.length ? (
+        <ul className="mt-3 grid gap-2">
+          {section.phrases.map((phrase, index) => (
+            <li key={phrase.id} className="flex items-center justify-between gap-3 rounded-md bg-paper p-2">
+              <span className="min-w-0 flex-1 text-sm">
+                <span className="block font-medium" lang={course.target}>{revealed ? phrase.target : `Phrase ${index + 1}`}</span>
+                {revealed && phrase.source ? <span className="block text-muted" lang={course.source}>{phrase.source}</span> : null}
+              </span>
+              <ListenButton text={phrase.target} code={course.target} label={`Play phrase ${index + 1}`} />
+            </li>
+          ))}
+        </ul>
+      ) : null}
+      {lines.length ? (
+        <div className="mt-3 rounded-lg border border-line p-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="text-sm font-semibold">Conversation audio</h3>
+            <Button
+              size="sm"
+              variant="secondary"
+              disabled={!canSpeak()}
+              onClick={() => {
+                if (playing >= 0) return stop.current?.();
+                stop.current = speakSequence(lines, setPlaying);
+              }}
+            >
+              {playing >= 0 ? <Square className="size-4" /> : <Play className="size-4" />}
+              {playing >= 0 ? t("Stop") : t("Play conversation")}
+            </Button>
+          </div>
+          <ol className="mt-2 grid gap-2">
+            {section.dialogue.map((line, index) => (
+              <li key={line.id} className={cn("flex items-center gap-2 rounded-md p-2 text-sm", playing === index ? "bg-target-soft" : "bg-paper")}>
+                <span className="shrink-0 text-xs font-bold text-muted">{line.speaker}</span>
+                <span className="min-w-0 flex-1" lang={course.target}>{revealed ? line.text : "••••••••"}</span>
+                <ListenButton text={line.text} code={course.target} label={`Play line ${index + 1}`} />
+              </li>
+            ))}
+          </ol>
+        </div>
+      ) : null}
+      <Button className="mt-3 w-full" size="sm" variant="secondary" onClick={() => setRevealed((value) => !value)}>
+        {revealed ? t("Hide transcript") : t("Reveal transcript")}
+      </Button>
+    </Card>
+  );
+}
+
+function SpeakingWarmupCard({ course, section }: { course: Course; section: Section }) {
+  const [practised, setPractised] = useState(false);
+  if (!section.phrases.length && !section.dialogue.length) return null;
+  return (
+    <Card>
+      <p className="text-xs font-semibold uppercase tracking-wide text-accent">Step 2 · Speak from the start</p>
+      <h2 className="mt-1 text-lg">Say it aloud</h2>
+      <p className="mt-2 text-sm text-muted">Repeat the expressions, then try to say one again without looking. Change a detail so the sentence is true for you. This is a self-practice check, not an automatic pronunciation score.</p>
+      <ul className="mt-3 grid gap-2">
+        {section.phrases.slice(0, 5).map((phrase) => (
+          <li key={phrase.id} className="flex flex-wrap items-center justify-between gap-2 rounded-md bg-paper p-2">
+            <span className="min-w-0 flex-1">
+              <span className="block font-semibold" lang={course.target}>{phrase.target}</span>
+              {phrase.source ? <span className="block text-sm text-muted" lang={course.source}>{phrase.source}</span> : null}
+            </span>
+            <ListenButton text={phrase.target} code={course.target} label={t("Listen again")} />
+          </li>
+        ))}
+      </ul>
+      <Button className="mt-3 w-full" size="sm" variant={practised ? "success" : "secondary"} aria-pressed={practised} onClick={() => setPractised((value) => !value)}>
+        {practised ? t("Speaking practice completed") : t("I practised saying these aloud")}
+      </Button>
+    </Card>
+  );
+}
+
 function Question({ course, unit, section, item, n }: Props & { item: Exercise; n: number }) {
   const saved = useLearner((p) => p.course.answers[item.id]);
   const [given, setGiven] = useState("");
@@ -201,7 +287,7 @@ function AiPractice({ context, activity }: { context: () => AiContext; activity:
     <Card>
       <h2 className="text-lg">{t("Extra practice with AI")}</h2>
       <p className="mt-1 text-sm text-muted">{t("Practise this section with an assistant that receives the lesson context.")}</p>
-      <PracticeWithAI activity={activity} context={context} only={[activity, "review", "correction", "conversation", "compare", "vocabulary"]} />
+      <PracticeWithAI activity={activity} context={context} only={[activity, "speaking", "conversation", "roleplay", "writing", "review", "correction", "compare", "vocabulary", "grammar"]} />
     </Card>
   );
 }
@@ -245,25 +331,33 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
   const expandedExpressions = supplemental.flatMap((lesson) => lesson.expressions.map((block) => ({ ...block, title: `${label(lesson.title)} · ${block.title}` })));
   // Units 1–5 use the authored four-stage learning sequence as the complete Main Learning flow.
   // Do not prepend legacy objectives or append the old grammar/vocabulary/activity blocks here.
-  if (/^a1-u0[1-5]-l\d{2}-s$/.test(section.id) && expandedSlides.length === 4) {
-    const slides = expandedSlides.map((slide, i) => (
-      <Card key={`four-part-slide-${i}`}>
-        <p className="text-xs font-semibold uppercase tracking-wide text-accent">Main Learning · {i + 1}/4</p>
-        <h2 className="mt-1 text-lg">{slide.title}</h2>
-        <div className="mt-3"><MarkdownContent text={slide.body} lang={course.target} /></div>
-        {i === 3 ? (
-          <div className="mt-5 grid gap-3">
-            <DoneButton unit={unit} section={section} activity="learn" done={done} />
-            <AiPractice context={context} activity="grammar" />
-          </div>
-        ) : null}
-      </Card>
-    ));
+  if (/^a1-u0[1-5]-l\\d{2}-s$/.test(section.id) && expandedSlides.length === 4) {
+    const listeningAlreadyFirst = /listen/i.test(expandedSlides[0]?.title ?? "");
+    const speakingAlreadySecond = /speak/i.test(expandedSlides[1]?.title ?? "");
+    const slides = [
+      ...(!listeningAlreadyFirst ? [<ListenFirstCard key="listen-first" course={course} section={section} />] : []),
+      ...(!speakingAlreadySecond ? [<SpeakingWarmupCard key="speaking-warmup" course={course} section={section} />] : []),
+      ...expandedSlides.map((slide, i) => (
+        <Card key={`four-part-slide-${i}`}>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent">Main Learning · {i + 1}/4</p>
+          <h2 className="mt-1 text-lg">{slide.title}</h2>
+          <div className="mt-3"><MarkdownContent text={slide.body} lang={course.target} /></div>
+          {i === 3 ? (
+            <div className="mt-5 grid gap-3">
+              <DoneButton unit={unit} section={section} activity="learn" done={done} />
+              <AiPractice context={context} activity="speaking" />
+            </div>
+          ) : null}
+        </Card>
+      )),
+    ];
     if (section.reading) slides.push(<ReadingCard key="independent-reading" reading={section.reading} />);
-    return <SlideDeck title={t("Main Learning")} slides={slides} storageKey={`${section.id}/main-learning-v3`} onBack={onBack} />;
+    return <SlideDeck title={t("Main Learning")} slides={slides} storageKey={`${section.id}/main-learning-v4`} onBack={onBack} />;
   }
 
   const slides = [
+    <ListenFirstCard key="listen-first" course={course} section={section} />,
+    <SpeakingWarmupCard key="speaking-warmup" course={course} section={section} />,
     ...(section.reading ? [<ReadingCard key="independent-reading" reading={section.reading} />] : []),
     ...(section.goals.length ? [<Card key="goals"><h2 className="text-lg">{t("You will be able to")}</h2><ul className="mt-2 list-disc ps-5 text-sm">{section.goals.map((g) => <li key={g}><RichText text={g} lang={course.target} /></li>)}</ul></Card>] : []),
     ...(expandedObjectives.length ? [<SupplementalBlocks key="expanded-objectives" title="Expanded learning objectives" blocks={expandedObjectives} lang={course.target} />] : []),
@@ -278,7 +372,7 @@ function LearnSlides({ course, unit, section, done, context, onBack }: Props & {
     ...(section.task ? [<Card key="task"><h2 className="text-lg">{t("Try it")}</h2><p className="mt-2"><RichText text={section.task} lang={course.target} /></p><p className="mt-2 text-sm text-muted">{t("Try saying or writing your own response before moving on.")}</p></Card>] : []),
     <div key="finish" className="grid gap-3">
       <DoneButton unit={unit} section={section} activity="learn" done={done} />
-      <AiPractice context={context} activity="grammar" />
+      <AiPractice context={context} activity="speaking" />
     </div>,
   ];
   return <SlideDeck title={section.title} slides={slides} storageKey={`${section.id}/learn`} onBack={onBack} />;
